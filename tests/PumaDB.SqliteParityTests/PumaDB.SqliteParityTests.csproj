@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+    <RunSettingsFilePath>$(MSBuildThisFileDirectory)parity.runsettings</RunSettingsFilePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.0" />
+    <PackageReference Include="NUnit" Version="4.3.2" />
+    <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.0" Aliases="Native" />
+    <Using Include="NUnit.Framework" />
+    <ProjectReference Include="../../src/PumaDB/PumaDB.csproj" />
+    <ProjectReference Include="Worker/PumaDB.SqliteParityWorker.csproj" />
+    <Compile Remove="Worker/**/*.cs" />
+    <None Update="DiagnosticExpectations.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="InternalResultExpectations.json;RowOrderExpectations.json;GoldenRebases.json;ColumnNameExpectations.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="RestoreParityFixtures" BeforeTargets="PrepareForBuild">
+    <Unzip SourceFiles="$(MSBuildProjectDirectory)/UpstreamM19/parity-ledgers.zip;$(MSBuildProjectDirectory)/UpstreamM19/fts-counter-contracts.zip"
+           DestinationFolder="$(MSBuildProjectDirectory)/UpstreamM19" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

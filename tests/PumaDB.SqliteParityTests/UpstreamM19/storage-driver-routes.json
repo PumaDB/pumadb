@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "milestone": "M19.10",
+  "files": [
+    {
+      "path": "test/soak.test",
+      "sourceSha256": "a88707780f72e74f9b32e5a248e183dc8820632f84d985946362a37c8186027c",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 90,
+        "sha256": "a88707780f72e74f9b32e5a248e183dc8820632f84d985946362a37c8186027c"
+      },
+      "disposition": "reviewed-orchestration-with-qualified-campaign",
+      "ownerMilestone": "M19.13",
+      "review": "All 90 lines are orchestration, with no independent SQL or do_test assertion. The default campaign lasts at least 3600 seconds, cycles these four sources in order, closes db and checks the actual open-file count after each source, and stops on the first error. Individual admitted trans/corruptC executions are not a completed soak campaign. Fuzz inputs remain M19.12; whole-corpus orchestration is M19.13.",
+      "consumers": [
+        {
+          "path": "test/fuzz.test",
+          "sourceSha256": "cda5168320388ab16c498dbae7a850a486182666b4dfc6677392456db3e17ddd"
+        },
+        {
+          "path": "test/fuzz_malloc.test",
+          "sourceSha256": "19f6b9483a6e42805e3163cda233eb07079521e76e3fb7dffc8fa74431f2c28b"
+        },
+        {
+          "path": "test/trans.test",
+          "sourceSha256": "372c4b5533b02c6e32232878a3468df12c1be6e281393f4fb3968428261ef19e"
+        },
+        {
+          "path": "test/corruptC.test",
+          "sourceSha256": "c7a15216561d4ebb53d198f672e38149dbf3e31f765063d83dd729f843ad3300"
+        }
+      ],
+      "requirements": [
+        "Retain the 3600-second default and explicit -timeout override.",
+        "Cycle the exact four sources in order until the deadline or first failure.",
+        "Check actual zero open files after each source and final aggregated failures."
+      ],
+      "independentAssertions": 0,
+      "executionCredit": 0,
+      "campaignComplete": true,
+      "executionQualification": {
+        "path": "campaign-qualification.json",
+        "sha256": "42df619b29cb71f2fc4ac9c097060accb43eb84c3ed057ade180418142bda896"
+      }
+    },
+    {
+      "path": "test/mallocAll.test",
+      "sourceSha256": "74cc03a1d13bf4e7725ad824e223e4b2415d1359a02af95e50bf2062f2effba2",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 66,
+        "sha256": "74cc03a1d13bf4e7725ad824e223e4b2415d1359a02af95e50bf2062f2effba2"
+      },
+      "disposition": "reviewed-orchestration-with-qualified-campaign",
+      "ownerMilestone": "M19.13",
+      "review": "All 66 lines are a suite driver, with no independent SQL assertion. It selects every *malloc*.test in Tcl dictionary order except itself, checks actual leaked files after every child, then runs misuse.test. The optional -sharedpagercache flag selects an unsupported native shared arena. Individual allocator owners remain in their proper feature/storage milestones; executing the complete aggregate driver belongs to M19.13. The original final counter reset is not evidence of leak freedom.",
+      "consumers": [
+        {
+          "path": "test/altermalloc.test",
+          "sourceSha256": "cb95ff9a5708274163108b810ded27ca6e41d06511ced3543f041957dab62a51"
+        },
+        {
+          "path": "test/altermalloc2.test",
+          "sourceSha256": "99c54cdfc3fff536ac809343ec998e080c9eddf5f4c855067f712c8a37bf0dbd"
+        },
+        {
+          "path": "test/altermalloc3.test",
+          "sourceSha256": "b71840759ed3294d5daf91492bba05fe6998d3420874f95128b2d24b7b9656bb"
+        },
+        {
+          "path": "test/attachmalloc.test",
+          "sourceSha256": "7906b66d14b81f8207c07978d78eb48b514041e402e26d26680c95d847034fb5"
+        },
+        {
+          "path": "test/backup_malloc.test",
+          "sourceSha256": "e27f35dd410966064a0c3c1155d1f8cdaed45d18ce1526b4b438bdcae4a0f7f2"
+        },
+        {
+          "path": "test/fkey_malloc.test",
+          "sourceSha256": "51894a6a4250c0133a0e9d5bcb3046974151f33d073511b54f53ed424cf7e99b"
+        },
+        {
+          "path": "test/fts3malloc.test",
+          "sourceSha256": "601899db10a9b0f4c150bee7f1beed86788149112ddb0815906310a03c315f7e"
+        },
+        {
+          "path": "test/fuzz_malloc.test",
+          "sourceSha256": "19f6b9483a6e42805e3163cda233eb07079521e76e3fb7dffc8fa74431f2c28b"
+        },
+        {
+          "path": "test/malloc.test",
+          "sourceSha256": "c04c13c87e2bce22a5bdba1f40fc002acd11c16b2233fb55c20a19fa5b5cdded"
+        },
+        {
+          "path": "test/malloc3.test",
+          "sourceSha256": "d66596099885467b6cb71c9311ff6f5fa54a926b17a2293ede47cce1c327e663"
+        },
+        {
+          "path": "test/malloc4.test",
+          "sourceSha256": "f73483e18e0adfb012a88ef92b0e5a6b76777ed9d1c27bfe9635cc02f97258d4"
+        },
+        {
+          "path": "test/malloc5.test",
+          "sourceSha256": "68159fdf9a9ae542cd130c2f3dfb4763b69e6675081a2d6e6759b83887b69651"
+        },
+        {
+          "path": "test/malloc6.test",
+          "sourceSha256": "343f889a0562fa033a44aaa0f7305d72a349c63704dc4832e52909dfc646b4ed"
+        },
+        {
+          "path": "test/malloc7.test",
+          "sourceSha256": "0cc7c5750b1e7294eed7e79b94125a6c260b2539815bf2873290642299f48a98"
+        },
+        {
+          "path": "test/malloc8.test",
+          "sourceSha256": "278ce5dd355b78bd6b3ece2dea26d76fb4a478e580230ebc2ab5be3362de4e6c"
+        },
+        {
+          "path": "test/malloc9.test",
+          "sourceSha256": "409eb77f012f30b924eaff5cb8aa8dc63ddf6128f9b1844fb951a06835ac7926"
+        },
+        {
+          "path": "test/mallocA.test",
+          "sourceSha256": "e2532952678ae95dc8798ece384a5249d611486e2bf0025fb791889ed88d842c"
+        },
+        {
+          "path": "test/mallocB.test",
+          "sourceSha256": "c7ab978b4ab9dc2b9b1ac03cc0e0ef6dffe8b11f3fca8d469c4a8960d117b569"
+        },
+        {
+          "path": "test/mallocC.test",
+          "sourceSha256": "3b06aaa8ba3f8a138265110fafd36b373e622c6f0d775185b1fdd3c4ea009afe"
+        },
+        {
+          "path": "test/mallocD.test",
+          "sourceSha256": "88a7abe90249b8f3360c0350ce9e16e49cfd04fbb912d8145d6309c9b4864e2c"
+        },
+        {
+          "path": "test/mallocE.test",
+          "sourceSha256": "6a44f2d624f859a2c66012d3c0fa86d36449f53f07b3f3c87389c83cf98beb3f"
+        },
+        {
+          "path": "test/mallocF.test",
+          "sourceSha256": "663f456ea7dfc13526e1b8d61b0de1538787d405167e0f8b890be4a673e24fe7"
+        },
+        {
+          "path": "test/mallocG.test",
+          "sourceSha256": "0a00465df50362929b5f55788a84703dc85e6819d8a870e0b529bda2f9cce7dd"
+        },
+        {
+          "path": "test/mallocH.test",
+          "sourceSha256": "87199fc6a0a098398d2abd53fbbaa345b5bc5ab29e9d6d780864e92236c42012"
+        },
+        {
+          "path": "test/mallocI.test",
+          "sourceSha256": "949fe50d6d3f6b72ccb701d38d300035a3e735c64a0bd169ec2ad3d72b9f42ff"
+        },
+        {
+          "path": "test/mallocJ.test",
+          "sourceSha256": "ddede16caf5b4288c57e29fc65bb36438d3869d9f74c135a1145fa31570192f7"
+        },
+        {
+          "path": "test/mallocK.test",
+          "sourceSha256": "77fa7b3a65b441879fd14caeb0eb1d0c4fa8833eff679387ba233914c0df214d"
+        },
+        {
+          "path": "test/mallocL.test",
+          "sourceSha256": "028b93f9285d1e659a4204db1094db413933964003bd50896d2fee86370ec954"
+        },
+        {
+          "path": "test/mallocM.test",
+          "sourceSha256": "c818465444a5044bec38bd98162ee42fc5434215b8b547b36d533b00a1398a73"
+        },
+        {
+          "path": "test/misuse.test",
+          "sourceSha256": "a9b80870ba0f1c81fcee568fa198b11c60c24a900a520bfc1634877e9d9f19ca"
+        }
+      ],
+      "requirements": [
+        "Use Tcl dictionary ordering and all pinned allocator consumers, then misuse.test.",
+        "Retain per-source close and actual zero open-file checks without resetting away a leak.",
+        "Document the native shared-pager flag separately from private managed WAL policies."
+      ],
+      "independentAssertions": 0,
+      "executionCredit": 0,
+      "campaignComplete": true,
+      "executionQualification": {
+        "path": "campaign-qualification.json",
+        "sha256": "42df619b29cb71f2fc4ac9c097060accb43eb84c3ed057ade180418142bda896"
+      }
+    }
+  ],
+  "boundary": "The source-only M19.10 review still grants zero execution credit. M19.13 aggregate completion, where present, links separate full native and managed NORMAL/FULL qualification; individual consumer tests never substitute for the driver."
+}

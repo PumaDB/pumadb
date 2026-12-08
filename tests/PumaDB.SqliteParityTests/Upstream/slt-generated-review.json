@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "scope": "Two deterministic files inspected statically; first three complete 75-query-target batches measured per file. Remaining active queries unexecuted/unqualified, with per-record dispositions.",
+  "files": [
+    {
+      "path": "test/index/between/1/slt_good_0.test",
+      "sha256": "1303814093ce3643286131731bb8d88877959ef5d61832bec329273476809256",
+      "records": 10023,
+      "activeQueries": 10000,
+      "sqliteConditionalRecords": 0,
+      "setupStatements": 22,
+      "selectedQueries": 240,
+      "selectedSqlForms": {
+        "BETWEEN": 120,
+        "NULL": 120
+      },
+      "setupReview": "All active prerequisites are successful CREATE TABLE, CREATE [UNIQUE] INDEX or INSERT. No expected errors, explicit transaction statements or external observers. Retain all source rows and insertion order, enclosed in one setup transaction."
+    },
+    {
+      "path": "test/random/aggregates/slt_good_0.test",
+      "sha256": "892136396d7de8e769775cacfef3c93a57f0bc961f0d7433ff5f1ba9050470f2",
+      "records": 13923,
+      "activeQueries": 10000,
+      "sqliteConditionalRecords": 3910,
+      "setupStatements": 12,
+      "selectedQueries": 225,
+      "selectedSqlForms": {
+        "ALL": 69,
+        "DISTINCT": 75,
+        "NULL": 61,
+        "COUNT": 39,
+        "MIN": 12,
+        "SUM": 10,
+        "BETWEEN": 11,
+        "AVG": 1,
+        "MAX": 8
+      },
+      "setupReview": "All active prerequisites are successful CREATE TABLE, CREATE [UNIQUE] INDEX or INSERT. No expected errors, explicit transaction statements or external observers. Retain all source rows and insertion order, enclosed in one setup transaction."
+    }
+  ]
+}

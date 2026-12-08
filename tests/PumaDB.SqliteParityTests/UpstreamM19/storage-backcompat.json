@@ -1,0 +1,176 @@
+{
+  "source": "test/backcompat.test",
+  "sourceSha256": "52fe83133b4953ea08591367fa4f8f5ffab92e53a7e2a6d15016fb8dcbaa418d",
+  "modernSourceSha256": "cf86ea5fb36a6e65d15d4ea426859dc68f14fbfa93e4f1b45e37439e928246f1",
+  "patches": [
+    {
+      "startLine": 33,
+      "old": [
+        "if {\"\" == [bc_find_binaries backcompat.test]} {"
+      ],
+      "replacement": [
+        "set ::BC(binaries) {current-native}",
+        "if {\"\" == \"current-native\"} {"
+      ]
+    },
+    {
+      "startLine": 39,
+      "old": [
+        "",
+        "  forcedelete test.db",
+        "",
+        "  if {$bin1 != \"\"} { set ::bc_chan1 [launch_testfixture $bin1] }",
+        "  set ::bc_chan2 [launch_testfixture $bin2]",
+        "",
+        "  if { $rv } {",
+        "    proc code2 {tcl} { uplevel #0 $tcl }",
+        "    if {$bin1 != \"\"} { proc code2 {tcl} { testfixture $::bc_chan1 $tcl } }",
+        "    proc code1 {tcl} { testfixture $::bc_chan2 $tcl }",
+        "  } else {",
+        "    proc code1 {tcl} { uplevel #0 $tcl }",
+        "    if {$bin1 != \"\"} { proc code1 {tcl} { testfixture $::bc_chan1 $tcl } }",
+        "    proc code2 {tcl} { testfixture $::bc_chan2 $tcl }",
+        "  }",
+        "",
+        "  proc sql1 sql { code1 [list db eval $sql] }",
+        "  proc sql2 sql { code2 [list db eval $sql] }",
+        "",
+        "  code1 { sqlite3 db test.db }",
+        "  code2 { sqlite3 db test.db }",
+        "",
+        "  foreach c {code1 code2} {",
+        "    $c {",
+        "      set v [split [db version] .]",
+        "      if {[llength $v]==3} {lappend v 0}",
+        "      set ::sqlite_libversion [format \\",
+        "        \"%d%.2d%.2d%.2d\" [lindex $v 0] [lindex $v 1] [lindex $v 2] [lindex $v 3]",
+        "      ]",
+        "    }",
+        "  }",
+        "",
+        "  uplevel $script",
+        "",
+        "  catch { code1 { db close } }",
+        "  catch { code2 { db close } }",
+        "  catch { close $::bc_chan2 }",
+        "  catch { close $::bc_chan1 }",
+        "",
+        ""
+      ],
+      "replacement": [
+        "  if {$bin1 ne \"\" || $bin2 ne \"current-native\"} {error {Unreviewed interoperability peer}}",
+        "  m19_backcompat $rv $script"
+      ]
+    },
+    {
+      "startLine": 106,
+      "old": [
+        "      set ::incompatible([get_version $bin]) 1"
+      ],
+      "replacement": [
+        "      set ::incompatible(current-native) 1"
+      ]
+    },
+    {
+      "startLine": 117,
+      "old": [
+        "    if {[file size $zFile]<=$::sqlite_pending_byte || $zFile != \"test.db\"} {"
+      ],
+      "replacement": [
+        "    if {[file size $zFile]<=0x40000000 || $zFile != \"test.db\"} {"
+      ]
+    },
+    {
+      "startLine": 120,
+      "old": [
+        "      set zData [read $fd $::sqlite_pending_byte]"
+      ],
+      "replacement": [
+        "      set zData [read $fd 0x40000000]"
+      ]
+    },
+    {
+      "startLine": 122,
+      "old": [
+        "      seek $fd [expr $::sqlite_pending_byte+512] start"
+      ],
+      "replacement": [
+        "      seek $fd [expr 0x40000000+512] start"
+      ]
+    },
+    {
+      "startLine": 142,
+      "old": [],
+      "replacement": [
+        "  # Reconstruct the index from the copied WAL, not an index from a later commit.",
+        "  forcedelete test.db-shm"
+      ]
+    },
+    {
+      "startLine": 198,
+      "old": [],
+      "replacement": [
+        "  # Materialize real uncommitted WAL frames before copying the filesystem.",
+        "  code1 {sqlite3_db_cacheflush db}"
+      ]
+    },
+    {
+      "startLine": 264,
+      "old": [
+        "  if {[code1 {sqlite3 -version}] >= \"3.7.0\""
+      ],
+      "replacement": [
+        "  if {[package vcompare [code1 {sqlite3 -version}] 3.7.0]>=0"
+      ]
+    },
+    {
+      "startLine": 266,
+      "old": [
+        "   && [code2 {sqlite3 -version}] >= \"3.7.0\""
+      ],
+      "replacement": [
+        "   && [package vcompare [code2 {sqlite3 -version}] 3.7.0]>=0"
+      ]
+    },
+    {
+      "startLine": 282,
+      "old": [
+        "    set data [read_file_system]"
+      ],
+      "replacement": [
+        "    # Materialize real uncommitted WAL frames before copying the filesystem.",
+        "  code1 {sqlite3_db_cacheflush db}",
+        "  set data [read_file_system]"
+      ]
+    },
+    {
+      "startLine": 307,
+      "old": [
+        "    CREATE VIRTUAL TABLE t1 USING fts3(a, b);"
+      ],
+      "replacement": [
+        "    CREATE VIRTUAL TABLE t1 USING fts4(a, b);"
+      ]
+    },
+    {
+      "startLine": 406,
+      "old": [
+        "          CREATE VIRTUAL TABLE t2 USING fts3(words);"
+      ],
+      "replacement": [
+        "          CREATE VIRTUAL TABLE t2 USING fts4(words);"
+      ]
+    },
+    {
+      "startLine": 419,
+      "old": [
+        "      } {0 {0 1 2 3 4 5}}"
+      ],
+      "replacement": [
+        "      } [expr {$::m19_backend eq \"puma\" && [string match *.0. $::bcname]",
+        "          ? {0 {0 1 2 3 4 5 6 7 8 9 10 11}} : {0 {0 1 2 3 4 5}}}]"
+      ]
+    }
+  ],
+  "boundary": "Every original assertion, SQL workload and both direction permutations execute against the pinned current-native peer. Historical SQLite binaries are an explicit unavailable legacy-version boundary, never a passing guard. Fix the original lexical version guard to execute its intended WAL branch on 3.54. Both engines use production 1-GiB lock/reserved-page offsets and WAL/NORMAL or WAL/FULL; hot-journal transfer becomes actual uncommitted WAL transfer with full original checksums and recovery. Shared FTS3 workload uses supported FTS4; keep all nine documents/eight doublings, 900 fourteen-token inserts, complete Genesis multiplied sixfold, every offset/merge/integrity query, and all 200 RTREE rectangles. The managed FTS4 pending-buffer layout produces twelve initial segments versus six native segments for the complete Genesis fixture; keep that single explicit physical golden, then require both engines to execute every incremental merge and integrity assertion. Each mixed run uses a distinct native child and a managed owner, with both writer directions retained."
+}

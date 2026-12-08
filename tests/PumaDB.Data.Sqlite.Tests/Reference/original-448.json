@@ -1,0 +1,10319 @@
+{
+  "population": 448,
+  "source": "artifacts/m19-final/candidate-v315/artifacts/m19-final/qualification/m19-final-v320-comparison.json",
+  "sourceSha256": "f70341402d24a2f3c07b043b788158f3b818587628f2e1abf59c8d12215b53ab",
+  "engineSha256": "879cd505fa9aabf7497b24723f2525a970940f8d0ceebcb67f255bb70e2863a7",
+  "counts": {
+    "below1.0x": 72,
+    "below1.2x": 164,
+    "below1.6x": 262,
+    "below2.0x": 330,
+    "below5.0x": 441
+  },
+  "identities": [
+    {
+      "family": "m1-codecs",
+      "scenario": "varint_encode_decode",
+      "identity": [
+        "m1-codecs",
+        null,
+        "varint_encode_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.506188373635927,
+        0.5032093283672923
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "original_6_7_byte_encode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "original_6_7_byte_encode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "original_6_7_byte",
+        "encode",
+        null
+      ],
+      "ratios": [
+        0.5046956680177209,
+        0.5095111082140925
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "original_6_7_byte_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "original_6_7_byte_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "original_6_7_byte",
+        "decode",
+        null
+      ],
+      "ratios": [
+        1.3466079007121872,
+        1.2262391503920722
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "original_6_7_byte_encode_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "original_6_7_byte_encode_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "original_6_7_byte",
+        "encode_decode",
+        null
+      ],
+      "ratios": [
+        0.4476070031184667,
+        0.47781549706048265
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "mixed_1_9_byte_encode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "mixed_1_9_byte_encode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "mixed_1_9_byte",
+        "encode",
+        null
+      ],
+      "ratios": [
+        0.6581036958551335,
+        0.6771331972909647
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "mixed_1_9_byte_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "mixed_1_9_byte_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "mixed_1_9_byte",
+        "decode",
+        null
+      ],
+      "ratios": [
+        1.6025072834606493,
+        1.4664776854463584
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "mixed_1_9_byte_encode_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "mixed_1_9_byte_encode_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "mixed_1_9_byte",
+        "encode_decode",
+        null
+      ],
+      "ratios": [
+        0.4913862325563949,
+        0.546306489681382
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "packed_record_header_encode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "packed_record_header_encode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "packed_record_header",
+        "encode",
+        null
+      ],
+      "ratios": [
+        1.3763354756945931,
+        1.4121106476399563
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "packed_record_header_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "packed_record_header_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "packed_record_header",
+        "decode",
+        null
+      ],
+      "ratios": [
+        2.6689501711854144,
+        2.4812046656820814
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "packed_record_header_encode_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "packed_record_header_encode_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "packed_record_header",
+        "encode_decode",
+        null
+      ],
+      "ratios": [
+        1.391733397730017,
+        1.5012511220077411
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "exact_span_page_edge_encode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "exact_span_page_edge_encode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "exact_span_page_edge",
+        "encode",
+        null
+      ],
+      "ratios": [
+        0.540326809724582,
+        0.6536126905537648
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "exact_span_page_edge_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "exact_span_page_edge_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "exact_span_page_edge",
+        "decode",
+        null
+      ],
+      "ratios": [
+        1.8851669200488754,
+        1.6971484706669562
+      ]
+    },
+    {
+      "family": "m1-codecs-representative",
+      "scenario": "exact_span_page_edge_encode_decode",
+      "identity": [
+        "m1-codecs-representative",
+        null,
+        "exact_span_page_edge_encode_decode",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "exact_span_page_edge",
+        "encode_decode",
+        null
+      ],
+      "ratios": [
+        0.5353883106485188,
+        0.5475672673636763
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_numeric_row_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_numeric_row_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "numeric_row",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.48071932949377505,
+        0.5003208406795716
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_numeric_row_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_numeric_row_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "numeric_row",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.6981056959106651,
+        0.6362925707275934
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_text_blob_row_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_text_blob_row_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "text_blob_row",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.47678714813596956,
+        0.4945045178492075
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_text_blob_row_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_text_blob_row_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "text_blob_row",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.4352832420692623,
+        0.4348599561029695
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_header_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_header_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_header",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.6891973514561215,
+        0.7068436001834533
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_header_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_header_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_header",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.9541872573661766,
+        0.9178802716790396
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_numeric_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_numeric_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_numeric",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.9544087573805093,
+        0.9716168331268912
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_numeric_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_numeric_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_numeric",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.950271956097177,
+        0.9543696567919902
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_alternating_nulls_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_alternating_nulls_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_alternating_nulls",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        1.0437115347459265,
+        1.1414379592226216
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_alternating_nulls_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_alternating_nulls_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_alternating_nulls",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.8152820956271526,
+        0.8337800277943221
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_mixed_numeric_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_mixed_numeric_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_mixed_numeric",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.9690391781151616,
+        0.9478237495974385
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_mixed_numeric_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_mixed_numeric_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_mixed_numeric",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.9941767774015301,
+        1.0005320947447909
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_all_nulls_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_all_nulls_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_all_nulls",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.7121787840885465,
+        0.6445538549210583
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_all_nulls_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_all_nulls_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_all_nulls",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.6730384485666105,
+        0.7057094751395994
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_constants_encode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_constants_encode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_constants",
+        "encode_owned",
+        null
+      ],
+      "ratios": [
+        0.7849006811836673,
+        0.902686406317396
+      ]
+    },
+    {
+      "family": "m1-codecs-records",
+      "scenario": "record_wide_constants_decode_owned",
+      "identity": [
+        "m1-codecs-records",
+        null,
+        "record_wide_constants_decode_owned",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "wide_constants",
+        "decode_owned",
+        null
+      ],
+      "ratios": [
+        0.8284084253671865,
+        0.8368989562493716
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "decimal_affinity_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "decimal_affinity_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.8844799453871304,
+        1.0464877654456086
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "decimal_affinity_utf16le",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "decimal_affinity_utf16le",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0175533188941266,
+        1.119160330894659
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "integer_affinity_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "integer_affinity_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6872935548989777,
+        0.7351637140344265
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "integer_affinity_utf16le",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "integer_affinity_utf16le",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0513946150400637,
+        1.0302294376948715
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf8_to_utf16le",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf8_to_utf16le",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0814520969804526,
+        1.0601135238082575
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16le_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16le_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9656396205357607,
+        1.0060315250339171
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16le_ascii_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16le_ascii_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6674333478420053,
+        0.6339955104430997
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16le_short_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16le_short_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0076881616877054,
+        0.9946962160882525
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16le_dense_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16le_dense_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1200266919629713,
+        1.1283658942082586
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16be_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16be_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2655257672692242,
+        1.2349624298279418
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16be_short_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16be_short_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0221784434033452,
+        1.0487257981552414
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16be_ascii_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16be_ascii_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.8531284044161885,
+        0.8502580925273772
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16be_dense_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16be_dense_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.243261160485505,
+        1.3926803023809307
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "text_utf16be_long_to_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "text_utf16be_long_to_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0358354987535374,
+        1.045818038747539
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.45364879484244175,
+        0.5681460454920196
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_integer",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_integer",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.7000383530738862,
+        0.7772689926053586
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_text",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_text",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9165093984962406,
+        1.000086131761087
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_varchar",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_varchar",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.8395329133072741,
+        0.6805430050898933
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_blob",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_blob",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9986889411510287,
+        0.7692702819956616
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_real",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_real",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.7856998992950655,
+        0.7857530741254594
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_numeric",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_numeric",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.8758228650225413,
+        0.9809937397777901
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "declared_affinity_late_int",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "declared_affinity_late_int",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.47498830093748684,
+        0.48613242912991567
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "decimal_signed_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "decimal_signed_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1081903031679345,
+        1.1367665234642943
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "decimal_whitespace_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "decimal_whitespace_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2235165898980058,
+        1.2693085856999555
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "decimal_exponent_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "decimal_exponent_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.117422361453995,
+        1.1338944242777846
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "integer_boundary_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "integer_boundary_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9932288941736028,
+        0.993304623559155
+      ]
+    },
+    {
+      "family": "m1-codecs-values",
+      "scenario": "decimal_long_utf8",
+      "identity": [
+        "m1-codecs-values",
+        null,
+        "decimal_long_utf8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6943114613366931,
+        0.7127574773075372
+      ]
+    },
+    {
+      "family": "m1-codecs-comparisons",
+      "scenario": "mixed_storage_class_compare",
+      "identity": [
+        "m1-codecs-comparisons",
+        null,
+        "mixed_storage_class_compare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0612137742215466,
+        0.9935695903414841
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_8_little_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_8_little_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "little"
+      ],
+      "ratios": [
+        1.346846485952724,
+        1.3412990773586912
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_8_big_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_8_big_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "big"
+      ],
+      "ratios": [
+        1.3540064517518444,
+        1.3490552558396967
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_24_little_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_24_little_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "little"
+      ],
+      "ratios": [
+        1.1118523875968669,
+        1.1063566088647705
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_24_big_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_24_big_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "big"
+      ],
+      "ratios": [
+        1.1105945733284817,
+        1.1119358296787736
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_40_little_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_40_little_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "little"
+      ],
+      "ratios": [
+        1.015842329842893,
+        1.0107432703328327
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_40_big_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_40_big_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "big"
+      ],
+      "ratios": [
+        0.9902499940219376,
+        1.0025267330976106
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_512_little_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_512_little_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "little"
+      ],
+      "ratios": [
+        1.0427654291968445,
+        1.048078159493944
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_512_big_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_512_big_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "big"
+      ],
+      "ratios": [
+        0.7667116457198339,
+        0.7674997319957133
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_4096_little_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_4096_little_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "little"
+      ],
+      "ratios": [
+        1.0134112958427768,
+        1.0139434270984384
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_4096_big_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_4096_big_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "big"
+      ],
+      "ratios": [
+        0.7405256221297648,
+        0.745619961298445
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_65536_little_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_65536_little_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "little"
+      ],
+      "ratios": [
+        1.0139208169005471,
+        1.0076417291628559
+      ]
+    },
+    {
+      "family": "m1-codecs-checksums",
+      "scenario": "wal_checksum_65536_big_endian",
+      "identity": [
+        "m1-codecs-checksums",
+        null,
+        "wal_checksum_65536_big_endian",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "big"
+      ],
+      "ratios": [
+        0.740310090987048,
+        0.7365448919078735
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "warm_pread_4096",
+      "identity": [
+        "m2-vfs",
+        null,
+        "warm_pread_4096",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0610840072178038,
+        1.0297614898914438
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "warm_pwrite_4096",
+      "identity": [
+        "m2-vfs",
+        null,
+        "warm_pwrite_4096",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.027410180371501,
+        1.0538931746148896
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "file_length",
+      "identity": [
+        "m2-vfs",
+        null,
+        "file_length",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0390877891040973,
+        1.0617016859697992
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "shared_lock_unlock",
+      "identity": [
+        "m2-vfs",
+        null,
+        "shared_lock_unlock",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0994836671702066,
+        1.1035216401189434
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "already_held_shared_lock",
+      "identity": [
+        "m2-vfs",
+        null,
+        "already_held_shared_lock",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9980274211560067,
+        2.001057013019199
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "shared_owner_churn",
+      "identity": [
+        "m2-vfs",
+        null,
+        "shared_owner_churn",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        56.2716396903589,
+        59.68935046105348
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "canonical_path_has_moved",
+      "identity": [
+        "m2-vfs",
+        null,
+        "canonical_path_has_moved",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0036658760406012,
+        1.0046537281662804
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "database_already_held_shared_lock",
+      "identity": [
+        "m2-vfs",
+        null,
+        "database_already_held_shared_lock",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9942834358546955,
+        2.006735227074631
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "database_shared_owner_churn",
+      "identity": [
+        "m2-vfs",
+        null,
+        "database_shared_owner_churn",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7373412325142608,
+        1.7621533674442045
+      ]
+    },
+    {
+      "family": "m2-vfs",
+      "scenario": "database_shared_lock_unlock",
+      "identity": [
+        "m2-vfs",
+        null,
+        "database_shared_lock_unlock",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0845397233561747,
+        1.1096594914175986
+      ]
+    },
+    {
+      "family": "m3-pager-basic",
+      "scenario": "page1_transaction_commits / NORMAL",
+      "identity": [
+        "m3-pager-basic",
+        null,
+        "page1_transaction_commits",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        false,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3058892004867984,
+        1.2958812660189547
+      ]
+    },
+    {
+      "family": "m3-pager-basic",
+      "scenario": "page1_transaction_commits / NORMAL / checkpoint inclusive",
+      "identity": [
+        "m3-pager-basic",
+        null,
+        "page1_transaction_commits",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        true,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2725248550124275,
+        1.2629181718234648
+      ]
+    },
+    {
+      "family": "m3-pager-basic",
+      "scenario": "page1_transaction_commits / FULL",
+      "identity": [
+        "m3-pager-basic",
+        null,
+        "page1_transaction_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        null,
+        false,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2873789833041058,
+        1.1252528202694316
+      ]
+    },
+    {
+      "family": "m3-pager-basic",
+      "scenario": "page1_transaction_commits / FULL / checkpoint inclusive",
+      "identity": [
+        "m3-pager-basic",
+        null,
+        "page1_transaction_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        null,
+        true,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2079392201135046,
+        1.245680056788899
+      ]
+    },
+    {
+      "family": "m3-pager-basic",
+      "scenario": "resident_page_pin_read_unpin",
+      "identity": [
+        "m3-pager-basic",
+        null,
+        "resident_page_pin_read_unpin",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        false,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.835223880597015,
+        1.8479586426299046
+      ]
+    },
+    {
+      "family": "m3-savepoints",
+      "scenario": "unchanged_savepoint_rollback / NORMAL",
+      "identity": [
+        "m3-savepoints",
+        null,
+        "unchanged_savepoint_rollback",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.24760731600984287,
+        0.2517640891218873
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "hot_16_pages / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "hot_16_pages",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8746652383502946,
+        1.8649395509499134
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "cyclic_64_pages_cache_8 / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "cyclic_64_pages_cache_8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1050172658947797,
+        1.1121632589958643
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "hot_16_pages_copy_range / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "hot_16_pages_copy_range",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0267898923724847,
+        1.0938104448742747
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "cyclic_64_pages_cache_8_copy_range / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "cyclic_64_pages_cache_8_copy_range",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.085143040307717,
+        1.1200717576548294
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "batch_16_pages / NORMAL / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "batch_16_pages",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9569751953959439,
+        0.9811182749092486
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "growing_wal_300_commits / NORMAL / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "growing_wal_300_commits",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4822554085514734,
+        1.420552147239264
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "growing_wal_3000_commits / NORMAL / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "growing_wal_3000_commits",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3653983610099902,
+        1.3786460117840675
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "batch_16_pages / FULL / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "batch_16_pages",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0446153362269612,
+        1.006300288446941
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "growing_wal_300_commits / FULL / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "growing_wal_300_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3987536447315763,
+        1.4296392510538183
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "growing_wal_3000_commits / FULL / native-default",
+      "identity": [
+        "m3-pager",
+        null,
+        "growing_wal_3000_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        "native-default",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3407465475294065,
+        1.3208074466331903
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "batch_16_pages / FULL / conservative-psow-0",
+      "identity": [
+        "m3-pager",
+        null,
+        "batch_16_pages",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        "conservative-psow-0",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0008690865899939,
+        0.9885335562105017
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "growing_wal_300_commits / FULL / conservative-psow-0",
+      "identity": [
+        "m3-pager",
+        null,
+        "growing_wal_300_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        "conservative-psow-0",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1042585717405546,
+        1.0961406632539505
+      ]
+    },
+    {
+      "family": "m3-pager",
+      "scenario": "growing_wal_3000_commits / FULL / conservative-psow-0",
+      "identity": [
+        "m3-pager",
+        null,
+        "growing_wal_3000_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        "conservative-psow-0",
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0732782567624901,
+        1.122450558948429
+      ]
+    },
+    {
+      "family": "m4-btree",
+      "scenario": "insert_3000_single_transaction / NORMAL",
+      "identity": [
+        "m4-btree",
+        null,
+        "insert_3000_single_transaction",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0352736750651608,
+        1.0122113087337403
+      ]
+    },
+    {
+      "family": "m4-btree",
+      "scenario": "insert_3000_single_transaction / FULL",
+      "identity": [
+        "m4-btree",
+        null,
+        "insert_3000_single_transaction",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9678374112075769,
+        0.8837059329320722
+      ]
+    },
+    {
+      "family": "m4-btree",
+      "scenario": "rowid_random_seek_copy_payload",
+      "identity": [
+        "m4-btree",
+        null,
+        "rowid_random_seek_copy_payload",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3857561247733718,
+        1.3479162987815645
+      ]
+    },
+    {
+      "family": "m4-btree",
+      "scenario": "cursor_scan_copy_payload",
+      "identity": [
+        "m4-btree",
+        null,
+        "cursor_scan_copy_payload",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6676029962546817,
+        1.7932692307692308
+      ]
+    },
+    {
+      "family": "m4-btree",
+      "scenario": "rowid_random_seek_owned_native_control",
+      "identity": [
+        "m4-btree",
+        null,
+        "rowid_random_seek_owned_native_control",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9937567861020629,
+        0.9603404087533679
+      ]
+    },
+    {
+      "family": "m4-btree",
+      "scenario": "cursor_scan_owned_native_control",
+      "identity": [
+        "m4-btree",
+        null,
+        "cursor_scan_owned_native_control",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.5611280243550714,
+        0.5783606557377049
+      ]
+    },
+    {
+      "family": "m4-indexes",
+      "scenario": "integer_index_random_prefix_seek_copy_record",
+      "identity": [
+        "m4-indexes",
+        null,
+        "integer_index_random_prefix_seek_copy_record",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4155575388860524,
+        1.4155899968354309
+      ]
+    },
+    {
+      "family": "m4-indexes-owned",
+      "scenario": "integer_index_owned_native_control",
+      "identity": [
+        "m4-indexes-owned",
+        null,
+        "integer_index_owned_native_control",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1637589214908803,
+        1.1559827161747165
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "aliased_expression / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "aliased_expression",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1286622207679085,
+        1.10351877174693
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "aliased_expression / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "aliased_expression",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.137747946303346,
+        1.1206808725482682
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "aliased_expression / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "aliased_expression",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1009782379949176,
+        1.0733186623247608
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "aliased_expression / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "aliased_expression",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1497682429523062,
+        1.1001669449081803
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "unaliased_expression / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "unaliased_expression",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.083080122324159,
+        1.051436623574647
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "unaliased_expression / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "unaliased_expression",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1082849885463806,
+        1.0973155663234404
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "unaliased_expression / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "unaliased_expression",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0816383726427738,
+        1.0680269151438742
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "unaliased_expression / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "unaliased_expression",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1002106581367919,
+        1.100062215099629
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_point_query / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_point_query",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6551106853463593,
+        1.5637547119723918
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_point_query / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_point_query",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7613576053497506,
+        1.626803624227559
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_point_query / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_point_query",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6619737713368974,
+        1.565777425323817
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_point_query / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_point_query",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7356512141280354,
+        1.6323881996140062
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "wide_projection_16 / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "wide_projection_16",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3575951892050455,
+        1.2873641483099632
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "wide_projection_16 / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "wide_projection_16",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.357789179145122,
+        1.3423522131881616
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "wide_projection_16 / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "wide_projection_16",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2502489424124357,
+        1.25669522089998
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "wide_projection_16 / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "wide_projection_16",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4081823468850652,
+        1.316753208488852
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_16 / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_16",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2885850339229645,
+        1.2167901917633246
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_16 / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_16",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2884367232350702,
+        1.2261974624663454
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_16 / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_16",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3014357509065801,
+        1.2358769041385993
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_16 / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_16",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2994701252350147,
+        1.246030773347605
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_64 / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_64",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6367009812246684,
+        0.5712519081019457
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_64 / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_64",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.5932993864159295,
+        0.5720952983124385
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_64 / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_64",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6165510032711221,
+        0.5642212499869919
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "named_projection_64 / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "named_projection_64",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.626856526569754,
+        0.5705326677619107
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_query_24_indexes / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_query_24_indexes",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3544525341473301,
+        1.2559635483548008
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_query_24_indexes / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_query_24_indexes",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.380543546404175,
+        1.2343905533743746
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_query_24_indexes / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_query_24_indexes",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3710500991771246,
+        1.2585769590174878
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "table_query_24_indexes / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "table_query_24_indexes",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3318624258741478,
+        1.2485892394049
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3639045424323994,
+        1.3951266630473869
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1405050321643493,
+        1.1566901408450705
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3900651465798046,
+        1.387155749715835
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.180271662886287,
+        1.164887259172221
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_late_unicode_tail / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_late_unicode_tail",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4613861912290258,
+        1.4261427312775332
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_late_unicode_tail / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_late_unicode_tail",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1845045643153527,
+        1.1620608700571367
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_late_unicode_tail / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_late_unicode_tail",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4336076737108934,
+        1.432580880944102
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_late_unicode_tail / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_late_unicode_tail",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1752781851117053,
+        1.152336842105263
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail_read_sql / held_read / string / full SQL materialized",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail_read_sql",
+        null,
+        null,
+        "held_read",
+        "string",
+        true,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3895253682487725,
+        1.4040671971706455
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail_read_sql / held_read / preencoded_utf8 / full SQL materialized",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail_read_sql",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        true,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1724495867768594,
+        1.1621754076936188
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail_read_sql / autocommit / string / full SQL materialized",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail_read_sql",
+        null,
+        null,
+        "autocommit",
+        "string",
+        true,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4284504657070278,
+        1.4082356921419843
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_long_tail_read_sql / autocommit / preencoded_utf8 / full SQL materialized",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_long_tail_read_sql",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        true,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.147365274031856,
+        1.1317204486626402
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_quoted_semicolon_tail / held_read / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_quoted_semicolon_tail",
+        null,
+        null,
+        "held_read",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6825325508035907,
+        1.689374383303599
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_quoted_semicolon_tail / held_read / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_quoted_semicolon_tail",
+        null,
+        null,
+        "held_read",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3872313634099815,
+        1.3769406667469009
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_quoted_semicolon_tail / autocommit / string",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_quoted_semicolon_tail",
+        null,
+        null,
+        "autocommit",
+        "string",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7229374262101536,
+        1.6872722928985249
+      ]
+    },
+    {
+      "family": "m5-prepare",
+      "scenario": "first_statement_quoted_semicolon_tail / autocommit / preencoded_utf8",
+      "identity": [
+        "m5-prepare",
+        null,
+        "first_statement_quoted_semicolon_tail",
+        null,
+        null,
+        "autocommit",
+        "preencoded_utf8",
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3949362887016172,
+        1.3480302280686438
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "prepared_expression_held_read",
+      "identity": [
+        "m6-execution",
+        null,
+        "prepared_expression_held_read",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2146822092700527,
+        1.291994309115029
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "prepared_expression_autocommit",
+      "identity": [
+        "m6-execution",
+        null,
+        "prepared_expression_autocommit",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1732198820556023,
+        1.2866814858145657
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "prepared_primary_key_lookup",
+      "identity": [
+        "m6-execution",
+        null,
+        "prepared_primary_key_lookup",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1773316677631236,
+        1.170362393041677
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "prepared_narrow_scan_ordered",
+      "identity": [
+        "m6-execution",
+        null,
+        "prepared_narrow_scan_ordered",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1077328963785873,
+        1.0601946084594516
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "prepared_narrow_scan_unordered",
+      "identity": [
+        "m6-execution",
+        null,
+        "prepared_narrow_scan_unordered",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1283962962962963,
+        1.052240230849872
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "prepared_wide_projection_scan_unordered",
+      "identity": [
+        "m6-execution",
+        null,
+        "prepared_wide_projection_scan_unordered",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6042359342993961,
+        0.6173501184095725
+      ]
+    },
+    {
+      "family": "m6-execution",
+      "scenario": "sparse_parameter_name_and_index",
+      "identity": [
+        "m6-execution",
+        null,
+        "sparse_parameter_name_and_index",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.374107989935239,
+        0.3982946020128088
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "strict_checked_generated_unique_insert / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "strict_checked_generated_unique_insert",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2144739967216052,
+        1.1978745702540383
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "after_insert_trigger_audit / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "after_insert_trigger_audit",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.242455863016261,
+        1.2548688464350801
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "indexed_update_same_rowid / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "indexed_update_same_rowid",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1031115197707035,
+        1.1074442408179808
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "indexed_update_changed_rowid / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "indexed_update_changed_rowid",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2487826626686132,
+        1.2445023005534666
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "foreign_key_parent_lookup_insert / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "foreign_key_parent_lookup_insert",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0958549222797926,
+        1.095525285801328
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "indexed_update_interior_pages / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "indexed_update_interior_pages",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0309915994716803,
+        1.0320896161911275
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "indexed_update_moving_rowids / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "indexed_update_moving_rowids",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1979429860666484,
+        1.2006650241097514
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "indexed_update_all_values_changed / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "indexed_update_all_values_changed",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1969254486434844,
+        1.1669982162388333
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "indexed_update_interior_all_values_changed / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "indexed_update_interior_all_values_changed",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3032070615215343,
+        1.2740896821309489
+      ]
+    },
+    {
+      "family": "m7-dml",
+      "scenario": "update_with_unaffected_index / NORMAL",
+      "identity": [
+        "m7-dml",
+        null,
+        "update_with_unaffected_index",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3393888048411497,
+        1.344243945877755
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "indexed_update_same_rowid / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "indexed_update_same_rowid",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.132931425717073,
+        1.1183329637808903
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "indexed_update_changed_rowid / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "indexed_update_changed_rowid",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.257036862273831,
+        1.2340612958019899
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "indexed_update_interior_pages / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "indexed_update_interior_pages",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1350898631224295,
+        1.1097429206853466
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "indexed_update_moving_rowids / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "indexed_update_moving_rowids",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0798279722455923,
+        1.0754629474372233
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "indexed_update_all_values_changed / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "indexed_update_all_values_changed",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.130505441992104,
+        1.1363941423275294
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "indexed_update_interior_all_values_changed / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "indexed_update_interior_all_values_changed",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.17658150359471,
+        1.1595717718704985
+      ]
+    },
+    {
+      "family": "m7-dml-long",
+      "scenario": "update_with_unaffected_index / NORMAL",
+      "identity": [
+        "m7-dml-long",
+        null,
+        "update_with_unaffected_index",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.307980136711873,
+        1.2949867100216383
+      ]
+    },
+    {
+      "family": "m7-maintenance",
+      "scenario": "blob_write_32_bytes_in_64k / NORMAL",
+      "identity": [
+        "m7-maintenance",
+        null,
+        "blob_write_32_bytes_in_64k",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.35457664078289547,
+        0.38800811893137316
+      ]
+    },
+    {
+      "family": "m7-maintenance",
+      "scenario": "add_nullable_column_128_rows / NORMAL",
+      "identity": [
+        "m7-maintenance",
+        null,
+        "add_nullable_column_128_rows",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0392004943874116,
+        1.1217595221955554
+      ]
+    },
+    {
+      "family": "m7-maintenance",
+      "scenario": "add_nullable_column_1000_rows / NORMAL",
+      "identity": [
+        "m7-maintenance",
+        null,
+        "add_nullable_column_1000_rows",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.908881199538639,
+        0.9939225512528473
+      ]
+    },
+    {
+      "family": "m7-maintenance",
+      "scenario": "create_index_with_two_existing_indexes / NORMAL",
+      "identity": [
+        "m7-maintenance",
+        null,
+        "create_index_with_two_existing_indexes",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1667328262292267,
+        1.1614523536165327
+      ]
+    },
+    {
+      "family": "m7-maintenance",
+      "scenario": "create_index_shuffled_keys / NORMAL",
+      "identity": [
+        "m7-maintenance",
+        null,
+        "create_index_shuffled_keys",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1030093811379151,
+        1.168983304457395
+      ]
+    },
+    {
+      "family": "sql",
+      "scenario": "prepare_finalize / NORMAL",
+      "identity": [
+        "sql",
+        null,
+        "prepare_finalize",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1957528180354267,
+        1.1713932242101257
+      ]
+    },
+    {
+      "family": "sql",
+      "scenario": "prepared_primary_key_lookup / NORMAL",
+      "identity": [
+        "sql",
+        null,
+        "prepared_primary_key_lookup",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1395363369368243,
+        1.1371320037986705
+      ]
+    },
+    {
+      "family": "sql",
+      "scenario": "batched_insert / NORMAL",
+      "identity": [
+        "sql",
+        null,
+        "batched_insert",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2527131782945737,
+        1.228232869654817
+      ]
+    },
+    {
+      "family": "sql",
+      "scenario": "batched_insert / FULL",
+      "identity": [
+        "sql",
+        null,
+        "batched_insert",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2277800744109135,
+        1.2066815144766145
+      ]
+    },
+    {
+      "family": "sql",
+      "scenario": "single_insert_commits / NORMAL",
+      "identity": [
+        "sql",
+        null,
+        "single_insert_commits",
+        null,
+        "NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2718068535825544,
+        1.3160996968676322
+      ]
+    },
+    {
+      "family": "sql",
+      "scenario": "single_insert_commits / FULL",
+      "identity": [
+        "sql",
+        null,
+        "single_insert_commits",
+        null,
+        "FULL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.250150675024108,
+        1.1671889243391065
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "scan / prepare",
+      "identity": [
+        "queries",
+        null,
+        "scan",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6653771760154739,
+        1.7297124600638978
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "scan / execute",
+      "identity": [
+        "queries",
+        null,
+        "scan",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.8180001665140288,
+        0.8286285286035473
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "aggregate / prepare",
+      "identity": [
+        "queries",
+        null,
+        "aggregate",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.653013653013653,
+        2.7705084745762716
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "aggregate / execute",
+      "identity": [
+        "queries",
+        null,
+        "aggregate",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5199556541019956,
+        1.6156705747783813
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "sort_top100 / prepare",
+      "identity": [
+        "queries",
+        null,
+        "sort_top100",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8294736842105264,
+        1.8739642389882252
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "sort_top100 / execute",
+      "identity": [
+        "queries",
+        null,
+        "sort_top100",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9629218824275074,
+        1.9747159545527284
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "join / prepare",
+      "identity": [
+        "queries",
+        null,
+        "join",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        4.4830743618202,
+        4.671910112359551
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "join / execute",
+      "identity": [
+        "queries",
+        null,
+        "join",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.285594288114238,
+        2.2615255658005027
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "left_join / prepare",
+      "identity": [
+        "queries",
+        null,
+        "left_join",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.639921722113503,
+        3.467872968980798
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "left_join / execute",
+      "identity": [
+        "queries",
+        null,
+        "left_join",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.330612244897959,
+        2.3157894736842106
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "full_join / prepare",
+      "identity": [
+        "queries",
+        null,
+        "full_join",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.885159010600707,
+        2.8381070983810712
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "full_join / execute",
+      "identity": [
+        "queries",
+        null,
+        "full_join",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5451333119177642,
+        1.4680867975518639
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "distinct_collation / prepare",
+      "identity": [
+        "queries",
+        null,
+        "distinct_collation",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9360215053763439,
+        1.9196192490745638
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "distinct_collation / execute",
+      "identity": [
+        "queries",
+        null,
+        "distinct_collation",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.991554054054054,
+        0.9881854154889769
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "covering_range / prepare",
+      "identity": [
+        "queries",
+        null,
+        "covering_range",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.149206349206349,
+        2.301021897810219
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "covering_range / execute",
+      "identity": [
+        "queries",
+        null,
+        "covering_range",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8853503184713378,
+        1.909090909090909
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "expression_index / prepare",
+      "identity": [
+        "queries",
+        null,
+        "expression_index",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.1384026258205693,
+        2.0127226463104324
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "expression_index / execute",
+      "identity": [
+        "queries",
+        null,
+        "expression_index",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8275109170305677,
+        1.730125523012552
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "partial_index / prepare",
+      "identity": [
+        "queries",
+        null,
+        "partial_index",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.3101348412353198,
+        2.417972350230415
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "partial_index / execute",
+      "identity": [
+        "queries",
+        null,
+        "partial_index",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9070660522273424,
+        2.030352748154225
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "or_in / prepare",
+      "identity": [
+        "queries",
+        null,
+        "or_in",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9812282113167068,
+        2.007475703962123
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "or_in / execute",
+      "identity": [
+        "queries",
+        null,
+        "or_in",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0503388189738625,
+        2.068819031435854
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "correlated_subquery / prepare",
+      "identity": [
+        "queries",
+        null,
+        "correlated_subquery",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.0334594122781495,
+        3.062933185472692
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "correlated_subquery / execute",
+      "identity": [
+        "queries",
+        null,
+        "correlated_subquery",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.972259810554804,
+        1.9700854700854702
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "derived_table / prepare",
+      "identity": [
+        "queries",
+        null,
+        "derived_table",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.892989735750164,
+        3.0557807373093997
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "derived_table / execute",
+      "identity": [
+        "queries",
+        null,
+        "derived_table",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.1934156378600824,
+        2.124
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "union_all / prepare",
+      "identity": [
+        "queries",
+        null,
+        "union_all",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.9856054191363253,
+        2.998181818181818
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "union_all / execute",
+      "identity": [
+        "queries",
+        null,
+        "union_all",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.8274111675126905,
+        2.8374384236453203
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "intersect / prepare",
+      "identity": [
+        "queries",
+        null,
+        "intersect",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.6593968766828215,
+        2.842720510095643
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "intersect / execute",
+      "identity": [
+        "queries",
+        null,
+        "intersect",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.47208619000979435,
+        0.47727272727272724
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "cte_materialized / prepare",
+      "identity": [
+        "queries",
+        null,
+        "cte_materialized",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.467599596570852,
+        2.539300202839757
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "cte_materialized / execute",
+      "identity": [
+        "queries",
+        null,
+        "cte_materialized",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5837729213765384,
+        1.5799557848194545
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "recursive_cte / prepare",
+      "identity": [
+        "queries",
+        null,
+        "recursive_cte",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.8621513944223103,
+        3.1021780048400105
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "recursive_cte / execute",
+      "identity": [
+        "queries",
+        null,
+        "recursive_cte",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3118430273300632,
+        1.316689466484268
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "window_rank / prepare",
+      "identity": [
+        "queries",
+        null,
+        "window_rank",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2958155422715627,
+        1.3392040643522438
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "window_rank / execute",
+      "identity": [
+        "queries",
+        null,
+        "window_rank",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4036427732079906,
+        1.3881055336216082
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "window_frame / prepare",
+      "identity": [
+        "queries",
+        null,
+        "window_frame",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4638314030757549,
+        1.4680655254923614
+      ]
+    },
+    {
+      "family": "queries",
+      "scenario": "window_frame / execute",
+      "identity": [
+        "queries",
+        null,
+        "window_frame",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.065359477124183,
+        1.068637803590285
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "core_text / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "core_text",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.121647509578544,
+        2.2095541401273886
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "core_text / execute",
+      "identity": [
+        "builtins",
+        null,
+        "core_text",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0838337655247714,
+        1.054359217065008
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "core_numeric / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "core_numeric",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.229426433915212,
+        2.245532963647566
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "core_numeric / execute",
+      "identity": [
+        "builtins",
+        null,
+        "core_numeric",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9851411589895989,
+        1.0330455058840675
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "concat / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "concat",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9114948731786294,
+        1.931280923584387
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "concat / execute",
+      "identity": [
+        "builtins",
+        null,
+        "concat",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0807078847996392,
+        1.0735219949565704
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "unicode / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "unicode",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.3900355871886116,
+        2.3848030672708265
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "unicode / execute",
+      "identity": [
+        "builtins",
+        null,
+        "unicode",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4652948705326374,
+        1.46022587167727
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "format_integer / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "format_integer",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.023767082590612,
+        2.0672566371681413
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "format_integer / execute",
+      "identity": [
+        "builtins",
+        null,
+        "format_integer",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6167434299647792,
+        1.6574033868866695
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "format_real / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "format_real",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7530920751259733,
+        1.844423617619494
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "format_real / execute",
+      "identity": [
+        "builtins",
+        null,
+        "format_real",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9287788749385637,
+        1.9728367022484674
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "date_parse / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "date_parse",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.744170096021948,
+        1.815277777777778
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "date_parse / execute",
+      "identity": [
+        "builtins",
+        null,
+        "date_parse",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5702822618710468,
+        1.6147916397884143
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "date_format / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "date_format",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.627356422621657,
+        1.728558394160584
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "date_format / execute",
+      "identity": [
+        "builtins",
+        null,
+        "date_format",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.079409978308026,
+        1.114783195186454
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "date_diff / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "date_diff",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8345927791771621,
+        1.895885810243493
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "date_diff / execute",
+      "identity": [
+        "builtins",
+        null,
+        "date_diff",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2347671765401842,
+        1.2329171002428025
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_text_extract / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_text_extract",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.882223202470225,
+        1.911488600804649
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_text_extract / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_text_extract",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.709868950182145,
+        1.6695534890324413
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_extract / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_extract",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8838268792710706,
+        2.0416666666666665
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_extract / execute",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_extract",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4776685276226982,
+        1.441108263151471
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_operators / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_operators",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6744444444444446,
+        1.7836158192090394
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_operators / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_operators",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7169968940773268,
+        1.7439972059722344
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_construct / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_construct",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.874021909233177,
+        1.9344524380495605
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_construct / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_construct",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7174542820930654,
+        1.6970684039087949
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_construct / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_construct",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8835616438356164,
+        1.9567676767676767
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_construct / execute",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_construct",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3075581220487835,
+        1.3008098727342847
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_validate / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_validate",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.085504885993485,
+        2.1910535117056855
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_validate / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_validate",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5439711134350151,
+        1.5904456802063187
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json5 / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json5",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8322295805739512,
+        1.8778723404255322
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json5 / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json5",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1979102167182663,
+        1.2582776056108302
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_mutate / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_mutate",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.1060732113144756,
+        2.1056393963463065
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_mutate / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_mutate",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8867606903316454,
+        1.8686440119642127
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_mutate / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_mutate",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0663469224620306,
+        2.083592534992224
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_mutate / execute",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_mutate",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7677241379310344,
+        1.8003210763703081
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_patch / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_patch",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9773817683344754,
+        2.0511562718990892
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_patch / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_patch",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9283967566176154,
+        1.9144921632110465
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_insert_array / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_insert_array",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.007563694267516,
+        2.0408568028560095
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_insert_array / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_insert_array",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7815851868578525,
+        1.8148665380517723
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_pretty / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_pretty",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.7174785100286534,
+        2.857991681521093
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_pretty / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_pretty",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9837127845884415,
+        1.996812466796529
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_aggregate / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_aggregate",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.4289658634538154,
+        2.2056962025316453
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_aggregate / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_aggregate",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4923600237568164,
+        1.4771036623436862
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_aggregate / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_aggregate",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.4065408805031447,
+        2.40850959173635
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_aggregate / execute",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_aggregate",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5849193339660081,
+        1.5996778718761366
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_window / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_window",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4885993485342017,
+        1.5251282051282053
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_window / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_window",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.268013468013468,
+        1.2260183968462548
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_each / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_each",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        5.666068759342301,
+        5.84138360860081
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_each / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_each",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.4396929824561404,
+        2.538505747126437
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_tree / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "json_tree",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        5.792651757188498,
+        5.634428794992175
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "json_tree / execute",
+      "identity": [
+        "builtins",
+        null,
+        "json_tree",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5709408194233687,
+        1.5689204333208815
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_each / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_each",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.926394479585969,
+        3.9725787631271876
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_each / execute",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_each",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.388888888888889,
+        2.4
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_tree / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_tree",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        4.004683840749415,
+        4.018086347724621
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "jsonb_tree / execute",
+      "identity": [
+        "builtins",
+        null,
+        "jsonb_tree",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7666666666666666,
+        1.7333333333333332
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "pragma_tables / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "pragma_tables",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.485248447204969,
+        2.3963099630996307
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "pragma_tables / execute",
+      "identity": [
+        "builtins",
+        null,
+        "pragma_tables",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4000000000000001,
+        1.456
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "pragma_indexes / prepare",
+      "identity": [
+        "builtins",
+        null,
+        "pragma_indexes",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.214982578397213,
+        3.2123056118999322
+      ]
+    },
+    {
+      "family": "builtins",
+      "scenario": "pragma_indexes / execute",
+      "identity": [
+        "builtins",
+        null,
+        "pragma_indexes",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.441860465116279,
+        1.4384615384615387
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "scalar_callback",
+      "identity": [
+        "api",
+        null,
+        "scalar_callback",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.651626930008641,
+        1.7477073117971413
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "aggregate_callback",
+      "identity": [
+        "api",
+        null,
+        "aggregate_callback",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.036131911290863,
+        1.984252541087961
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "window_callback",
+      "identity": [
+        "api",
+        null,
+        "window_callback",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2066396047447834,
+        1.1926672339247315
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "custom_collation_sort",
+      "identity": [
+        "api",
+        null,
+        "custom_collation_sort",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0878427796136103,
+        2.0703359735715945
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "bind_and_columns",
+      "identity": [
+        "api",
+        null,
+        "bind_and_columns",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.9859837761210073,
+        1.031767716536395
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "column_metadata",
+      "identity": [
+        "api",
+        null,
+        "column_metadata",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.28262592463065683,
+        0.2888570247962033
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "trace_scan",
+      "identity": [
+        "api",
+        null,
+        "trace_scan",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.175687435513121,
+        1.177066089933433
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "progress_scan",
+      "identity": [
+        "api",
+        null,
+        "progress_scan",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0663237985979581,
+        1.0595927118788557
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "client_data",
+      "identity": [
+        "api",
+        null,
+        "client_data",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2717611427286686,
+        1.2498817920093348
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "format_helper",
+      "identity": [
+        "api",
+        null,
+        "format_helper",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5331031449784143,
+        1.4715466644028152
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "custom_collation_distinct",
+      "identity": [
+        "api",
+        null,
+        "custom_collation_distinct",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7368471475582359,
+        1.7262406905039778
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "scalar_callback_scan",
+      "identity": [
+        "api",
+        null,
+        "scalar_callback_scan",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.261221661759477,
+        2.301431912061671
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "multiple_window_callbacks",
+      "identity": [
+        "api",
+        null,
+        "multiple_window_callbacks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0702375369777053,
+        1.0836632020808106
+      ]
+    },
+    {
+      "family": "api",
+      "scenario": "custom_collation_partitions",
+      "identity": [
+        "api",
+        null,
+        "custom_collation_partitions",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.408671486715195,
+        1.3698311632753384
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / range / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "range",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.779915153540546,
+        1.7289273425833298
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / point / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "point",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.911303247903765,
+        1.9422640686974364
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / update / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "update",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.7003783294107678,
+        0.7051692909153476
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / update-changing / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "update-changing",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6508512687568786,
+        1.6879081660894586
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / insert / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "insert",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7237949311115677,
+        1.7573752907922056
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / delete / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "delete",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0484936796275397,
+        2.168543341959497
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / wal-update-batch / WAL/NORMAL / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "wal-update-batch",
+        null,
+        "WAL/NORMAL",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6380510226138207,
+        1.6370854239101365
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / wal-update-commits / WAL/NORMAL / one commit per operation",
+      "identity": [
+        "extensions",
+        "rtree",
+        "wal-update-commits",
+        null,
+        "WAL/NORMAL",
+        "one commit per operation",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.067956638801611,
+        1.0690172421487425
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / wal-update-batch / WAL/FULL / one batch transaction",
+      "identity": [
+        "extensions",
+        "rtree",
+        "wal-update-batch",
+        null,
+        "WAL/FULL",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6091218960889844,
+        1.6250007425748723
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "rtree / wal-update-commits / WAL/FULL / one commit per operation",
+      "identity": [
+        "extensions",
+        "rtree",
+        "wal-update-commits",
+        null,
+        "WAL/FULL",
+        "one commit per operation",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0908038629008656,
+        1.0801933248715847
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / term / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "term",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0331234418056545,
+        1.9922646772191983
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / phrase / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "phrase",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4793303748005715,
+        1.48076949973015
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / prefix / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "prefix",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.273638584770592,
+        3.2763774332960285
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / update / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "update",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2195180176217786,
+        1.205729550498111
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / prefix-indexed / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "prefix-indexed",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.964953934281545,
+        1.981882446893131
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / update-changing / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "update-changing",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0132013260206152,
+        1.0339204226276495
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / insert / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "insert",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.9222764678470563,
+        4.05209014744238
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / delete / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "delete",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.961150875999423,
+        3.959435957138616
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / rowid-point / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "rowid-point",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.6444580333751038,
+        3.6093738764511984
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / snippet / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "snippet",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2803053503471027,
+        2.3131884941096303
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / wal-update-batch / WAL/NORMAL / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "wal-update-batch",
+        null,
+        "WAL/NORMAL",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0043640324487073,
+        1.042660946288056
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / wal-update-commits / WAL/NORMAL / one commit per operation",
+      "identity": [
+        "extensions",
+        "fts4",
+        "wal-update-commits",
+        null,
+        "WAL/NORMAL",
+        "one commit per operation",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9083519683421992,
+        1.9720556423006628
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / wal-update-batch / WAL/FULL / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts4",
+        "wal-update-batch",
+        null,
+        "WAL/FULL",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0098429114246257,
+        1.1542344412821703
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts4 / wal-update-commits / WAL/FULL / one commit per operation",
+      "identity": [
+        "extensions",
+        "fts4",
+        "wal-update-commits",
+        null,
+        "WAL/FULL",
+        "one commit per operation",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.457692361160145,
+        1.5659631573276198
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / term / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "term",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.475787253628498,
+        2.573659802005578
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / phrase / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "phrase",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.27286556347824,
+        2.3668260689439005
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / prefix / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "prefix",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.7755837905466443,
+        2.8032502286465015
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / update / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "update",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2387249866447614,
+        1.2627959383727654
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / prefix-indexed / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "prefix-indexed",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.6679679210393172,
+        2.6760404673570957
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / update-changing / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "update-changing",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1236432979552016,
+        1.1666917802374999
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / insert / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "insert",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        6.9015167471028525,
+        6.864883297236894
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / delete / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "delete",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        5.467382514188961,
+        6.127110012255175
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / rowid-point / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "rowid-point",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.0805830391652664,
+        2.976667761677644
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / rank-top10 / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "rank-top10",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.507437104809385,
+        1.520894842442015
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / snippet / memory / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "snippet",
+        null,
+        "memory",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5977523761180064,
+        1.6410314243209556
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / wal-update-batch / WAL/NORMAL / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "wal-update-batch",
+        null,
+        "WAL/NORMAL",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0941381351092145,
+        1.1329448206160515
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / wal-update-commits / WAL/NORMAL / one commit per operation",
+      "identity": [
+        "extensions",
+        "fts5",
+        "wal-update-commits",
+        null,
+        "WAL/NORMAL",
+        "one commit per operation",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3459662481593013,
+        1.3471769351373746
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / wal-update-batch / WAL/FULL / one batch transaction",
+      "identity": [
+        "extensions",
+        "fts5",
+        "wal-update-batch",
+        null,
+        "WAL/FULL",
+        "one batch transaction",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1080915757097902,
+        1.1202381161859838
+      ]
+    },
+    {
+      "family": "extensions",
+      "scenario": "fts5 / wal-update-commits / WAL/FULL / one commit per operation",
+      "identity": [
+        "extensions",
+        "fts5",
+        "wal-update-commits",
+        null,
+        "WAL/FULL",
+        "one commit per operation",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2372208599621701,
+        1.277268746291782
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "delete-batch / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "delete-batch",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.258764693988349,
+        2.2663272216523063
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "update-batch / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "update-batch",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        6.964187147996879,
+        6.920556339067399
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "insert-commits / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "insert-commits",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0536638617418093,
+        2.2131818428696652
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "update-commits / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "update-commits",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2530666666666668,
+        2.414311111111111
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "delete-commits / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "delete-commits",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9149345416818024,
+        2.00868677053368
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "delete-threshold / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "delete-threshold",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.932319692228619,
+        2.9626473734245806
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "detail-none / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "detail-none",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2175730214878677,
+        2.2912204915232666
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "detail-column / memory",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "detail-column",
+        null,
+        "memory",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2133276504551835,
+        3.1477196668999263
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "wal-update-batch / WAL/NORMAL",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "wal-update-batch",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        4.516193795514845,
+        4.786225271856884
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "wal-update-commits / WAL/NORMAL",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "wal-update-commits",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.584649138780276,
+        1.5735105425138347
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "wal-update-batch / WAL/FULL",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "wal-update-batch",
+        null,
+        "WAL/FULL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        4.182631916367676,
+        4.267916396601253
+      ]
+    },
+    {
+      "family": "fts-maintenance",
+      "scenario": "wal-update-commits / WAL/FULL",
+      "identity": [
+        "fts-maintenance",
+        null,
+        "wal-update-commits",
+        null,
+        "WAL/FULL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4539832425116979,
+        1.4496116907511876
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "rare-small",
+      "identity": [
+        "fts-lookup",
+        null,
+        "rare-small",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.1214378201634876,
+        2.3437801752399117
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "rare-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "rare-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.6952498455949137,
+        2.5529113878604286
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "absent-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "absent-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8667030624139027,
+        2.3571531335149865
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "rare-warm",
+      "identity": [
+        "fts-lookup",
+        null,
+        "rare-warm",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.28666551044790445,
+        0.2912755218209372
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "rotating-terms",
+      "identity": [
+        "fts-lookup",
+        null,
+        "rotating-terms",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8676308577281653,
+        1.8536060707393653
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.4730245684688614,
+        3.3555225200764562
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-warm",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-warm",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.4065460456644514,
+        2.4176742694492934
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "phrase-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "phrase-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.07692124857866,
+        1.8689473248051562
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "phrase-warm",
+      "identity": [
+        "fts-lookup",
+        null,
+        "phrase-warm",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.1619556406971441,
+        0.157591415900101
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-large-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-large-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.3870344218157715,
+        3.461950274181365
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-large-warm",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-large-warm",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.406325189429691,
+        2.3863406578577493
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.1304125220275734,
+        2.182585889913963
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "boolean-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "boolean-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0250260714072836,
+        2.179151426527855
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "prefix-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "prefix-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.9726850058520093,
+        2.7869851805780157
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "prefix-indexed",
+      "identity": [
+        "fts-lookup",
+        null,
+        "prefix-indexed",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.300562292890571,
+        3.2010890198855333
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "rank-cold",
+      "identity": [
+        "fts-lookup",
+        null,
+        "rank-cold",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6721029619526044,
+        1.7787260028813179
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "detail-none",
+      "identity": [
+        "fts-lookup",
+        null,
+        "detail-none",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2124625480554316,
+        2.3750305775764438
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "detail-column",
+      "identity": [
+        "fts-lookup",
+        null,
+        "detail-column",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.129386917984966,
+        2.2066161612308473
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "contentless-deleted",
+      "identity": [
+        "fts-lookup",
+        null,
+        "contentless-deleted",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.3941568651650726,
+        2.5470291035566026
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-warm",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-warm",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.15383659210318004,
+        0.15769360330129711
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-none",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-none",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5733223301279504,
+        1.7172528996826544
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-column",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-column",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.118197611461517,
+        2.220861926049552
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-deleted",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-deleted",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.3458635353956807,
+        2.6208670759571633
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-segments",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-segments",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6880834322952738,
+        1.7465220089379776
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-offset",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-offset",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.8816913167381704,
+        2.9787210139987215
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-rowid",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-rowid",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.031014712749515,
+        2.2000195822869313
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-limit-desc",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-limit-desc",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.229056670409623,
+        1.9999715635701591
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-warm",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-warm",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.3401601142966416,
+        0.3271653114641524
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-none",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-none",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6863579344351125,
+        1.76137676918742
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-column",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-column",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.103248840965375,
+        2.006061069849435
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-deleted",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-deleted",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.3593702185995915,
+        2.2878793168222407
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-segments",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-segments",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5236411190969543,
+        1.6929776974685875
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-scan",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-scan",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.57244881573651,
+        2.4685535665244736
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-rowid",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-rowid",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3057110837119636,
+        1.3013706790687953
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-rowid-segments",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-rowid-segments",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4800046192660152,
+        1.5924536325113137
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-rowid-multilevel",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-rowid-multilevel",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.680492339183327,
+        1.697545813174544
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-multilevel",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-multilevel",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.3723907001216746,
+        2.4411822223468858
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-rowid-no-index",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-rowid-no-index",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6960733540378874,
+        0.7071999999999999
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "common-desc-no-index",
+      "identity": [
+        "fts-lookup",
+        null,
+        "common-desc-no-index",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9431327492870831,
+        2.245284150104814
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-desc",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-desc",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.37297533530377797,
+        0.37317487354576184
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-asc",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-asc",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.5451871440776008,
+        0.5398262197857643
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-rowid",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-rowid",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.4528219273669234,
+        0.4479900394043257
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-desc-rowid",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-desc-rowid",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.16204569997058493,
+        0.1605600798357128
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-column",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-column",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.5651160322241641,
+        0.5548862648930326
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-prefix",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-prefix",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.3095193567310494,
+        0.2965999150306203
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-none",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-none",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.31175245006809615,
+        0.30229074345585183
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-column-detail",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-column-detail",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.5740959790417376,
+        0.5729098930225391
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-deleted",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-deleted",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.5715157624264771,
+        0.5485914456635985
+      ]
+    },
+    {
+      "family": "fts-lookup",
+      "scenario": "cached-desc-scan",
+      "identity": [
+        "fts-lookup",
+        null,
+        "cached-desc-scan",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6680335664335666,
+        1.66078883289734
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "step-1 / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "step-1",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5235616040279023,
+        1.4173174760168954
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "step-16 / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "step-16",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3619523356934644,
+        1.4298248142993808
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "complete-16 / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "complete-16",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.0729122579742927,
+        2.1453707438313274
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "optimize / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "optimize",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6390583023792935,
+        2.203975142790271
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "step-none / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "step-none",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6161791518302502,
+        1.4752190506838294
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "step-column / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "step-column",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.293830653444755,
+        1.1721223200773272
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "step-tombstones / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "step-tombstones",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.573382750130955,
+        1.814797802700651
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "resume-native / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "resume-native",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.2562918615024377,
+        1.1523413523022898
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "default-inserts-normal / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "default-inserts-normal",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.687450425703166,
+        3.689691904266029
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "default-inserts-full / WAL/FULL",
+      "identity": [
+        "fts-merge",
+        null,
+        "default-inserts-full",
+        null,
+        "WAL/FULL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.5470434777533213,
+        2.5519088138567345
+      ]
+    },
+    {
+      "family": "fts-merge",
+      "scenario": "crisis-inserts / WAL/NORMAL",
+      "identity": [
+        "fts-merge",
+        null,
+        "crisis-inserts",
+        null,
+        "WAL/NORMAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.5760816037004064,
+        3.4292101888992446
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "math_numeric / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "math_numeric",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.211049188272353,
+        2.20241023118544
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "math_numeric / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "math_numeric",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1621552386645033,
+        1.126078301260783
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "math_transcendental / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "math_transcendental",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2196547144754315,
+        2.2556451612903223
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "math_transcendental / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "math_transcendental",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4588224112531483,
+        1.4085045632998523
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_unsorted / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_unsorted",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.3902777777777784,
+        3.3402877697841724
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_unsorted / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_unsorted",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.132039976484421,
+        1.176556243174372
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_table_scan / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_table_scan",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.8326878388845858,
+        2.694277108433735
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_table_scan / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_table_scan",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.4276648487853247,
+        1.3842030744336569
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_covering_filtered / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_covering_filtered",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.1161846778285134,
+        2.9915590863952337
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_covering_filtered / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_covering_filtered",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.2926856380613607,
+        2.3527272727272726
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_distinct / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_distinct",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.0575,
+        3.0276073619631902
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_distinct / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_distinct",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.083679114799447,
+        1.0988875154511744
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_expression / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_expression",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.4191714053614946,
+        3.3334631865991433
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_expression / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_expression",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.9532949075999761,
+        1.8555842664369795
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_index_range / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_index_range",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.0404267265581133,
+        2.944444444444444
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_index_range / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_index_range",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.060522696011004,
+        1.9834710743801651
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "aggregate_covering_control / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "aggregate_covering_control",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.6596112311015117,
+        3.5449625312239803
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "aggregate_covering_control / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "aggregate_covering_control",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1794871794871797,
+        1.1465260094579848
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "percentiles_unsorted / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "percentiles_unsorted",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        3.8059590316573555,
+        3.7763819095477387
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "percentiles_unsorted / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "percentiles_unsorted",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6749098873020943,
+        0.7323268979532589
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "percentiles_grouped / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "percentiles_grouped",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.7852574890609225,
+        2.8228532792427314
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "percentiles_grouped / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "percentiles_grouped",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.8243186582809224,
+        0.8509854884123891
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_sliding_32 / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_sliding_32",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.5002322340919647,
+        1.4965469613259668
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "median_sliding_32 / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "median_sliding_32",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.6682499014584155,
+        0.6789093154341028
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "percentiles_sliding_128 / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "percentiles_sliding_128",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.6714114474078512,
+        1.6736607142857143
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "percentiles_sliding_128 / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "percentiles_sliding_128",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        0.7333511669899017,
+        0.737319372846497
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "json_filtered_key / prepare",
+      "identity": [
+        "parity-functions",
+        null,
+        "json_filtered_key",
+        "prepare",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        5.645988112927192,
+        5.3892617449664435
+      ]
+    },
+    {
+      "family": "parity-functions",
+      "scenario": "json_filtered_key / execute",
+      "identity": [
+        "parity-functions",
+        null,
+        "json_filtered_key",
+        "execute",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.6754953894447713,
+        2.6852264710032454
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "backup_same_4096",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "backup_same_4096",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.270345121431615,
+        1.0287786838611797
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "backup_1024_to_4096",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "backup_1024_to_4096",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        2.025225613700065,
+        2.145492648069259
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "backup_4096_to_512",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "backup_4096_to_512",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7820425980281478,
+        1.8278900565885206
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "vacuum_into_4096",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "vacuum_into_4096",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.7616610693533772,
+        1.4915247331105859
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "vacuum_into_1024",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "vacuum_into_1024",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.8876367094626723,
+        1.9991352166393188
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_stored_transfer",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_stored_transfer",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0033792278062175,
+        1.111310262420148
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_transfer_resident",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_transfer_resident",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.526405451448041,
+        1.4713947990543734
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_transfer_narrow",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_transfer_narrow",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.3115401771490474,
+        1.269973765800143
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_transfer_no_index",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_transfer_no_index",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.0357847213971723,
+        1.2605305381858534
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_transfer_overflow",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_transfer_overflow",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1014788373278939,
+        1.1362995061977224
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_transfer_nonempty",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_transfer_nonempty",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1062766843233476,
+        1.1270471464019851
+      ]
+    },
+    {
+      "family": "parity-maintenance",
+      "scenario": "generated_transfer_small_pages",
+      "identity": [
+        "parity-maintenance",
+        null,
+        "generated_transfer_small_pages",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratios": [
+        1.1387429155166147,
+        1.2231075276760557
+      ]
+    }
+  ]
+}

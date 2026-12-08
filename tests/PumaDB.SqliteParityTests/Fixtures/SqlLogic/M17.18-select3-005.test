@@ -1,0 +1,5188 @@
+hash-threshold 8
+
+statement ok
+CREATE TABLE t1(a INTEGER, b INTEGER, c INTEGER, d INTEGER, e INTEGER)
+
+statement ok
+INSERT INTO t1(e,c,b,d,a) VALUES(NULL,102,NULL,101,104)
+
+statement ok
+INSERT INTO t1(a,c,d,e,b) VALUES(107,106,108,109,105)
+
+statement ok
+INSERT INTO t1(e,d,b,a,c) VALUES(110,114,112,NULL,113)
+
+statement ok
+INSERT INTO t1(d,c,e,a,b) VALUES(116,119,117,115,NULL)
+
+statement ok
+INSERT INTO t1(c,d,b,e,a) VALUES(123,122,124,NULL,121)
+
+statement ok
+INSERT INTO t1(a,d,b,e,c) VALUES(127,128,129,126,125)
+
+statement ok
+INSERT INTO t1(e,c,a,d,b) VALUES(132,134,131,133,130)
+
+statement ok
+INSERT INTO t1(a,d,b,e,c) VALUES(138,136,139,135,137)
+
+statement ok
+INSERT INTO t1(e,c,d,a,b) VALUES(144,141,140,142,143)
+
+statement ok
+INSERT INTO t1(b,a,e,d,c) VALUES(145,149,146,NULL,147)
+
+statement ok
+INSERT INTO t1(b,c,a,d,e) VALUES(151,150,153,NULL,NULL)
+
+statement ok
+INSERT INTO t1(c,e,a,d,b) VALUES(155,157,159,NULL,158)
+
+statement ok
+INSERT INTO t1(c,b,a,d,e) VALUES(161,160,163,164,162)
+
+statement ok
+INSERT INTO t1(b,d,a,e,c) VALUES(167,NULL,168,165,166)
+
+statement ok
+INSERT INTO t1(d,b,c,e,a) VALUES(171,170,172,173,174)
+
+statement ok
+INSERT INTO t1(e,c,a,d,b) VALUES(177,176,179,NULL,175)
+
+statement ok
+INSERT INTO t1(b,e,a,d,c) VALUES(181,180,182,183,184)
+
+statement ok
+INSERT INTO t1(c,a,b,e,d) VALUES(187,188,186,189,185)
+
+statement ok
+INSERT INTO t1(d,b,c,e,a) VALUES(190,194,193,192,191)
+
+statement ok
+INSERT INTO t1(a,e,b,d,c) VALUES(199,197,198,196,195)
+
+statement ok
+INSERT INTO t1(b,c,d,a,e) VALUES(NULL,202,203,201,204)
+
+statement ok
+INSERT INTO t1(c,e,a,b,d) VALUES(208,NULL,NULL,206,207)
+
+statement ok
+INSERT INTO t1(c,e,a,d,b) VALUES(214,210,213,212,211)
+
+statement ok
+INSERT INTO t1(b,c,a,d,e) VALUES(218,215,216,217,219)
+
+statement ok
+INSERT INTO t1(b,e,d,a,c) VALUES(223,221,222,220,224)
+
+statement ok
+INSERT INTO t1(d,e,b,a,c) VALUES(226,227,228,229,225)
+
+statement ok
+INSERT INTO t1(a,c,b,e,d) VALUES(234,231,232,230,233)
+
+statement ok
+INSERT INTO t1(e,b,a,c,d) VALUES(237,236,239,NULL,238)
+
+statement ok
+INSERT INTO t1(e,c,b,a,d) VALUES(NULL,244,240,243,NULL)
+
+statement ok
+INSERT INTO t1(e,d,c,b,a) VALUES(246,248,247,249,245)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+query IIIII rowsort x101
+SELECT b-c,
+       abs(b-c),
+       CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       a+b*2+c*3+d*4+e*5,
+       (a+b+c+d+e)/5
+  FROM t1
+----
+150 values hashing to d927f2df643d7e8a655a8cdc0066227c
+
+query IIIII rowsort x101
+SELECT b-c,
+       abs(b-c),
+       CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       a+b*2+c*3+d*4+e*5,
+       (a+b+c+d+e)/5
+  FROM t1
+ ORDER BY 4,2,5,1,3
+----
+150 values hashing to d927f2df643d7e8a655a8cdc0066227c
+
+query IIIIIII rowsort x102
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       a+b*2+c*3,
+       a+b*2+c*3+d*4+e*5,
+       abs(a),
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       c-d,
+       (a+b+c+d+e)/5
+  FROM t1
+ WHERE b>c
+   AND (e>a AND e<b)
+----
+14 values hashing to ba74bb26a6370037d533c7c849d06212
+
+query IIIIIII rowsort x102
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       a+b*2+c*3,
+       a+b*2+c*3+d*4+e*5,
+       abs(a),
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       c-d,
+       (a+b+c+d+e)/5
+  FROM t1
+ WHERE b>c
+   AND (e>a AND e<b)
+ ORDER BY 2,1,3,4,5
+----
+14 values hashing to ba74bb26a6370037d533c7c849d06212
+
+query IIIIIII rowsort x102
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       a+b*2+c*3,
+       a+b*2+c*3+d*4+e*5,
+       abs(a),
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       c-d,
+       (a+b+c+d+e)/5
+  FROM t1
+ WHERE (e>a AND e<b)
+   AND b>c
+----
+14 values hashing to ba74bb26a6370037d533c7c849d06212
+
+query IIIIIII rowsort x102
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       a+b*2+c*3,
+       a+b*2+c*3+d*4+e*5,
+       abs(a),
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       c-d,
+       (a+b+c+d+e)/5
+  FROM t1
+ WHERE (e>a AND e<b)
+   AND b>c
+ ORDER BY 2,7,3,5,4
+----
+14 values hashing to ba74bb26a6370037d533c7c849d06212
+
+query IIIIII rowsort x103
+SELECT a+b*2+c*3,
+       b-c,
+       CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       (a+b+c+d+e)/5,
+       c-d,
+       d
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+----
+90 values hashing to d9608b5db8bb32de301c6d434dad4f3d
+
+query IIIIII rowsort x103
+SELECT a+b*2+c*3,
+       b-c,
+       CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       (a+b+c+d+e)/5,
+       c-d,
+       d
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+ ORDER BY 1,2,5,3
+----
+90 values hashing to d9608b5db8bb32de301c6d434dad4f3d
+
+query IIIIIII rowsort x104
+SELECT a+b*2+c*3+d*4+e*5,
+       b-c,
+       a,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       c-d,
+       d-e,
+       CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR e+d BETWEEN a+b-10 AND c+130
+----
+147 values hashing to 246dcfbd66a7d2ae48cdc0f9f7706702
+
+query IIIIIII rowsort x104
+SELECT a+b*2+c*3+d*4+e*5,
+       b-c,
+       a,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       c-d,
+       d-e,
+       CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR e+d BETWEEN a+b-10 AND c+130
+ ORDER BY 4,2,6,3,5,7,1
+----
+147 values hashing to 246dcfbd66a7d2ae48cdc0f9f7706702
+
+query II rowsort x105
+SELECT b-c,
+       a+b*2+c*3
+  FROM t1
+----
+60 values hashing to d22779b3c4030aea43ca75d141ba2372
+
+query II rowsort x105
+SELECT b-c,
+       a+b*2+c*3
+  FROM t1
+ ORDER BY 2,1
+----
+60 values hashing to d22779b3c4030aea43ca75d141ba2372
+
+query IIIII rowsort x106
+SELECT d-e,
+       e,
+       a-b,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       d
+  FROM t1
+----
+150 values hashing to 4100f710d68b2dda1c6b3e053f7de62b
+
+query IIIII rowsort x106
+SELECT d-e,
+       e,
+       a-b,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       d
+  FROM t1
+ ORDER BY 2,1,4
+----
+150 values hashing to 4100f710d68b2dda1c6b3e053f7de62b
+
+query IIII rowsort x107
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       a+b*2+c*3+d*4,
+       b-c
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+    OR EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+----
+108 values hashing to c8dfc9265b7c449a83b64290a683723e
+
+query IIII rowsort x107
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       a+b*2+c*3+d*4,
+       b-c
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+    OR EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+ ORDER BY 1,4,2,3
+----
+108 values hashing to c8dfc9265b7c449a83b64290a683723e
+
+query IIIII rowsort x108
+SELECT a-b,
+       (a+b+c+d+e)/5,
+       b,
+       e,
+       b-c
+  FROM t1
+----
+150 values hashing to 3a0dda81c3bad8d55922c7eea65cf868
+
+query IIIII rowsort x108
+SELECT a-b,
+       (a+b+c+d+e)/5,
+       b,
+       e,
+       b-c
+  FROM t1
+ ORDER BY 3,5,4,2,1
+----
+150 values hashing to 3a0dda81c3bad8d55922c7eea65cf868
+
+query III rowsort x109
+SELECT (a+b+c+d+e)/5,
+       abs(b-c),
+       a+b*2+c*3+d*4
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+   AND d>e
+   AND c>d
+----
+15 values hashing to 3c7ff7791b22cfda8a728f67fd74be3a
+
+query III rowsort x109
+SELECT (a+b+c+d+e)/5,
+       abs(b-c),
+       a+b*2+c*3+d*4
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+   AND d>e
+   AND c>d
+ ORDER BY 2,1
+----
+15 values hashing to 3c7ff7791b22cfda8a728f67fd74be3a
+
+query III rowsort x109
+SELECT (a+b+c+d+e)/5,
+       abs(b-c),
+       a+b*2+c*3+d*4
+  FROM t1
+ WHERE c>d
+   AND d>e
+   AND c BETWEEN b-2 AND d+2
+----
+15 values hashing to 3c7ff7791b22cfda8a728f67fd74be3a
+
+query III rowsort x109
+SELECT (a+b+c+d+e)/5,
+       abs(b-c),
+       a+b*2+c*3+d*4
+  FROM t1
+ WHERE c>d
+   AND d>e
+   AND c BETWEEN b-2 AND d+2
+ ORDER BY 1,3,2
+----
+15 values hashing to 3c7ff7791b22cfda8a728f67fd74be3a
+
+query III rowsort x109
+SELECT (a+b+c+d+e)/5,
+       abs(b-c),
+       a+b*2+c*3+d*4
+  FROM t1
+ WHERE c>d
+   AND c BETWEEN b-2 AND d+2
+   AND d>e
+----
+15 values hashing to 3c7ff7791b22cfda8a728f67fd74be3a
+
+query III rowsort x109
+SELECT (a+b+c+d+e)/5,
+       abs(b-c),
+       a+b*2+c*3+d*4
+  FROM t1
+ WHERE c>d
+   AND c BETWEEN b-2 AND d+2
+   AND d>e
+ ORDER BY 1,2
+----
+15 values hashing to 3c7ff7791b22cfda8a728f67fd74be3a
+
+query II rowsort x110
+SELECT a+b*2+c*3+d*4,
+       d
+  FROM t1
+ WHERE c>d
+   AND c BETWEEN b-2 AND d+2
+   AND (e>c OR e<d)
+----
+16 values hashing to 17d107726956412fb29fbcad81f2565a
+
+query II rowsort x110
+SELECT a+b*2+c*3+d*4,
+       d
+  FROM t1
+ WHERE c>d
+   AND c BETWEEN b-2 AND d+2
+   AND (e>c OR e<d)
+ ORDER BY 1,2
+----
+16 values hashing to 17d107726956412fb29fbcad81f2565a
+
+query II rowsort x110
+SELECT a+b*2+c*3+d*4,
+       d
+  FROM t1
+ WHERE (e>c OR e<d)
+   AND c>d
+   AND c BETWEEN b-2 AND d+2
+----
+16 values hashing to 17d107726956412fb29fbcad81f2565a
+
+query II rowsort x110
+SELECT a+b*2+c*3+d*4,
+       d
+  FROM t1
+ WHERE (e>c OR e<d)
+   AND c>d
+   AND c BETWEEN b-2 AND d+2
+ ORDER BY 2,1
+----
+16 values hashing to 17d107726956412fb29fbcad81f2565a
+
+query II rowsort x110
+SELECT a+b*2+c*3+d*4,
+       d
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+   AND (e>c OR e<d)
+   AND c>d
+----
+16 values hashing to 17d107726956412fb29fbcad81f2565a
+
+query II rowsort x110
+SELECT a+b*2+c*3+d*4,
+       d
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+   AND (e>c OR e<d)
+   AND c>d
+ ORDER BY 2,1
+----
+16 values hashing to 17d107726956412fb29fbcad81f2565a
+
+query IIIIII rowsort x111
+SELECT abs(a),
+       a+b*2+c*3+d*4,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END,
+       c-d
+  FROM t1
+ WHERE e+d BETWEEN a+b-10 AND c+130
+----
+12 values hashing to 36c8af2cf2c693cce358cd6042d0f3a0
+
+query IIIIII rowsort x111
+SELECT abs(a),
+       a+b*2+c*3+d*4,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END,
+       c-d
+  FROM t1
+ WHERE e+d BETWEEN a+b-10 AND c+130
+ ORDER BY 1,2,4,5,3
+----
+12 values hashing to 36c8af2cf2c693cce358cd6042d0f3a0
+
+query III rowsort x112
+SELECT a,
+       (a+b+c+d+e)/5,
+       a-b
+  FROM t1
+ WHERE a>b
+----
+51 values hashing to 2abf69b4e4ff11844fc3e958d1984c2d
+
+query III rowsort x112
+SELECT a,
+       (a+b+c+d+e)/5,
+       a-b
+  FROM t1
+ WHERE a>b
+ ORDER BY 2,3
+----
+51 values hashing to 2abf69b4e4ff11844fc3e958d1984c2d
+
+query III rowsort x113
+SELECT c-d,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       b
+  FROM t1
+ WHERE (e>a AND e<b)
+   AND d NOT BETWEEN 110 AND 150
+----
+9 values hashing to 53ae5a490732e843ec6a8cd9362fd39f
+
+query III rowsort x113
+SELECT c-d,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       b
+  FROM t1
+ WHERE (e>a AND e<b)
+   AND d NOT BETWEEN 110 AND 150
+ ORDER BY 1,2,3
+----
+9 values hashing to 53ae5a490732e843ec6a8cd9362fd39f
+
+query II rowsort x114
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       c-d
+  FROM t1
+----
+60 values hashing to 6067a805fe438490ef5481669a9dfae0
+
+query II rowsort x114
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       c-d
+  FROM t1
+ ORDER BY 2,1
+----
+60 values hashing to 6067a805fe438490ef5481669a9dfae0
+
+query IIIII rowsort x115
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       (a+b+c+d+e)/5,
+       c-d
+  FROM t1
+ WHERE c>d
+   AND EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+   AND c BETWEEN b-2 AND d+2
+----
+50 values hashing to a7c4bfdcb5d86488e2bf8c50a2cf6e10
+
+query IIIII rowsort x115
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       (a+b+c+d+e)/5,
+       c-d
+  FROM t1
+ WHERE c>d
+   AND EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+   AND c BETWEEN b-2 AND d+2
+ ORDER BY 2,3
+----
+50 values hashing to a7c4bfdcb5d86488e2bf8c50a2cf6e10
+
+query IIIII rowsort x115
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       (a+b+c+d+e)/5,
+       c-d
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+   AND c>d
+   AND EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+----
+50 values hashing to a7c4bfdcb5d86488e2bf8c50a2cf6e10
+
+query IIIII rowsort x115
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       (a+b+c+d+e)/5,
+       c-d
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+   AND c>d
+   AND EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+ ORDER BY 1,4,5,3,2
+----
+50 values hashing to a7c4bfdcb5d86488e2bf8c50a2cf6e10
+
+query IIIII rowsort x115
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       (a+b+c+d+e)/5,
+       c-d
+  FROM t1
+ WHERE EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+   AND c BETWEEN b-2 AND d+2
+   AND c>d
+----
+50 values hashing to a7c4bfdcb5d86488e2bf8c50a2cf6e10
+
+query IIIII rowsort x115
+SELECT CASE WHEN a<b-3 THEN 111 WHEN a<=b THEN 222
+        WHEN a<b+3 THEN 333 ELSE 444 END,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       (a+b+c+d+e)/5,
+       c-d
+  FROM t1
+ WHERE EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+   AND c BETWEEN b-2 AND d+2
+   AND c>d
+ ORDER BY 1,2
+----
+50 values hashing to a7c4bfdcb5d86488e2bf8c50a2cf6e10
+
+query IIIIIII rowsort x116
+SELECT a+b*2+c*3+d*4,
+       a+b*2+c*3,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       e,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       b,
+       b-c
+  FROM t1
+ WHERE d>e
+    OR c BETWEEN b-2 AND d+2
+    OR (c<=d-2 OR c>=d+2)
+----
+140 values hashing to e4345f4fe95219d9c12d3c40f128f3b5
+
+query IIIIIII rowsort x116
+SELECT a+b*2+c*3+d*4,
+       a+b*2+c*3,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       e,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       b,
+       b-c
+  FROM t1
+ WHERE d>e
+    OR c BETWEEN b-2 AND d+2
+    OR (c<=d-2 OR c>=d+2)
+ ORDER BY 1,5,2,3,4
+----
+140 values hashing to e4345f4fe95219d9c12d3c40f128f3b5
+
+query IIIIIII rowsort x116
+SELECT a+b*2+c*3+d*4,
+       a+b*2+c*3,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       e,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       b,
+       b-c
+  FROM t1
+ WHERE (c<=d-2 OR c>=d+2)
+    OR c BETWEEN b-2 AND d+2
+    OR d>e
+----
+140 values hashing to e4345f4fe95219d9c12d3c40f128f3b5
+
+query IIIIIII rowsort x116
+SELECT a+b*2+c*3+d*4,
+       a+b*2+c*3,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       e,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       b,
+       b-c
+  FROM t1
+ WHERE (c<=d-2 OR c>=d+2)
+    OR c BETWEEN b-2 AND d+2
+    OR d>e
+ ORDER BY 4,2,5,1,3,7
+----
+140 values hashing to e4345f4fe95219d9c12d3c40f128f3b5
+
+query IIIIIII rowsort x116
+SELECT a+b*2+c*3+d*4,
+       a+b*2+c*3,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       e,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       b,
+       b-c
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+    OR (c<=d-2 OR c>=d+2)
+    OR d>e
+----
+140 values hashing to e4345f4fe95219d9c12d3c40f128f3b5
+
+query IIIIIII rowsort x116
+SELECT a+b*2+c*3+d*4,
+       a+b*2+c*3,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END,
+       e,
+       (SELECT count(*) FROM t1 AS x WHERE x.b<t1.b),
+       b,
+       b-c
+  FROM t1
+ WHERE c BETWEEN b-2 AND d+2
+    OR (c<=d-2 OR c>=d+2)
+    OR d>e
+ ORDER BY 1,6,2,4,5,7
+----
+140 values hashing to e4345f4fe95219d9c12d3c40f128f3b5
+
+query II rowsort x117
+SELECT a+b*2+c*3+d*4,
+       CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END
+  FROM t1
+----
+60 values hashing to 131d71f5c4130dea41c5210e648c5aab
+
+query II rowsort x117
+SELECT a+b*2+c*3+d*4,
+       CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END
+  FROM t1
+ ORDER BY 1,2
+----
+60 values hashing to 131d71f5c4130dea41c5210e648c5aab
+
+query II rowsort x118
+SELECT a+b*2,
+       b
+  FROM t1
+----
+60 values hashing to e8512cacb92561411fed57fc3eb48ebd
+
+query II rowsort x118
+SELECT a+b*2,
+       b
+  FROM t1
+ ORDER BY 2,1
+----
+60 values hashing to e8512cacb92561411fed57fc3eb48ebd
+
+query I rowsort x119
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d)
+  FROM t1
+ WHERE (a>b-2 AND a<b+2)
+    OR e+d BETWEEN a+b-10 AND c+130
+----
+10 values hashing to b833e3a3ba082b2c0028b4cd08f0834d
+
+query I rowsort x119
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d)
+  FROM t1
+ WHERE (a>b-2 AND a<b+2)
+    OR e+d BETWEEN a+b-10 AND c+130
+ ORDER BY 1
+----
+10 values hashing to b833e3a3ba082b2c0028b4cd08f0834d
+
+query I rowsort x119
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d)
+  FROM t1
+ WHERE e+d BETWEEN a+b-10 AND c+130
+    OR (a>b-2 AND a<b+2)
+----
+10 values hashing to b833e3a3ba082b2c0028b4cd08f0834d
+
+query I rowsort x119
+SELECT (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d)
+  FROM t1
+ WHERE e+d BETWEEN a+b-10 AND c+130
+    OR (a>b-2 AND a<b+2)
+ ORDER BY 1
+----
+10 values hashing to b833e3a3ba082b2c0028b4cd08f0834d
+
+query I rowsort x120
+SELECT d
+  FROM t1
+ WHERE EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+    OR b>c
+----
+26 values hashing to f779b1cf0028b56f46858f31d9448ed0
+
+query I rowsort x120
+SELECT d
+  FROM t1
+ WHERE EXISTS(SELECT 1 FROM t1 AS x WHERE x.b<t1.b)
+    OR b>c
+ ORDER BY 1
+----
+26 values hashing to f779b1cf0028b56f46858f31d9448ed0
+
+query IIIIIII rowsort x121
+SELECT a+b*2,
+       d,
+       abs(b-c),
+       abs(a),
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       a-b,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END
+  FROM t1
+ WHERE (e>a AND e<b)
+    OR (c<=d-2 OR c>=d+2)
+----
+77 values hashing to 59e6659e16fd838c46645ad900800f8f
+
+query IIIIIII rowsort x121
+SELECT a+b*2,
+       d,
+       abs(b-c),
+       abs(a),
+       (SELECT count(*) FROM t1 AS x WHERE x.c>t1.c AND x.d<t1.d),
+       a-b,
+       CASE a+1 WHEN b THEN 111 WHEN c THEN 222
+        WHEN d THEN 333  WHEN e THEN 444 ELSE 555 END
+  FROM t1
+ WHERE (e>a AND e<b)
+    OR (c<=d-2 OR c>=d+2)
+ ORDER BY 6,5,4,7,2
+----
+77 values hashing to 59e6659e16fd838c46645ad900800f8f
+
+query IIIIIII rowsort x122
+SELECT CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END,
+       a+b*2+c*3+d*4,
+       b,
+       a+b*2,
+       abs(a),
+       a,
+       a+b*2+c*3
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR e+d BETWEEN a+b-10 AND c+130
+----
+147 values hashing to 3962de06046bf2f23e40e27fa63ddd38
+
+query IIIIIII rowsort x122
+SELECT CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END,
+       a+b*2+c*3+d*4,
+       b,
+       a+b*2,
+       abs(a),
+       a,
+       a+b*2+c*3
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR e+d BETWEEN a+b-10 AND c+130
+ ORDER BY 1,7,5,6,3,4,2
+----
+147 values hashing to 3962de06046bf2f23e40e27fa63ddd38
+
+query IIIIIII rowsort x122
+SELECT CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END,
+       a+b*2+c*3+d*4,
+       b,
+       a+b*2,
+       abs(a),
+       a,
+       a+b*2+c*3
+  FROM t1
+ WHERE e+d BETWEEN a+b-10 AND c+130
+    OR (e>c OR e<d)
+----
+147 values hashing to 3962de06046bf2f23e40e27fa63ddd38
+
+query IIIIIII rowsort x122
+SELECT CASE WHEN c>(SELECT avg(c) FROM t1) THEN a*2 ELSE b*10 END,
+       a+b*2+c*3+d*4,
+       b,
+       a+b*2,
+       abs(a),
+       a,
+       a+b*2+c*3
+  FROM t1
+ WHERE e+d BETWEEN a+b-10 AND c+130
+    OR (e>c OR e<d)
+ ORDER BY 6,5
+----
+147 values hashing to 3962de06046bf2f23e40e27fa63ddd38
+
+query III rowsort x123
+SELECT c,
+       a+b*2,
+       abs(b-c)
+  FROM t1
+ WHERE (a>b-2 AND a<b+2)
+    OR b>c
+----
+45 values hashing to d50c41e742997d1380d4f4655a0dac15
+
+query III rowsort x123
+SELECT c,
+       a+b*2,
+       abs(b-c)
+  FROM t1
+ WHERE (a>b-2 AND a<b+2)
+    OR b>c
+ ORDER BY 1,3,2
+----
+45 values hashing to d50c41e742997d1380d4f4655a0dac15
+
+query III rowsort x123
+SELECT c,
+       a+b*2,
+       abs(b-c)
+  FROM t1
+ WHERE b>c
+    OR (a>b-2 AND a<b+2)
+----
+45 values hashing to d50c41e742997d1380d4f4655a0dac15
+
+query III rowsort x123
+SELECT c,
+       a+b*2,
+       abs(b-c)
+  FROM t1
+ WHERE b>c
+    OR (a>b-2 AND a<b+2)
+ ORDER BY 2,3,1
+----
+45 values hashing to d50c41e742997d1380d4f4655a0dac15
+
+query II rowsort x124
+SELECT b-c,
+       b
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR (e>a AND e<b)
+    OR d>e
+----
+44 values hashing to d45a7e6fff4e5feb24199a45099d3eae
+
+query II rowsort x124
+SELECT b-c,
+       b
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR (e>a AND e<b)
+    OR d>e
+ ORDER BY 1,2
+----
+44 values hashing to d45a7e6fff4e5feb24199a45099d3eae
+
+query II rowsort x124
+SELECT b-c,
+       b
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR d>e
+    OR (e>a AND e<b)
+----
+44 values hashing to d45a7e6fff4e5feb24199a45099d3eae
+
+query II rowsort x124
+SELECT b-c,
+       b
+  FROM t1
+ WHERE (e>c OR e<d)
+    OR d>e
+    OR (e>a AND e<b)
+ ORDER BY 2,1
+----
+44 values hashing to d45a7e6fff4e5feb24199a45099d3eae
+
+query II rowsort x124
+SELECT b-c,
+       b
+  FROM t1
+ WHERE (e>a AND e<b)
+    OR d>e
+    OR (e>c OR e<d)
+----
+44 values hashing to d45a7e6fff4e5feb24199a45099d3eae
+
+query II rowsort x124
+SELECT b-c,
+       b
+  FROM t1
+ WHERE (e>a AND e<b)
+    OR d>e
+    OR (e>c OR e<d)
+ ORDER BY 2,1
+----
+44 values hashing to d45a7e6fff4e5feb24199a45099d3eae

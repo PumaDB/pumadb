@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "milestone": "M19.10",
+  "files": [
+    {
+      "path": "test/win32shm.test",
+      "sourceSha256": "8e77243b1c8c0fea045f57b98144a2736a0f61d4e8d50fedba95035d07c442e3",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 79,
+        "sha256": "8e77243b1c8c0fea045f57b98144a2736a0f61d4e8d50fedba95035d07c442e3"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Windows",
+      "review": "All 79 lines / five assertions: retain the three committed rows, live main/WAL/SHM copy and restore, real external mapping held during reopen, then a fourth committed row with the older three-row SHM restored. Native and Puma each run NORMAL/FULL. Actual Windows mapping/truncate behavior is required; an ordinary managed mapping primitive is not this source owner.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19WindowsStorageTests.cs",
+          "sha256": "aa707f08ab5d3659617f2244618739932f760369238e098f63967769a5ddc668"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "CurrentAndStaleShmRecoverWhileAnotherWindowsMappingRemains(\"native\",Normal)",
+        "CurrentAndStaleShmRecoverWhileAnotherWindowsMappingRemains(\"native\",Full)",
+        "CurrentAndStaleShmRecoverWhileAnotherWindowsMappingRemains(\"puma\",Normal)",
+        "CurrentAndStaleShmRecoverWhileAnotherWindowsMappingRemains(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/symlink2.test",
+      "sourceSha256": "bc168b6348908eaea3da7d46d132c3370437faf519047c0e91c6b12c88ffa929",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 118,
+        "sha256": "bc168b6348908eaea3da7d46d132c3370437faf519047c0e91c6b12c88ffa929"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Windows",
+      "review": "All 118 lines / thirteen assertions: original one-row table, real symbolic link creation and existence, direct and linked reads, direct/linked NOFOLLOW opens, peer close and link removal, original path and final row survive. Both native and managed Windows adapters ignore NOFOLLOW as the original explicitly expects. Checkpoint the WAL seed before opening the alias to retain the original main-file state; Windows SQLite derives a separate WAL filename from the symlink. Missing symlink privilege is a recorded prerequisite skip.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19WindowsStorageTests.cs",
+          "sha256": "aa707f08ab5d3659617f2244618739932f760369238e098f63967769a5ddc668"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "WindowsSymlinkAndNoFollowKeepTheOriginalWindowsContract(\"native\",Normal)",
+        "WindowsSymlinkAndNoFollowKeepTheOriginalWindowsContract(\"native\",Full)",
+        "WindowsSymlinkAndNoFollowKeepTheOriginalWindowsContract(\"puma\",Normal)",
+        "WindowsSymlinkAndNoFollowKeepTheOriginalWindowsContract(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/win32longpath.test",
+      "sourceSha256": "cdf99f0e1c6369fad51bcc314896a5223002c532aaec1b0bce97fa5ee4d1550a",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 147,
+        "sha256": "cdf99f0e1c6369fad51bcc314896a5223002c532aaec1b0bce97fa5ee4d1550a"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Windows",
+      "review": "All 147 lines: retain initial 1..4 transaction, both 255-character X/Y path components, 5..8 creation, close/reopen and 9..12 transaction, and all six file:/file:///file://localhost URI spellings with escaped extended prefix and slash/backslash paths. Native explicitly selects win32-longpath and tests ordinary VFS overlength rejection. Puma selects extended paths automatically, so its unprefixed long open succeeds. Native VFS name strings are outside typed IVfs.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19WindowsStorageTests.cs",
+          "sha256": "aa707f08ab5d3659617f2244618739932f760369238e098f63967769a5ddc668"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "WindowsLongPathsRetainBothFullComponentsAndAllSixUriSpellings(\"native\",Normal)",
+        "WindowsLongPathsRetainBothFullComponentsAndAllSixUriSpellings(\"native\",Full)",
+        "WindowsLongPathsRetainBothFullComponentsAndAllSixUriSpellings(\"puma\",Normal)",
+        "WindowsLongPathsRetainBothFullComponentsAndAllSixUriSpellings(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/win32nolock.test",
+      "sourceSha256": "bf7db141c5d0edc38d81554c3185da6b75aa507efbc1253913d4f0af19574f6d",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 126,
+        "sha256": "bf7db141c5d0edc38d81554c3185da6b75aa507efbc1253913d4f0af19574f6d"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Windows",
+      "review": "All 126 lines: retain both rows, uncommitted writer view, independent reader view, explicit pinned reader across commit, close/reopen writer exclusion. Actual WAL/private-cache counterpart replaces optional win32-none; URI nolock is explicitly rejected by Puma. A native-only owner retains all three none/ordinary/none combinations that allow concurrent BEGIN EXCLUSIVE. Memory-management cache eviction is disabled in the default profile and is not credited.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19WindowsStorageTests.cs",
+          "sha256": "aa707f08ab5d3659617f2244618739932f760369238e098f63967769a5ddc668"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "WindowsPrivateWalReadersRetainSnapshotsAndExcludeCompetingWriters(\"native\",Normal)",
+        "WindowsPrivateWalReadersRetainSnapshotsAndExcludeCompetingWriters(\"native\",Full)",
+        "WindowsPrivateWalReadersRetainSnapshotsAndExcludeCompetingWriters(\"puma\",Normal)",
+        "WindowsPrivateWalReadersRetainSnapshotsAndExcludeCompetingWriters(\"puma\",Full)",
+        "NativeWindowsNoLockVfsRetainsAllThreeMixedLockingCombinations"
+      ],
+      "implementedCases": 5,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/win32lock.test",
+      "sourceSha256": "c2e78d10f8ef9a427d5ffc4664bf22a2bf0fafdd9e3f072a9fc313d0f485c04c",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 184,
+        "sha256": "c2e78d10f8ef9a427d5ffc4664bf22a2bf0fafdd9e3f072a9fc313d0f485c04c"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Windows",
+      "review": "All 184 lines: retain four 100000/50000/25000/12500-byte BLOBs, cache ten, mmap disabled, real Windows mandatory byte lock, reached IOERR read, actual unlock and complete original row recovery. Preserve both writers, original 1..3/4/5 values and BUSY before first commit. Deterministic lock hold/release replaces timing-sensitive AV retry sweeps: Puma has no WIN32_AV_RETRY file-control or native delayed-log contract. Swapping a live sqlite3_file raw HANDLE to zero is native-private ABI and is not a typed IVfs feature. No timing sweep or raw handle test is claimed as a managed port.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19WindowsStorageTests.cs",
+          "sha256": "aa707f08ab5d3659617f2244618739932f760369238e098f63967769a5ddc668"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "MandatoryWindowsFileLocksFailReadsAndReleaseCleanly(\"native\",Normal)",
+        "MandatoryWindowsFileLocksFailReadsAndReleaseCleanly(\"native\",Full)",
+        "MandatoryWindowsFileLocksFailReadsAndReleaseCleanly(\"puma\",Normal)",
+        "MandatoryWindowsFileLocksFailReadsAndReleaseCleanly(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/bigfile.test",
+      "sourceSha256": "4a83304c641c3a10730ff8ca2bb5ab31ecb2f694d3230c7637433b44b341c398",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 203,
+        "sha256": "4a83304c641c3a10730ff8ca2bb5ab31ecb2f694d3230c7637433b44b341c398"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Linux",
+      "review": "All 203 lines / sixteen assertions: retain the initial seven doublings, all 128 alphabet rows and original MD5; sparse 4/8/16-GiB offsets plus fourteen bytes including the C NUL; zero the original header size field; every previous table checksum, each new copied table and every reopen. Added root-offset assertions require allocations beyond each boundary. Original Darwin and fake_big_file Windows exclusions are genuine host guards. Sparse holes are not treated as an ordinary integrity-check fixture.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19LinuxLargeStorageTests.cs",
+          "sha256": "94cb7d0f928c5623ef64010e39fc1467080b6c8cf954940fbf2c370f2a836f50"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "OriginalSparseFourEightAndSixteenGiBStagesPreserveEveryTable(\"native\",Normal)",
+        "OriginalSparseFourEightAndSixteenGiBStagesPreserveEveryTable(\"native\",Full)",
+        "OriginalSparseFourEightAndSixteenGiBStagesPreserveEveryTable(\"puma\",Normal)",
+        "OriginalSparseFourEightAndSixteenGiBStagesPreserveEveryTable(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/bigfile2.test",
+      "sourceSha256": "d05e0a5e2ff80e589b48fc0de173db207516e4c29a34d7fc836dabdd1e173a41",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 62,
+        "sha256": "d05e0a5e2ff80e589b48fc0de173db207516e4c29a34d7fc836dabdd1e173a41"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Linux",
+      "review": "All 61 lines / three assertions: initial (1,2), exact sparse 4-GiB-plus-fourteen-byte extent, zero size header, full 30000-character k payload at row 3, close/reopen and byte-complete payload equality. The new owner does not replace the overflow with a short or in-memory row.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19LinuxLargeStorageTests.cs",
+          "sha256": "94cb7d0f928c5623ef64010e39fc1467080b6c8cf954940fbf2c370f2a836f50"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "OriginalThirtyThousandByteOverflowCrossesFourGiBAndReopens(\"native\",Normal)",
+        "OriginalThirtyThousandByteOverflowCrossesFourGiBAndReopens(\"native\",Full)",
+        "OriginalThirtyThousandByteOverflowCrossesFourGiBAndReopens(\"puma\",Normal)",
+        "OriginalThirtyThousandByteOverflowCrossesFourGiBAndReopens(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    },
+    {
+      "path": "test/bigsort.test",
+      "sourceSha256": "9064dc8f167f03ec9a5a794795121212066cfb7199c409b067124ac92bd5af41",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 57,
+        "sha256": "9064dc8f167f03ec9a5a794795121212066cfb7199c409b067124ac92bd5af41"
+      },
+      "disposition": "implemented-host-owner-awaiting-execution",
+      "host": "Linux",
+      "review": "All 69 lines / both original operations: 1024-byte pages, all 300000 rows each containing 10000 zero bytes, one transaction, 4194304-page cache and complete index on (a,b). Added index count/sum/min/max and reopened native integrity checks. Preserve original Linux free memory prerequisite; require 20 GiB scratch space and a one-hour SQL progress deadline. Resource guards remain unexecuted lanes, never reduced workloads or passes.",
+      "owners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19LinuxLargeStorageTests.cs",
+          "sha256": "94cb7d0f928c5623ef64010e39fc1467080b6c8cf954940fbf2c370f2a836f50"
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Infrastructure/M19HostDatabase.cs",
+          "sha256": "d5663b93d8047e319ecf966712d198c5627e3107b712798c1bddfcf638edfec9"
+        }
+      ],
+      "names": [
+        "OriginalThreeHundredThousandLargeRowsBuildTheFourGiBCacheIndex(\"native\",Normal)",
+        "OriginalThreeHundredThousandLargeRowsBuildTheFourGiBCacheIndex(\"native\",Full)",
+        "OriginalThreeHundredThousandLargeRowsBuildTheFourGiBCacheIndex(\"puma\",Normal)",
+        "OriginalThreeHundredThousandLargeRowsBuildTheFourGiBCacheIndex(\"puma\",Full)"
+      ],
+      "implementedCases": 4,
+      "passingCases": 0,
+      "executionMilestone": "M19.14",
+      "guardValidation": {
+        "path": "artifacts/m19-storage/tests-1011/parity.trx",
+        "sha256": "f2d563512b8efb65c68a43342e4be58ebceeb9343334b50a7378008a64bf76c8",
+        "result": "NotExecuted"
+      }
+    }
+  ],
+  "boundary": "Actual host execution remains M19.14. Compilation and correct macOS skips do not establish host correctness."
+}

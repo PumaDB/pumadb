@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "scope": "Local macOS. Per-case TRX duration includes setup/teardown; shard cost is the sum of executed case durations. Worker resource/deadline limits remain independently enforced.",
+  "calibration": {
+    "receipt": "eng/compatibility/sqlite-parity-stages/M16.19.json",
+    "sha256": "e6ec41f0d528adc9dd2e628080a3a95256a92dcc342c57835b1094223c69f37f"
+  },
+  "discoveryAllowanceSeconds": 20,
+  "lanes": {
+    "fast": {
+      "shards": 16,
+      "caseSeconds": 3,
+      "shardSeconds": 90,
+      "category": "SqliteFast"
+    },
+    "bounded": {
+      "shards": 4,
+      "caseSeconds": 12,
+      "shardSeconds": 120,
+      "category": "SqliteBounded"
+    },
+    "mac": {
+      "shards": 1,
+      "caseSeconds": 25,
+      "shardSeconds": 60,
+      "category": "SqliteMac"
+    }
+  },
+  "aliases": {
+    "fast-memory-bcl": "fast",
+    "fast": "fast",
+    "bounded-file-bcl": "bounded",
+    "bounded-memory-bcl": "bounded",
+    "bounded": "bounded",
+    "bounded-file-macos": "mac",
+    "mac-specialist": "mac"
+  },
+  "rationale": "M16.19 measured maxima: fast 1.553 s, bounded 3.761 s, Mac 0.543 s. Stable SHA-256 shards measured at most 49.781/69.205/12.699 s respectively, before fast shard 0 harness checks. Fixed ceilings include local variation; an overrun fails and requires explicit review rather than automatic admission."
+}

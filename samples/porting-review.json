@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "source": "User-supplied alternative samples under tmp/samples",
+  "samples": [
+    {
+      "id": "BasicUsage",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "BasicUsage/BasicUsage.csproj": "34626d0d5b2299b537209c05f819a31d839a2f3b85a51b57ef2dea676091c646",
+        "BasicUsage/Program.cs": "2340d58ab208062cfd273460627c6db05386e9ac6cd799d1a369b5cebfc05002",
+        "BasicUsage/README.md": "36121211c22167e359c8280d9c4ec5591326500153dd27f42159ba72ccbca4ac"
+      }
+    },
+    {
+      "id": "GettingStarted",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "GettingStarted/GettingStarted.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "GettingStarted/Program.cs": "7cfa5ccb082330e91d3c1f32a570e6d8cf3a1b33f3afb388569f572f30145638",
+        "GettingStarted/README.md": "b933bc336d6637b3ea6c0e3995cd6c96164720a418ff1d3d534a4816ea49ad83",
+        "GettingStarted/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "GettingStarted/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "DataTypes",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "DataTypes/DataTypes.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "DataTypes/Program.cs": "f1c3cb9277bb0ea8bb15468815ad31cd1da23fb727b50a679c27b32311ff0e8f",
+        "DataTypes/README.md": "f302fe8765b06e40f28d6438219f39f9ce8777a2d62a0a9e79b25da767a53c94",
+        "DataTypes/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "DataTypes/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "SchemaEvolution",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "SchemaEvolution/Program.cs": "54084590fdca2c509f0189093242ac7d06ad75583c86d6c2af3a5b18a6029e24",
+        "SchemaEvolution/README.md": "02af12cfbda277c921dea0e9a605900c82aaec362350496c03fc1329569dcbc6",
+        "SchemaEvolution/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "SchemaEvolution/SchemaEvolution.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "SchemaEvolution/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "Transactions",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "Transactions/Program.cs": "36b877a1b6e5b0b410b519da9763ecb609276053e5dcd93e92a4f314898b79c7",
+        "Transactions/README.md": "794f39dc7cb273fdfed509f4ce427d77d7dd983774388d7726b290925ff0457d",
+        "Transactions/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "Transactions/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38",
+        "Transactions/Transactions.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845"
+      }
+    },
+    {
+      "id": "QueryRecipes",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "QueryRecipes/Program.cs": "a0cf125982f58b3102830835e450d45b5e0d9213e085b0ac1905453ce35b4cf8",
+        "QueryRecipes/QueryRecipes.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "QueryRecipes/README.md": "cccc9b2b249893a3c30a94a905dce0cee627d8ac566944f3872cf8a5d51e6b6d",
+        "QueryRecipes/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "QueryRecipes/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "PreparedAndStreaming",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "PreparedAndStreaming/PreparedAndStreaming.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "PreparedAndStreaming/Program.cs": "ee28d36aeace7db65992b0676ef19fccf099e3b910581f5f7ea944df16226f0e",
+        "PreparedAndStreaming/README.md": "6b5608d524e02ba8e0133c8db4dc0601886fa05f90c0b5ee106a796f7156b02d",
+        "PreparedAndStreaming/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "PreparedAndStreaming/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "JsonDocuments",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "JsonDocuments/JsonDocuments.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "JsonDocuments/Program.cs": "d445fe3fd65cdd777602d093f7a4476ce1b22e279ea74323c452426bcfd4bf11",
+        "JsonDocuments/README.md": "eb9a76e2fa664758c3b8c464ee2fc9a4f671d52b15b92c137c7ae4071e67ecaf",
+        "JsonDocuments/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "JsonDocuments/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "BlobAttachments",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "BlobAttachments/BlobAttachments.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "BlobAttachments/Program.cs": "970b704740965f2e0cecb091a1892f2766547ae00a263286478fa49c73d01eb4",
+        "BlobAttachments/README.md": "11719cf45f9631ff7a6dffa5c2b9d7e10f091933cd73bb4fd1c7e852ab6599cb",
+        "BlobAttachments/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "BlobAttachments/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "ManagedFunctions",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "ManagedFunctions/ManagedFunctions.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "ManagedFunctions/Program.cs": "f89ec89df3ffcbda3ed90ff8f82439622cb5312ed36e884051d3913b9cae29e6",
+        "ManagedFunctions/README.md": "77dc88a8476ecad5a15d4019ac23c930e14ca11502ff05f469d93cf791155afa",
+        "ManagedFunctions/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "ManagedFunctions/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "Fts5Search",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "Fts5Search/Fts5Search.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "Fts5Search/Program.cs": "d63df307950f121057e74cd8facc29805c1eab7c7e44cc8d771e2506e2597495",
+        "Fts5Search/README.md": "abc78fe9a40a0d43c338d40d7510f11c4ab3c858e0c374b7fd936885193c3474",
+        "Fts5Search/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "Fts5Search/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "Fts4Search",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "Fts4Search/Fts4Search.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "Fts4Search/Program.cs": "eca4f128b3ee5522550400e9934d72b4dac9c5728de11f67c5b1182012b12bd8",
+        "Fts4Search/README.md": "0d4b1c8fe1430e10528387d6a30eb55ee1906c4d6dcdbccdab8e331610fb03d7",
+        "Fts4Search/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "Fts4Search/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "SpatialCatalog",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "SpatialCatalog/Program.cs": "3217203fb54a94988bd3a4a3508786ef2ffe4d0051cdfb65bc25cf2248baadff",
+        "SpatialCatalog/README.md": "f6b8d21973c4e13715aa8dcb6e527a97554beab36e00dea2fa2a2636cda9c150",
+        "SpatialCatalog/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "SpatialCatalog/SpatialCatalog.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "SpatialCatalog/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "MemoryAndAttachedDatabases",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "MemoryAndAttachedDatabases/MemoryAndAttachedDatabases.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "MemoryAndAttachedDatabases/Program.cs": "9cd86f43d8e68758d49f4f63ece276b730c19ec46e9c0fdb09d59a0f477793d6",
+        "MemoryAndAttachedDatabases/README.md": "675645283fef427b69270c35b5f62e47cf4d83231f89c23c5111d6e13bd2c362",
+        "MemoryAndAttachedDatabases/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "MemoryAndAttachedDatabases/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "ConcurrencyAndWal",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "ConcurrencyAndWal/ConcurrencyAndWal.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "ConcurrencyAndWal/Program.cs": "a76dbc0c79ba52d515263536e53b9d431b7a82c2fdac772cd6e44ac651b04411",
+        "ConcurrencyAndWal/README.md": "d876782216cd0833c03196b7b674677f7eb91da11d990d2e3f2d5ea0bca26c5c",
+        "ConcurrencyAndWal/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "ConcurrencyAndWal/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "ResourceBudgets",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "ResourceBudgets/Program.cs": "0e25a95770bd1dff17586b7cdd2a5e7ac764cae73dee876efe10163a2efe3e01",
+        "ResourceBudgets/README.md": "7538b15d8ccb0505d50f36c13521644b51a730bdc536310c23e171304b5a63eb",
+        "ResourceBudgets/ResourceBudgets.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "ResourceBudgets/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "ResourceBudgets/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "BackupAndMaintenance",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "BackupAndMaintenance/BackupAndMaintenance.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "BackupAndMaintenance/Program.cs": "0b9f7de7297c03f122f5a496716bf91e0f5a33ad037d86bacf53e7040a62e4ff",
+        "BackupAndMaintenance/README.md": "81aaeff06ba00600cca0d3e90a9f84ce942ee2510d58fb3e26f1c46f7177cd7b",
+        "BackupAndMaintenance/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "BackupAndMaintenance/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "DapperOrders",
+      "status": "excluded",
+      "reason": "Requires an ADO.NET IDbConnection provider for Dapper; current Database/Statement API is not that provider.",
+      "sourceSha256": {
+        "DapperOrders/DapperOrders.csproj": "ae6e4bb9a2dd95e179cf6b5f168067c035860c5d253203ddecd690b3a48eab8e",
+        "DapperOrders/OrderSummary.cs": "6cd9cadb00bb254479e50c1497d584d22111ef95ecb25b340f552dc88233b800",
+        "DapperOrders/Program.cs": "da277b6f723a2ab721ec16b18e6d2cfec4ec6d4110e126274ca0845fd9138b38",
+        "DapperOrders/README.md": "5842ee9dfcce607a213910cd4033e6452ce44be190480a1fee2667f948ce655e",
+        "DapperOrders/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "DapperOrders/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "EfCoreCatalog",
+      "status": "excluded",
+      "reason": "Requires UsePumaDB, EF Core services, migrations and DbContext integration; no EF Core provider is implemented.",
+      "sourceSha256": {
+        "EfCoreCatalog/CatalogDatabase.cs": "6412016aa26afb8a69a4c25c86a8105966003f0e9cd9d359f3261b417cc738a5",
+        "EfCoreCatalog/EfCoreCatalog.csproj": "abd79258e79dc2ead5890e0573be04abd8fc8429f679c543543140c0645d8cea",
+        "EfCoreCatalog/Migrations.cs": "cd0fdfcadfb70b80cb176f538eb030a4a607127090afa5b365749dbb609b8f88",
+        "EfCoreCatalog/Program.cs": "d26703c745901de4d93820810169986059cecc56ca6c142698f3b33d06d9b7f3",
+        "EfCoreCatalog/README.md": "feca67cedf060fa022187689d0ec87523cfe4afe69f3c4394821e50ff99ecef2",
+        "EfCoreCatalog/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "EfCoreCatalog/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "ProjectTracker",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "ProjectTracker/Program.cs": "e0d76167e4ed4e8cb8970b07eebe3da8bd41c78adb3eca3d87c824b62bf27a63",
+        "ProjectTracker/ProjectStore.cs": "b5f9adf29deba8729b00f770da1e6870f84597edecbd8b16d5945ac988ef9268",
+        "ProjectTracker/ProjectTracker.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "ProjectTracker/README.md": "30eef198d094f198c981d67772243551684711b798dea8dd53108e8a4eadc87e",
+        "ProjectTracker/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "ProjectTracker/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "EnterpriseOrders",
+      "status": "ported",
+      "reason": "Ported to public PumaDB.Api Database/Statement APIs; see per-sample adaptation notes.",
+      "sourceSha256": {
+        "EnterpriseOrders/EnterpriseOrders.csproj": "7ec3a3cb9038812938b2bac9faaa5d1134bca74c7fd1fafff0707deb34937845",
+        "EnterpriseOrders/OrderService.cs": "801ecd5728fa1b0e8f00f4e9f83e06217ae2367e86f68b7a7b50f8c2cac1b029",
+        "EnterpriseOrders/Outbox.cs": "313d3c91079d9323bdaa85c0861bd1ef2f4c64aa4aea0284e53278e90736675d",
+        "EnterpriseOrders/Program.cs": "24270caef5af54e2919d582b6bc489d5d72ae3276270219bd3c02ef3d37558ba",
+        "EnterpriseOrders/README.md": "6bfcb57967bfd5a3e1779b07f07c67c4eb2e2b256c3a9ae7b5d3d1915f81c746",
+        "EnterpriseOrders/Reports.cs": "b79584e088a4ec536fa484f0b25e36f12942fc0a711ca4ce8e727c76880a7054",
+        "EnterpriseOrders/SampleDirectory.cs": "b9afd0b550ed8440a94df60f444c142b0707ceb57e02eede820a6babfb61cfc3",
+        "EnterpriseOrders/Schema.cs": "c6f6b05b96ec7bec7eed8bedd5e416c2338e6063d23c323de83abe0a5057c65f",
+        "EnterpriseOrders/Sql.cs": "b45f0336b2a42e1ec6903955f533e31edceb619445f8237d351812ce82a4ce38"
+      }
+    },
+    {
+      "id": "ProviderConsumer",
+      "status": "excluded",
+      "reason": "Requires DbProviderFactories/ADO.NET and alternative-engine internal plan/counter APIs. Supported SQL/modules are covered by the other samples and existing PlatformSmoke; its provider/AOT consumer contract cannot be ported as-is.",
+      "sourceSha256": {
+        "ProviderConsumer/NativeEngineAudit.cs": "d9f2ec39dada8efb4dd671e1a3133913baf818b3c9f46910f04c1e3a6d3a7082",
+        "ProviderConsumer/PlatformSmoke.cs": "810cb9c458b571798badc0a9a324200b5ccae1f90a42ad0d040a2c3d0353c787",
+        "ProviderConsumer/Program.cs": "491815c4ebc3cff6f86d8a5d6e532a80c6e298c195877f09e9a96a66bc57192b",
+        "ProviderConsumer/ProviderConsumer.csproj": "e557a0bbaa0ee2d4ef5704fba81926bde47601e9542e33f72bbf048b78ce27a0",
+        "ProviderConsumer/README.md": "87451b0dcc9e1ee022f720a972c9a4f79c84d14c835dfeee587bb114ad366bc4"
+      }
+    },
+    {
+      "id": "ConsumerIntegration",
+      "status": "excluded",
+      "reason": "Requires ADO.NET, Dapper, EF Core/design services, async provider methods and DELETE journal mode; these are outside the current API/scope.",
+      "sourceSha256": {
+        "ConsumerIntegration/ConsumerIntegration.csproj": "99abe84256bb617448f3b96b10bcf5155930945e5afe41f66e4009bf041628b8",
+        "ConsumerIntegration/DesignProbe.cs": "d8b1157fc19e7d5707db65c732bc85fbccfefcb8b1545f92cb6397eadf4e7b0f",
+        "ConsumerIntegration/NativeEngineAudit.cs": "d9f2ec39dada8efb4dd671e1a3133913baf818b3c9f46910f04c1e3a6d3a7082",
+        "ConsumerIntegration/Program.cs": "3808a320d2d9c57e8b4b7b47a23e80034b43ea35c273b3ee90a509508f4c1357",
+        "ConsumerIntegration/README.md": "c30a0019fc966bda84537a72f507f0380a71b19fba2dda7ed73df4cb78b661b6",
+        "ConsumerIntegration/UpstreamMigrations.cs": "8037be9a3c1f1f38b689c66e3784dbb54ac57f1a62142acef0e3afbddecad0e5",
+        "ConsumerIntegration/lifecycle.py": "30ebe2e0f0c73a978bc87b91905a6ea840f6e9dd52f0fea3dea049be3a129d1b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageVersion>0.1.0-preview.m14</PackageVersion>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Description>Managed SQLite-compatible engine. M14 local preview.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../docs/releases/m14-preview.md" Pack="true" PackagePath="README.md" />
+    <InternalsVisibleTo Include="PumaDB.Tests" />
+    <InternalsVisibleTo Include="PumaDB.SqliteParityTests" />
+    <InternalsVisibleTo Include="PumaDB.SqliteParityWorker" />
+    <InternalsVisibleTo Include="PumaDB.Async" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_vfs.so" Link="libpumadb_vfs.so" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="true" PackagePath="runtimes/$(NETCoreSdkRuntimeIdentifier)/native/" Condition="$([MSBuild]::IsOSPlatform('Linux'))" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib" Link="libpumadb_vfs.dylib" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="true" PackagePath="runtimes/$(NETCoreSdkRuntimeIdentifier)/native/" Condition="$([MSBuild]::IsOSPlatform('OSX'))" />
+  </ItemGroup>
+  <Target Name="BuildMacOsVfsShim" BeforeTargets="PrepareForBuild" Condition="$([MSBuild]::IsOSPlatform('OSX'))" Inputs="$(MSBuildProjectDirectory)/Platform/Native/pumadb_vfs.c" Outputs="$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
+    <Exec Command="clang -dynamiclib -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/Platform/Native/pumadb_vfs.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib&quot;" />
+  </Target>
+  <Target Name="BuildLinuxVfsShim" BeforeTargets="PrepareForBuild" Condition="$([MSBuild]::IsOSPlatform('Linux'))" Inputs="$(MSBuildProjectDirectory)/Platform/Native/pumadb_vfs_linux.c" Outputs="$(BaseIntermediateOutputPath)native/libpumadb_vfs.so">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
+    <Exec Command="cc -shared -fPIC -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/Platform/Native/pumadb_vfs_linux.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_vfs.so&quot;" />
+  </Target>
+</Project>

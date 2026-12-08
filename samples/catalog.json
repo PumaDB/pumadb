@@ -1,0 +1,1365 @@
+{
+  "version": 1,
+  "samples": [
+    {
+      "id": "BasicUsage",
+      "tier": "beginner",
+      "features": [
+        "first query"
+      ],
+      "cli": false,
+      "expected": {},
+      "checks": [],
+      "project": "samples/BasicUsage/BasicUsage.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "text": "PumaDB: 42",
+      "storage": "memory"
+    },
+    {
+      "id": "GettingStarted",
+      "tier": "beginner",
+      "features": [
+        "CRUD",
+        "parameters",
+        "persistence"
+      ],
+      "cli": true,
+      "expected": {
+        "contacts": [
+          [
+            1,
+            "Ada",
+            "ada@example.test"
+          ]
+        ],
+        "rejected": true,
+        "synchronous": 2
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,Name,Email FROM Contacts",
+          "rows": [
+            [
+              1,
+              "Ada",
+              "ada@example.test"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/GettingStarted/GettingStarted.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "DataTypes",
+      "tier": "beginner",
+      "features": [
+        "NULL",
+        "integers",
+        "text",
+        "BLOB",
+        "date",
+        "GUID",
+        "decimal"
+      ],
+      "cli": true,
+      "expected": {
+        "integer": 9000000000,
+        "real": 1.25,
+        "text": "caf\u00e9",
+        "bytes": "0080FF",
+        "isNull": true,
+        "date": "2026-01-02T03:04:05",
+        "guid": "00112233-4455-6677-8899-aabbccddeeff",
+        "amount": "123.45"
+      },
+      "checks": [
+        {
+          "sql": "SELECT typeof(Number),typeof(Amount),Optional,hex(Bytes) FROM ValuesDemo",
+          "rows": [
+            [
+              "integer",
+              "text",
+              null,
+              "0080FF"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/DataTypes/DataTypes.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "SchemaEvolution",
+      "tier": "intermediate",
+      "features": [
+        "migrations",
+        "STRICT",
+        "WITHOUT ROWID",
+        "indexes",
+        "constraints"
+      ],
+      "cli": true,
+      "expected": {
+        "version": 2,
+        "migrationRolledBack": true,
+        "prices": [
+          [
+            "hammer",
+            1250,
+            1375
+          ]
+        ],
+        "columns": 5
+      },
+      "checks": [
+        {
+          "sql": "PRAGMA user_version",
+          "rows": [
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "sql": "SELECT count(*) FROM pragma_table_xinfo('Products') WHERE name='Discarded'",
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      ],
+      "project": "samples/SchemaEvolution/SchemaEvolution.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "Transactions",
+      "tier": "intermediate",
+      "features": [
+        "savepoints",
+        "foreign keys",
+        "triggers",
+        "UPSERT",
+        "RETURNING"
+      ],
+      "cli": true,
+      "expected": {
+        "balances": [
+          [
+            1,
+            7500
+          ],
+          [
+            2,
+            4500
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "audit": [
+          [
+            1,
+            -2500
+          ],
+          [
+            2,
+            2500
+          ]
+        ],
+        "insufficient": true,
+        "returned": 3
+      },
+      "checks": [
+        {
+          "sql": "SELECT sum(Balance) FROM Accounts",
+          "rows": [
+            [
+              12000
+            ]
+          ]
+        },
+        {
+          "sql": "PRAGMA foreign_key_check",
+          "rows": []
+        }
+      ],
+      "project": "samples/Transactions/Transactions.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "QueryRecipes",
+      "tier": "intermediate",
+      "features": [
+        "joins",
+        "aggregates",
+        "windows",
+        "recursive CTE",
+        "set operations"
+      ],
+      "cli": true,
+      "expected": {
+        "totals": [
+          [
+            "North",
+            160
+          ],
+          [
+            "South",
+            60
+          ],
+          [
+            "Empty",
+            0
+          ]
+        ],
+        "ranks": [
+          [
+            "Ada",
+            1,
+            160
+          ],
+          [
+            "Ben",
+            2,
+            160
+          ],
+          [
+            "Cy",
+            1,
+            60
+          ],
+          [
+            "Dee",
+            2,
+            60
+          ]
+        ],
+        "hierarchy": [
+          [
+            "Ada",
+            0
+          ],
+          [
+            "Ben",
+            1
+          ],
+          [
+            "Cy",
+            1
+          ],
+          [
+            "Dee",
+            2
+          ]
+        ],
+        "aboveAverage": [
+          [
+            "Ada"
+          ],
+          [
+            "Ben"
+          ]
+        ],
+        "unionNames": [
+          [
+            "Ada"
+          ],
+          [
+            "Ben"
+          ]
+        ],
+        "page": [
+          [
+            "Cy"
+          ],
+          [
+            "Dee"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "sql": "SELECT sum(Sales) FROM People",
+          "rows": [
+            [
+              220
+            ]
+          ]
+        }
+      ],
+      "project": "samples/QueryRecipes/QueryRecipes.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "PreparedAndStreaming",
+      "tier": "intermediate",
+      "features": [
+        "prepared reuse",
+        "CSV import",
+        "streaming",
+        "keyset pagination"
+      ],
+      "cli": true,
+      "expected": {
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "first": 10,
+        "rejected": 1,
+        "rolledBack": true,
+        "sum": 100
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,Value FROM Readings ORDER BY Id",
+          "rows": [
+            [
+              1,
+              10
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              3,
+              30
+            ],
+            [
+              4,
+              40
+            ]
+          ]
+        }
+      ],
+      "project": "samples/PreparedAndStreaming/PreparedAndStreaming.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "JsonDocuments",
+      "tier": "intermediate",
+      "features": [
+        "JSON",
+        "JSONB",
+        "document indexes"
+      ],
+      "cli": true,
+      "expected": {
+        "values": [
+          [
+            "order",
+            1500,
+            "null",
+            null
+          ]
+        ],
+        "tags": [
+          [
+            "new"
+          ],
+          [
+            "paid"
+          ]
+        ],
+        "leaves": 5,
+        "roundtrip": 1,
+        "malformed": true
+      },
+      "checks": [
+        {
+          "sql": "SELECT json_extract(Body,'$.amount'),typeof(Binary) FROM Events",
+          "rows": [
+            [
+              1500,
+              "blob"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/JsonDocuments/JsonDocuments.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "BlobAttachments",
+      "tier": "intermediate",
+      "features": [
+        "incremental BLOB",
+        "bounded chunk reads",
+        "SHA-256",
+        "rollback"
+      ],
+      "cli": true,
+      "expected": {
+        "hash": "AAFBEC2F8F1A4705F64BD6C73D28514110B99D5361963BA6F2F5032B8118A74D",
+        "readOnlyRejected": true,
+        "rangeRejected": true
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,length(Payload),hex(substr(Payload,11,3)) FROM Attachments ORDER BY Id",
+          "rows": [
+            [
+              1,
+              256,
+              "0A0B0C"
+            ],
+            [
+              2,
+              256,
+              "636261"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/BlobAttachments/BlobAttachments.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "ManagedFunctions",
+      "tier": "intermediate",
+      "features": [
+        "scalar",
+        "aggregate",
+        "collation",
+        "REGEXP"
+      ],
+      "cli": true,
+      "expected": {
+        "before": 42,
+        "after": 63,
+        "callbackFailed": true,
+        "names": [
+          [
+            "ALPHA"
+          ],
+          [
+            "beta"
+          ]
+        ],
+        "matches": [
+          [
+            "ALPHA"
+          ]
+        ],
+        "sum": 9
+      },
+      "checks": [
+        {
+          "sql": "SELECT count(*) FROM Names",
+          "rows": [
+            [
+              3
+            ]
+          ]
+        }
+      ],
+      "project": "samples/ManagedFunctions/ManagedFunctions.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "Fts5Search",
+      "tier": "advanced",
+      "features": [
+        "FTS5",
+        "external content view",
+        "rank",
+        "snippet",
+        "maintenance"
+      ],
+      "cli": true,
+      "expected": {
+        "hits": [
+          [
+            1,
+            "Local databases",
+            "Fast [caf\u00e9] search"
+          ]
+        ],
+        "malformed": true,
+        "prefix": [
+          [
+            2
+          ]
+        ],
+        "phrase": [
+          [
+            2
+          ]
+        ],
+        "removed": []
+      },
+      "checks": [
+        {
+          "sql": "SELECT rowid FROM Search WHERE Search MATCH 'cafe' ORDER BY rowid",
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      ],
+      "project": "samples/Fts5Search/Fts5Search.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "Fts4Search",
+      "tier": "advanced",
+      "features": [
+        "FTS4",
+        "external content",
+        "matchinfo",
+        "vocabulary"
+      ],
+      "cli": true,
+      "expected": {
+        "hits": [
+          [
+            1,
+            "<b>caf\u00e9</b> local search",
+            "0 0 0 5",
+            "0100000001000000"
+          ]
+        ],
+        "prefix": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "proximity": [
+          [
+            1
+          ]
+        ],
+        "terms": [
+          [
+            "cafe",
+            1
+          ],
+          [
+            "guide",
+            1
+          ],
+          [
+            "local",
+            2
+          ],
+          [
+            "search",
+            1
+          ]
+        ],
+        "removed": []
+      },
+      "checks": [
+        {
+          "sql": "SELECT docid FROM Search WHERE Search MATCH 'local' ORDER BY docid",
+          "rows": [
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        }
+      ],
+      "project": "samples/Fts4Search/Fts4Search.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "SpatialCatalog",
+      "tier": "intermediate",
+      "features": [
+        "RTree",
+        "bounding boxes",
+        "exact filtering"
+      ],
+      "cli": true,
+      "expected": {
+        "viewport": [
+          [
+            "Origin"
+          ],
+          [
+            "Boundary"
+          ]
+        ],
+        "circle": [
+          [
+            "Origin"
+          ],
+          [
+            "Boundary"
+          ]
+        ],
+        "integrity": "ok"
+      },
+      "checks": [
+        {
+          "sql": "SELECT count(*) FROM Bounds",
+          "rows": [
+            [
+              3
+            ]
+          ]
+        }
+      ],
+      "project": "samples/SpatialCatalog/SpatialCatalog.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "MemoryAndAttachedDatabases",
+      "tier": "advanced",
+      "features": [
+        "private memory",
+        "TEMP",
+        "ATTACH",
+        "database isolation"
+      ],
+      "cli": true,
+      "expected": {
+        "privateAfterReopen": 0,
+        "isolatedTables": 0,
+        "items": [
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "tempValue": 9
+      },
+      "checks": [
+        {
+          "sql": "SELECT Value FROM Items ORDER BY Value",
+          "rows": [
+            [
+              7
+            ],
+            [
+              8
+            ]
+          ]
+        }
+      ],
+      "project": "samples/MemoryAndAttachedDatabases/MemoryAndAttachedDatabases.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "ConcurrencyAndWal",
+      "tier": "advanced",
+      "features": [
+        "WAL",
+        "snapshots",
+        "overlapping readers",
+        "checkpoints",
+        "busy"
+      ],
+      "cli": true,
+      "expected": {
+        "oldValue": 10,
+        "snapshotValue": 10,
+        "current": 11,
+        "overlapping": [
+          11,
+          20
+        ],
+        "busy": true,
+        "checkpoint": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "statusColumns": 3,
+        "synchronous": 2
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,Value FROM Counter ORDER BY Id",
+          "rows": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      ],
+      "project": "samples/ConcurrencyAndWal/ConcurrencyAndWal.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "ResourceBudgets",
+      "tier": "advanced",
+      "features": [
+        "query memory budget",
+        "temporary spill",
+        "Interrupt",
+        "progress callback",
+        "SQL/value limits"
+      ],
+      "cli": true,
+      "expected": {
+        "count": 2000,
+        "spilled": true,
+        "rejected": true,
+        "cancelled": true,
+        "largerLength": 131072,
+        "reusable": 2000,
+        "progressInterrupted": true
+      },
+      "checks": [
+        {
+          "sql": "SELECT count(*),min(Id),max(Id) FROM Documents",
+          "rows": [
+            [
+              2000,
+              1,
+              2000
+            ]
+          ]
+        }
+      ],
+      "project": "samples/ResourceBudgets/ResourceBudgets.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "BackupAndMaintenance",
+      "tier": "advanced",
+      "features": [
+        "backup",
+        "integrity",
+        "VACUUM",
+        "ANALYZE",
+        "read-only"
+      ],
+      "cli": true,
+      "expected": {
+        "documents": [
+          [
+            1,
+            "local archive"
+          ],
+          [
+            2,
+            "backup guide"
+          ]
+        ],
+        "search": [
+          [
+            1
+          ]
+        ],
+        "integrity": "ok",
+        "foreignKeys": [],
+        "readOnlyRejected": true,
+        "originalCount": 2
+      },
+      "checks": [
+        {
+          "sql": "SELECT count(*) FROM Documents",
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      ],
+      "project": "samples/BackupAndMaintenance/BackupAndMaintenance.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "ProjectTracker",
+      "tier": "application",
+      "features": [
+        "task hierarchy",
+        "activity",
+        "search",
+        "progress reports"
+      ],
+      "cli": true,
+      "expected": {
+        "tasks": [
+          [
+            1,
+            "Release",
+            null,
+            "open"
+          ],
+          [
+            2,
+            "Write guide",
+            1,
+            "done"
+          ],
+          [
+            3,
+            "Test release",
+            1,
+            "open"
+          ]
+        ],
+        "search": [
+          [
+            1
+          ],
+          [
+            3
+          ]
+        ],
+        "progress": [
+          [
+            "Release",
+            1,
+            3
+          ]
+        ],
+        "invalidTransition": true,
+        "activity": 1
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,State FROM Tasks ORDER BY Id",
+          "rows": [
+            [
+              1,
+              "open"
+            ],
+            [
+              2,
+              "done"
+            ],
+            [
+              3,
+              "open"
+            ]
+          ]
+        },
+        {
+          "sql": "SELECT count(*) FROM Activity",
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      ],
+      "project": "samples/ProjectTracker/ProjectTracker.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [
+        "report",
+        "search",
+        "complete"
+      ],
+      "storage": "file"
+    },
+    {
+      "id": "EnterpriseOrders",
+      "tier": "enterprise",
+      "features": [
+        "orders",
+        "inventory",
+        "invoices",
+        "payments",
+        "audit",
+        "outbox"
+      ],
+      "cli": true,
+      "expected": {
+        "report": {
+          "orders": [
+            [
+              1,
+              "shipped",
+              2500,
+              2
+            ],
+            [
+              2,
+              "cancelled",
+              750,
+              2
+            ],
+            [
+              3,
+              "reserved",
+              3750,
+              1
+            ]
+          ],
+          "stock": [
+            [
+              1,
+              18,
+              3,
+              15
+            ],
+            [
+              2,
+              10,
+              0,
+              10
+            ]
+          ],
+          "outstanding": [
+            [
+              1,
+              1000
+            ]
+          ],
+          "customers": [
+            [
+              "Acme Workshop",
+              2,
+              6250
+            ],
+            [
+              "Northwind Repairs",
+              1,
+              0
+            ]
+          ],
+          "shipments": [
+            [
+              1,
+              "2026-01-02T12:00:00Z",
+              1
+            ]
+          ],
+          "reorder": [],
+          "audit": 6,
+          "delivered": 6,
+          "pending": 0,
+          "invariants": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "foreignKeys": [],
+          "version": 2
+        },
+        "rejected": [
+          "insufficient",
+          "duplicate-input",
+          "stale-version",
+          "overpayment",
+          "invalid-transition"
+        ]
+      },
+      "checks": [
+        {
+          "sql": "SELECT ProductId,OnHand,Reserved FROM Stock ORDER BY ProductId",
+          "rows": [
+            [
+              1,
+              18,
+              3
+            ],
+            [
+              2,
+              10,
+              0
+            ]
+          ]
+        },
+        {
+          "sql": "SELECT sum(AmountMinor) FROM Payments",
+          "rows": [
+            [
+              1500
+            ]
+          ]
+        },
+        {
+          "sql": "SELECT count(*) FROM Requests",
+          "rows": [
+            [
+              6
+            ]
+          ]
+        },
+        {
+          "sql": "PRAGMA foreign_key_check",
+          "rows": []
+        }
+      ],
+      "project": "samples/EnterpriseOrders/EnterpriseOrders.csproj",
+      "origin": "ported",
+      "timeoutSeconds": 60,
+      "commands": [
+        "day",
+        "report",
+        "backup",
+        "migrate",
+        "settle",
+        "cancel-pending",
+        "dispatch",
+        "reserve-day",
+        "ship-first",
+        "pay-first",
+        "cancel-second"
+      ],
+      "storage": "file"
+    },
+    {
+      "id": "SqlOwnership",
+      "tier": "advanced",
+      "features": [
+        "UTF-8 SQL tails",
+        "owned values",
+        "copied bindings",
+        "strict/deferred close"
+      ],
+      "cli": true,
+      "expected": {
+        "owned": "caf\u00e9",
+        "retained": "caf\u00e9",
+        "answer": 42,
+        "strictBusy": true,
+        "sqlOwned": true,
+        "closed": true
+      },
+      "checks": [],
+      "project": "samples/SqlOwnership/SqlOwnership.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "memory"
+    },
+    {
+      "id": "SerializedImages",
+      "tier": "advanced",
+      "features": [
+        "Serialize/Deserialize",
+        "read-only images",
+        "allocation bounds",
+        "backup"
+      ],
+      "cli": true,
+      "expected": {
+        "original": "original",
+        "modified": "copy",
+        "backup": "copy",
+        "readOnlyRejected": true,
+        "bounded": true,
+        "integrity": "ok"
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,Name FROM Items",
+          "rows": [
+            [
+              1,
+              "original"
+            ]
+          ]
+        },
+        {
+          "database": "backup.db",
+          "sql": "SELECT Id,Name FROM Items",
+          "rows": [
+            [
+              1,
+              "copy"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/SerializedImages/SerializedImages.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "HooksAndDiagnostics",
+      "tier": "advanced",
+      "features": [
+        "commit veto",
+        "WAL/update/trace hooks",
+        "owned error diagnostics",
+        "checkpoint"
+      ],
+      "cli": true,
+      "expected": {
+        "veto": true,
+        "rollbackObserved": true,
+        "commitObserved": true,
+        "updateObserved": true,
+        "traceObserved": true,
+        "savedCode": "ConstraintUnique",
+        "diagnosticOwned": true,
+        "checkpoint": "Ok",
+        "rows": [
+          [
+            1,
+            "kept"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,Name FROM Events",
+          "rows": [
+            [
+              1,
+              "kept"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/HooksAndDiagnostics/HooksAndDiagnostics.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "WindowAndStatistics",
+      "tier": "advanced",
+      "features": [
+        "custom window function",
+        "inverse callbacks",
+        "median/percentiles",
+        "aggregate FILTER/ORDER BY"
+      ],
+      "cli": true,
+      "expected": {
+        "moving": [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            60
+          ],
+          [
+            4,
+            120
+          ]
+        ],
+        "statistics": [
+          [
+            30,
+            50,
+            40
+          ]
+        ],
+        "filtered": 120,
+        "json": "[80,40,20,10]"
+      },
+      "checks": [
+        {
+          "sql": "SELECT sum(Value) FROM Readings",
+          "rows": [
+            [
+              150
+            ]
+          ]
+        }
+      ],
+      "project": "samples/WindowAndStatistics/WindowAndStatistics.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    },
+    {
+      "id": "CustomVirtualTables",
+      "tier": "advanced",
+      "features": [
+        "managed module",
+        "hidden arguments",
+        "BestIndex",
+        "correlated virtual cursor"
+      ],
+      "cli": true,
+      "expected": {
+        "rows": [
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ]
+        ],
+        "joined": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "checks": [],
+      "project": "samples/CustomVirtualTables/CustomVirtualTables.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "memory"
+    },
+    {
+      "id": "AsyncUsage",
+      "tier": "advanced",
+      "features": [
+        "bounded async execution",
+        "owned streaming rows",
+        "async transactions",
+        "prepared batches"
+      ],
+      "cli": false,
+      "expected": {
+        "total": 2,
+        "messages": [
+          "Owned rows survive awaits",
+          "Cancellation reports commit outcomes"
+        ],
+        "busyWithChild": true
+      },
+      "checks": [],
+      "project": "samples/AsyncUsage/AsyncUsage.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "memory"
+    },
+    {
+      "id": "ProviderUsage",
+      "tier": "beginner",
+      "features": [
+        "ADO.NET",
+        "source migration",
+        "parameters",
+        "streaming",
+        "transactions",
+        "callbacks",
+        "BLOBs",
+        "pooling",
+        "errors"
+      ],
+      "cli": true,
+      "expected": {
+        "name": "PROVIDER GUIDE",
+        "documents": 1,
+        "duplicateCode": 1555,
+        "synchronous": 2
+      },
+      "checks": [
+        {
+          "sql": "SELECT Id,Name,length(Content),hex(substr(Content,1,6)) FROM Documents",
+          "rows": [
+            [
+              1,
+              "provider guide",
+              4096,
+              "50756D614442"
+            ]
+          ]
+        }
+      ],
+      "project": "samples/ProviderUsage/ProviderUsage.csproj",
+      "origin": "new",
+      "timeoutSeconds": 60,
+      "commands": [],
+      "storage": "file"
+    }
+  ]
+}

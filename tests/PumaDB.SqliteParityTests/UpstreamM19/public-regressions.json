@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "testFile": "tests/PumaDB.Tests/M19PublicCorpusRegressionTests.cs",
+  "issues": [
+    {
+      "id": "historical-schema-trailing-null",
+      "issue": "Valid four-field implicit-index sqlite_schema records rejected; direct maintenance paths also assumed a fifth field.",
+      "originals": [
+        {
+          "path": "sqliterepo.db",
+          "sha256": "5c92d096abbe6be04d6616f51e0f155e5663f6aac14555a03858bb793d97865f"
+        }
+      ],
+      "regression": "HistoricalImplicitIndexRecordMayOmitTrailingNull",
+      "fix": "Read absent trailing SQL as NULL, including integrity and VACUUM."
+    },
+    {
+      "id": "integrity-payload-retention",
+      "issue": "Employee sample exceeded the 2 GiB worker budget while materializing complete tables and indexes.",
+      "originals": [
+        {
+          "path": "employee.db",
+          "sha256": "d0874088b5e20f20449d83fa0bb480c8f91c6fd6c1a3c0b3bf7ca46e36e625f9"
+        }
+      ],
+      "regression": "BlobIntegrityCheckDoesNotRetainTheWholeTable",
+      "fix": "Stream table/index contents and structural overflow checks; validate bounded live BLOB ownership."
+    },
+    {
+      "id": "empty-fk-transaction",
+      "issue": "Empty FK-enabled transactions dereferenced an unloaded schema catalog.",
+      "originals": [
+        {
+          "path": "test/fuzzdata5.db",
+          "sha256": "ca4f78c0881b2d729d07dd908e4b2dc1c6bb4e6d96cd45902de8c1600342e3df",
+          "cases": [
+            {
+              "id": "sql-1094/db-1",
+              "sqlid": 1094,
+              "dbid": null,
+              "driver": "oss-fuzz",
+              "payloadSha256": "6efa342b67c707d5ced84f30213f0dfddb8541eb6f793d571440acad4e4a8f5f",
+              "databaseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "id": "sql-5380/db-1",
+              "sqlid": 5380,
+              "dbid": null,
+              "driver": "oss-fuzz",
+              "payloadSha256": "7de3dd41fd5691e072568c9b81896ecb7663d68bc128132cff8bad68d5ee1620",
+              "databaseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "id": "sql-5437/db-1",
+              "sqlid": 5437,
+              "dbid": null,
+              "driver": "oss-fuzz",
+              "payloadSha256": "4daca5743fd770298da46271856961efd26f1e1dff49672431de417173f3c996",
+              "databaseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "id": "sql-6810/db-1",
+              "sqlid": 6810,
+              "dbid": null,
+              "driver": "oss-fuzz",
+              "payloadSha256": "9f4046c709e2aa6aee762610f78bc8289197a002f0f112d5560b2647560759ef",
+              "databaseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ]
+        }
+      ],
+      "regression": "EmptyForeignKeyTransactionsDoNotRequireACatalog",
+      "fix": "Unloaded schema cannot have pending FK changes; skip it during deferred validation."
+    },
+    {
+      "id": "stored-index-column-corruption",
+      "issue": "Damaged stored index-column names escaped schema validation as ordinary SQL errors.",
+      "originals": [
+        {
+          "path": "test/fuzz3.test",
+          "sha256": "2e78e835441ceb94d9fa6c6bd893649d7e1f24f8f390ea93dcb0b388316c34bf",
+          "cases": [
+            {
+              "id": "fuzz3-261.238722.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            },
+            {
+              "id": "fuzz3-962.261287.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            },
+            {
+              "id": "fuzz3-979.250598.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            },
+            {
+              "id": "fuzz3-990.260384.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            }
+          ]
+        }
+      ],
+      "regression": "PersistedIndexColumnDamageIsSchemaCorruption",
+      "fix": "Resolve persisted named index columns during schema loading and report CORRUPT."
+    },
+    {
+      "id": "pointer-map-underflow",
+      "issue": "Corrupt auto-vacuum metadata caused checked offset underflow and a TOOBIG result.",
+      "originals": [
+        {
+          "path": "test/dbfuzz001.test",
+          "sha256": "dd40330597ca69efe67a9e07eac59b6a824fb670b956ea47d7fc4a961731b8a4",
+          "cases": [
+            {
+              "id": "dbfuzz001-320",
+              "occurrence": 1,
+              "line": 365,
+              "commandSha256": "5260948f1660f3faed7736359d9dbc1d14ef932cb9be26febe1ab87877215ca4",
+              "expectedSha256": "787e1adb8caf78a21caa7e26126c63714b9a1eb190eb63343a28875b519141b6"
+            }
+          ]
+        },
+        {
+          "path": "test/fuzz3.test",
+          "sha256": "2e78e835441ceb94d9fa6c6bd893649d7e1f24f8f390ea93dcb0b388316c34bf",
+          "cases": [
+            {
+              "id": "fuzz3-1428.13557.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            },
+            {
+              "id": "fuzz3-1595.13841.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            },
+            {
+              "id": "fuzz3-2393.13774.8",
+              "occurrence": 1,
+              "line": 150,
+              "commandSha256": "9a9e01f11831139de27eae195949d88edd44c346f1aea1042cd91bcf1095e81e",
+              "expectedSha256": "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
+            }
+          ]
+        }
+      ],
+      "regression": "CorruptAutoVacuumFlagCannotOverflowPointerMapOffsets",
+      "fix": "Reject invalid pointer-map page order as corruption before unsigned offset arithmetic."
+    },
+    {
+      "id": "deep-standalone-expression",
+      "issue": "Original SQL 7047 overflowed the Debug stack while binding/evaluating a long DETACH expression.",
+      "originals": [
+        {
+          "path": "test/fuzzdata5.db",
+          "sha256": "ca4f78c0881b2d729d07dd908e4b2dc1c6bb4e6d96cd45902de8c1600342e3df",
+          "cases": [
+            {
+              "id": "sql-7047/db-1",
+              "sqlid": 7047,
+              "dbid": null,
+              "driver": "oss-fuzz",
+              "payloadSha256": "708d46a7fbbe4c1c3dbed384168cf8b5cfdcc5148dca9e8e1c396f435e99d3e2",
+              "databaseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ]
+        }
+      ],
+      "regression": "DeepStandaloneArithmeticPreservesNativeDepthAndErrors",
+      "fix": "Smaller binary-binding frames and bounded scalar evaluation/validation recursion; explicit stacks only for deep chains. Preserve no-allocation shallow controls."
+    }
+  ],
+  "harnessCorrections": [
+    "Use fixed-ABI C wrappers for variadic SQLite test controls on Apple ARM64.",
+    "Convert native UTF-16 text to UTF-8 before hashing; do not treat embedded NUL as string termination.",
+    "Count only caller-owned statements; SQLite FTS caches internal statements until sqlite3_close.",
+    "Replay original volatile RANDOM/RANDOMBLOB expressions without equality assertions; retain additional deterministic controls.",
+    "Observe native allocation-fault campaigns without adding observer allocations.",
+    "Model fuzz3 lazy-open timing narrowly while original corrupt header bytes are temporarily present.",
+    "Use per-payload weak ownership assertions instead of process-wide live-GC bytes in the minimized memory regression."
+  ]
+}

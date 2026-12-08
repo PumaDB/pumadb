@@ -1,0 +1,203 @@
+{
+  "path": "test/savepoint4.test",
+  "sourceSha256": "bf2e9f57e42b1a2b18ae5e5ea4161c93adb3496d4013937b9d590f8df2963893",
+  "modernSourceSha256": "2957f3e186495db657af3be5202ab2c300c3090629bab5b90f404c79fa0f50cd",
+  "patches": [
+    {
+      "startLine": 16,
+      "old": [],
+      "replacement": [
+        "",
+        "set m19_savepoint_serial 0",
+        "set m19_savepoint_last {}",
+        "rename crashsql m19_savepoint_original_crashsql",
+        "proc crashsql {args} {",
+        "  array set options [lrange $args 0 end-1]",
+        "  if {[lsort [array names options]] ne {-delay -file}} {error {Unexpected savepoint crash arguments}}",
+        "  set old [signature]",
+        "  # A power loss cannot leave a parent's cached pages or WAL index alive.",
+        "  # Establish a durable preimage using the real pager, then relinquish every",
+        "  # parent handle before the simulated device starts buffering child writes.",
+        "  set checkpoint [db eval {PRAGMA wal_checkpoint(TRUNCATE)}]",
+        "  if {[lindex $checkpoint 0] != 0} {error {Savepoint baseline checkpoint was busy}}",
+        "  db close",
+        "  set sql [lindex $args end]",
+        "  set release [string last {RELEASE one;} $sql]",
+        "  if {$release<0} {error {Missing outer savepoint release}}",
+        "  set prefix [string range $sql 0 $release-1]",
+        "  set suffix [string range $sql $release end]",
+        "  set expectedFile [file join [pwd] m19-savepoint-expected-[incr ::m19_savepoint_serial].txt]",
+        "  if {[file exists $expectedFile]} {error {Do not overwrite a prospective image receipt}}",
+        "  set body [list db eval \"PRAGMA synchronous=$::env(M19_SCHEDULE_DURABILITY);$prefix\"]",
+        "  append body \"\\nset expectedFile \" [list $expectedFile] \"\\n\"",
+        "  append body {set f [open $expectedFile {WRONLY CREAT EXCL}]",
+        "puts $f [db eval {SELECT count(*),md5sum(x) FROM t1}]",
+        "close $f",
+        "}",
+        "  append body [list db eval $suffix] \"\\n\"",
+        "  if {$options(-file) eq \"test.db\"} {append body \"db eval {PRAGMA wal_checkpoint(FULL)}\\n\"}",
+        "  append body \"db close\\n\"",
+        "  set ret [m19_savepoint_original_crashsql -delay $options(-delay) -file $options(-file) -tclbody $body {}]",
+        "  set cut [lindex $ret 0]",
+        "  if {$cut && [lindex $ret 1] ne \"child process exited abnormally\"} {error \"Unexpected savepoint child failure: $ret\"}",
+        "  set candidate {}",
+        "  if {[file exists $expectedFile]} {",
+        "    set f [open $expectedFile]; set candidate [string trim [read $f]]; close $f",
+        "    if {![regexp {^[0-9]+ [a-f0-9]{32}$} $candidate]} {error {Invalid prospective image signature}}",
+        "  }",
+        "  # Recover a separate copy with SQLite before the owned parent sees the cut.",
+        "  # Comparing against a pre-commit signature permits complete old/new WAL",
+        "  # states without accepting whatever happened to survive the crash.",
+        "  foreach suffix {{} -wal -shm} {file delete -force m19-savepoint-native.db$suffix}",
+        "  foreach suffix {{} -wal} {",
+        "    if {[file exists test.db$suffix]} {file copy test.db$suffix m19-savepoint-native.db$suffix}",
+        "  }",
+        "  if {$::m19_backend eq \"puma\"} {",
+        "    m19_native_sqlite3 __m19_savepoint_reference m19-savepoint-native.db",
+        "  } else {",
+        "    sqlite_orig __m19_savepoint_reference m19-savepoint-native.db",
+        "  }",
+        "  set integrity [__m19_savepoint_reference eval {PRAGMA integrity_check}]",
+        "  set recovered [__m19_savepoint_reference eval {SELECT count(*),md5sum(x) FROM t1}]",
+        "  __m19_savepoint_reference close",
+        "  if {$integrity ne \"ok\"} {error \"Native savepoint recovery: $integrity\"}",
+        "  sqlite3 db test.db",
+        "  db eval {PRAGMA cache_size=10}",
+        "  set observed [signature]",
+        "  if {!$cut && ($candidate eq \"\" || $observed ne $candidate || $recovered ne $candidate)} {",
+        "    error \"Terminal savepoint mismatch: $observed / $recovered / $candidate\"",
+        "  }",
+        "  if {$cut && (($observed ne $old && $observed ne $candidate) || ($recovered ne $old && $recovered ne $candidate))} {",
+        "    error \"Partial savepoint image: $observed / $recovered, expected $old or $candidate\"",
+        "  }",
+        "  if {![regexp {^savepoint4-([12])\\.([0-9]+)\\.1\\.([0-9]+)$} $::m19_case -> phase round position] ||",
+        "      $position!=$options(-delay)} {error {Savepoint position identity mismatch}}",
+        "  set file $options(-file); set delay $options(-delay)",
+        "  set ::m19_savepoint_last [__m19_json one {",
+        "    SELECT json_object('phase',CAST($phase AS INTEGER),'round',CAST($round AS INTEGER),",
+        "      'position',CAST($delay AS INTEGER),'file',$file,'cut',CAST($cut AS INTEGER),",
+        "      'old',$old,'candidate',$candidate,'observed',$observed,'native',$recovered,'integrity',$integrity)",
+        "  }]",
+        "  m19_emit storage-savepoint-position $::m19_case $::m19_savepoint_last",
+        "  return $ret",
+        "}",
+        "proc m19_savepoint_signature {ret} {",
+        "  if {$::m19_savepoint_last eq \"\"} {error {Missing savepoint position proof}}",
+        "  return 1",
+        "}"
+      ]
+    },
+    {
+      "startLine": 60,
+      "old": [
+        "      set ret [crashsql -delay $iDelay -file test.db-journal {"
+      ],
+      "replacement": [
+        "      set ret [crashsql -delay $iDelay -file test.db-wal {"
+      ]
+    },
+    {
+      "startLine": 72,
+      "old": [
+        "      signature",
+        "    } $::sig"
+      ],
+      "replacement": [
+        "      m19_savepoint_signature $ret",
+        "    } {1}"
+      ]
+    },
+    {
+      "startLine": 110,
+      "old": [
+        "  set file test.db-journal"
+      ],
+      "replacement": [
+        "  set file test.db-wal"
+      ]
+    },
+    {
+      "startLine": 144,
+      "old": [
+        "      if {$crashed} {",
+        "        signature",
+        "      } else {",
+        "        set ::sig",
+        "      }",
+        "    } $::sig"
+      ],
+      "replacement": [
+        "      m19_savepoint_signature $ret",
+        "    } {1}"
+      ]
+    },
+    {
+      "startLine": 153,
+      "old": [
+        "    if {$crashed == 0 && $file == \"test.db-journal\"} {"
+      ],
+      "replacement": [
+        "    if {$crashed == 0 && $file == \"test.db-wal\"} {"
+      ]
+    }
+  ],
+  "timeoutSeconds": 3600,
+  "adaptation": "All 169 lines, 25 first-phase and thirteen second-phase rounds, original 1024/256-row 10..400-character fixtures, cache sizes, index and all nested insert/delete/update/rollback/release operations remain. Original rollback-journal sync positions run independently on native SQLite. Retained WAL positions enumerate every actual sync through terminal success in each phase, including both WAL and main-file targets for phase two. A child records its full prospective count/MD5 before the outer release; both parent and independent native recovery must equal the complete old or prospective committed image. A terminal run must equal the prospective image. This explicit WAL atomicity rule replaces rollback-only old-image expectations. No crash or population is sampled. Main-file trials force an actual full checkpoint before close. Managed cuts use real processes and test6.c-style buffered write/omit/tear simulation, with independent receipt and cleanup validation. Each trial checkpoints its preimage and closes the parent before starting the simulated device; recovery opens new handles, since actual power loss invalidates all process caches and WAL indexes.",
+  "evidence": {
+    "report": "artifacts/m19-storage/schedules-1056/report.json",
+    "reportSha256": "42f86b397c5e2c41786087749f016fb7093110096332c93d2c2b37adaa9a0993",
+    "engineSha256": "96cb7ba9fb21147612cf53773f8322167faf3972fbea4418047041ae1e9a8e53",
+    "populations": [
+      {
+        "profile": "original/native",
+        "assertions": 3468,
+        "events": "artifacts/m19-storage/schedules-1056/test/savepoint4.test/original/native/events.jsonl",
+        "eventsSha256": "1392afbb7c37a4fbf1952bfd30ee323a89788c4f4df72a80647bcbb7cb27737f"
+      },
+      {
+        "profile": "Normal/native",
+        "assertions": 340,
+        "events": "artifacts/m19-storage/schedules-1056/test/savepoint4.test/Normal/native/events.jsonl",
+        "eventsSha256": "300862d2d3732b1178610e51b708323bf8adcc8c64e47fa6bea4e7e62c447874",
+        "roundTargets": 51,
+        "positions": 150,
+        "cuts": 99,
+        "completed": 51,
+        "processes": 0
+      },
+      {
+        "profile": "Normal/puma",
+        "assertions": 184,
+        "events": "artifacts/m19-storage/schedules-1056/test/savepoint4.test/Normal/puma/events.jsonl",
+        "eventsSha256": "11a582a262298004181360504e9f3ce1760d03420f019880c69eee017280d978",
+        "roundTargets": 51,
+        "positions": 72,
+        "cuts": 21,
+        "completed": 51,
+        "processes": 72
+      },
+      {
+        "profile": "Full/native",
+        "assertions": 390,
+        "events": "artifacts/m19-storage/schedules-1056/test/savepoint4.test/Full/native/events.jsonl",
+        "eventsSha256": "5d40cd229c8876c32b8182a8721cb21bd015955a9cf54a4163aaae116e30e5d3",
+        "roundTargets": 51,
+        "positions": 175,
+        "cuts": 124,
+        "completed": 51,
+        "processes": 0
+      },
+      {
+        "profile": "Full/puma",
+        "assertions": 192,
+        "events": "artifacts/m19-storage/schedules-1056/test/savepoint4.test/Full/puma/events.jsonl",
+        "eventsSha256": "185e27a649c39d29a4bb2c2228b6855a9e0d248920c4ab8125681a94d38e84d0",
+        "roundTargets": 51,
+        "positions": 76,
+        "cuts": 25,
+        "completed": 51,
+        "processes": 76
+      }
+    ]
+  }
+}

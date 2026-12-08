@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "test/pager1.test",
+      "modernSourceSha256": "058bb2bcc13cd41e358c76c374c001d9cad7fed2f7bc3aaac81fde332383d300",
+      "reason": "The original pager1 Windows branch uses a 255-byte master-journal path rather than the Unix 511-byte path. Retain all 11 two-file settings and both path populations, using a 240-byte database path with room for native suffixes on Windows.",
+      "patches": [
+        {
+          "old": "[expr {480-[string length [file normalize test.db]]}]",
+          "new": "[expr {240-[string length [file normalize test.db]]}]",
+          "count": 1
+        },
+        {
+          "old": "[string length [file normalize $prefix]]!=480",
+          "new": "[string length [file normalize $prefix]]!=240",
+          "count": 1
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "path": "test/exclusive.test",
+      "modernSourceSha256": "5f555c5aa0f08f322a6cf896492395b4a31a2115a09f3cbdbfc1dd7259dbe766",
+      "reason": "The retained journal-admission negative fixture is explicitly two bytes (780A). Use LF output on Windows as well; verify the original rejection, untouched bytes and empty database before removing this invalid fixture.",
+      "patches": [
+        {
+          "old": "  puts $fd x\n  close $fd\n  if {$::m19_backend eq \"puma\"}",
+          "new": "  fconfigure $fd -translation lf\n  puts $fd x\n  close $fd\n  if {$::m19_backend eq \"puma\"}",
+          "count": 1
+        }
+      ],
+      "assertions": [
+        {
+          "id": "exclusive-6.4",
+          "profiles": [
+            "Normal/native",
+            "Normal/puma",
+            "Full/native",
+            "Full/puma"
+          ],
+          "commandRemove": "  fconfigure $fd -translation lf\n"
+        }
+      ]
+    },
+    {
+      "path": "test/shared6.test",
+      "modernSourceSha256": "5d48ac048a18e5364cd18d9eaf536cb29453c5bf07073229dd654789f9eb26dc",
+      "reason": "The original shared6-2 Unix-only branch inserts (9,10) and (11,12). Its Windows tail must retain every row produced by the applicable setup, without inventing the omitted writes.",
+      "patches": [
+        {
+          "old": "{0 {1 2 5 6 5 6 7 8 9 10 11 12 1 2}}",
+          "new": "{0 {1 2 5 6 5 6 7 8 1 2}}",
+          "count": 2
+        }
+      ],
+      "assertions": [
+        {
+          "id": "shared6-3.4",
+          "profiles": [
+            "Normal/native",
+            "Normal/puma",
+            "Full/native",
+            "Full/puma"
+          ],
+          "expected": "0 {1 2 5 6 5 6 7 8 1 2}"
+        },
+        {
+          "id": "shared6-3.10",
+          "profiles": [
+            "Normal/native",
+            "Normal/puma",
+            "Full/native",
+            "Full/puma"
+          ],
+          "expected": "0 {1 2 5 6 5 6 7 8 1 2}"
+        }
+      ]
+    },
+    {
+      "path": "test/io.test",
+      "modernSourceSha256": "1c591666c1e2f03f0b11032587302d65dfb143897469d7aebe979dc71203fc57",
+      "reason": "Original io-4 explicitly excludes directory fsync on Windows and sets expected_sync_count to 2.",
+      "patches": [],
+      "assertions": [
+        {
+          "id": "io-4.1",
+          "profiles": [
+            "original/native"
+          ],
+          "expected": "2"
+        },
+        {
+          "id": "io-4.2.3",
+          "profiles": [
+            "original/native"
+          ],
+          "expected": "2"
+        }
+      ]
+    },
+    {
+      "path": "test/crash3.test",
+      "modernSourceSha256": "ebc0ed0149489db2cc453eac570681772e1b42535d3aa5ce25c3cd97df1d2d5e",
+      "reason": "Windows Tcl considers the frozen extensionless PE receipt file non-executable. Require both that file and its executable alias; the crash launcher validates the identical helper hash and launches the .exe.",
+      "patches": [
+        {
+          "old": "if {![file executable $::m19_device_helper]} {error {Missing reviewed empty-write-list crash helper}}",
+          "new": "if {![file isfile $::m19_device_helper] || ![file executable $::m19_device_helper.exe]} {error {Missing reviewed empty-write-list crash helper}}",
+          "count": 1
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "path": "test/wal2.test",
+      "modernSourceSha256": "51d15e5be3f5245a0e3ea63a96e3bc3450611dd0ad77fea5d3172b33292acda5",
+      "reason": "Windows SyncDirectory is a no-op, matching os_win.c. Closing the last connection therefore retains the original six actual file syncs without the additional POSIX directory sync after unlink. FULL and checkpoint_fullfsync observations are preserved.",
+      "patches": [
+        {
+          "old": "if {[string match wal2-14.*.5 $name]} {lset expected 0 7}",
+          "new": "if {[string match wal2-14.*.5 $name]} {lset expected 0 6}",
+          "count": 1
+        }
+      ],
+      "assertions": [
+        {
+          "id": "wal2-14.1.5",
+          "profiles": [
+            "Normal/puma",
+            "Full/puma"
+          ],
+          "expected": "6 0"
+        },
+        {
+          "id": "wal2-14.2.5",
+          "profiles": [
+            "Normal/puma",
+            "Full/puma"
+          ],
+          "expected": "6 3"
+        },
+        {
+          "id": "wal2-14.3.5",
+          "profiles": [
+            "Normal/puma",
+            "Full/puma"
+          ],
+          "expected": "6 0"
+        }
+      ]
+    },
+    {
+      "path": "test/mmap1.test",
+      "modernSourceSha256": "7869e8eb94dfc008e67f24bb9b72bb98f63cdf8eabd8b3fe1173744beb78582c",
+      "reason": "The original mmap1.test explicitly distinguishes Unix and Windows xRead counts: winMapfile rounds mappings down to whole OS pages. In the WAL adaptation Windows retains 13 reads for the large-map cases and 154 for the 53248-byte cap, versus Unix 9 and 155. Disabled mapping remains 345. Only native NORMAL/FULL counter expectations change; all original/native assertions, managed actual VFS observations, six limits, both client arrangements and full data/integrity checks remain.",
+      "patches": [
+        {
+          "old": "1.1 - 1.4 {set expected 9}",
+          "new": "1.1 - 1.4 {set expected 13}",
+          "count": 1
+        },
+        {
+          "old": "1.2 - 1.5 {set expected 155}",
+          "new": "1.2 - 1.5 {set expected 154}",
+          "count": 1
+        }
+      ],
+      "assertions": [
+        {
+          "id": "mmap1-1.1.1.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "13"
+        },
+        {
+          "id": "mmap1-1.1.2.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "13"
+        },
+        {
+          "id": "mmap1-1.2.1.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "154"
+        },
+        {
+          "id": "mmap1-1.2.2.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "154"
+        },
+        {
+          "id": "mmap1-1.4.1.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "13"
+        },
+        {
+          "id": "mmap1-1.4.2.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "13"
+        },
+        {
+          "id": "mmap1-1.5.1.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "154"
+        },
+        {
+          "id": "mmap1-1.5.2.5",
+          "profiles": [
+            "Normal/native",
+            "Full/native"
+          ],
+          "expected": "154"
+        }
+      ]
+    },
+    {
+      "path": "test/nolock.test",
+      "modernSourceSha256": "3c834663245ac3a37c1cd002211331be524f96afbf232b8a38a39f60888066ed",
+      "reason": "The original rollback snapshot remains unchanged. Its WAL counterpart copies the complete main file and WAL before closing the active writer, excluding only the transient shared index whose mandatory Windows locks prevent an ordinary copy. SQLite reconstructs that index on reopen. Both immutable and ordinary recovery retain all 1000 original rows and integrity checks; no SQL, golden, assertion or policy owner is removed.",
+      "patches": [
+        {
+          "old": "  db_save_and_close\n  db_restore",
+          "new": "  # The WAL index is rebuilt from the durable image and has live mandatory\n  # locks on Windows. Preserve main/WAL before close; never copy live SHM.\n  foreach f [glob -nocomplain sv_test.db*] { forcedelete $f }\n  foreach f {test.db test.db-wal} {\n    if {![file exists $f]} { error \"Missing WAL snapshot input: $f\" }\n    forcecopy $f \"sv_$f\"\n    if {[file size $f] != [file size \"sv_$f\"]} { error \"Truncated WAL snapshot: $f\" }\n  }\n  if {[file exists sv_test.db-shm]} { error {Snapshot retained a live WAL index} }\n  db close\n  db_restore",
+          "count": 1
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "path": "test/thread1.test",
+      "modernSourceSha256": "977b52f4a8c33ad879782c5631a0904c26c903bb60d7db7897af568ed90bda93",
+      "reason": "SQLite test4.c registers these legacy thread commands only on SQLITE_OS_UNIX. Preserve the original native guard and avoid configuring an absent native command before it. Managed dedicated threads still execute every original operation, SQL assertion and connection swap in both WAL policies; the native helper is explicitly unavailable on Windows.",
+      "patches": [
+        {
+          "old": "if {$::m19_backend eq \"native\"} {\n  rename thread_create m19_native_thread_create",
+          "new": "if {$::m19_backend eq \"native\" && [llength [info command thread_create]]} {\n  rename thread_create m19_native_thread_create",
+          "count": 1
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "path": "test/thread2.test",
+      "modernSourceSha256": "369d69ec3875b870f30ae95af5a2c9ad6ec0aa7623779aa710ee079c0790aec7",
+      "reason": "SQLite test4.c registers these legacy thread commands only on SQLITE_OS_UNIX. Preserve the original native guard and avoid configuring an absent native command before it. Managed dedicated threads still execute every original operation, SQL assertion and connection swap in both WAL policies; the native helper is explicitly unavailable on Windows.",
+      "patches": [
+        {
+          "old": "if {$::m19_backend eq \"native\"} {\n  rename thread_create m19_native_thread_create",
+          "new": "if {$::m19_backend eq \"native\" && [llength [info command thread_create]]} {\n  rename thread_create m19_native_thread_create",
+          "count": 1
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "path": "test/sync.test",
+      "modernSourceSha256": "eada1dfe77497eeef97efb92672e1fe93e1536f9d186ded1dd51bd301781d3c9",
+      "reason": "Windows WAL setup in both engines omits the three Unix directory synchronizations: os_win.c has no directory-fsync operation and WindowsVfs.SyncDirectory deliberately matches it. Preserve all SQL, subsequent NORMAL/FULL commit counts and final rows/integrity, changing only the four setup-count goldens. Original/native observations remain unchanged.",
+      "patches": [
+        {
+          "old": "($::m19_backend eq \"puma\" ? 6 : 8)",
+          "new": "($::m19_backend eq \"puma\" ? 3 : 5)",
+          "count": 1
+        }
+      ],
+      "assertions": [
+        {
+          "id": "sync-1.1",
+          "profiles": [
+            "Normal/native"
+          ],
+          "expected": "5"
+        },
+        {
+          "id": "sync-1.1",
+          "profiles": [
+            "Full/native"
+          ],
+          "expected": "7"
+        },
+        {
+          "id": "sync-1.1",
+          "profiles": [
+            "Normal/puma"
+          ],
+          "expected": "3"
+        },
+        {
+          "id": "sync-1.1",
+          "profiles": [
+            "Full/puma"
+          ],
+          "expected": "5"
+        }
+      ]
+    },
+    {
+      "path": "test/unixexcl.test",
+      "modernSourceSha256": "5e39b1ec89ca28af60576f2d49a5a380c24d3c81c514a3b84ea288425fe5cdd6",
+      "reason": "Keep the original native Unix-only helper guard. The WAL counterpart has already replaced unix-excl with the supported platform VFS, so it must execute all 26 original SQL/client assertions on Windows in both policies and backends.",
+      "patches": [
+        {
+          "old": "if {[llength [info commands test_syscall]]==0} {\n  finish_test\n  return\n} ",
+          "new": "# Unix syscall availability guards only the original native VFS fixture.\n# This WAL counterpart uses the platform VFS and all original clients.\n# Keep every read, write, checkpoint and process permutation.\n# The unsupported unix-excl selector was already removed from this source. ",
+          "count": 1
+        }
+      ],
+      "assertions": []
+    },
+    {
+      "path": "test/wal.test",
+      "modernSourceSha256": "7d768cbd9d846d1da79d24815532b8924c5e2162a8cb9df2b65d72e13680420c",
+      "reason": "The original recovery-log golden uses the native platform path separator. Preserve the exact recovered-frame counts, log code, basename and command; only the Windows fixture separator differs.",
+      "patches": [],
+      "assertions": [
+        {
+          "id": "wal-23.4",
+          "profiles": [
+            "original/native"
+          ],
+          "expected": "SQLITE_NOTICE_RECOVER_WAL {recovered 2 frames from WAL file @FIXTURE@\\test.db-wal}"
+        },
+        {
+          "id": "wal-23.4",
+          "profiles": [
+            "Normal/native"
+          ],
+          "expected": "SQLITE_NOTICE_RECOVER_WAL {recovered 2 frames from WAL file @FIXTURE@\\test.db-wal}"
+        },
+        {
+          "id": "wal-23.4",
+          "profiles": [
+            "Normal/puma"
+          ],
+          "expected": "SQLITE_NOTICE_RECOVER_WAL {recovered 3 frames from WAL file @FIXTURE@\\test.db-wal}"
+        },
+        {
+          "id": "wal-23.4",
+          "profiles": [
+            "Full/native"
+          ],
+          "expected": "SQLITE_NOTICE_RECOVER_WAL {recovered 2 frames from WAL file @FIXTURE@\\test.db-wal}"
+        },
+        {
+          "id": "wal-23.4",
+          "profiles": [
+            "Full/puma"
+          ],
+          "expected": "SQLITE_NOTICE_RECOVER_WAL {recovered 8 frames from WAL file @FIXTURE@\\test.db-wal}"
+        }
+      ]
+    },
+    {
+      "path": "test/walmode.test",
+      "modernSourceSha256": "d2f20b9f69f612b35a4fe15e8b534755c0ed843dc79d8bfb31dd20b89a5502a0",
+      "reason": "The unchanged original walmode-1.3 explicitly excludes directory synchronization on Windows NT and expects three syncs. Preserve its exact command and host-selected golden. All four modern WAL profiles continue to require zero syncs for the idempotent mode request.",
+      "patches": [],
+      "assertions": [
+        {
+          "id": "walmode-1.3",
+          "profiles": [
+            "original/native"
+          ],
+          "expected": "3"
+        }
+      ]
+    }
+  ]
+}

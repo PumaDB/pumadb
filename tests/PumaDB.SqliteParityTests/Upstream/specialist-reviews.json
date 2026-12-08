@@ -1,0 +1,1419 @@
+{
+  "schemaVersion": 1,
+  "reviews": [
+    {
+      "path": "ext/fts5/test/fts5corrupt.test",
+      "sha256": "7cca3a1765ea926767ccee38a5419c343c1afdbb01d2bd221f21721b8420c2ba",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt2.test",
+      "sha256": "7af411c042a8c85631bba874ee8da528a40b30a17dba35a2e513bb8a8d5e9205",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt3.test",
+      "sha256": "957e91632c32a9ec12f948991b7fe23163426e59b00f20bb15d62e404109aa0e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt4.test",
+      "sha256": "fe0ffd3c2f8568f10310e3d6436e285261f07fb1195dad9aef204605e233087f",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt5.test",
+      "sha256": "2fe58965abd1b881553a4b0c17f41ef033572ddf1114257858e2cee37cfcda5c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt6.test",
+      "sha256": "142f50595138569b631dd52b60f8996c2bc34daa39a013c44311bb32dd768bf8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt7.test",
+      "sha256": "bb33c48306c1e9ab883d331d7148d4fe66799d6c595fc1e1756107acb9c8952c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt8.test",
+      "sha256": "171a6716f5efca8c30d4d86821dda0ab6a3fdc0e787ab0faf2b43da9311eed41",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corrupt9.test",
+      "sha256": "b10b770970edb87897b51e58e49ec90017b94d24a4a4391ae2753529248ddc0a",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corruptA.test",
+      "sha256": "b865611075f972d8d8b40b47024b0a0c3f9eef7785110b603422108a52da2ab5",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corruptB.test",
+      "sha256": "d0dc7dc2b5ceb857e406aee7452b7647f8ac007e0a137748af6e42e06a48e4b7",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5corruptbig.test",
+      "sha256": "307d2e71e2cab8a481d8a9a82b0cd1cc40cda8741ac47ee2061cdc9ab03019be",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault1.test",
+      "sha256": "a2072f142b66220340c8bc48a41fe337821f32c45b17d20c9dcda3f5da321820",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault2.test",
+      "sha256": "d4a551c06a36d8f690d7066c2cb8c27907c492840ff1d6529beceb8b3605bd73",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault3.test",
+      "sha256": "6efcbaf8830c8e9d6139cb4d692469ef736d745a7dc86edda4a591ed29aedbb3",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault4.test",
+      "sha256": "fd74f97c9be20ebaa65b063b9e50c10c43ff47eb31353486bf9bc4291c9f36db",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault5.test",
+      "sha256": "b227d88b43281998b4f1a6361213a631f4467d112a73161061468d545cb610c3",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault6.test",
+      "sha256": "ad23d345cee91640998b8626552a6e9ab24759e733a9b4e6cb495095dd0d8ca2",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault7.test",
+      "sha256": "8742e9979439d06c1aa093aa254c5ce5c4eb2a5df81046b6f4b1b7502a150958",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault8.test",
+      "sha256": "4e49175810c1dc4496297e3b28147dbc0f56e1ef4d8af63e27eef2da26c6e744",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fault9.test",
+      "sha256": "bd86ef4e52204d53474356d63988ae289e710e033f651bb1def868d3a2e293ae",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultA.test",
+      "sha256": "3c237c2f46bbfd0042f44b60564c29c50b39b87b2b7e91f771a28d757fb749b0",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultB.test",
+      "sha256": "c1e6055d89a0af5352a170a667571571a640e50dea20b5d618c61dce8ba3c99c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultD.test",
+      "sha256": "45c81c0f1b28c16887605583d0c249e94d7b25bb532b064ab574a80684a21a84",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultE.test",
+      "sha256": "e8ea6ce3e4a1cfff91ff3fb2fbf9bae2f33709dcc2f7f126c270ad54da9552ba",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultF.test",
+      "sha256": "c3aa1369d34803b7e96a58b36747dbf90620225ed7a955ff50470b5398bce1bf",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultG.test",
+      "sha256": "e5c88438a32a2edda8dc527e6ac86ae384c6c3c75c92993d487c0d119c646e68",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultH.test",
+      "sha256": "3aa83cb2fcb20952bcfa07a4d950967aa7551be58ae85c91c7ecc649595ea966",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5faultI.test",
+      "sha256": "b1b2226ccc416bd32dc8a2035abc9ad9e844d7525f2651d2ca84bc1090b09959",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5fuzz1.test",
+      "sha256": "b09519c8601fd00a88542a0c51547c38306f7ef8cd3814a7b294cad404eb8874",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/fts5/test/fts5securefault.test",
+      "sha256": "7c4dbc1e4a437e592303efa58ae4a74a14853152ac97e70e9426bba9fe984432",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "ext/rtree/rtreefuzz001.test",
+      "sha256": "180097ca2ac3e8f87c61eef03837c380edef05849cc4599e1c80f6ccd7b48150",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "mptest/config01.test",
+      "sha256": "64e8f789a20283a6d90352a535395b7e8ffb3ba78e98d524c7875ce8523b864d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "mptest/config02.test",
+      "sha256": "f53e2119801d41d1fb246edffe7fb62695c7237b6712b32ba87dd192a28633ed",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "mptest/crash01.test",
+      "sha256": "7d1123a8dabe1f7a21b12a5bcb232074d63f0bf247b2e85d7549852553e9a424",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "mptest/multiwrite01.test",
+      "sha256": "87ac7ce1a99c1ed3f59b5af05371af7735978e0f1b0e6bcfd7794f11f96402e4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/aggfault.test",
+      "sha256": "09f9b2abe5613ce8e2f32a33659a7d025fef24ac21d10e4c68d36fc110cc061d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/altercorrupt.test",
+      "sha256": "c7f6147eef826156b2c102ddf67a5ac4cbd5c09457f17b771078705672156a39",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/alterfault.test",
+      "sha256": "fbb9c41fa7aca22fd882731af07b24782c0fdd7533acac56e995a28ef7f5db7f",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/altermalloc.test",
+      "sha256": "cb95ff9a5708274163108b810ded27ca6e41d06511ced3543f041957dab62a51",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/altermalloc2.test",
+      "sha256": "99c54cdfc3fff536ac809343ec998e080c9eddf5f4c855067f712c8a37bf0dbd",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/altermalloc3.test",
+      "sha256": "b71840759ed3294d5daf91492bba05fe6998d3420874f95128b2d24b7b9656bb",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/attachmalloc.test",
+      "sha256": "7906b66d14b81f8207c07978d78eb48b514041e402e26d26680c95d847034fb5",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/autovacuum_ioerr2.test",
+      "sha256": "32066a900dc43c503fceb73bceef92a5bf61e36e818c65f91b4ffe16b4036e4c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/backup5.test",
+      "sha256": "01f014d1264b4dc5ae8822d4c384ab0f4995c654ec85c8cb04196534b6212a37",
+      "admittedGroups": 2,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/backup_ioerr.test",
+      "sha256": "259b84d4b8f8fc4decdbbedc0306273c5a891f8101011b7e8b2c461207d78cdb",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/backup_malloc.test",
+      "sha256": "e27f35dd410966064a0c3c1155d1f8cdaed45d18ce1526b4b438bdcae4a0f7f2",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/btreefault.test",
+      "sha256": "40256eb8cdb7e2e7a9fb65304904b3e25d4f7bfecd13ea14afc091da9119304c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/busy.test",
+      "sha256": "94f9f1ba5d3c0fd62a6d2c36e0fb9e17e44879201e3618c47226074ce1ec5ff2",
+      "admittedGroups": 3,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/busy2.test",
+      "sha256": "79727a9d0775525531d68cd0576c07ce48e8eb956dbf53c4adba412eb2ab606c",
+      "admittedGroups": 3,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/cffault.test",
+      "sha256": "8488d3b99a3f0078c82d46f8f7da12eca3dade30849fc3fa24a876cf6c1ca7eb",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/checkfault.test",
+      "sha256": "51a2a6d6f3c03f47ea3a7c911262ad33f44314bc814210d9fcc11aa7ba88068d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt.test",
+      "sha256": "4667d31b7c9c471ea64b24c34458943d19a1b96ebac20c2af449d1524e203e3d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt2.test",
+      "sha256": "65bae4637169603802a3c92b481762fb1224b225bae1cda405cff172dd1449fe",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt3.test",
+      "sha256": "04a42eec89908d6eb680d756a2ef8a5a6fb99a751ea997c743e0b36c53df3732",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt4.test",
+      "sha256": "cec451569d4b13cf0f6a35fb486dd54236f4b4f6fd6690abef617abf66d61af1",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt5.test",
+      "sha256": "c3e100a6c7917587a66b4e419b1643aa395587fa130e252c948e3bdb6e52a103",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt6.test",
+      "sha256": "4c754b5c2f3e21283c02809743123aa7f6db2ebade1024632f962aab32510790",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt7.test",
+      "sha256": "e9dbdab69c823c94b4866762e7450fc64a42782dec3b1e692862adadc11fce70",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt8.test",
+      "sha256": "32ce1ebaca1a52850afa97d7ecdd9cf40f8fea297a92f46d66f38dad77105f9e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corrupt9.test",
+      "sha256": "951a048d6b6e4e70b2f74fa3a61cdea7ba17dc5bdc90e81f74fbb3b80f01418d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptA.test",
+      "sha256": "7aa909fe3c05ee7d62b7f5abd8174a101ba02398e0a3466f66ff7ba84374bcfe",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptB.test",
+      "sha256": "a3336a654998b04dc74728f9f7b85ccfcbfbb5cc284f3646149fb8adbef1c31e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptC.test",
+      "sha256": "c7a15216561d4ebb53d198f672e38149dbf3e31f765063d83dd729f843ad3300",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptD.test",
+      "sha256": "055b88463684ac267a43fe9aa43f4293549a640488aece56cae18f611409b2aa",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptE.test",
+      "sha256": "401af28c43e9a9c41849550495c20587e60c9c74f564ff0ce2931eaa1d8b4ba8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptF.test",
+      "sha256": "93cea3e964fb1d2bc6fd89be3fe2e9373c612feaf03d3a989b56a9846d37f71d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptG.test",
+      "sha256": "7538562c5a8912b4a342ea40bb06c20ce151069fb516d1a7e9a6e5ef5dbdd538",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptH.test",
+      "sha256": "2059dd9d92846a9198ce7b0691a192c2143f0736986a7884671f403e062738ab",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptI.test",
+      "sha256": "00e90b71441728d12c6e1503d794fe74c399c8dee8fa93b30dac9f648a780889",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptJ.test",
+      "sha256": "4ca53d41c9095fdbf10b8f29e23ed51b138bc949c5d2ad784a6c6bd64c36ee03",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptK.test",
+      "sha256": "4c5f89ca8a6f7ddbfb388cafe14442631171338d0cb77c427bab899fac536bd4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptL.test",
+      "sha256": "42c88bd8b38e45fddd62da4e21c30d064a67fe87529bf37d67e0c10adfb5ea3b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptM.test",
+      "sha256": "9f40940baf71e38e5b60034b4b65826d6a31c8547dad914964474e8cc627a3e2",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/corruptN.test",
+      "sha256": "46e200f410f51a2eba3694eca4473b267fec2a2fad2c88852b6d7de4624bc643",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash.test",
+      "sha256": "4a5128570b2c7d4ac244c3625565fbb9ed0b18f4c172de147eef2e6887b6e527",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash2.test",
+      "sha256": "d7b9ad4ed18217b1a745ab8cc51a1e05dd103fabb0dd74e83744a0baac3e9705",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash3.test",
+      "sha256": "0e920e20b9950ff64c85087f1e8c9296b7bc9b2c61083d44bc0acaa2bc6b8e78",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash4.test",
+      "sha256": "12cd0839c39207b6dd9eda6b0c6683247a982a569da773a3c4b288435c181750",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash5.test",
+      "sha256": "11894a834552b974d86c558834105b4e8c0b823a411479400111286f46563ab0",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash6.test",
+      "sha256": "5344e7e7d689a51644307fb1061dec1ff0d9514c82789a6c456631efa140361e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash7.test",
+      "sha256": "cc82ccfbdbe87d21caabd7b162a446454eac8853336dfac0a61dd92b4b57fc19",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash8.test",
+      "sha256": "7dcfd26960505510dc26f41b6e5e44d32ffd0181866b1fec7557df4e37b5746e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crash9.test",
+      "sha256": "0a40d967495798d50d36111f9cfbe855923d09dd9815908e850f4ca37d2f295e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/crashM.test",
+      "sha256": "083c02499f57758dc761d9a199a512e75cbe0a76dd59eca224c88e6d0a175feb",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/dbfuzz001.test",
+      "sha256": "dd40330597ca69efe67a9e07eac59b6a824fb670b956ea47d7fc4a961731b8a4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/default.test",
+      "sha256": "ddc22924700ca3f11f51e96492621d99b6f015288c8d290be70fe952deb466cb",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/diskfull.test",
+      "sha256": "8d78aca6f6348b4a0d63c3fb39c85e2e3c0cfe12680fae24819c0072eca2c783",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/existsfault.test",
+      "sha256": "25bdc1906b3bf599c57a75ed82f965aff389c2ac403816b7904bd8afeff82d57",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/exprfault.test",
+      "sha256": "0bb7ffa8ae5ab4d255b40fa64e92a29534073c988f31fb606054b16793a3b7e3",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/exprfault2.test",
+      "sha256": "89d6e12b8894a6c091f2c5de134fb985f3725721ff54abf8248f27082edbf8b7",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/external_reader.test",
+      "sha256": "2e283e17d35cb699dc420c952b625dd99889cac298f9a871df4e7a48f2729d60",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/filterfault.test",
+      "sha256": "f4091657ede7a65160a5e6ec725802c6ac2d70704d8b638a214a08bf948b3a8e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fkey_malloc.test",
+      "sha256": "51894a6a4250c0133a0e9d5bcb3046974151f33d073511b54f53ed424cf7e99b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzz-oss1.test",
+      "sha256": "60dab5d0dd632fa444cb57a5168862c0d1fb2c672f231950d601d257485f7a04",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzz.test",
+      "sha256": "cda5168320388ab16c498dbae7a850a486182666b4dfc6677392456db3e17ddd",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzz2.test",
+      "sha256": "a2d3609df66a4e0e8a6f050f388231edc030322862c60c6b7744394cf38ff7da",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzz3.test",
+      "sha256": "2e78e835441ceb94d9fa6c6bd893649d7e1f24f8f390ea93dcb0b388316c34bf",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzz4.test",
+      "sha256": "6aa4061ef9f933fb617c9d11e21ba717c77d6aedd67b3bd9230cac02e93d8333",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzz_malloc.test",
+      "sha256": "19f6b9483a6e42805e3163cda233eb07079521e76e3fb7dffc8fa74431f2c28b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzzer1.test",
+      "sha256": "2576b82d7d6322acba7c29d04eda42b1fea2e625d2746369fc9c25f2728948cb",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzzer2.test",
+      "sha256": "36ec2204c3264af849e5146d17c3abf5f4526cc62c0d26bd0a638321a664974b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/fuzzerfault.test",
+      "sha256": "98e894a98031b318e43d4b4ed0f75640cdfe604729e6f38fcce13d1322dcb026",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/gcfault.test",
+      "sha256": "615da97bec75783fc2d388a9b54e01cb8512b4e84a0419f0bc9308f9e70830fa",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/incrblobfault.test",
+      "sha256": "f497fd8e03dfa6b1dd2a13fc163b74b7c91e1da298fda6279a6c967499739f1f",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/incrcorrupt.test",
+      "sha256": "30b39eedbc34d73936c716951975cf7970586e033cf47c082a8e868bc9f21c5a",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/incrvacuum_ioerr.test",
+      "sha256": "4d5590fb9df257262f7081021df70ab9da8ad5adc9eea1949ffca66e7279dff0",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/indexfault.test",
+      "sha256": "e2a2f8d2953bb201caefd237ff90aee78c7023871ee95f7f0a7aaa1cbfe30386",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/insertfault.test",
+      "sha256": "8edce8a5031c4a2659ef9ad20942cbe030ec70670c99f824a9e3f4c325f65d18",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/instrfault.test",
+      "sha256": "8e3f4ce5a2c026bc36734c47b5a887538ef5d993032233ac59aee6de39263a17",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/ioerr.test",
+      "sha256": "8e086f642a69b149843ca3097d4cba52fe051c7c47b91544bf68bfde63ebd107",
+      "admittedGroups": 3,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/ioerr2.test",
+      "sha256": "96bbcf10703aa2785eeac8331c7803a9b0d807248c1e4e9e82d551d1ae67d2a4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/ioerr3.test",
+      "sha256": "2067d2f53025f2d1b189bd3fff8f3b4fdb02fcdf63d0230e594d42dbcd32646d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/ioerr4.test",
+      "sha256": "b20f9fbc9d205d0fe36067ef10fc4ee1e3a9cc78784d018de952f0f1ecc315b5",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/ioerr5.test",
+      "sha256": "b925e5a02f98334fa65c4e936c716de07974cdfae4a521ea375536c38166d5c4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/ioerr6.test",
+      "sha256": "32998c007a496f89c900a82ab5395ffeb2015ea06698eb6deaac1d3c0812256e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/lock.test",
+      "sha256": "647ac385d902f1c18d4f618ce386afbd680cd517334dfd12b4f08741ddd57a8d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/lock2.test",
+      "sha256": "42b48d3a0cc6c362119e2617b5dbb0a55b832a7602a06bf144bfa8124f69283c",
+      "admittedGroups": 3,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/lock3.test",
+      "sha256": "59a58848820f956f28072b53b6825450f8c1f56d99b0afd1a1819de6b5be3544",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/lock4.test",
+      "sha256": "06ccc981b55e7ea5cdfcde46fbc7a22613048003600ec337fc7177af6dbf9108",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/lock5.test",
+      "sha256": "c23ca9b90486e4ef1a4239c5670c6310f39ac47432dd24f2415607d5783dc1ed",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/lock6.test",
+      "sha256": "14334b2f31d32c3f719a9d0b953a7ffdda9a47fc611b47c103ee6a0177b06fd8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/lock7.test",
+      "sha256": "5a1eded8f176a7e383938fb3e79117a5564f3d1a406ede38ca6e6ec1ea84500c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc.test",
+      "sha256": "c04c13c87e2bce22a5bdba1f40fc002acd11c16b2233fb55c20a19fa5b5cdded",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc3.test",
+      "sha256": "d66596099885467b6cb71c9311ff6f5fa54a926b17a2293ede47cce1c327e663",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc4.test",
+      "sha256": "f73483e18e0adfb012a88ef92b0e5a6b76777ed9d1c27bfe9635cc02f97258d4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc5.test",
+      "sha256": "68159fdf9a9ae542cd130c2f3dfb4763b69e6675081a2d6e6759b83887b69651",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc6.test",
+      "sha256": "343f889a0562fa033a44aaa0f7305d72a349c63704dc4832e52909dfc646b4ed",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc7.test",
+      "sha256": "0cc7c5750b1e7294eed7e79b94125a6c260b2539815bf2873290642299f48a98",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc8.test",
+      "sha256": "278ce5dd355b78bd6b3ece2dea26d76fb4a478e580230ebc2ab5be3362de4e6c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/malloc9.test",
+      "sha256": "409eb77f012f30b924eaff5cb8aa8dc63ddf6128f9b1844fb951a06835ac7926",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocA.test",
+      "sha256": "e2532952678ae95dc8798ece384a5249d611486e2bf0025fb791889ed88d842c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocB.test",
+      "sha256": "c7ab978b4ab9dc2b9b1ac03cc0e0ef6dffe8b11f3fca8d469c4a8960d117b569",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocC.test",
+      "sha256": "3b06aaa8ba3f8a138265110fafd36b373e622c6f0d775185b1fdd3c4ea009afe",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocD.test",
+      "sha256": "88a7abe90249b8f3360c0350ce9e16e49cfd04fbb912d8145d6309c9b4864e2c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocE.test",
+      "sha256": "6a44f2d624f859a2c66012d3c0fa86d36449f53f07b3f3c87389c83cf98beb3f",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocF.test",
+      "sha256": "663f456ea7dfc13526e1b8d61b0de1538787d405167e0f8b890be4a673e24fe7",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocG.test",
+      "sha256": "0a00465df50362929b5f55788a84703dc85e6819d8a870e0b529bda2f9cce7dd",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocH.test",
+      "sha256": "87199fc6a0a098398d2abd53fbbaa345b5bc5ab29e9d6d780864e92236c42012",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocI.test",
+      "sha256": "949fe50d6d3f6b72ccb701d38d300035a3e735c64a0bd169ec2ad3d72b9f42ff",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocJ.test",
+      "sha256": "ddede16caf5b4288c57e29fc65bb36438d3869d9f74c135a1145fa31570192f7",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocK.test",
+      "sha256": "77fa7b3a65b441879fd14caeb0eb1d0c4fa8833eff679387ba233914c0df214d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocL.test",
+      "sha256": "028b93f9285d1e659a4204db1094db413933964003bd50896d2fee86370ec954",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mallocM.test",
+      "sha256": "c818465444a5044bec38bd98162ee42fc5434215b8b547b36d533b00a1398a73",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mmapcorrupt.test",
+      "sha256": "a2efff4db5460cede36502c914c303a968528ce116adda300aaa897d83953863",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/mmapfault.test",
+      "sha256": "5f9327cf102c48fd564ebc98519d81fb0343113669de2ae1477b6b7b2cba06f0",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/notnullfault.test",
+      "sha256": "1bfb4ff042f39f969c5b6311cc9a12b505f70f8cf86d98014d7ecbb8aec9fcc4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/oserror.test",
+      "sha256": "9703fd9f03828713dbf898f148e73e47e02e02e44bc15aa70320648584fd6adc",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/pagerfault.test",
+      "sha256": "58c2f3e1670338a5f9f391b6e54efa7b8c4530260e5285bf33393e1cd2db3cb9",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/pagerfault2.test",
+      "sha256": "ed53595fd14dae383f9b13e9b339f3799f5a75103f6ce8878582a36d6c31c90a",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/pagerfault3.test",
+      "sha256": "9e2790a84ac7079e34b18fca0f607adacb4cd368f6c0c82fbc61fd8ece874431",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/pendingrace.test",
+      "sha256": "9e94dbb1562fc97732d828b18c30b2ede6a45fd3bdce7a3927392226def274c6",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/pragmafault.test",
+      "sha256": "57a020c095f3d611af15bdbd2717283ef01b3a1da42d98bc613d4a0e44256adf",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/returningfault.test",
+      "sha256": "5f1d81ac0a23bd4c369b8de1bb03b4190050d61dee89152fe1f990fc3528e333",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/rollbackfault.test",
+      "sha256": "0941871cd54fe7769518e3b3b8fc606a6f39701ae668fe3f6645a3e173e6a84c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/rowvaluefault.test",
+      "sha256": "02771262cd69870dcdf050739792c616f0362d4b1109608764606b4a5daf1401",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/savepointfault.test",
+      "sha256": "52e130818c4e4b273104485031e2688c37bce32d06bf3a8582721c1c0b4249db",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/schemafault.test",
+      "sha256": "8c57083f52fb036a8a800f4481f4e7af707e3dfd645c203cdc4878346cbb93e2",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/shmlock.test",
+      "sha256": "a606679d03db68db7fff4f5ab31ec42edbb97c24ebf5b2055c8e8002f5df055b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/shortread1.test",
+      "sha256": "c7c869eab8b484991ab6d6a2288d230c82c9f82fc4878e67c01b8e112f8e4fc8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/snapshot.test",
+      "sha256": "8e8b8bb193986c5e6243ecf4273c05a9bd6e3b42454a4ddfc3e18d45281857f9",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/snapshot2.test",
+      "sha256": "5c144c9b5421b48fc2b4b88c1273efd1a46b1362d7a68ad0e201060f314fc8c3",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/snapshot3.test",
+      "sha256": "6f0aa771e29d71d2708cba5a4df4b98477c03b6a9334c4db610c3acf11be2d0c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/snapshot4.test",
+      "sha256": "a23f67d7422dec3c3e4cab88ab6c5c66aa7433b9a9091b8bd3af306244d37837",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/snapshot_fault.test",
+      "sha256": "01450cf0bf134bf33cbb6d57a4679712d0878d494a4ff73428e7f305d8b00aa1",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/snapshot_up.test",
+      "sha256": "649ae012ea442bb22f70d7dedc4c7b6a712318cc5b20b57821aae89db781b1a8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/sortfault.test",
+      "sha256": "bbdbcad34f56037ec1246212db4430c9700c0e75918197ad1b79b5a34af79cc1",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/symlink.test",
+      "sha256": "01cea4b2d2c274b7643756b21b996b945917f9dc75e7ab8c0db955e3d659a309",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/symlink2.test",
+      "sha256": "bc168b6348908eaea3da7d46d132c3370437faf519047c0e91c6b12c88ffa929",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/syscall.test",
+      "sha256": "0f547c45b16a7421cb242677467368f9198ab799a8ec1d98bac05e70f80960a8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/sysfault.test",
+      "sha256": "da496003a0e221c5ed7dc13155f53b26331c6fc11c5198c63d11bc1905d1c005",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/tempfault.test",
+      "sha256": "ed159d1ad967ca72d39ae618fc912f637d251a51e368a00d2069c8626c9cebc0",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread001.test",
+      "sha256": "f8ceff317a41dc108ec08b869d3bad2be9f078caa997867e20ba7ca61216faad",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread002.test",
+      "sha256": "22db01f9faff37218d456037197c62a17aaa5bc538bb59fdbccee1bdc09a2361",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread003.test",
+      "sha256": "c473b105e9e1a97214a38fdd9cdd8d290d022e1de5085f8214a58b738eeb5ac4",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread004.test",
+      "sha256": "5d49cf91350c513356de35ed99adb1a6d72d130f7b769b5ac7c9fbce82c8134d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread005.test",
+      "sha256": "21c89546b02195f5aa01be1557d643d936c9f2f8ba8a3a112805ddc817c55e0b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread1.test",
+      "sha256": "b8b46a2ddc906b311610b276ef1c2abadb62fce58937321f7eb0f0e81d90b56b",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread2.test",
+      "sha256": "98b0773dae4cb4c32431fd317d96845e21a4667a6aabf1896c77ff3d0888d67f",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/thread3.test",
+      "sha256": "ebf519a5733459a8955e7f6d67c0b2b24bf15da6d28df1e5a8837cbacc1956a3",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/tkt-5d863f876e.test",
+      "sha256": "c5225947748abdb546d9022f6969635722970bd6fb83af55a41db936f22ef07b",
+      "admittedGroups": 3,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/unionallfault.test",
+      "sha256": "f6001591680223ed7ac6d3084f7840b6cacea574dedf5432a8c92986baf6e717",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/upfromfault.test",
+      "sha256": "9b88ccb978b23f7ae5fd9612efd7aa41e2348071e2f53d56d88056a128e33e87",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/upsertfault.test",
+      "sha256": "97257f0332105c07afc24e7250800d71e36e385d665d1c1d1ce0a83883dbc5e5",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/valuesfault.test",
+      "sha256": "849f06cd825aeeb6fb4d6568c2103d07cdaefbf859216a4984803bf9b031b002",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walbak.test",
+      "sha256": "5a8de85e2e9fa3360905a147819cd1473146f851933c1221cc9350436ffebdd2",
+      "admittedGroups": 8,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/walcrash.test",
+      "sha256": "488170ee7c3cb7455d173b598c03fb2461dc371f52087d06e454e23893c0eac6",
+      "admittedGroups": 4,
+      "disposition": "ported-selection",
+      "reason": "Explicit complete short schedules and cut points in cases.json; additional native hooks, repetitions and unselected sections remain deferred."
+    },
+    {
+      "path": "test/walcrash2.test",
+      "sha256": "d97daeb2f6e17324d18750f63118b6f429a8921446594eb27c1d2afca4e34b38",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walcrash3.test",
+      "sha256": "a3ab85396c1f4c45e92de3aaf8e096f512b74a2ff4836069d6ca20b57f5a9c6e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walcrash4.test",
+      "sha256": "1113fa4c5cc3f0c1f87f053c65b340acda72d844f53efa08d26482c38dcf1f63",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walfault.test",
+      "sha256": "bca460e7cacab4f67790d54a52adccd1cf81272c2fd4c3230cde2ba98760f931",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walfault2.test",
+      "sha256": "bdbd8db1a3ebd2a1911bbaaa24a2add180d1968a7cebd9e1d6019c57787c9566",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walprotocol.test",
+      "sha256": "341ae438ea2032a49de27140dea112bd0ee5702fc2385d18c9b20c745d15030c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walprotocol2.test",
+      "sha256": "3d78034889603b19420f475f660a2568820cdacd113856cb5a5bfa34d0bcae4d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walrofault.test",
+      "sha256": "e3c770961cd0ac0f6a5386d7fc868743ea84822860f6320e26cc9bd1596d620e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/walthread.test",
+      "sha256": "26c5295c8626d32bcadd5377b118cc8a7773350c2a86fea9609cba809ad30ef0",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/wherefault.test",
+      "sha256": "7bd91e0ed691cc23dd8917a2c56e2b65c0f13b285dee6f8dbdf1381b07be29c8",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/wherelfault.test",
+      "sha256": "69ac9698e75709a2ca288031088adcfeac15d4d256f917627d47a75f702d6c9e",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/windowfault.test",
+      "sha256": "f63a08789af7262480713dd53f18d5afc09d1eb8dbc6b5f9c0915b3db047304d",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/writecrash.test",
+      "sha256": "75ea0d6a60a0b92ca56f5564295f4abc1cfd7c052b7208d9d91edfafd5dbcf09",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/zeroblobfault.test",
+      "sha256": "d0baa54734fec256a03097047f835c775f600a73019accefaa4a25d9c4ebec4c",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    },
+    {
+      "path": "test/zerodamage.test",
+      "sha256": "87b9796a7aaba64405026ba189452530580e3ed986bcf43215f2790418049f40",
+      "admittedGroups": 0,
+      "disposition": "defer-specialist",
+      "reason": "Retain pinned specialist exclusion: no blanket port of native allocator/VFS hooks, protocol sleeps, corruption mutations or stress loops. Further semantic selection needs an explicit bounded schedule; source setup alone is not a passing fault test."
+    }
+  ]
+}

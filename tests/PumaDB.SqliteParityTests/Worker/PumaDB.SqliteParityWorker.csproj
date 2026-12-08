@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><IsPackable>false</IsPackable></PropertyGroup>
+  <PropertyGroup>
+    <PublicFuzzLibrary Condition="$([MSBuild]::IsOSPlatform('OSX'))">libpumadb_public_fuzz.dylib</PublicFuzzLibrary>
+    <PublicFuzzLibrary Condition="$([MSBuild]::IsOSPlatform('Linux'))">libpumadb_public_fuzz.so</PublicFuzzLibrary>
+    <PublicFuzzLibrary Condition="$([MSBuild]::IsOSPlatform('Windows'))">pumadb_public_fuzz.dll</PublicFuzzLibrary>
+    <FixturePython Condition="$([MSBuild]::IsOSPlatform('Windows'))">python</FixturePython>
+    <FixturePython Condition="'$(FixturePython)' == ''">python3</FixturePython>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="PumaDB.SqliteParityTests" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.0" Aliases="Native" />
+    <PackageReference Include="SQLitePCLRaw.provider.e_sqlite3" Version="2.1.11" />
+    <ProjectReference Include="../../../src/PumaDB/PumaDB.csproj" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_syscall_fixture.dylib" Link="libpumadb_syscall_fixture.dylib" CopyToOutputDirectory="PreserveNewest" Condition="$([MSBuild]::IsOSPlatform('OSX'))" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_system_faults.dylib" Link="libpumadb_system_faults.dylib" CopyToOutputDirectory="PreserveNewest" Condition="$([MSBuild]::IsOSPlatform('OSX'))" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(BaseIntermediateOutputPath)native/$(PublicFuzzLibrary)" Link="$(PublicFuzzLibrary)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="BuildPublicFuzzFixture" BeforeTargets="PrepareForBuild"
+          Inputs="$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/public-fuzz.c;$(MSBuildProjectDirectory)/../../../tools/m19/build_public_fuzz.py;$(MSBuildProjectDirectory)/../../../vendor/sqlite/source/test/fuzzcheck.c;$(MSBuildProjectDirectory)/../../../vendor/sqlite/source/test/fuzzinvariants.c"
+          Outputs="$(BaseIntermediateOutputPath)native/$(PublicFuzzLibrary)">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
+    <Exec Command="$(FixturePython) &quot;$(MSBuildProjectDirectory)/../../../tools/m19/build_public_fuzz.py&quot; --output &quot;$(BaseIntermediateOutputPath)native&quot;" />
+  </Target>
+  <ItemGroup Condition="$([MSBuild]::IsOSPlatform('Linux'))">
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_syscall_fixture.so" Link="libpumadb_syscall_fixture.so" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_system_faults.so" Link="libpumadb_system_faults.so" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="BuildLinuxSystemFixtures" BeforeTargets="PrepareForBuild" Condition="$([MSBuild]::IsOSPlatform('Linux'))"
+          Inputs="$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-syscall-shim.c;$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-system-faults.c;$(MSBuildProjectDirectory)/../../../src/PumaDB/Platform/Native/pumadb_vfs_linux.c"
+          Outputs="$(BaseIntermediateOutputPath)native/libpumadb_syscall_fixture.so;$(BaseIntermediateOutputPath)native/libpumadb_system_faults.so">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
+    <Exec Command="cc -shared -fPIC -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-syscall-shim.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_syscall_fixture.so&quot;" />
+    <Exec Command="cc -shared -fPIC -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-system-faults.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_system_faults.so&quot; -ldl" />
+  </Target>
+  <Target Name="BuildMacOsSyscallFixture" BeforeTargets="PrepareForBuild" Condition="$([MSBuild]::IsOSPlatform('OSX'))"
+          Inputs="$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-syscall-shim.c;$(MSBuildProjectDirectory)/../../../src/PumaDB/Platform/Native/pumadb_vfs.c"
+          Outputs="$(BaseIntermediateOutputPath)native/libpumadb_syscall_fixture.dylib">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
+    <Exec Command="clang -dynamiclib -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-syscall-shim.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_syscall_fixture.dylib&quot;" />
+  </Target>
+  <Target Name="BuildMacOsSystemFaults" BeforeTargets="PrepareForBuild" Condition="$([MSBuild]::IsOSPlatform('OSX'))"
+          Inputs="$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-system-faults.c;$(MSBuildProjectDirectory)/../../../src/PumaDB/Platform/Native/pumadb_vfs.c"
+          Outputs="$(BaseIntermediateOutputPath)native/libpumadb_system_faults.dylib">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
+    <Exec Command="clang -dynamiclib -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/../../../tools/m19/fixtures/macos-system-faults.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_system_faults.dylib&quot;" />
+  </Target>
+</Project>

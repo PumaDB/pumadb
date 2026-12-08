@@ -1,0 +1,344 @@
+[
+  {
+    "Case": "altercons.test:234:altercons-5.4.2",
+    "Step": 1,
+    "Native": "no such column: d",
+    "PumaDB": "no such column: d"
+  },
+  {
+    "Case": "altercons.test:240:altercons-5.4.4",
+    "Step": 1,
+    "Native": "no such table: temp.x1",
+    "PumaDB": "no such table: temp.x1"
+  },
+  {
+    "Case": "altercons.test:289:altercons-6.4.2",
+    "Step": 1,
+    "Native": "constraint abc already exists",
+    "PumaDB": "constraint abc already exists"
+  },
+  {
+    "Case": "altercons.test:325:altercons-7.4",
+    "Step": 1,
+    "Native": "no such column: rowid",
+    "PumaDB": "no such column: rowid"
+  },
+  {
+    "Case": "altercons.test:333:altercons-7.6",
+    "Step": 1,
+    "Native": "cannot rename columns of view \"v1\"",
+    "PumaDB": "cannot rename columns of view \"v1\""
+  },
+  {
+    "Case": "altercons.test:336:altercons-7.7",
+    "Step": 1,
+    "Native": "cannot edit constraints of view \"v1\"",
+    "PumaDB": "cannot edit constraints of view \"v1\""
+  },
+  {
+    "Case": "altercons.test:339:altercons-7.8",
+    "Step": 1,
+    "Native": "table sqlite_master may not be altered",
+    "PumaDB": "table sqlite_master may not be altered"
+  },
+  {
+    "Case": "altercons.test:342:altercons-7.9",
+    "Step": 1,
+    "Native": "cannot edit constraints of view \"v1\"",
+    "PumaDB": "cannot edit constraints of view \"v1\""
+  },
+  {
+    "Case": "alterdropcol.test:37:alterdropcol-1.2",
+    "Step": 1,
+    "Native": "cannot drop column from view \"v1\"",
+    "PumaDB": "cannot drop column from view \"v1\""
+  },
+  {
+    "Case": "alterdropcol.test:50:alterdropcol-1.4",
+    "Step": 1,
+    "Native": "table sqlite_master may not be altered",
+    "PumaDB": "table sqlite_master may not be altered"
+  },
+  {
+    "Case": "alterdropcol.test:54:alterdropcol-1.5",
+    "Step": 1,
+    "Native": "no such column: \"d\"",
+    "PumaDB": "no such column: \"d\""
+  },
+  {
+    "Case": "alterdropcol.test:76:alterdropcol-1.8",
+    "Step": 1,
+    "Native": "cannot drop UNIQUE column: \"z\"",
+    "PumaDB": "cannot drop UNIQUE column: \"z\""
+  },
+  {
+    "Case": "alterdropcol.test:81:alterdropcol-1.9",
+    "Step": 1,
+    "Native": "cannot drop PRIMARY KEY column: \"x\"",
+    "PumaDB": "cannot drop PRIMARY KEY column: \"x\""
+  },
+  {
+    "Case": "attach4.test:52:attach4-1.2.2",
+    "Step": 1,
+    "Native": "too many attached databases - max 10",
+    "PumaDB": "too many attached databases"
+  },
+  {
+    "Case": "e_blobopen.test:242:e_blobopen-4.1",
+    "Step": 1,
+    "Native": "no such table: nosuchdb.t1",
+    "PumaDB": "no such table: nosuchdb.t1"
+  },
+  {
+    "Case": "e_blobopen.test:245:e_blobopen-4.2",
+    "Step": 1,
+    "Native": "no such table: main.tt1",
+    "PumaDB": "no such table: main.tt1"
+  },
+  {
+    "Case": "e_resolve.test:124:e_resolve-6.2.1",
+    "Step": 2,
+    "Native": "no such table: temp.t1",
+    "PumaDB": "no such table: temp.t1"
+  },
+  {
+    "Case": "e_resolve.test:129:e_resolve-6.3.1",
+    "Step": 6,
+    "Native": "no such table: main.t1",
+    "PumaDB": "no such table: main.t1"
+  },
+  {
+    "Case": "e_resolve.test:133:e_resolve-6.4.1",
+    "Step": 9,
+    "Native": "no such table: aux.t1",
+    "PumaDB": "no such table: aux.t1"
+  },
+  {
+    "Case": "e_resolve.test:79:e_resolve-2.2",
+    "Step": 9,
+    "Native": "no such table: xxx.n1",
+    "PumaDB": "no such table: xxx.n1"
+  },
+  {
+    "Case": "e_resolve.test:94:e_resolve-4.1",
+    "Step": 14,
+    "Native": "no such table: temp.n2",
+    "PumaDB": "no such table: temp.n2"
+  },
+  {
+    "Case": "ext/fts5/test/fts5detail.test:210:fts5detail-4.1",
+    "Step": 1,
+    "Native": "fts5: column queries are not supported (detail=none)",
+    "PumaDB": "column queries are not supported (detail=none)"
+  },
+  {
+    "Case": "ext/fts5/test/fts5vocab.test:554:fts5vocab-11.110",
+    "Step": 1,
+    "Native": "SQL logic error",
+    "PumaDB": "SQL logic error"
+  },
+  {
+    "Case": "ext/fts5/test/fts5vocab2.test:211:fts5vocab2-4.1",
+    "Step": 1,
+    "Native": "no such fts5 table: main.nosuchtable",
+    "PumaDB": "no such fts5 table: main.nosuchtable"
+  },
+  {
+    "Case": "ext/fts5/test/fts5vocab2.test:219:fts5vocab2-4.2.2",
+    "Step": 1,
+    "Native": "no such fts5 table: main.nosuchtable",
+    "PumaDB": "no such fts5 table: main.nosuchtable"
+  },
+  {
+    "Case": "ext/rtree/rtree1.test:342:rtree-7.2.1",
+    "Step": 1,
+    "Native": "SQL logic error",
+    "PumaDB": "SQL logic error"
+  },
+  {
+    "Case": "ext/rtree/rtree1.test:351:rtree-7.2.3",
+    "Step": 1,
+    "Native": "SQL logic error",
+    "PumaDB": "SQL logic error"
+  },
+  {
+    "Case": "hexlit.test:109:hexlist-400",
+    "Step": 0,
+    "Native": "hex literal too big: 0x10000000000000000",
+    "PumaDB": "hex literal too big"
+  },
+  {
+    "Case": "hexlit.test:112:hexlist-401",
+    "Step": 0,
+    "Native": "hex literal too big: 0x10000000000000000",
+    "PumaDB": "hex literal too big"
+  },
+  {
+    "Case": "hexlit.test:118:hexlist-410",
+    "Step": 0,
+    "Native": "hex literal too big: 0x10000000000000000",
+    "PumaDB": "hex literal too big"
+  },
+  {
+    "Case": "index.test:727:index-21.1",
+    "Step": 1,
+    "Native": "cannot create a TEMP index on non-TEMP table \"t6\"",
+    "PumaDB": "cannot create a TEMP index on non-TEMP table \"t6\""
+  },
+  {
+    "Case": "json101.test:989:json101-18.5",
+    "Step": 1,
+    "Native": "bad JSON path: '$.'",
+    "PumaDB": "bad JSON path: '$.'"
+  },
+  {
+    "Case": "json105.test:101:json105-6.10",
+    "Step": 1,
+    "Native": "bad JSON path: '$.b[#-]'",
+    "PumaDB": "bad JSON path: '$.b[#-]'"
+  },
+  {
+    "Case": "json105.test:105:json105-6.20",
+    "Step": 1,
+    "Native": "bad JSON path: '$.b[#9]'",
+    "PumaDB": "bad JSON path: '$.b[#9]'"
+  },
+  {
+    "Case": "json105.test:108:json105-6.30",
+    "Step": 1,
+    "Native": "bad JSON path: '$.b[#+2]'",
+    "PumaDB": "bad JSON path: '$.b[#+2]'"
+  },
+  {
+    "Case": "json105.test:111:json105-6.40",
+    "Step": 1,
+    "Native": "bad JSON path: '$.b[#-1'",
+    "PumaDB": "bad JSON path: '$.b[#-1'"
+  },
+  {
+    "Case": "json105.test:114:json105-6.50",
+    "Step": 1,
+    "Native": "bad JSON path: '$.b[#-1x]'",
+    "PumaDB": "bad JSON path: '$.b[#-1x]'"
+  },
+  {
+    "Case": "json109.test:46:json109-2.1",
+    "Step": 1,
+    "Native": "not an array element: '$.a'",
+    "PumaDB": "not an array"
+  },
+  {
+    "Case": "json109.test:50:json109-2.2",
+    "Step": 1,
+    "Native": "not an array element: '$.b'",
+    "PumaDB": "not an array"
+  },
+  {
+    "Case": "json109.test:59:json109-2.5",
+    "Step": 1,
+    "Native": "not an array element: '$.b.c.d[0'",
+    "PumaDB": "not an array"
+  },
+  {
+    "Case": "json109.test:62:json109-2.6",
+    "Step": 1,
+    "Native": "not an array element: '$.b.c.d'",
+    "PumaDB": "not an array"
+  },
+  {
+    "Case": "json109.test:68:json109-2.8",
+    "Step": 1,
+    "Native": "not an array element: '$.c'",
+    "PumaDB": "not an array"
+  },
+  {
+    "Case": "literal.test:99:literal-5.1",
+    "Step": 0,
+    "Native": "1st ORDER BY term out of range - should be between 1 and 1",
+    "PumaDB": "ORDER BY term out of range"
+  },
+  {
+    "Case": "rowvalue9.test:306:rowvalue9-8.2",
+    "Step": 1,
+    "Native": "sub-select returns 2 columns - expected 1",
+    "PumaDB": "sub-select returns 2 columns - expected 1"
+  },
+  {
+    "Case": "strict1.test:130:strict1-7.2",
+    "Step": 1,
+    "Native": "error in table t4 after add column: unknown datatype for t4.d: \"VARCHAR\"",
+    "PumaDB": "unknown datatype for t4.d: \"VARCHAR\""
+  },
+  {
+    "Case": "strict1.test:133:strict1-7.3",
+    "Step": 1,
+    "Native": "error in table t4 after add column: missing datatype for t4.d",
+    "PumaDB": "error in table t4 after add column: missing datatype for t4.d"
+  },
+  {
+    "Case": "strict1.test:208:strict1-9.2.42",
+    "Step": 1,
+    "Native": "cannot store INT value in BLOB column strict.c4",
+    "PumaDB": "cannot store INT value in BLOB column strict.c4"
+  },
+  {
+    "Case": "strict1.test:22:strict1-1.1",
+    "Step": 0,
+    "Native": "missing datatype for t1.a",
+    "PumaDB": "missing datatype for t1.a"
+  },
+  {
+    "Case": "strict1.test:255:strict1-9.4.42",
+    "Step": 1,
+    "Native": "cannot store INT value in BLOB column strict.c4",
+    "PumaDB": "cannot store INT value in BLOB column strict.c4"
+  },
+  {
+    "Case": "strict1.test:25:strict1-1.2",
+    "Step": 0,
+    "Native": "missing datatype for t1.a",
+    "PumaDB": "missing datatype for t1.a"
+  },
+  {
+    "Case": "strict1.test:28:strict1-1.3",
+    "Step": 0,
+    "Native": "missing datatype for t1.a",
+    "PumaDB": "missing datatype for t1.a"
+  },
+  {
+    "Case": "view.test:94:view-1.6",
+    "Step": 1,
+    "Native": "no such table: main.t1",
+    "PumaDB": "no such table: main.t1"
+  },
+  {
+    "Case": "with1.test:347:with1-7.4",
+    "Step": 1,
+    "Native": "circular reference: t",
+    "PumaDB": "circular reference: t"
+  },
+  {
+    "Case": "with1.test:356:with1-7.5",
+    "Step": 1,
+    "Native": "multiple recursive references: t",
+    "PumaDB": "multiple recursive references: t"
+  },
+  {
+    "Case": "without_rowid3.test:156:without_rowid3-1.1.5.2.7:{\"operation\":\"5.2\",\"variant\":1}",
+    "Step": 212,
+    "Native": "no such table: main.nosuchtable",
+    "PumaDB": "no such table: main.nosuchtable"
+  },
+  {
+    "Case": "without_rowid3.test:170:without_rowid3-1.2.5.2.7:{\"operation\":\"5.2\",\"variant\":2}",
+    "Step": 212,
+    "Native": "no such table: main.nosuchtable",
+    "PumaDB": "no such table: main.nosuchtable"
+  },
+  {
+    "Case": "without_rowid3.test:1211:without_rowid3-2.14.3.4",
+    "Step": 5,
+    "Native": "no such table: main.t1",
+    "PumaDB": "no such table: main.t1"
+  }
+]

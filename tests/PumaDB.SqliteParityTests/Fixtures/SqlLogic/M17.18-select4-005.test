@@ -1,0 +1,12908 @@
+statement ok
+CREATE TABLE t1(
+  a1 INTEGER,
+  b1 INTEGER,
+  c1 INTEGER,
+  d1 INTEGER,
+  e1 INTEGER,
+  x1 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t2(
+  a2 INTEGER,
+  b2 INTEGER,
+  c2 INTEGER,
+  d2 INTEGER,
+  e2 INTEGER,
+  x2 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t3(
+  a3 INTEGER,
+  b3 INTEGER,
+  c3 INTEGER,
+  d3 INTEGER,
+  e3 INTEGER,
+  x3 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t4(
+  a4 INTEGER,
+  b4 INTEGER,
+  c4 INTEGER,
+  d4 INTEGER,
+  e4 INTEGER,
+  x4 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t5(
+  a5 INTEGER,
+  b5 INTEGER,
+  c5 INTEGER,
+  d5 INTEGER,
+  e5 INTEGER,
+  x5 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t6(
+  a6 INTEGER,
+  b6 INTEGER,
+  c6 INTEGER,
+  d6 INTEGER,
+  e6 INTEGER,
+  x6 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t7(
+  a7 INTEGER,
+  b7 INTEGER,
+  c7 INTEGER,
+  d7 INTEGER,
+  e7 INTEGER,
+  x7 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t8(
+  a8 INTEGER,
+  b8 INTEGER,
+  c8 INTEGER,
+  d8 INTEGER,
+  e8 INTEGER,
+  x8 VARCHAR(30)
+)
+
+statement ok
+CREATE TABLE t9(
+  a9 INTEGER,
+  b9 INTEGER,
+  c9 INTEGER,
+  d9 INTEGER,
+  e9 INTEGER,
+  x9 VARCHAR(30)
+)
+
+statement ok
+INSERT INTO t1 VALUES(382,414,67,992,483,'table tn1 row 1')
+
+statement ok
+INSERT INTO t7 VALUES(31,30,931,886,590,'table tn7 row 1')
+
+statement ok
+INSERT INTO t5 VALUES(832,186,734,114,697,'table tn5 row 1')
+
+statement ok
+INSERT INTO t4 VALUES(637,907,293,264,377,'table tn4 row 1')
+
+statement ok
+INSERT INTO t5 VALUES(9,998,12,841,851,'table tn5 row 2')
+
+statement ok
+INSERT INTO t5 VALUES(53,975,196,856,144,'table tn5 row 3')
+
+statement ok
+INSERT INTO t8 VALUES(728,984,183,499,469,'table tn8 row 1')
+
+statement ok
+INSERT INTO t9 VALUES(450,95,973,389,679,'table tn9 row 1')
+
+statement ok
+INSERT INTO t1 VALUES(231,468,97,414,795,'table tn1 row 2')
+
+statement ok
+INSERT INTO t3 VALUES(777,827,486,368,602,'table tn3 row 1')
+
+statement ok
+INSERT INTO t1 VALUES(810,355,805,274,858,'table tn1 row 3')
+
+statement ok
+INSERT INTO t9 VALUES(776,680,834,960,704,'table tn9 row 2')
+
+statement ok
+INSERT INTO t1 VALUES(536,956,417,418,381,'table tn1 row 4')
+
+statement ok
+INSERT INTO t8 VALUES(239,725,431,116,223,'table tn8 row 2')
+
+statement ok
+INSERT INTO t3 VALUES(244,376,806,314,774,'table tn3 row 2')
+
+statement ok
+INSERT INTO t3 VALUES(995,632,600,508,833,'table tn3 row 3')
+
+statement ok
+INSERT INTO t2 VALUES(35,729,197,292,769,'table tn2 row 1')
+
+statement ok
+INSERT INTO t2 VALUES(308,60,557,416,115,'table tn2 row 2')
+
+statement ok
+INSERT INTO t7 VALUES(958,892,135,996,27,'table tn7 row 2')
+
+statement ok
+INSERT INTO t2 VALUES(522,640,988,577,679,'table tn2 row 3')
+
+statement ok
+INSERT INTO t7 VALUES(361,913,529,916,282,'table tn7 row 3')
+
+statement ok
+INSERT INTO t2 VALUES(471,805,161,513,812,'table tn2 row 4')
+
+statement ok
+INSERT INTO t1 VALUES(479,43,902,294,685,'table tn1 row 5')
+
+statement ok
+INSERT INTO t1 VALUES(820,242,309,492,355,'table tn1 row 6')
+
+statement ok
+INSERT INTO t3 VALUES(396,70,885,683,527,'table tn3 row 4')
+
+statement ok
+INSERT INTO t9 VALUES(685,63,151,23,418,'table tn9 row 3')
+
+statement ok
+INSERT INTO t2 VALUES(751,489,746,328,117,'table tn2 row 5')
+
+statement ok
+INSERT INTO t2 VALUES(374,376,728,14,381,'table tn2 row 6')
+
+statement ok
+INSERT INTO t5 VALUES(826,79,923,117,937,'table tn5 row 4')
+
+statement ok
+INSERT INTO t2 VALUES(725,857,103,838,564,'table tn2 row 7')
+
+statement ok
+INSERT INTO t8 VALUES(406,934,160,815,431,'table tn8 row 3')
+
+statement ok
+INSERT INTO t3 VALUES(829,595,645,607,494,'table tn3 row 5')
+
+statement ok
+INSERT INTO t3 VALUES(754,827,455,437,896,'table tn3 row 6')
+
+statement ok
+INSERT INTO t2 VALUES(98,779,996,539,698,'table tn2 row 8')
+
+statement ok
+INSERT INTO t6 VALUES(384,92,928,192,840,'table tn6 row 1')
+
+statement ok
+INSERT INTO t9 VALUES(318,127,288,909,278,'table tn9 row 4')
+
+statement ok
+INSERT INTO t1 VALUES(754,808,865,972,313,'table tn1 row 7')
+
+statement ok
+INSERT INTO t5 VALUES(242,822,599,742,327,'table tn5 row 5')
+
+statement ok
+INSERT INTO t1 VALUES(950,822,526,310,646,'table tn1 row 8')
+
+statement ok
+INSERT INTO t5 VALUES(785,951,514,818,206,'table tn5 row 6')
+
+statement ok
+INSERT INTO t4 VALUES(756,749,840,249,217,'table tn4 row 2')
+
+statement ok
+INSERT INTO t1 VALUES(607,711,870,223,14,'table tn1 row 9')
+
+statement ok
+INSERT INTO t7 VALUES(452,175,288,131,272,'table tn7 row 4')
+
+statement ok
+INSERT INTO t6 VALUES(718,989,534,147,469,'table tn6 row 2')
+
+statement ok
+INSERT INTO t8 VALUES(312,397,5,738,579,'table tn8 row 4')
+
+statement ok
+INSERT INTO t8 VALUES(347,665,354,439,14,'table tn8 row 5')
+
+statement ok
+INSERT INTO t7 VALUES(706,634,146,956,183,'table tn7 row 5')
+
+statement ok
+INSERT INTO t7 VALUES(48,867,729,687,372,'table tn7 row 6')
+
+statement ok
+INSERT INTO t4 VALUES(662,884,586,364,405,'table tn4 row 3')
+
+statement ok
+INSERT INTO t1 VALUES(75,387,530,529,228,'table tn1 row 10')
+
+statement ok
+INSERT INTO t1 VALUES(438,726,208,748,166,'table tn1 row 11')
+
+statement ok
+INSERT INTO t6 VALUES(211,463,768,500,67,'table tn6 row 3')
+
+statement ok
+INSERT INTO t3 VALUES(429,617,83,503,993,'table tn3 row 7')
+
+statement ok
+INSERT INTO t7 VALUES(62,660,709,781,561,'table tn7 row 7')
+
+statement ok
+INSERT INTO t6 VALUES(851,875,416,993,750,'table tn6 row 4')
+
+statement ok
+INSERT INTO t1 VALUES(622,853,762,172,113,'table tn1 row 12')
+
+statement ok
+INSERT INTO t9 VALUES(413,379,62,450,788,'table tn9 row 5')
+
+statement ok
+INSERT INTO t3 VALUES(696,386,247,231,848,'table tn3 row 8')
+
+statement ok
+INSERT INTO t9 VALUES(803,612,662,737,452,'table tn9 row 6')
+
+statement ok
+INSERT INTO t9 VALUES(435,171,272,464,954,'table tn9 row 7')
+
+statement ok
+INSERT INTO t4 VALUES(606,532,998,574,554,'table tn4 row 4')
+
+statement ok
+INSERT INTO t5 VALUES(540,380,723,729,104,'table tn5 row 7')
+
+statement ok
+INSERT INTO t8 VALUES(638,287,332,833,859,'table tn8 row 6')
+
+statement ok
+INSERT INTO t8 VALUES(256,870,117,192,305,'table tn8 row 7')
+
+statement ok
+INSERT INTO t8 VALUES(795,673,899,112,221,'table tn8 row 8')
+
+statement ok
+INSERT INTO t9 VALUES(879,285,257,770,860,'table tn9 row 8')
+
+statement ok
+INSERT INTO t6 VALUES(683,882,369,66,417,'table tn6 row 5')
+
+statement ok
+INSERT INTO t3 VALUES(979,701,7,782,702,'table tn3 row 9')
+
+statement ok
+INSERT INTO t7 VALUES(869,868,523,177,979,'table tn7 row 8')
+
+statement ok
+INSERT INTO t6 VALUES(392,217,446,867,31,'table tn6 row 6')
+
+statement ok
+INSERT INTO t7 VALUES(9,42,744,278,522,'table tn7 row 9')
+
+statement ok
+INSERT INTO t9 VALUES(102,818,469,926,854,'table tn9 row 9')
+
+statement ok
+INSERT INTO t4 VALUES(933,387,631,905,147,'table tn4 row 5')
+
+statement ok
+INSERT INTO t5 VALUES(342,858,37,811,271,'table tn5 row 8')
+
+statement ok
+INSERT INTO t8 VALUES(869,540,534,523,422,'table tn8 row 9')
+
+statement ok
+INSERT INTO t1 VALUES(553,762,498,467,616,'table tn1 row 13')
+
+statement ok
+INSERT INTO t1 VALUES(32,486,570,394,522,'table tn1 row 14')
+
+statement ok
+INSERT INTO t7 VALUES(452,808,94,52,826,'table tn7 row 10')
+
+statement ok
+INSERT INTO t3 VALUES(42,505,285,109,981,'table tn3 row 10')
+
+statement ok
+INSERT INTO t1 VALUES(173,523,675,86,872,'table tn1 row 15')
+
+statement ok
+INSERT INTO t5 VALUES(478,506,299,412,343,'table tn5 row 9')
+
+statement ok
+INSERT INTO t8 VALUES(838,102,196,554,423,'table tn8 row 10')
+
+statement ok
+INSERT INTO t7 VALUES(233,726,302,507,92,'table tn7 row 11')
+
+statement ok
+INSERT INTO t3 VALUES(997,998,711,399,914,'table tn3 row 11')
+
+statement ok
+INSERT INTO t1 VALUES(702,645,966,820,497,'table tn1 row 16')
+
+statement ok
+INSERT INTO t7 VALUES(952,362,467,199,319,'table tn7 row 12')
+
+statement ok
+INSERT INTO t6 VALUES(293,876,522,367,237,'table tn6 row 7')
+
+statement ok
+INSERT INTO t7 VALUES(998,202,441,722,79,'table tn7 row 13')
+
+statement ok
+INSERT INTO t2 VALUES(538,714,251,749,673,'table tn2 row 9')
+
+statement ok
+INSERT INTO t6 VALUES(116,230,506,355,731,'table tn6 row 8')
+
+statement ok
+INSERT INTO t1 VALUES(967,128,585,581,921,'table tn1 row 17')
+
+statement ok
+INSERT INTO t2 VALUES(863,311,810,743,428,'table tn2 row 10')
+
+statement ok
+INSERT INTO t2 VALUES(916,585,274,86,521,'table tn2 row 11')
+
+statement ok
+INSERT INTO t4 VALUES(825,921,660,777,376,'table tn4 row 6')
+
+statement ok
+INSERT INTO t2 VALUES(993,903,625,198,812,'table tn2 row 12')
+
+statement ok
+INSERT INTO t4 VALUES(327,323,366,511,619,'table tn4 row 7')
+
+statement ok
+INSERT INTO t8 VALUES(341,878,250,715,533,'table tn8 row 11')
+
+statement ok
+INSERT INTO t7 VALUES(386,820,853,795,844,'table tn7 row 14')
+
+statement ok
+INSERT INTO t1 VALUES(382,270,882,619,963,'table tn1 row 18')
+
+statement ok
+INSERT INTO t4 VALUES(901,389,74,429,223,'table tn4 row 8')
+
+statement ok
+INSERT INTO t3 VALUES(551,813,516,641,821,'table tn3 row 12')
+
+statement ok
+INSERT INTO t4 VALUES(708,167,806,277,358,'table tn4 row 9')
+
+statement ok
+INSERT INTO t5 VALUES(988,554,733,649,661,'table tn5 row 10')
+
+statement ok
+INSERT INTO t8 VALUES(72,359,668,805,106,'table tn8 row 12')
+
+statement ok
+INSERT INTO t3 VALUES(513,914,801,495,724,'table tn3 row 13')
+
+statement ok
+INSERT INTO t6 VALUES(238,923,4,807,353,'table tn6 row 9')
+
+statement ok
+INSERT INTO t8 VALUES(838,454,374,108,592,'table tn8 row 13')
+
+statement ok
+INSERT INTO t3 VALUES(879,355,326,184,854,'table tn3 row 14')
+
+statement ok
+INSERT INTO t5 VALUES(153,306,672,858,25,'table tn5 row 11')
+
+statement ok
+INSERT INTO t4 VALUES(997,286,403,223,575,'table tn4 row 10')
+
+statement ok
+INSERT INTO t8 VALUES(127,975,225,737,646,'table tn8 row 14')
+
+statement ok
+INSERT INTO t8 VALUES(561,1,111,2,893,'table tn8 row 15')
+
+statement ok
+INSERT INTO t3 VALUES(349,542,542,658,304,'table tn3 row 15')
+
+statement ok
+INSERT INTO t7 VALUES(433,323,589,134,462,'table tn7 row 15')
+
+statement ok
+INSERT INTO t1 VALUES(629,584,253,504,695,'table tn1 row 19')
+
+statement ok
+INSERT INTO t1 VALUES(52,132,315,25,210,'table tn1 row 20')
+
+statement ok
+INSERT INTO t7 VALUES(574,670,607,212,31,'table tn7 row 16')
+
+statement ok
+INSERT INTO t8 VALUES(578,891,521,711,41,'table tn8 row 16')
+
+statement ok
+INSERT INTO t6 VALUES(751,549,35,446,958,'table tn6 row 10')
+
+statement ok
+INSERT INTO t5 VALUES(357,548,922,470,730,'table tn5 row 12')
+
+statement ok
+INSERT INTO t4 VALUES(16,721,674,628,237,'table tn4 row 11')
+
+statement ok
+INSERT INTO t6 VALUES(829,606,620,974,972,'table tn6 row 11')
+
+statement ok
+INSERT INTO t6 VALUES(132,905,615,467,14,'table tn6 row 12')
+
+statement ok
+INSERT INTO t3 VALUES(245,816,607,538,424,'table tn3 row 16')
+
+statement ok
+INSERT INTO t7 VALUES(430,627,344,892,456,'table tn7 row 17')
+
+statement ok
+INSERT INTO t2 VALUES(809,811,333,833,548,'table tn2 row 13')
+
+statement ok
+INSERT INTO t1 VALUES(352,523,458,87,816,'table tn1 row 21')
+
+statement ok
+INSERT INTO t5 VALUES(519,703,443,69,587,'table tn5 row 13')
+
+statement ok
+INSERT INTO t1 VALUES(936,857,379,942,52,'table tn1 row 22')
+
+statement ok
+INSERT INTO t9 VALUES(468,342,188,399,335,'table tn9 row 10')
+
+statement ok
+INSERT INTO t5 VALUES(536,26,579,570,104,'table tn5 row 14')
+
+statement ok
+INSERT INTO t1 VALUES(779,446,814,323,732,'table tn1 row 23')
+
+statement ok
+INSERT INTO t4 VALUES(234,68,47,877,858,'table tn4 row 12')
+
+statement ok
+INSERT INTO t3 VALUES(186,927,688,599,266,'table tn3 row 17')
+
+statement ok
+INSERT INTO t4 VALUES(841,76,732,917,184,'table tn4 row 13')
+
+statement ok
+INSERT INTO t2 VALUES(455,681,107,225,556,'table tn2 row 14')
+
+statement ok
+INSERT INTO t9 VALUES(458,804,419,606,197,'table tn9 row 11')
+
+statement ok
+INSERT INTO t4 VALUES(952,966,214,728,531,'table tn4 row 14')
+
+statement ok
+INSERT INTO t7 VALUES(97,579,262,527,31,'table tn7 row 18')
+
+statement ok
+INSERT INTO t4 VALUES(596,175,82,85,252,'table tn4 row 15')
+
+statement ok
+INSERT INTO t8 VALUES(957,459,965,608,678,'table tn8 row 17')
+
+statement ok
+INSERT INTO t7 VALUES(466,750,22,787,624,'table tn7 row 19')
+
+statement ok
+INSERT INTO t6 VALUES(128,461,480,186,588,'table tn6 row 13')
+
+statement ok
+INSERT INTO t1 VALUES(330,556,623,828,904,'table tn1 row 24')
+
+statement ok
+INSERT INTO t7 VALUES(89,422,243,805,816,'table tn7 row 20')
+
+statement ok
+INSERT INTO t3 VALUES(347,17,127,307,959,'table tn3 row 18')
+
+statement ok
+INSERT INTO t6 VALUES(531,290,25,729,503,'table tn6 row 14')
+
+statement ok
+INSERT INTO t6 VALUES(537,984,729,489,283,'table tn6 row 15')
+
+statement ok
+INSERT INTO t5 VALUES(196,91,697,401,807,'table tn5 row 15')
+
+statement ok
+INSERT INTO t7 VALUES(982,510,432,828,48,'table tn7 row 21')
+
+statement ok
+INSERT INTO t2 VALUES(80,820,756,8,706,'table tn2 row 15')
+
+statement ok
+INSERT INTO t2 VALUES(680,674,127,914,463,'table tn2 row 16')
+
+statement ok
+INSERT INTO t5 VALUES(320,759,293,738,311,'table tn5 row 16')
+
+statement ok
+INSERT INTO t7 VALUES(165,426,397,91,290,'table tn7 row 22')
+
+statement ok
+INSERT INTO t4 VALUES(81,924,720,212,185,'table tn4 row 16')
+
+statement ok
+INSERT INTO t8 VALUES(504,205,979,124,776,'table tn8 row 18')
+
+statement ok
+INSERT INTO t9 VALUES(17,239,332,744,267,'table tn9 row 12')
+
+statement ok
+INSERT INTO t9 VALUES(18,496,905,166,230,'table tn9 row 13')
+
+statement ok
+INSERT INTO t4 VALUES(778,587,393,317,290,'table tn4 row 17')
+
+statement ok
+INSERT INTO t5 VALUES(362,193,44,805,812,'table tn5 row 17')
+
+statement ok
+INSERT INTO t8 VALUES(563,259,762,761,44,'table tn8 row 19')
+
+statement ok
+INSERT INTO t9 VALUES(389,819,764,759,965,'table tn9 row 14')
+
+statement ok
+INSERT INTO t3 VALUES(70,685,963,1,145,'table tn3 row 19')
+
+statement ok
+INSERT INTO t1 VALUES(147,253,523,432,161,'table tn1 row 25')
+
+statement ok
+INSERT INTO t8 VALUES(913,182,908,474,46,'table tn8 row 20')
+
+statement ok
+INSERT INTO t9 VALUES(511,423,349,549,477,'table tn9 row 15')
+
+statement ok
+INSERT INTO t3 VALUES(822,665,77,483,526,'table tn3 row 20')
+
+statement ok
+INSERT INTO t5 VALUES(413,499,18,24,287,'table tn5 row 18')
+
+statement ok
+INSERT INTO t3 VALUES(30,382,750,737,951,'table tn3 row 21')
+
+statement ok
+INSERT INTO t8 VALUES(200,640,541,682,942,'table tn8 row 21')
+
+statement ok
+INSERT INTO t1 VALUES(283,981,172,899,299,'table tn1 row 26')
+
+statement ok
+INSERT INTO t3 VALUES(697,835,338,647,193,'table tn3 row 22')
+
+statement ok
+INSERT INTO t8 VALUES(637,228,149,269,947,'table tn8 row 22')
+
+statement ok
+INSERT INTO t6 VALUES(40,63,769,790,808,'table tn6 row 16')
+
+statement ok
+INSERT INTO t5 VALUES(445,934,809,752,386,'table tn5 row 19')
+
+statement ok
+INSERT INTO t3 VALUES(892,616,601,554,552,'table tn3 row 23')
+
+statement ok
+INSERT INTO t2 VALUES(785,90,141,886,788,'table tn2 row 17')
+
+statement ok
+INSERT INTO t1 VALUES(674,346,774,297,89,'table tn1 row 27')
+
+statement ok
+INSERT INTO t1 VALUES(363,280,805,141,737,'table tn1 row 28')
+
+statement ok
+INSERT INTO t6 VALUES(540,601,28,269,431,'table tn6 row 17')
+
+statement ok
+INSERT INTO t2 VALUES(709,605,878,448,781,'table tn2 row 18')
+
+statement ok
+INSERT INTO t8 VALUES(259,705,851,326,561,'table tn8 row 23')
+
+statement ok
+INSERT INTO t7 VALUES(195,221,305,296,301,'table tn7 row 23')
+
+statement ok
+INSERT INTO t1 VALUES(109,295,136,678,312,'table tn1 row 29')
+
+statement ok
+INSERT INTO t7 VALUES(876,655,249,590,976,'table tn7 row 24')
+
+statement ok
+INSERT INTO t5 VALUES(429,530,471,132,41,'table tn5 row 20')
+
+statement ok
+INSERT INTO t2 VALUES(279,846,779,351,223,'table tn2 row 19')
+
+statement ok
+INSERT INTO t3 VALUES(499,665,459,429,651,'table tn3 row 24')
+
+statement ok
+INSERT INTO t6 VALUES(973,421,270,151,809,'table tn6 row 18')
+
+statement ok
+INSERT INTO t4 VALUES(857,260,658,657,390,'table tn4 row 18')
+
+statement ok
+INSERT INTO t9 VALUES(964,783,64,855,653,'table tn9 row 16')
+
+statement ok
+INSERT INTO t2 VALUES(637,519,65,373,205,'table tn2 row 20')
+
+statement ok
+INSERT INTO t5 VALUES(917,424,152,437,585,'table tn5 row 21')
+
+statement ok
+INSERT INTO t9 VALUES(297,848,146,467,942,'table tn9 row 17')
+
+statement ok
+INSERT INTO t9 VALUES(747,789,252,226,426,'table tn9 row 18')
+
+statement ok
+INSERT INTO t4 VALUES(894,551,178,910,1,'table tn4 row 19')
+
+statement ok
+INSERT INTO t4 VALUES(723,660,238,349,767,'table tn4 row 20')
+
+statement ok
+INSERT INTO t2 VALUES(910,418,830,547,671,'table tn2 row 21')
+
+statement ok
+INSERT INTO t1 VALUES(853,993,775,213,779,'table tn1 row 30')
+
+statement ok
+INSERT INTO t5 VALUES(586,930,855,238,130,'table tn5 row 22')
+
+statement ok
+INSERT INTO t8 VALUES(254,964,692,48,149,'table tn8 row 24')
+
+statement ok
+INSERT INTO t3 VALUES(457,876,467,355,854,'table tn3 row 25')
+
+statement ok
+INSERT INTO t8 VALUES(250,761,775,339,179,'table tn8 row 25')
+
+statement ok
+INSERT INTO t9 VALUES(982,703,801,938,15,'table tn9 row 19')
+
+statement ok
+INSERT INTO t2 VALUES(544,113,688,351,983,'table tn2 row 22')
+
+statement ok
+INSERT INTO t7 VALUES(921,424,954,974,862,'table tn7 row 25')
+
+statement ok
+INSERT INTO t8 VALUES(443,642,599,781,440,'table tn8 row 26')
+
+statement ok
+INSERT INTO t6 VALUES(839,774,54,393,230,'table tn6 row 19')
+
+statement ok
+INSERT INTO t3 VALUES(996,713,887,520,25,'table tn3 row 26')
+
+statement ok
+INSERT INTO t1 VALUES(643,435,654,586,546,'table tn1 row 31')
+
+statement ok
+INSERT INTO t7 VALUES(35,764,174,594,288,'table tn7 row 26')
+
+statement ok
+INSERT INTO t4 VALUES(502,563,536,626,188,'table tn4 row 21')
+
+statement ok
+INSERT INTO t8 VALUES(864,624,821,667,956,'table tn8 row 27')
+
+statement ok
+INSERT INTO t8 VALUES(855,852,291,446,63,'table tn8 row 28')
+
+statement ok
+INSERT INTO t1 VALUES(380,255,36,990,667,'table tn1 row 32')
+
+statement ok
+INSERT INTO t7 VALUES(324,583,488,666,67,'table tn7 row 27')
+
+statement ok
+INSERT INTO t5 VALUES(335,897,222,343,589,'table tn5 row 23')
+
+statement ok
+INSERT INTO t4 VALUES(752,271,0,665,85,'table tn4 row 22')
+
+statement ok
+INSERT INTO t5 VALUES(330,860,437,555,899,'table tn5 row 24')
+
+statement ok
+INSERT INTO t2 VALUES(796,819,220,306,411,'table tn2 row 23')
+
+statement ok
+INSERT INTO t8 VALUES(5,405,461,330,384,'table tn8 row 29')
+
+statement ok
+INSERT INTO t6 VALUES(653,954,749,956,646,'table tn6 row 20')
+
+statement ok
+INSERT INTO t9 VALUES(263,210,171,922,61,'table tn9 row 20')
+
+statement ok
+INSERT INTO t5 VALUES(270,113,825,780,696,'table tn5 row 25')
+
+statement ok
+INSERT INTO t2 VALUES(590,270,123,389,647,'table tn2 row 24')
+
+statement ok
+INSERT INTO t7 VALUES(27,495,364,709,887,'table tn7 row 28')
+
+statement ok
+INSERT INTO t1 VALUES(732,42,905,175,625,'table tn1 row 33')
+
+statement ok
+INSERT INTO t6 VALUES(811,629,297,689,893,'table tn6 row 21')
+
+statement ok
+INSERT INTO t5 VALUES(190,69,185,910,727,'table tn5 row 26')
+
+statement ok
+INSERT INTO t5 VALUES(114,260,681,835,22,'table tn5 row 27')
+
+statement ok
+INSERT INTO t2 VALUES(508,170,444,723,965,'table tn2 row 25')
+
+statement ok
+INSERT INTO t5 VALUES(421,731,915,152,758,'table tn5 row 28')
+
+statement ok
+INSERT INTO t9 VALUES(463,26,87,602,263,'table tn9 row 21')
+
+statement ok
+INSERT INTO t3 VALUES(490,73,133,423,586,'table tn3 row 27')
+
+statement ok
+INSERT INTO t3 VALUES(899,240,863,825,319,'table tn3 row 28')
+
+statement ok
+INSERT INTO t1 VALUES(988,639,88,130,962,'table tn1 row 34')
+
+statement ok
+INSERT INTO t3 VALUES(637,549,476,645,401,'table tn3 row 29')
+
+statement ok
+INSERT INTO t2 VALUES(254,754,823,334,604,'table tn2 row 26')
+
+statement ok
+INSERT INTO t3 VALUES(935,58,701,2,892,'table tn3 row 30')
+
+statement ok
+INSERT INTO t5 VALUES(556,159,756,269,436,'table tn5 row 29')
+
+statement ok
+INSERT INTO t3 VALUES(341,677,555,363,975,'table tn3 row 31')
+
+statement ok
+INSERT INTO t3 VALUES(836,454,339,737,837,'table tn3 row 32')
+
+statement ok
+INSERT INTO t1 VALUES(862,682,272,949,772,'table tn1 row 35')
+
+statement ok
+INSERT INTO t2 VALUES(651,725,272,365,654,'table tn2 row 27')
+
+statement ok
+INSERT INTO t4 VALUES(243,402,723,680,123,'table tn4 row 23')
+
+statement ok
+INSERT INTO t3 VALUES(803,360,296,501,271,'table tn3 row 33')
+
+statement ok
+INSERT INTO t5 VALUES(319,685,101,1,758,'table tn5 row 30')
+
+statement ok
+INSERT INTO t8 VALUES(306,162,266,769,487,'table tn8 row 30')
+
+statement ok
+INSERT INTO t9 VALUES(685,446,992,790,542,'table tn9 row 22')
+
+statement ok
+INSERT INTO t4 VALUES(337,917,220,658,837,'table tn4 row 24')
+
+statement ok
+INSERT INTO t1 VALUES(451,525,690,346,880,'table tn1 row 36')
+
+statement ok
+INSERT INTO t2 VALUES(175,897,202,516,433,'table tn2 row 28')
+
+statement ok
+INSERT INTO t3 VALUES(380,932,890,364,260,'table tn3 row 34')
+
+statement ok
+INSERT INTO t2 VALUES(652,414,551,60,151,'table tn2 row 29')
+
+statement ok
+INSERT INTO t5 VALUES(447,629,149,360,155,'table tn5 row 31')
+
+statement ok
+INSERT INTO t5 VALUES(69,623,734,806,480,'table tn5 row 32')
+
+statement ok
+INSERT INTO t5 VALUES(730,989,351,667,522,'table tn5 row 33')
+
+statement ok
+INSERT INTO t8 VALUES(946,951,691,811,510,'table tn8 row 31')
+
+statement ok
+INSERT INTO t3 VALUES(965,977,823,168,932,'table tn3 row 35')
+
+statement ok
+INSERT INTO t4 VALUES(51,765,794,498,350,'table tn4 row 25')
+
+statement ok
+INSERT INTO t9 VALUES(41,262,39,495,657,'table tn9 row 23')
+
+statement ok
+INSERT INTO t5 VALUES(757,412,598,521,72,'table tn5 row 34')
+
+statement ok
+INSERT INTO t9 VALUES(830,524,687,665,804,'table tn9 row 24')
+
+statement ok
+INSERT INTO t4 VALUES(260,707,301,653,737,'table tn4 row 26')
+
+statement ok
+INSERT INTO t8 VALUES(952,269,448,14,272,'table tn8 row 32')
+
+statement ok
+INSERT INTO t1 VALUES(918,681,152,416,268,'table tn1 row 37')
+
+statement ok
+INSERT INTO t3 VALUES(218,701,885,17,281,'table tn3 row 36')
+
+statement ok
+INSERT INTO t9 VALUES(694,893,351,224,30,'table tn9 row 25')
+
+statement ok
+INSERT INTO t4 VALUES(509,434,725,31,698,'table tn4 row 27')
+
+statement ok
+INSERT INTO t8 VALUES(90,656,284,494,221,'table tn8 row 33')
+
+statement ok
+INSERT INTO t7 VALUES(884,129,780,108,254,'table tn7 row 29')
+
+statement ok
+INSERT INTO t4 VALUES(540,608,749,706,349,'table tn4 row 28')
+
+statement ok
+INSERT INTO t6 VALUES(222,834,434,172,345,'table tn6 row 22')
+
+statement ok
+INSERT INTO t7 VALUES(649,813,944,765,903,'table tn7 row 30')
+
+statement ok
+INSERT INTO t5 VALUES(18,782,824,938,902,'table tn5 row 35')
+
+statement ok
+INSERT INTO t7 VALUES(691,409,498,114,122,'table tn7 row 31')
+
+statement ok
+INSERT INTO t3 VALUES(145,482,299,743,829,'table tn3 row 37')
+
+statement ok
+INSERT INTO t1 VALUES(337,462,3,407,72,'table tn1 row 38')
+
+statement ok
+INSERT INTO t3 VALUES(34,166,134,541,145,'table tn3 row 38')
+
+statement ok
+INSERT INTO t1 VALUES(268,594,419,265,815,'table tn1 row 39')
+
+statement ok
+INSERT INTO t9 VALUES(326,880,253,808,647,'table tn9 row 26')
+
+statement ok
+INSERT INTO t4 VALUES(160,220,127,246,885,'table tn4 row 29')
+
+statement ok
+INSERT INTO t4 VALUES(621,538,344,661,739,'table tn4 row 30')
+
+statement ok
+INSERT INTO t6 VALUES(966,276,807,911,847,'table tn6 row 23')
+
+statement ok
+INSERT INTO t2 VALUES(545,35,268,621,579,'table tn2 row 30')
+
+statement ok
+INSERT INTO t2 VALUES(315,532,992,265,564,'table tn2 row 31')
+
+statement ok
+INSERT INTO t2 VALUES(159,414,967,19,118,'table tn2 row 32')
+
+statement ok
+INSERT INTO t2 VALUES(445,279,511,404,721,'table tn2 row 33')
+
+statement ok
+INSERT INTO t2 VALUES(245,329,247,860,73,'table tn2 row 34')
+
+statement ok
+INSERT INTO t6 VALUES(653,290,504,129,915,'table tn6 row 24')
+
+statement ok
+INSERT INTO t4 VALUES(469,829,513,568,9,'table tn4 row 31')
+
+statement ok
+INSERT INTO t6 VALUES(861,906,328,197,274,'table tn6 row 25')
+
+statement ok
+INSERT INTO t6 VALUES(821,507,751,35,257,'table tn6 row 26')
+
+statement ok
+INSERT INTO t9 VALUES(177,926,531,682,486,'table tn9 row 27')
+
+statement ok
+INSERT INTO t2 VALUES(718,357,657,241,510,'table tn2 row 35')
+
+statement ok
+INSERT INTO t7 VALUES(167,340,389,436,168,'table tn7 row 32')
+
+statement ok
+INSERT INTO t1 VALUES(864,75,771,47,255,'table tn1 row 40')
+
+statement ok
+INSERT INTO t8 VALUES(314,8,720,883,175,'table tn8 row 34')
+
+statement ok
+INSERT INTO t6 VALUES(971,710,561,463,241,'table tn6 row 27')
+
+statement ok
+INSERT INTO t2 VALUES(91,73,894,682,147,'table tn2 row 36')
+
+statement ok
+INSERT INTO t2 VALUES(574,776,148,931,621,'table tn2 row 37')
+
+statement ok
+INSERT INTO t8 VALUES(15,313,260,179,64,'table tn8 row 35')
+
+statement ok
+INSERT INTO t4 VALUES(605,826,44,442,38,'table tn4 row 32')
+
+statement ok
+INSERT INTO t8 VALUES(701,253,683,456,866,'table tn8 row 36')
+
+statement ok
+INSERT INTO t7 VALUES(854,924,78,939,234,'table tn7 row 33')
+
+statement ok
+INSERT INTO t3 VALUES(337,407,860,115,467,'table tn3 row 39')
+
+statement ok
+INSERT INTO t7 VALUES(134,804,435,442,988,'table tn7 row 34')
+
+statement ok
+INSERT INTO t8 VALUES(920,803,79,511,203,'table tn8 row 37')
+
+statement ok
+INSERT INTO t3 VALUES(727,57,220,711,108,'table tn3 row 40')
+
+statement ok
+INSERT INTO t1 VALUES(492,26,534,712,855,'table tn1 row 41')
+
+statement ok
+INSERT INTO t9 VALUES(660,228,224,554,35,'table tn9 row 28')
+
+statement ok
+INSERT INTO t2 VALUES(9,501,372,153,16,'table tn2 row 38')
+
+statement ok
+INSERT INTO t3 VALUES(720,295,84,635,135,'table tn3 row 41')
+
+statement ok
+INSERT INTO t4 VALUES(982,627,581,988,381,'table tn4 row 33')
+
+statement ok
+INSERT INTO t4 VALUES(625,35,752,376,29,'table tn4 row 34')
+
+statement ok
+INSERT INTO t9 VALUES(924,50,853,145,699,'table tn9 row 29')
+
+statement ok
+INSERT INTO t8 VALUES(591,992,705,542,548,'table tn8 row 38')
+
+statement ok
+INSERT INTO t5 VALUES(34,82,721,309,729,'table tn5 row 36')
+
+statement ok
+INSERT INTO t4 VALUES(152,40,208,950,557,'table tn4 row 35')
+
+statement ok
+INSERT INTO t1 VALUES(460,633,390,679,523,'table tn1 row 42')
+
+statement ok
+INSERT INTO t3 VALUES(751,350,477,238,592,'table tn3 row 42')
+
+statement ok
+INSERT INTO t8 VALUES(564,244,275,631,204,'table tn8 row 39')
+
+statement ok
+INSERT INTO t4 VALUES(423,635,767,409,835,'table tn4 row 36')
+
+statement ok
+INSERT INTO t9 VALUES(474,868,767,268,799,'table tn9 row 30')
+
+statement ok
+INSERT INTO t4 VALUES(235,982,153,583,273,'table tn4 row 37')
+
+statement ok
+INSERT INTO t5 VALUES(392,234,544,883,737,'table tn5 row 37')
+
+statement ok
+INSERT INTO t1 VALUES(604,788,681,121,443,'table tn1 row 43')
+
+statement ok
+INSERT INTO t9 VALUES(356,15,37,142,694,'table tn9 row 31')
+
+statement ok
+INSERT INTO t2 VALUES(93,177,933,209,682,'table tn2 row 39')
+
+statement ok
+INSERT INTO t8 VALUES(328,963,61,845,846,'table tn8 row 40')
+
+statement ok
+INSERT INTO t1 VALUES(668,303,388,412,51,'table tn1 row 44')
+
+statement ok
+INSERT INTO t1 VALUES(517,670,204,654,463,'table tn1 row 45')
+
+statement ok
+INSERT INTO t6 VALUES(405,350,864,931,90,'table tn6 row 28')
+
+statement ok
+INSERT INTO t6 VALUES(452,226,122,924,585,'table tn6 row 29')
+
+statement ok
+INSERT INTO t4 VALUES(72,603,783,309,163,'table tn4 row 38')
+
+statement ok
+INSERT INTO t5 VALUES(297,390,668,782,522,'table tn5 row 38')
+
+statement ok
+INSERT INTO t5 VALUES(335,143,747,769,143,'table tn5 row 39')
+
+statement ok
+INSERT INTO t8 VALUES(153,696,299,494,295,'table tn8 row 41')
+
+statement ok
+INSERT INTO t8 VALUES(359,145,961,96,233,'table tn8 row 42')
+
+statement ok
+INSERT INTO t6 VALUES(66,449,123,734,554,'table tn6 row 30')
+
+statement ok
+INSERT INTO t9 VALUES(815,122,935,601,858,'table tn9 row 32')
+
+statement ok
+INSERT INTO t5 VALUES(667,320,797,495,232,'table tn5 row 40')
+
+statement ok
+INSERT INTO t4 VALUES(451,735,832,25,141,'table tn4 row 39')
+
+statement ok
+INSERT INTO t9 VALUES(378,13,751,25,744,'table tn9 row 33')
+
+statement ok
+INSERT INTO t3 VALUES(197,273,692,102,239,'table tn3 row 43')
+
+statement ok
+INSERT INTO t8 VALUES(882,219,866,651,333,'table tn8 row 43')
+
+statement ok
+INSERT INTO t5 VALUES(878,774,158,282,437,'table tn5 row 41')
+
+statement ok
+INSERT INTO t9 VALUES(535,864,955,568,264,'table tn9 row 34')
+
+statement ok
+INSERT INTO t2 VALUES(588,90,137,723,923,'table tn2 row 40')
+
+statement ok
+INSERT INTO t7 VALUES(795,878,661,457,98,'table tn7 row 35')
+
+statement ok
+INSERT INTO t4 VALUES(386,903,964,736,103,'table tn4 row 40')
+
+statement ok
+INSERT INTO t5 VALUES(163,292,348,321,270,'table tn5 row 42')
+
+statement ok
+INSERT INTO t1 VALUES(371,49,871,275,146,'table tn1 row 46')
+
+statement ok
+INSERT INTO t9 VALUES(488,595,101,161,819,'table tn9 row 35')
+
+statement ok
+INSERT INTO t5 VALUES(837,433,729,787,558,'table tn5 row 43')
+
+statement ok
+INSERT INTO t3 VALUES(591,41,452,403,807,'table tn3 row 44')
+
+statement ok
+INSERT INTO t1 VALUES(358,278,343,655,766,'table tn1 row 47')
+
+statement ok
+INSERT INTO t5 VALUES(710,393,868,792,610,'table tn5 row 44')
+
+statement ok
+INSERT INTO t4 VALUES(107,708,773,820,592,'table tn4 row 41')
+
+statement ok
+INSERT INTO t8 VALUES(388,175,943,862,904,'table tn8 row 44')
+
+statement ok
+INSERT INTO t4 VALUES(558,442,712,136,465,'table tn4 row 42')
+
+statement ok
+INSERT INTO t2 VALUES(371,635,22,669,428,'table tn2 row 41')
+
+statement ok
+INSERT INTO t6 VALUES(787,967,216,581,883,'table tn6 row 31')
+
+statement ok
+INSERT INTO t7 VALUES(500,220,341,671,4,'table tn7 row 36')
+
+statement ok
+INSERT INTO t2 VALUES(324,585,344,260,228,'table tn2 row 42')
+
+statement ok
+INSERT INTO t1 VALUES(268,563,387,571,733,'table tn1 row 48')
+
+statement ok
+INSERT INTO t3 VALUES(105,122,641,133,365,'table tn3 row 45')
+
+statement ok
+INSERT INTO t1 VALUES(406,266,787,955,695,'table tn1 row 49')
+
+statement ok
+INSERT INTO t8 VALUES(848,386,187,683,761,'table tn8 row 45')
+
+statement ok
+INSERT INTO t2 VALUES(1,968,61,10,696,'table tn2 row 43')
+
+statement ok
+INSERT INTO t2 VALUES(769,168,150,806,777,'table tn2 row 44')
+
+statement ok
+INSERT INTO t8 VALUES(241,773,647,767,455,'table tn8 row 46')
+
+statement ok
+INSERT INTO t8 VALUES(327,308,419,482,635,'table tn8 row 47')
+
+statement ok
+INSERT INTO t3 VALUES(282,411,792,428,119,'table tn3 row 46')
+
+statement ok
+INSERT INTO t3 VALUES(548,874,372,988,231,'table tn3 row 47')
+
+statement ok
+INSERT INTO t4 VALUES(579,961,345,794,300,'table tn4 row 43')
+
+statement ok
+INSERT INTO t8 VALUES(672,211,789,580,736,'table tn8 row 48')
+
+statement ok
+INSERT INTO t3 VALUES(162,266,809,944,547,'table tn3 row 48')
+
+statement ok
+INSERT INTO t8 VALUES(514,603,229,512,811,'table tn8 row 49')
+
+statement ok
+INSERT INTO t5 VALUES(544,878,31,779,885,'table tn5 row 45')
+
+statement ok
+INSERT INTO t2 VALUES(779,938,449,836,427,'table tn2 row 45')
+
+statement ok
+INSERT INTO t1 VALUES(866,48,608,922,531,'table tn1 row 50')
+
+statement ok
+INSERT INTO t2 VALUES(773,275,806,977,852,'table tn2 row 46')
+
+statement ok
+INSERT INTO t5 VALUES(921,657,894,557,772,'table tn5 row 46')
+
+statement ok
+INSERT INTO t5 VALUES(174,526,56,479,725,'table tn5 row 47')
+
+statement ok
+INSERT INTO t9 VALUES(841,913,569,965,947,'table tn9 row 36')
+
+statement ok
+INSERT INTO t8 VALUES(99,647,790,463,608,'table tn8 row 50')
+
+statement ok
+INSERT INTO t8 VALUES(402,542,168,735,620,'table tn8 row 51')
+
+statement ok
+INSERT INTO t1 VALUES(738,569,885,105,89,'table tn1 row 51')
+
+statement ok
+INSERT INTO t1 VALUES(544,233,617,55,12,'table tn1 row 52')
+
+statement ok
+INSERT INTO t6 VALUES(870,575,12,974,495,'table tn6 row 32')
+
+statement ok
+INSERT INTO t6 VALUES(740,0,11,271,574,'table tn6 row 33')
+
+statement ok
+INSERT INTO t6 VALUES(240,158,282,256,523,'table tn6 row 34')
+
+statement ok
+INSERT INTO t1 VALUES(591,94,259,349,402,'table tn1 row 53')
+
+statement ok
+INSERT INTO t2 VALUES(669,796,292,790,445,'table tn2 row 47')
+
+statement ok
+INSERT INTO t6 VALUES(45,390,992,667,707,'table tn6 row 35')
+
+statement ok
+INSERT INTO t1 VALUES(461,652,864,750,430,'table tn1 row 54')
+
+statement ok
+INSERT INTO t5 VALUES(602,391,489,271,104,'table tn5 row 48')
+
+statement ok
+INSERT INTO t7 VALUES(744,938,260,572,663,'table tn7 row 37')
+
+statement ok
+INSERT INTO t1 VALUES(953,254,765,902,96,'table tn1 row 55')
+
+statement ok
+INSERT INTO t2 VALUES(139,799,575,263,322,'table tn2 row 48')
+
+statement ok
+INSERT INTO t5 VALUES(522,971,797,263,640,'table tn5 row 49')
+
+statement ok
+INSERT INTO t2 VALUES(253,676,560,233,938,'table tn2 row 49')
+
+statement ok
+INSERT INTO t9 VALUES(429,667,601,95,383,'table tn9 row 37')
+
+statement ok
+INSERT INTO t3 VALUES(566,146,272,582,690,'table tn3 row 49')
+
+statement ok
+INSERT INTO t5 VALUES(180,26,485,33,708,'table tn5 row 50')
+
+statement ok
+INSERT INTO t6 VALUES(129,350,832,929,77,'table tn6 row 36')
+
+statement ok
+INSERT INTO t6 VALUES(359,0,942,376,798,'table tn6 row 37')
+
+statement ok
+INSERT INTO t5 VALUES(599,661,147,4,18,'table tn5 row 51')
+
+statement ok
+INSERT INTO t5 VALUES(683,98,678,965,621,'table tn5 row 52')
+
+statement ok
+INSERT INTO t4 VALUES(605,184,2,507,760,'table tn4 row 44')
+
+statement ok
+INSERT INTO t4 VALUES(170,58,188,449,480,'table tn4 row 45')
+
+statement ok
+INSERT INTO t9 VALUES(764,549,515,161,368,'table tn9 row 38')
+
+statement ok
+INSERT INTO t7 VALUES(707,503,38,177,955,'table tn7 row 38')
+
+statement ok
+INSERT INTO t3 VALUES(262,810,549,950,249,'table tn3 row 50')
+
+statement ok
+INSERT INTO t3 VALUES(376,860,826,273,425,'table tn3 row 51')
+
+statement ok
+INSERT INTO t6 VALUES(414,993,415,846,601,'table tn6 row 38')
+
+statement ok
+INSERT INTO t9 VALUES(251,456,836,919,978,'table tn9 row 39')
+
+statement ok
+INSERT INTO t7 VALUES(267,837,648,397,39,'table tn7 row 39')
+
+statement ok
+INSERT INTO t6 VALUES(366,583,718,869,255,'table tn6 row 39')
+
+statement ok
+INSERT INTO t7 VALUES(699,813,482,902,587,'table tn7 row 40')
+
+statement ok
+INSERT INTO t9 VALUES(553,211,793,878,255,'table tn9 row 40')
+
+statement ok
+INSERT INTO t9 VALUES(5,142,222,818,873,'table tn9 row 41')
+
+statement ok
+INSERT INTO t1 VALUES(161,754,15,947,671,'table tn1 row 56')
+
+statement ok
+INSERT INTO t2 VALUES(802,812,27,541,434,'table tn2 row 50')
+
+statement ok
+INSERT INTO t4 VALUES(271,810,483,491,12,'table tn4 row 46')
+
+statement ok
+INSERT INTO t6 VALUES(300,267,34,277,95,'table tn6 row 40')
+
+statement ok
+INSERT INTO t9 VALUES(559,66,811,235,383,'table tn9 row 42')
+
+statement ok
+INSERT INTO t1 VALUES(880,593,626,900,171,'table tn1 row 57')
+
+statement ok
+INSERT INTO t7 VALUES(916,460,180,702,552,'table tn7 row 41')
+
+statement ok
+INSERT INTO t7 VALUES(231,66,981,620,503,'table tn7 row 42')
+
+statement ok
+INSERT INTO t6 VALUES(436,880,513,613,24,'table tn6 row 41')
+
+statement ok
+INSERT INTO t1 VALUES(145,579,230,818,328,'table tn1 row 58')
+
+statement ok
+INSERT INTO t7 VALUES(995,541,855,276,302,'table tn7 row 43')
+
+statement ok
+INSERT INTO t3 VALUES(608,211,439,46,765,'table tn3 row 52')
+
+statement ok
+INSERT INTO t2 VALUES(123,592,854,598,499,'table tn2 row 51')
+
+statement ok
+INSERT INTO t9 VALUES(683,16,863,591,133,'table tn9 row 43')
+
+statement ok
+INSERT INTO t3 VALUES(515,566,898,515,848,'table tn3 row 53')
+
+statement ok
+INSERT INTO t4 VALUES(355,267,609,306,931,'table tn4 row 47')
+
+statement ok
+INSERT INTO t5 VALUES(615,326,941,155,150,'table tn5 row 53')
+
+statement ok
+INSERT INTO t1 VALUES(963,879,69,457,558,'table tn1 row 59')
+
+statement ok
+INSERT INTO t1 VALUES(895,803,607,643,838,'table tn1 row 60')
+
+statement ok
+INSERT INTO t1 VALUES(338,115,531,427,539,'table tn1 row 61')
+
+statement ok
+INSERT INTO t7 VALUES(773,798,906,772,462,'table tn7 row 44')
+
+statement ok
+INSERT INTO t6 VALUES(564,974,242,2,100,'table tn6 row 42')
+
+statement ok
+INSERT INTO t8 VALUES(579,352,150,756,933,'table tn8 row 52')
+
+statement ok
+INSERT INTO t5 VALUES(958,205,960,919,888,'table tn5 row 54')
+
+statement ok
+INSERT INTO t5 VALUES(319,544,3,745,702,'table tn5 row 55')
+
+statement ok
+INSERT INTO t9 VALUES(28,348,254,959,195,'table tn9 row 44')
+
+statement ok
+INSERT INTO t4 VALUES(948,888,482,60,38,'table tn4 row 48')
+
+statement ok
+INSERT INTO t7 VALUES(277,896,781,192,975,'table tn7 row 45')
+
+statement ok
+INSERT INTO t8 VALUES(47,366,249,93,488,'table tn8 row 53')
+
+statement ok
+INSERT INTO t5 VALUES(867,861,856,565,34,'table tn5 row 56')
+
+statement ok
+INSERT INTO t7 VALUES(158,949,92,265,782,'table tn7 row 46')
+
+statement ok
+INSERT INTO t7 VALUES(863,276,931,28,154,'table tn7 row 47')
+
+statement ok
+INSERT INTO t7 VALUES(97,396,813,399,408,'table tn7 row 48')
+
+statement ok
+INSERT INTO t4 VALUES(151,860,948,356,217,'table tn4 row 49')
+
+statement ok
+INSERT INTO t5 VALUES(696,336,649,369,511,'table tn5 row 57')
+
+statement ok
+INSERT INTO t2 VALUES(751,317,692,398,307,'table tn2 row 52')
+
+statement ok
+INSERT INTO t5 VALUES(821,771,625,810,184,'table tn5 row 58')
+
+statement ok
+INSERT INTO t5 VALUES(334,772,819,806,749,'table tn5 row 59')
+
+statement ok
+INSERT INTO t3 VALUES(784,246,966,336,814,'table tn3 row 54')
+
+statement ok
+INSERT INTO t4 VALUES(589,979,201,781,296,'table tn4 row 50')
+
+statement ok
+INSERT INTO t1 VALUES(20,696,639,717,117,'table tn1 row 62')
+
+statement ok
+INSERT INTO t5 VALUES(800,502,989,855,364,'table tn5 row 60')
+
+statement ok
+INSERT INTO t2 VALUES(869,966,902,377,114,'table tn2 row 53')
+
+statement ok
+INSERT INTO t1 VALUES(637,404,548,376,125,'table tn1 row 63')
+
+statement ok
+INSERT INTO t7 VALUES(180,52,725,831,488,'table tn7 row 49')
+
+statement ok
+INSERT INTO t5 VALUES(513,716,602,520,995,'table tn5 row 61')
+
+statement ok
+INSERT INTO t7 VALUES(720,781,887,673,827,'table tn7 row 50')
+
+statement ok
+INSERT INTO t5 VALUES(54,717,805,772,716,'table tn5 row 62')
+
+statement ok
+INSERT INTO t5 VALUES(675,705,818,276,923,'table tn5 row 63')
+
+statement ok
+INSERT INTO t9 VALUES(14,361,526,86,934,'table tn9 row 45')
+
+statement ok
+INSERT INTO t6 VALUES(104,905,187,974,634,'table tn6 row 43')
+
+statement ok
+INSERT INTO t6 VALUES(386,243,430,196,74,'table tn6 row 44')
+
+statement ok
+INSERT INTO t3 VALUES(549,381,929,149,550,'table tn3 row 55')
+
+statement ok
+INSERT INTO t7 VALUES(736,717,14,885,506,'table tn7 row 51')
+
+statement ok
+INSERT INTO t4 VALUES(474,678,948,968,63,'table tn4 row 51')
+
+statement ok
+INSERT INTO t7 VALUES(90,306,238,139,499,'table tn7 row 52')
+
+statement ok
+INSERT INTO t4 VALUES(447,653,703,983,151,'table tn4 row 52')
+
+statement ok
+INSERT INTO t5 VALUES(476,531,86,514,154,'table tn5 row 64')
+
+statement ok
+INSERT INTO t2 VALUES(775,545,46,750,899,'table tn2 row 54')
+
+statement ok
+INSERT INTO t9 VALUES(149,410,843,388,723,'table tn9 row 46')
+
+statement ok
+INSERT INTO t9 VALUES(258,326,487,305,854,'table tn9 row 47')
+
+statement ok
+INSERT INTO t3 VALUES(594,814,146,650,578,'table tn3 row 56')
+
+statement ok
+INSERT INTO t2 VALUES(10,278,193,317,282,'table tn2 row 55')
+
+statement ok
+INSERT INTO t3 VALUES(895,456,149,895,596,'table tn3 row 57')
+
+statement ok
+INSERT INTO t7 VALUES(350,923,764,524,793,'table tn7 row 53')
+
+statement ok
+INSERT INTO t9 VALUES(567,236,800,264,968,'table tn9 row 48')
+
+statement ok
+INSERT INTO t4 VALUES(367,498,667,236,312,'table tn4 row 53')
+
+statement ok
+INSERT INTO t1 VALUES(981,440,416,187,135,'table tn1 row 64')
+
+statement ok
+INSERT INTO t5 VALUES(960,846,927,542,499,'table tn5 row 65')
+
+statement ok
+INSERT INTO t4 VALUES(159,94,873,881,179,'table tn4 row 54')
+
+statement ok
+INSERT INTO t3 VALUES(12,203,10,720,393,'table tn3 row 58')
+
+statement ok
+INSERT INTO t2 VALUES(760,820,360,86,953,'table tn2 row 56')
+
+statement ok
+INSERT INTO t3 VALUES(651,710,490,841,254,'table tn3 row 59')
+
+statement ok
+INSERT INTO t6 VALUES(672,604,411,2,631,'table tn6 row 45')
+
+statement ok
+INSERT INTO t3 VALUES(143,145,656,826,977,'table tn3 row 60')
+
+statement ok
+INSERT INTO t3 VALUES(129,340,317,74,794,'table tn3 row 61')
+
+statement ok
+INSERT INTO t5 VALUES(81,855,130,369,440,'table tn5 row 66')
+
+statement ok
+INSERT INTO t3 VALUES(364,159,777,850,466,'table tn3 row 62')
+
+statement ok
+INSERT INTO t9 VALUES(218,136,451,745,837,'table tn9 row 49')
+
+statement ok
+INSERT INTO t3 VALUES(181,577,492,708,876,'table tn3 row 63')
+
+statement ok
+INSERT INTO t8 VALUES(822,677,297,422,186,'table tn8 row 54')
+
+statement ok
+INSERT INTO t7 VALUES(158,506,102,506,851,'table tn7 row 54')
+
+statement ok
+INSERT INTO t7 VALUES(748,263,795,226,508,'table tn7 row 55')
+
+statement ok
+INSERT INTO t6 VALUES(62,223,146,457,747,'table tn6 row 46')
+
+statement ok
+INSERT INTO t3 VALUES(135,437,368,118,218,'table tn3 row 64')
+
+statement ok
+INSERT INTO t4 VALUES(919,700,433,524,631,'table tn4 row 55')
+
+statement ok
+INSERT INTO t4 VALUES(31,938,299,943,763,'table tn4 row 56')
+
+statement ok
+INSERT INTO t9 VALUES(56,171,643,660,107,'table tn9 row 50')
+
+statement ok
+INSERT INTO t8 VALUES(883,52,381,391,416,'table tn8 row 55')
+
+statement ok
+INSERT INTO t3 VALUES(776,534,360,560,459,'table tn3 row 65')
+
+statement ok
+INSERT INTO t7 VALUES(925,720,857,526,455,'table tn7 row 56')
+
+statement ok
+INSERT INTO t8 VALUES(359,487,427,610,242,'table tn8 row 56')
+
+statement ok
+INSERT INTO t4 VALUES(448,295,860,522,35,'table tn4 row 57')
+
+statement ok
+INSERT INTO t4 VALUES(422,593,297,197,511,'table tn4 row 58')
+
+statement ok
+INSERT INTO t8 VALUES(184,906,648,370,476,'table tn8 row 57')
+
+statement ok
+INSERT INTO t2 VALUES(805,818,87,315,783,'table tn2 row 57')
+
+statement ok
+INSERT INTO t8 VALUES(807,806,154,161,617,'table tn8 row 58')
+
+statement ok
+INSERT INTO t8 VALUES(183,563,321,690,972,'table tn8 row 59')
+
+statement ok
+INSERT INTO t8 VALUES(628,493,513,541,578,'table tn8 row 60')
+
+statement ok
+INSERT INTO t6 VALUES(1,351,424,729,633,'table tn6 row 47')
+
+statement ok
+INSERT INTO t8 VALUES(954,741,935,814,632,'table tn8 row 61')
+
+statement ok
+INSERT INTO t1 VALUES(551,662,976,381,558,'table tn1 row 65')
+
+statement ok
+INSERT INTO t4 VALUES(580,243,619,146,719,'table tn4 row 59')
+
+statement ok
+INSERT INTO t7 VALUES(593,407,553,485,282,'table tn7 row 57')
+
+statement ok
+INSERT INTO t5 VALUES(369,403,155,789,944,'table tn5 row 67')
+
+statement ok
+INSERT INTO t9 VALUES(240,688,232,283,418,'table tn9 row 51')
+
+statement ok
+INSERT INTO t9 VALUES(611,912,323,912,737,'table tn9 row 52')
+
+statement ok
+INSERT INTO t7 VALUES(130,120,98,395,689,'table tn7 row 58')
+
+statement ok
+INSERT INTO t3 VALUES(265,302,73,913,187,'table tn3 row 66')
+
+statement ok
+INSERT INTO t5 VALUES(267,665,628,419,894,'table tn5 row 68')
+
+statement ok
+INSERT INTO t6 VALUES(255,541,975,674,154,'table tn6 row 48')
+
+statement ok
+INSERT INTO t9 VALUES(78,827,526,360,801,'table tn9 row 53')
+
+statement ok
+INSERT INTO t2 VALUES(2,326,283,23,366,'table tn2 row 58')
+
+statement ok
+INSERT INTO t3 VALUES(98,317,117,247,318,'table tn3 row 67')
+
+statement ok
+INSERT INTO t7 VALUES(592,280,688,539,436,'table tn7 row 59')
+
+statement ok
+INSERT INTO t7 VALUES(114,191,419,777,344,'table tn7 row 60')
+
+statement ok
+INSERT INTO t5 VALUES(332,161,756,492,554,'table tn5 row 69')
+
+statement ok
+INSERT INTO t1 VALUES(637,282,805,874,158,'table tn1 row 66')
+
+statement ok
+INSERT INTO t8 VALUES(474,958,136,936,199,'table tn8 row 62')
+
+statement ok
+INSERT INTO t9 VALUES(824,214,98,688,944,'table tn9 row 54')
+
+statement ok
+INSERT INTO t2 VALUES(297,226,582,404,815,'table tn2 row 59')
+
+statement ok
+INSERT INTO t7 VALUES(439,360,948,801,462,'table tn7 row 61')
+
+statement ok
+INSERT INTO t9 VALUES(847,525,884,553,149,'table tn9 row 55')
+
+statement ok
+INSERT INTO t7 VALUES(416,308,376,183,432,'table tn7 row 62')
+
+statement ok
+INSERT INTO t6 VALUES(706,739,938,797,175,'table tn6 row 49')
+
+statement ok
+INSERT INTO t8 VALUES(841,702,563,344,700,'table tn8 row 63')
+
+statement ok
+INSERT INTO t9 VALUES(72,77,370,899,117,'table tn9 row 56')
+
+statement ok
+INSERT INTO t3 VALUES(971,236,641,967,265,'table tn3 row 68')
+
+statement ok
+INSERT INTO t6 VALUES(818,490,441,405,654,'table tn6 row 50')
+
+statement ok
+INSERT INTO t8 VALUES(650,34,501,630,980,'table tn8 row 64')
+
+statement ok
+INSERT INTO t9 VALUES(115,64,95,439,621,'table tn9 row 57')
+
+statement ok
+INSERT INTO t4 VALUES(139,294,993,44,312,'table tn4 row 60')
+
+statement ok
+INSERT INTO t2 VALUES(660,353,728,215,162,'table tn2 row 60')
+
+statement ok
+INSERT INTO t3 VALUES(559,649,584,283,83,'table tn3 row 69')
+
+statement ok
+INSERT INTO t4 VALUES(747,849,728,328,778,'table tn4 row 61')
+
+statement ok
+INSERT INTO t7 VALUES(715,612,41,325,816,'table tn7 row 63')
+
+statement ok
+INSERT INTO t4 VALUES(105,319,984,482,792,'table tn4 row 62')
+
+statement ok
+INSERT INTO t4 VALUES(408,982,157,546,617,'table tn4 row 63')
+
+statement ok
+INSERT INTO t4 VALUES(981,607,904,55,482,'table tn4 row 64')
+
+statement ok
+INSERT INTO t7 VALUES(75,517,142,118,184,'table tn7 row 64')
+
+statement ok
+INSERT INTO t6 VALUES(85,214,637,560,511,'table tn6 row 51')
+
+statement ok
+INSERT INTO t4 VALUES(373,276,273,997,122,'table tn4 row 65')
+
+statement ok
+INSERT INTO t6 VALUES(233,229,500,855,673,'table tn6 row 52')
+
+statement ok
+INSERT INTO t9 VALUES(953,312,278,628,486,'table tn9 row 58')
+
+statement ok
+INSERT INTO t1 VALUES(4,738,685,618,956,'table tn1 row 67')
+
+statement ok
+INSERT INTO t2 VALUES(874,504,337,158,125,'table tn2 row 61')
+
+statement ok
+INSERT INTO t1 VALUES(498,944,393,17,997,'table tn1 row 68')
+
+statement ok
+INSERT INTO t5 VALUES(685,609,250,855,258,'table tn5 row 70')
+
+statement ok
+INSERT INTO t7 VALUES(22,979,557,296,827,'table tn7 row 65')
+
+statement ok
+INSERT INTO t2 VALUES(283,784,900,790,707,'table tn2 row 62')
+
+statement ok
+INSERT INTO t3 VALUES(614,113,455,270,192,'table tn3 row 70')
+
+statement ok
+INSERT INTO t5 VALUES(89,230,820,413,689,'table tn5 row 71')
+
+statement ok
+INSERT INTO t1 VALUES(879,37,553,519,254,'table tn1 row 69')
+
+statement ok
+INSERT INTO t2 VALUES(944,93,725,488,688,'table tn2 row 63')
+
+statement ok
+INSERT INTO t2 VALUES(735,161,140,873,659,'table tn2 row 64')
+
+statement ok
+INSERT INTO t5 VALUES(853,26,261,98,561,'table tn5 row 72')
+
+statement ok
+INSERT INTO t3 VALUES(101,983,954,809,211,'table tn3 row 71')
+
+statement ok
+INSERT INTO t4 VALUES(281,288,752,549,600,'table tn4 row 66')
+
+statement ok
+INSERT INTO t8 VALUES(472,397,375,835,349,'table tn8 row 65')
+
+statement ok
+INSERT INTO t4 VALUES(29,480,971,366,48,'table tn4 row 67')
+
+statement ok
+INSERT INTO t1 VALUES(767,447,246,798,546,'table tn1 row 70')
+
+statement ok
+INSERT INTO t1 VALUES(584,828,788,726,763,'table tn1 row 71')
+
+statement ok
+INSERT INTO t6 VALUES(522,511,177,822,5,'table tn6 row 53')
+
+statement ok
+INSERT INTO t6 VALUES(33,262,961,458,67,'table tn6 row 54')
+
+statement ok
+INSERT INTO t2 VALUES(691,543,83,854,505,'table tn2 row 65')
+
+statement ok
+INSERT INTO t9 VALUES(821,122,857,694,445,'table tn9 row 59')
+
+statement ok
+INSERT INTO t5 VALUES(342,744,50,937,187,'table tn5 row 73')
+
+statement ok
+INSERT INTO t7 VALUES(865,159,807,988,127,'table tn7 row 66')
+
+statement ok
+INSERT INTO t3 VALUES(992,202,75,164,178,'table tn3 row 72')
+
+statement ok
+INSERT INTO t9 VALUES(215,125,894,316,477,'table tn9 row 60')
+
+statement ok
+INSERT INTO t8 VALUES(171,155,656,761,310,'table tn8 row 66')
+
+statement ok
+INSERT INTO t8 VALUES(794,98,563,916,485,'table tn8 row 67')
+
+statement ok
+INSERT INTO t3 VALUES(576,434,353,135,4,'table tn3 row 73')
+
+statement ok
+INSERT INTO t1 VALUES(324,447,703,232,943,'table tn1 row 72')
+
+statement ok
+INSERT INTO t3 VALUES(478,716,947,764,3,'table tn3 row 74')
+
+statement ok
+INSERT INTO t4 VALUES(509,139,768,481,71,'table tn4 row 68')
+
+statement ok
+INSERT INTO t7 VALUES(879,305,635,328,356,'table tn7 row 67')
+
+statement ok
+INSERT INTO t4 VALUES(933,261,0,231,954,'table tn4 row 69')
+
+statement ok
+INSERT INTO t4 VALUES(450,23,436,973,596,'table tn4 row 70')
+
+statement ok
+INSERT INTO t2 VALUES(268,292,275,704,820,'table tn2 row 66')
+
+statement ok
+INSERT INTO t5 VALUES(296,789,198,255,906,'table tn5 row 74')
+
+statement ok
+INSERT INTO t9 VALUES(905,19,613,489,845,'table tn9 row 61')
+
+statement ok
+INSERT INTO t2 VALUES(222,380,4,235,997,'table tn2 row 67')
+
+statement ok
+INSERT INTO t4 VALUES(598,901,585,260,879,'table tn4 row 71')
+
+statement ok
+INSERT INTO t2 VALUES(733,549,711,803,939,'table tn2 row 68')
+
+statement ok
+INSERT INTO t3 VALUES(525,566,244,889,120,'table tn3 row 75')
+
+statement ok
+INSERT INTO t5 VALUES(818,495,774,960,971,'table tn5 row 75')
+
+statement ok
+INSERT INTO t6 VALUES(474,281,45,73,617,'table tn6 row 55')
+
+statement ok
+INSERT INTO t2 VALUES(186,173,24,345,37,'table tn2 row 69')
+
+statement ok
+INSERT INTO t8 VALUES(386,300,901,210,463,'table tn8 row 68')
+
+statement ok
+INSERT INTO t1 VALUES(249,259,979,661,688,'table tn1 row 73')
+
+statement ok
+INSERT INTO t7 VALUES(500,832,705,367,197,'table tn7 row 68')
+
+statement ok
+INSERT INTO t6 VALUES(811,963,295,60,595,'table tn6 row 56')
+
+statement ok
+INSERT INTO t2 VALUES(505,888,509,546,981,'table tn2 row 70')
+
+statement ok
+INSERT INTO t8 VALUES(474,9,501,291,392,'table tn8 row 69')
+
+statement ok
+INSERT INTO t2 VALUES(262,823,722,843,213,'table tn2 row 71')
+
+statement ok
+INSERT INTO t2 VALUES(415,546,819,332,148,'table tn2 row 72')
+
+statement ok
+INSERT INTO t4 VALUES(378,589,162,509,397,'table tn4 row 72')
+
+statement ok
+INSERT INTO t9 VALUES(847,19,75,129,549,'table tn9 row 62')
+
+statement ok
+INSERT INTO t2 VALUES(898,501,411,216,963,'table tn2 row 73')
+
+statement ok
+INSERT INTO t3 VALUES(383,837,792,38,972,'table tn3 row 76')
+
+statement ok
+INSERT INTO t6 VALUES(129,696,528,991,286,'table tn6 row 57')
+
+statement ok
+INSERT INTO t4 VALUES(74,2,936,229,951,'table tn4 row 73')
+
+statement ok
+INSERT INTO t5 VALUES(339,234,585,361,180,'table tn5 row 76')
+
+statement ok
+INSERT INTO t8 VALUES(467,807,154,627,579,'table tn8 row 70')
+
+statement ok
+INSERT INTO t2 VALUES(853,864,182,654,548,'table tn2 row 74')
+
+statement ok
+INSERT INTO t7 VALUES(87,735,333,225,248,'table tn7 row 69')
+
+statement ok
+INSERT INTO t1 VALUES(776,149,898,217,181,'table tn1 row 74')
+
+statement ok
+INSERT INTO t2 VALUES(217,217,807,897,512,'table tn2 row 75')
+
+statement ok
+INSERT INTO t5 VALUES(349,84,187,480,894,'table tn5 row 77')
+
+statement ok
+INSERT INTO t2 VALUES(664,72,966,256,123,'table tn2 row 76')
+
+statement ok
+INSERT INTO t1 VALUES(213,619,680,837,645,'table tn1 row 75')
+
+statement ok
+INSERT INTO t7 VALUES(684,166,843,842,945,'table tn7 row 70')
+
+statement ok
+INSERT INTO t8 VALUES(248,369,693,989,809,'table tn8 row 71')
+
+statement ok
+INSERT INTO t6 VALUES(825,392,648,424,225,'table tn6 row 58')
+
+statement ok
+INSERT INTO t6 VALUES(64,296,752,786,550,'table tn6 row 59')
+
+statement ok
+INSERT INTO t9 VALUES(218,746,347,679,388,'table tn9 row 63')
+
+statement ok
+INSERT INTO t8 VALUES(994,370,298,384,495,'table tn8 row 72')
+
+statement ok
+INSERT INTO t2 VALUES(954,527,450,249,386,'table tn2 row 77')
+
+statement ok
+INSERT INTO t2 VALUES(936,985,512,838,629,'table tn2 row 78')
+
+statement ok
+INSERT INTO t8 VALUES(127,564,461,486,881,'table tn8 row 73')
+
+statement ok
+INSERT INTO t8 VALUES(961,511,283,81,981,'table tn8 row 74')
+
+statement ok
+INSERT INTO t1 VALUES(746,942,57,38,298,'table tn1 row 76')
+
+statement ok
+INSERT INTO t8 VALUES(651,461,279,743,38,'table tn8 row 75')
+
+statement ok
+INSERT INTO t3 VALUES(379,103,697,624,536,'table tn3 row 77')
+
+statement ok
+INSERT INTO t1 VALUES(477,896,481,75,221,'table tn1 row 77')
+
+statement ok
+INSERT INTO t1 VALUES(898,556,482,319,813,'table tn1 row 78')
+
+statement ok
+INSERT INTO t4 VALUES(792,107,996,100,738,'table tn4 row 74')
+
+statement ok
+INSERT INTO t3 VALUES(964,888,970,444,131,'table tn3 row 78')
+
+statement ok
+INSERT INTO t7 VALUES(848,859,816,391,460,'table tn7 row 71')
+
+statement ok
+INSERT INTO t9 VALUES(610,122,187,646,251,'table tn9 row 64')
+
+statement ok
+INSERT INTO t7 VALUES(452,24,934,599,89,'table tn7 row 72')
+
+statement ok
+INSERT INTO t8 VALUES(331,503,394,101,273,'table tn8 row 76')
+
+statement ok
+INSERT INTO t7 VALUES(147,506,341,724,929,'table tn7 row 73')
+
+statement ok
+INSERT INTO t3 VALUES(386,788,265,548,136,'table tn3 row 79')
+
+statement ok
+INSERT INTO t6 VALUES(963,537,963,72,850,'table tn6 row 60')
+
+statement ok
+INSERT INTO t9 VALUES(905,128,327,51,647,'table tn9 row 65')
+
+statement ok
+INSERT INTO t5 VALUES(301,640,422,685,592,'table tn5 row 78')
+
+statement ok
+INSERT INTO t3 VALUES(364,318,592,173,321,'table tn3 row 80')
+
+statement ok
+INSERT INTO t7 VALUES(285,250,564,500,841,'table tn7 row 74')
+
+statement ok
+INSERT INTO t8 VALUES(653,364,965,731,22,'table tn8 row 77')
+
+statement ok
+INSERT INTO t5 VALUES(153,587,443,691,98,'table tn5 row 79')
+
+statement ok
+INSERT INTO t5 VALUES(235,874,855,856,764,'table tn5 row 80')
+
+statement ok
+INSERT INTO t6 VALUES(396,461,159,711,531,'table tn6 row 61')
+
+statement ok
+INSERT INTO t4 VALUES(629,331,6,907,854,'table tn4 row 75')
+
+statement ok
+INSERT INTO t9 VALUES(972,549,252,795,844,'table tn9 row 66')
+
+statement ok
+INSERT INTO t3 VALUES(644,740,395,482,406,'table tn3 row 81')
+
+statement ok
+INSERT INTO t9 VALUES(160,269,923,274,943,'table tn9 row 67')
+
+statement ok
+INSERT INTO t6 VALUES(355,997,452,647,754,'table tn6 row 62')
+
+statement ok
+INSERT INTO t3 VALUES(198,124,29,726,871,'table tn3 row 82')
+
+statement ok
+INSERT INTO t8 VALUES(671,105,74,636,944,'table tn8 row 78')
+
+statement ok
+INSERT INTO t6 VALUES(657,512,442,366,95,'table tn6 row 63')
+
+statement ok
+INSERT INTO t8 VALUES(586,769,907,141,874,'table tn8 row 79')
+
+statement ok
+INSERT INTO t6 VALUES(121,662,491,750,139,'table tn6 row 64')
+
+statement ok
+INSERT INTO t6 VALUES(692,300,677,561,360,'table tn6 row 65')
+
+statement ok
+INSERT INTO t4 VALUES(876,606,927,150,324,'table tn4 row 76')
+
+statement ok
+INSERT INTO t8 VALUES(328,922,799,899,377,'table tn8 row 80')
+
+statement ok
+INSERT INTO t8 VALUES(963,365,730,525,296,'table tn8 row 81')
+
+statement ok
+INSERT INTO t6 VALUES(251,565,673,578,91,'table tn6 row 66')
+
+statement ok
+INSERT INTO t7 VALUES(651,392,691,34,595,'table tn7 row 75')
+
+statement ok
+INSERT INTO t1 VALUES(678,620,62,18,747,'table tn1 row 79')
+
+statement ok
+INSERT INTO t2 VALUES(123,706,793,2,56,'table tn2 row 79')
+
+statement ok
+INSERT INTO t3 VALUES(296,445,565,66,913,'table tn3 row 83')
+
+statement ok
+INSERT INTO t8 VALUES(445,325,418,327,792,'table tn8 row 82')
+
+statement ok
+INSERT INTO t1 VALUES(525,422,670,315,288,'table tn1 row 80')
+
+statement ok
+INSERT INTO t9 VALUES(739,900,118,720,736,'table tn9 row 68')
+
+statement ok
+INSERT INTO t5 VALUES(311,820,766,602,68,'table tn5 row 81')
+
+statement ok
+INSERT INTO t9 VALUES(919,751,391,347,19,'table tn9 row 69')
+
+statement ok
+INSERT INTO t8 VALUES(957,469,844,880,833,'table tn8 row 83')
+
+statement ok
+INSERT INTO t2 VALUES(817,276,496,177,753,'table tn2 row 80')
+
+statement ok
+INSERT INTO t1 VALUES(195,384,788,161,717,'table tn1 row 81')
+
+statement ok
+INSERT INTO t1 VALUES(609,55,846,459,693,'table tn1 row 82')
+
+statement ok
+INSERT INTO t3 VALUES(234,234,305,896,235,'table tn3 row 84')
+
+statement ok
+INSERT INTO t8 VALUES(553,609,273,472,411,'table tn8 row 84')
+
+statement ok
+INSERT INTO t4 VALUES(845,964,804,86,81,'table tn4 row 77')
+
+statement ok
+INSERT INTO t3 VALUES(820,368,844,683,275,'table tn3 row 85')
+
+statement ok
+INSERT INTO t9 VALUES(269,5,688,967,687,'table tn9 row 70')
+
+statement ok
+INSERT INTO t6 VALUES(877,601,65,590,329,'table tn6 row 67')
+
+statement ok
+INSERT INTO t1 VALUES(931,961,876,973,56,'table tn1 row 83')
+
+statement ok
+INSERT INTO t4 VALUES(510,816,319,953,415,'table tn4 row 78')
+
+statement ok
+INSERT INTO t1 VALUES(433,807,230,803,683,'table tn1 row 84')
+
+statement ok
+INSERT INTO t5 VALUES(148,179,634,963,13,'table tn5 row 82')
+
+statement ok
+INSERT INTO t6 VALUES(46,699,377,286,738,'table tn6 row 68')
+
+statement ok
+INSERT INTO t2 VALUES(64,859,758,126,524,'table tn2 row 81')
+
+statement ok
+INSERT INTO t1 VALUES(314,572,12,335,122,'table tn1 row 85')
+
+statement ok
+INSERT INTO t5 VALUES(514,736,163,32,887,'table tn5 row 83')
+
+statement ok
+INSERT INTO t6 VALUES(182,232,265,473,737,'table tn6 row 69')
+
+statement ok
+INSERT INTO t3 VALUES(16,28,40,487,984,'table tn3 row 86')
+
+statement ok
+INSERT INTO t6 VALUES(615,202,135,493,395,'table tn6 row 70')
+
+statement ok
+INSERT INTO t7 VALUES(325,266,478,684,688,'table tn7 row 76')
+
+statement ok
+INSERT INTO t2 VALUES(901,264,312,405,463,'table tn2 row 82')
+
+statement ok
+INSERT INTO t1 VALUES(281,420,758,900,811,'table tn1 row 86')
+
+statement ok
+INSERT INTO t2 VALUES(691,643,837,351,140,'table tn2 row 83')
+
+statement ok
+INSERT INTO t8 VALUES(70,523,979,20,463,'table tn8 row 85')
+
+statement ok
+INSERT INTO t2 VALUES(304,765,290,537,638,'table tn2 row 84')
+
+statement ok
+INSERT INTO t8 VALUES(46,792,119,675,497,'table tn8 row 86')
+
+statement ok
+INSERT INTO t7 VALUES(299,881,317,675,156,'table tn7 row 77')
+
+statement ok
+INSERT INTO t5 VALUES(485,729,936,964,943,'table tn5 row 84')
+
+statement ok
+INSERT INTO t8 VALUES(702,184,690,534,329,'table tn8 row 87')
+
+statement ok
+INSERT INTO t5 VALUES(904,336,147,616,188,'table tn5 row 85')
+
+statement ok
+INSERT INTO t1 VALUES(189,91,683,96,363,'table tn1 row 87')
+
+statement ok
+INSERT INTO t7 VALUES(665,921,249,785,6,'table tn7 row 78')
+
+statement ok
+INSERT INTO t1 VALUES(821,227,465,212,247,'table tn1 row 88')
+
+statement ok
+INSERT INTO t2 VALUES(235,632,360,284,671,'table tn2 row 85')
+
+statement ok
+INSERT INTO t6 VALUES(148,650,399,321,24,'table tn6 row 71')
+
+statement ok
+INSERT INTO t2 VALUES(495,297,374,476,131,'table tn2 row 86')
+
+statement ok
+INSERT INTO t3 VALUES(353,480,845,375,853,'table tn3 row 87')
+
+statement ok
+INSERT INTO t7 VALUES(589,670,280,891,983,'table tn7 row 79')
+
+statement ok
+INSERT INTO t2 VALUES(966,649,233,525,294,'table tn2 row 87')
+
+statement ok
+INSERT INTO t5 VALUES(817,56,601,274,352,'table tn5 row 86')
+
+statement ok
+INSERT INTO t4 VALUES(60,802,471,901,725,'table tn4 row 79')
+
+statement ok
+INSERT INTO t1 VALUES(276,862,207,936,110,'table tn1 row 89')
+
+statement ok
+INSERT INTO t4 VALUES(82,644,417,617,692,'table tn4 row 80')
+
+statement ok
+INSERT INTO t7 VALUES(11,679,257,418,904,'table tn7 row 80')
+
+statement ok
+INSERT INTO t8 VALUES(400,6,486,197,381,'table tn8 row 88')
+
+statement ok
+INSERT INTO t1 VALUES(215,269,252,716,615,'table tn1 row 90')
+
+statement ok
+INSERT INTO t6 VALUES(764,44,413,36,668,'table tn6 row 72')
+
+statement ok
+INSERT INTO t4 VALUES(105,784,484,844,206,'table tn4 row 81')
+
+statement ok
+INSERT INTO t7 VALUES(240,488,970,164,884,'table tn7 row 81')
+
+statement ok
+INSERT INTO t4 VALUES(439,535,451,979,37,'table tn4 row 82')
+
+statement ok
+INSERT INTO t6 VALUES(643,126,292,600,711,'table tn6 row 73')
+
+statement ok
+INSERT INTO t1 VALUES(23,426,441,88,696,'table tn1 row 91')
+
+statement ok
+INSERT INTO t7 VALUES(622,178,659,94,183,'table tn7 row 82')
+
+statement ok
+INSERT INTO t9 VALUES(349,301,936,104,19,'table tn9 row 71')
+
+statement ok
+INSERT INTO t1 VALUES(61,362,776,0,95,'table tn1 row 92')
+
+statement ok
+INSERT INTO t5 VALUES(99,321,799,814,9,'table tn5 row 87')
+
+statement ok
+INSERT INTO t5 VALUES(132,942,384,118,874,'table tn5 row 88')
+
+statement ok
+INSERT INTO t5 VALUES(929,193,441,991,686,'table tn5 row 89')
+
+statement ok
+INSERT INTO t9 VALUES(335,170,534,345,82,'table tn9 row 72')
+
+statement ok
+INSERT INTO t8 VALUES(661,7,998,876,955,'table tn8 row 89')
+
+statement ok
+INSERT INTO t9 VALUES(148,891,975,686,127,'table tn9 row 73')
+
+statement ok
+INSERT INTO t1 VALUES(222,440,955,602,87,'table tn1 row 93')
+
+statement ok
+INSERT INTO t4 VALUES(223,986,936,144,438,'table tn4 row 83')
+
+statement ok
+INSERT INTO t1 VALUES(299,307,5,691,717,'table tn1 row 94')
+
+statement ok
+INSERT INTO t3 VALUES(699,27,763,354,221,'table tn3 row 88')
+
+statement ok
+INSERT INTO t1 VALUES(868,570,772,939,210,'table tn1 row 95')
+
+statement ok
+INSERT INTO t4 VALUES(513,634,319,929,677,'table tn4 row 84')
+
+statement ok
+INSERT INTO t1 VALUES(231,850,200,234,55,'table tn1 row 96')
+
+statement ok
+INSERT INTO t6 VALUES(35,348,66,488,678,'table tn6 row 74')
+
+statement ok
+INSERT INTO t3 VALUES(75,272,375,984,119,'table tn3 row 89')
+
+statement ok
+INSERT INTO t8 VALUES(923,351,188,623,966,'table tn8 row 90')
+
+statement ok
+INSERT INTO t3 VALUES(727,595,102,642,169,'table tn3 row 90')
+
+statement ok
+INSERT INTO t3 VALUES(710,790,81,923,147,'table tn3 row 91')
+
+statement ok
+INSERT INTO t1 VALUES(395,674,915,277,442,'table tn1 row 97')
+
+statement ok
+INSERT INTO t5 VALUES(5,674,570,537,975,'table tn5 row 90')
+
+statement ok
+INSERT INTO t1 VALUES(524,345,48,186,484,'table tn1 row 98')
+
+statement ok
+INSERT INTO t6 VALUES(696,144,543,970,1,'table tn6 row 75')
+
+statement ok
+INSERT INTO t7 VALUES(896,59,12,492,7,'table tn7 row 83')
+
+statement ok
+INSERT INTO t7 VALUES(832,105,206,547,455,'table tn7 row 84')
+
+statement ok
+INSERT INTO t9 VALUES(11,803,587,763,841,'table tn9 row 74')
+
+statement ok
+INSERT INTO t7 VALUES(806,693,596,324,976,'table tn7 row 85')
+
+statement ok
+INSERT INTO t4 VALUES(950,86,508,985,543,'table tn4 row 85')
+
+statement ok
+INSERT INTO t2 VALUES(56,285,282,195,339,'table tn2 row 88')
+
+statement ok
+INSERT INTO t4 VALUES(847,579,271,889,916,'table tn4 row 86')
+
+statement ok
+INSERT INTO t2 VALUES(185,220,421,753,936,'table tn2 row 89')
+
+statement ok
+INSERT INTO t7 VALUES(6,973,103,549,971,'table tn7 row 86')
+
+statement ok
+INSERT INTO t7 VALUES(490,321,284,982,428,'table tn7 row 87')
+
+statement ok
+INSERT INTO t9 VALUES(549,936,240,258,944,'table tn9 row 75')
+
+statement ok
+INSERT INTO t5 VALUES(270,606,689,59,141,'table tn5 row 91')
+
+statement ok
+INSERT INTO t9 VALUES(959,578,739,646,868,'table tn9 row 76')
+
+statement ok
+INSERT INTO t3 VALUES(164,783,472,886,341,'table tn3 row 92')
+
+statement ok
+INSERT INTO t9 VALUES(662,759,807,332,672,'table tn9 row 77')
+
+statement ok
+INSERT INTO t6 VALUES(2,452,12,469,211,'table tn6 row 76')
+
+statement ok
+INSERT INTO t4 VALUES(185,877,455,441,372,'table tn4 row 87')
+
+statement ok
+INSERT INTO t7 VALUES(542,374,626,148,291,'table tn7 row 88')
+
+statement ok
+INSERT INTO t3 VALUES(935,127,86,361,232,'table tn3 row 93')
+
+statement ok
+INSERT INTO t9 VALUES(706,12,696,383,301,'table tn9 row 78')
+
+statement ok
+INSERT INTO t3 VALUES(560,882,986,134,929,'table tn3 row 94')
+
+statement ok
+INSERT INTO t4 VALUES(261,892,422,639,820,'table tn4 row 88')
+
+statement ok
+INSERT INTO t2 VALUES(594,592,228,651,242,'table tn2 row 90')
+
+statement ok
+INSERT INTO t7 VALUES(950,970,301,837,605,'table tn7 row 89')
+
+statement ok
+INSERT INTO t7 VALUES(709,396,672,341,103,'table tn7 row 90')
+
+statement ok
+INSERT INTO t8 VALUES(289,997,508,615,260,'table tn8 row 91')
+
+statement ok
+INSERT INTO t6 VALUES(585,378,308,901,946,'table tn6 row 77')
+
+statement ok
+INSERT INTO t6 VALUES(572,781,528,197,766,'table tn6 row 78')
+
+statement ok
+INSERT INTO t2 VALUES(980,433,773,310,547,'table tn2 row 91')
+
+statement ok
+INSERT INTO t6 VALUES(173,250,717,161,816,'table tn6 row 79')
+
+statement ok
+INSERT INTO t4 VALUES(990,372,690,593,212,'table tn4 row 89')
+
+statement ok
+INSERT INTO t2 VALUES(442,367,793,892,40,'table tn2 row 92')
+
+statement ok
+INSERT INTO t4 VALUES(248,577,489,141,850,'table tn4 row 90')
+
+statement ok
+INSERT INTO t5 VALUES(597,389,978,280,655,'table tn5 row 92')
+
+statement ok
+INSERT INTO t4 VALUES(442,408,758,105,486,'table tn4 row 91')
+
+statement ok
+INSERT INTO t3 VALUES(743,178,900,719,846,'table tn3 row 95')
+
+statement ok
+INSERT INTO t3 VALUES(788,334,243,662,823,'table tn3 row 96')
+
+statement ok
+INSERT INTO t5 VALUES(341,273,613,219,594,'table tn5 row 93')
+
+statement ok
+INSERT INTO t2 VALUES(135,170,160,555,441,'table tn2 row 93')
+
+statement ok
+INSERT INTO t3 VALUES(255,152,555,729,449,'table tn3 row 97')
+
+statement ok
+INSERT INTO t3 VALUES(872,321,594,958,464,'table tn3 row 98')
+
+statement ok
+INSERT INTO t2 VALUES(209,599,466,80,925,'table tn2 row 94')
+
+statement ok
+INSERT INTO t8 VALUES(597,889,32,706,579,'table tn8 row 92')
+
+statement ok
+INSERT INTO t6 VALUES(568,629,84,34,489,'table tn6 row 80')
+
+statement ok
+INSERT INTO t9 VALUES(304,426,579,270,995,'table tn9 row 79')
+
+statement ok
+INSERT INTO t3 VALUES(41,464,403,386,818,'table tn3 row 99')
+
+statement ok
+INSERT INTO t9 VALUES(172,568,547,821,788,'table tn9 row 80')
+
+statement ok
+INSERT INTO t8 VALUES(66,725,151,849,512,'table tn8 row 93')
+
+statement ok
+INSERT INTO t3 VALUES(863,592,467,624,665,'table tn3 row 100')
+
+statement ok
+INSERT INTO t9 VALUES(69,118,180,662,291,'table tn9 row 81')
+
+statement ok
+INSERT INTO t4 VALUES(921,765,357,821,6,'table tn4 row 92')
+
+statement ok
+INSERT INTO t1 VALUES(241,729,168,574,313,'table tn1 row 99')
+
+statement ok
+INSERT INTO t1 VALUES(294,766,296,807,731,'table tn1 row 100')
+
+statement ok
+INSERT INTO t8 VALUES(150,770,404,108,806,'table tn8 row 94')
+
+statement ok
+INSERT INTO t5 VALUES(626,183,545,553,342,'table tn5 row 94')
+
+statement ok
+INSERT INTO t1 VALUES(742,836,506,770,152,'table tn1 row 101')
+
+statement ok
+INSERT INTO t4 VALUES(651,919,675,989,257,'table tn4 row 93')
+
+statement ok
+INSERT INTO t6 VALUES(725,6,910,942,439,'table tn6 row 81')
+
+statement ok
+INSERT INTO t1 VALUES(513,211,736,885,284,'table tn1 row 102')
+
+statement ok
+INSERT INTO t7 VALUES(430,273,344,292,900,'table tn7 row 91')
+
+statement ok
+INSERT INTO t1 VALUES(829,589,980,163,139,'table tn1 row 103')
+
+statement ok
+INSERT INTO t3 VALUES(611,130,677,981,913,'table tn3 row 101')
+
+statement ok
+INSERT INTO t3 VALUES(190,57,668,913,375,'table tn3 row 102')
+
+statement ok
+INSERT INTO t1 VALUES(330,88,402,761,90,'table tn1 row 104')
+
+statement ok
+INSERT INTO t7 VALUES(982,861,508,306,860,'table tn7 row 92')
+
+statement ok
+INSERT INTO t8 VALUES(502,981,166,894,918,'table tn8 row 95')
+
+statement ok
+INSERT INTO t8 VALUES(129,466,88,466,320,'table tn8 row 96')
+
+statement ok
+INSERT INTO t1 VALUES(88,179,4,799,558,'table tn1 row 105')
+
+statement ok
+INSERT INTO t8 VALUES(417,755,113,58,600,'table tn8 row 97')
+
+statement ok
+INSERT INTO t1 VALUES(785,894,620,585,748,'table tn1 row 106')
+
+statement ok
+INSERT INTO t3 VALUES(5,224,733,701,813,'table tn3 row 103')
+
+statement ok
+INSERT INTO t2 VALUES(814,145,907,414,808,'table tn2 row 95')
+
+statement ok
+INSERT INTO t1 VALUES(499,60,284,913,78,'table tn1 row 107')
+
+statement ok
+INSERT INTO t6 VALUES(825,716,609,337,682,'table tn6 row 82')
+
+statement ok
+INSERT INTO t3 VALUES(344,558,317,553,712,'table tn3 row 104')
+
+statement ok
+INSERT INTO t1 VALUES(972,5,537,662,222,'table tn1 row 108')
+
+statement ok
+INSERT INTO t1 VALUES(194,766,39,951,568,'table tn1 row 109')
+
+statement ok
+INSERT INTO t8 VALUES(54,324,231,889,586,'table tn8 row 98')
+
+statement ok
+INSERT INTO t3 VALUES(818,156,324,866,593,'table tn3 row 105')
+
+statement ok
+INSERT INTO t6 VALUES(799,933,490,778,794,'table tn6 row 83')
+
+statement ok
+INSERT INTO t3 VALUES(763,474,145,415,163,'table tn3 row 106')
+
+statement ok
+INSERT INTO t3 VALUES(184,76,80,890,600,'table tn3 row 107')
+
+statement ok
+INSERT INTO t8 VALUES(210,615,421,190,105,'table tn8 row 99')
+
+statement ok
+INSERT INTO t9 VALUES(712,74,402,495,619,'table tn9 row 82')
+
+statement ok
+INSERT INTO t1 VALUES(179,226,246,154,148,'table tn1 row 110')
+
+statement ok
+INSERT INTO t5 VALUES(50,33,72,171,470,'table tn5 row 95')
+
+statement ok
+INSERT INTO t6 VALUES(683,850,572,453,622,'table tn6 row 84')
+
+statement ok
+INSERT INTO t6 VALUES(731,54,146,664,261,'table tn6 row 85')
+
+statement ok
+INSERT INTO t7 VALUES(136,841,966,549,970,'table tn7 row 93')
+
+statement ok
+INSERT INTO t3 VALUES(368,457,175,220,728,'table tn3 row 108')
+
+statement ok
+INSERT INTO t7 VALUES(85,67,518,205,562,'table tn7 row 94')
+
+statement ok
+INSERT INTO t4 VALUES(602,882,521,184,476,'table tn4 row 94')
+
+statement ok
+INSERT INTO t4 VALUES(473,624,424,323,661,'table tn4 row 95')
+
+statement ok
+INSERT INTO t2 VALUES(543,8,179,367,535,'table tn2 row 96')
+
+statement ok
+INSERT INTO t3 VALUES(476,339,435,358,425,'table tn3 row 109')
+
+statement ok
+INSERT INTO t5 VALUES(642,484,844,916,929,'table tn5 row 96')
+
+statement ok
+INSERT INTO t1 VALUES(505,736,636,550,949,'table tn1 row 111')
+
+statement ok
+INSERT INTO t1 VALUES(267,283,716,666,367,'table tn1 row 112')
+
+statement ok
+INSERT INTO t1 VALUES(847,572,637,4,534,'table tn1 row 113')
+
+statement ok
+INSERT INTO t3 VALUES(378,214,651,982,836,'table tn3 row 110')
+
+statement ok
+INSERT INTO t3 VALUES(393,720,524,524,192,'table tn3 row 111')
+
+statement ok
+INSERT INTO t3 VALUES(499,551,211,95,731,'table tn3 row 112')
+
+statement ok
+INSERT INTO t3 VALUES(959,847,178,434,177,'table tn3 row 113')
+
+statement ok
+INSERT INTO t5 VALUES(331,661,657,462,586,'table tn5 row 97')
+
+statement ok
+INSERT INTO t2 VALUES(223,211,964,844,138,'table tn2 row 97')
+
+statement ok
+INSERT INTO t3 VALUES(913,73,986,139,457,'table tn3 row 114')
+
+statement ok
+INSERT INTO t2 VALUES(266,148,729,137,572,'table tn2 row 98')
+
+statement ok
+INSERT INTO t1 VALUES(538,213,289,806,48,'table tn1 row 114')
+
+statement ok
+INSERT INTO t9 VALUES(962,855,639,967,607,'table tn9 row 83')
+
+statement ok
+INSERT INTO t9 VALUES(416,227,273,681,987,'table tn9 row 84')
+
+statement ok
+INSERT INTO t2 VALUES(891,634,653,813,945,'table tn2 row 99')
+
+statement ok
+INSERT INTO t5 VALUES(851,338,924,111,732,'table tn5 row 98')
+
+statement ok
+INSERT INTO t8 VALUES(113,394,377,223,729,'table tn8 row 100')
+
+statement ok
+INSERT INTO t5 VALUES(743,511,934,682,446,'table tn5 row 99')
+
+statement ok
+INSERT INTO t7 VALUES(565,271,232,925,439,'table tn7 row 95')
+
+statement ok
+INSERT INTO t5 VALUES(373,231,18,940,549,'table tn5 row 100')
+
+statement ok
+INSERT INTO t3 VALUES(581,832,869,60,155,'table tn3 row 115')
+
+statement ok
+INSERT INTO t6 VALUES(604,962,287,185,6,'table tn6 row 86')
+
+statement ok
+INSERT INTO t2 VALUES(987,818,676,362,720,'table tn2 row 100')
+
+statement ok
+INSERT INTO t7 VALUES(120,455,565,712,120,'table tn7 row 96')
+
+statement ok
+INSERT INTO t4 VALUES(804,357,177,987,491,'table tn4 row 96')
+
+statement ok
+INSERT INTO t6 VALUES(610,825,320,21,761,'table tn6 row 87')
+
+statement ok
+INSERT INTO t4 VALUES(136,379,584,681,543,'table tn4 row 97')
+
+statement ok
+INSERT INTO t6 VALUES(469,915,161,885,668,'table tn6 row 88')
+
+statement ok
+INSERT INTO t6 VALUES(518,427,454,852,40,'table tn6 row 89')
+
+statement ok
+INSERT INTO t9 VALUES(875,858,126,597,161,'table tn9 row 85')
+
+statement ok
+INSERT INTO t4 VALUES(773,137,358,185,552,'table tn4 row 98')
+
+statement ok
+INSERT INTO t3 VALUES(500,296,580,797,862,'table tn3 row 116')
+
+statement ok
+INSERT INTO t2 VALUES(564,139,925,152,554,'table tn2 row 101')
+
+statement ok
+INSERT INTO t2 VALUES(922,554,318,772,302,'table tn2 row 102')
+
+statement ok
+INSERT INTO t8 VALUES(774,365,230,366,442,'table tn8 row 101')
+
+statement ok
+INSERT INTO t7 VALUES(936,827,585,196,929,'table tn7 row 97')
+
+statement ok
+INSERT INTO t8 VALUES(826,186,100,624,7,'table tn8 row 102')
+
+statement ok
+INSERT INTO t9 VALUES(757,447,809,618,307,'table tn9 row 86')
+
+statement ok
+INSERT INTO t4 VALUES(318,925,215,247,236,'table tn4 row 99')
+
+statement ok
+INSERT INTO t4 VALUES(922,941,84,18,977,'table tn4 row 100')
+
+statement ok
+INSERT INTO t2 VALUES(327,442,177,79,428,'table tn2 row 103')
+
+statement ok
+INSERT INTO t2 VALUES(336,509,202,813,692,'table tn2 row 104')
+
+statement ok
+INSERT INTO t1 VALUES(992,1,346,215,763,'table tn1 row 115')
+
+statement ok
+INSERT INTO t5 VALUES(637,784,551,847,441,'table tn5 row 101')
+
+statement ok
+INSERT INTO t9 VALUES(811,178,732,55,936,'table tn9 row 87')
+
+statement ok
+INSERT INTO t4 VALUES(412,476,39,303,352,'table tn4 row 101')
+
+statement ok
+INSERT INTO t4 VALUES(228,713,398,199,512,'table tn4 row 102')
+
+statement ok
+INSERT INTO t7 VALUES(642,480,860,817,782,'table tn7 row 98')
+
+statement ok
+INSERT INTO t5 VALUES(882,620,249,731,225,'table tn5 row 102')
+
+statement ok
+INSERT INTO t2 VALUES(189,181,788,847,955,'table tn2 row 105')
+
+statement ok
+INSERT INTO t5 VALUES(976,569,313,757,209,'table tn5 row 103')
+
+statement ok
+INSERT INTO t9 VALUES(584,2,110,678,353,'table tn9 row 88')
+
+statement ok
+INSERT INTO t1 VALUES(707,113,880,130,117,'table tn1 row 116')
+
+statement ok
+INSERT INTO t4 VALUES(489,748,88,819,307,'table tn4 row 103')
+
+statement ok
+INSERT INTO t3 VALUES(952,392,122,665,138,'table tn3 row 117')
+
+statement ok
+INSERT INTO t8 VALUES(242,796,442,637,180,'table tn8 row 103')
+
+statement ok
+INSERT INTO t3 VALUES(729,651,669,729,131,'table tn3 row 118')
+
+statement ok
+INSERT INTO t4 VALUES(92,469,671,597,816,'table tn4 row 104')
+
+statement ok
+INSERT INTO t2 VALUES(789,228,981,498,220,'table tn2 row 106')
+
+statement ok
+INSERT INTO t9 VALUES(295,103,739,525,575,'table tn9 row 89')
+
+statement ok
+INSERT INTO t5 VALUES(24,723,941,313,470,'table tn5 row 104')
+
+statement ok
+INSERT INTO t1 VALUES(170,914,683,863,11,'table tn1 row 117')
+
+statement ok
+INSERT INTO t2 VALUES(76,351,887,46,699,'table tn2 row 107')
+
+statement ok
+INSERT INTO t3 VALUES(335,686,400,522,470,'table tn3 row 119')
+
+statement ok
+INSERT INTO t3 VALUES(697,124,688,217,7,'table tn3 row 120')
+
+statement ok
+INSERT INTO t4 VALUES(574,33,221,268,311,'table tn4 row 105')
+
+statement ok
+INSERT INTO t7 VALUES(945,192,377,364,156,'table tn7 row 99')
+
+statement ok
+INSERT INTO t9 VALUES(485,821,87,732,239,'table tn9 row 90')
+
+statement ok
+INSERT INTO t7 VALUES(208,636,692,782,201,'table tn7 row 100')
+
+statement ok
+INSERT INTO t3 VALUES(615,198,961,615,87,'table tn3 row 121')
+
+statement ok
+INSERT INTO t3 VALUES(532,811,53,603,989,'table tn3 row 122')
+
+statement ok
+INSERT INTO t1 VALUES(521,281,375,221,628,'table tn1 row 118')
+
+statement ok
+INSERT INTO t1 VALUES(579,781,299,626,300,'table tn1 row 119')
+
+statement ok
+INSERT INTO t3 VALUES(947,405,494,480,605,'table tn3 row 123')
+
+statement ok
+INSERT INTO t8 VALUES(900,690,233,950,919,'table tn8 row 104')
+
+statement ok
+INSERT INTO t8 VALUES(453,155,77,953,421,'table tn8 row 105')
+
+statement ok
+INSERT INTO t6 VALUES(801,782,258,767,969,'table tn6 row 90')
+
+statement ok
+INSERT INTO t1 VALUES(825,247,486,565,582,'table tn1 row 120')
+
+statement ok
+INSERT INTO t9 VALUES(365,245,734,608,567,'table tn9 row 91')
+
+statement ok
+INSERT INTO t2 VALUES(927,38,136,760,483,'table tn2 row 108')
+
+statement ok
+INSERT INTO t6 VALUES(680,210,677,428,466,'table tn6 row 91')
+
+statement ok
+INSERT INTO t5 VALUES(721,695,27,957,157,'table tn5 row 105')
+
+statement ok
+INSERT INTO t7 VALUES(442,855,80,603,144,'table tn7 row 101')
+
+statement ok
+INSERT INTO t4 VALUES(505,847,799,797,546,'table tn4 row 106')
+
+statement ok
+INSERT INTO t8 VALUES(12,790,544,50,383,'table tn8 row 106')
+
+statement ok
+INSERT INTO t2 VALUES(131,21,141,953,841,'table tn2 row 109')
+
+statement ok
+INSERT INTO t3 VALUES(306,761,777,871,844,'table tn3 row 124')
+
+statement ok
+INSERT INTO t9 VALUES(273,214,457,463,146,'table tn9 row 92')
+
+statement ok
+INSERT INTO t5 VALUES(242,559,442,634,68,'table tn5 row 106')
+
+statement ok
+INSERT INTO t1 VALUES(445,995,765,508,209,'table tn1 row 121')
+
+statement ok
+INSERT INTO t5 VALUES(55,716,140,977,656,'table tn5 row 107')
+
+statement ok
+INSERT INTO t7 VALUES(758,519,103,172,826,'table tn7 row 102')
+
+statement ok
+INSERT INTO t1 VALUES(736,350,175,701,897,'table tn1 row 122')
+
+statement ok
+INSERT INTO t7 VALUES(894,996,606,105,280,'table tn7 row 103')
+
+statement ok
+INSERT INTO t3 VALUES(929,269,986,983,844,'table tn3 row 125')
+
+statement ok
+INSERT INTO t6 VALUES(270,681,267,223,324,'table tn6 row 92')
+
+statement ok
+INSERT INTO t1 VALUES(237,432,368,298,468,'table tn1 row 123')
+
+statement ok
+INSERT INTO t7 VALUES(703,83,548,680,303,'table tn7 row 104')
+
+statement ok
+INSERT INTO t4 VALUES(968,721,854,373,958,'table tn4 row 107')
+
+statement ok
+INSERT INTO t2 VALUES(851,755,244,887,940,'table tn2 row 110')
+
+statement ok
+INSERT INTO t8 VALUES(894,952,93,484,682,'table tn8 row 107')
+
+statement ok
+INSERT INTO t2 VALUES(457,932,346,663,560,'table tn2 row 111')
+
+statement ok
+INSERT INTO t4 VALUES(210,407,694,60,565,'table tn4 row 108')
+
+statement ok
+INSERT INTO t7 VALUES(912,234,682,79,215,'table tn7 row 105')
+
+statement ok
+INSERT INTO t9 VALUES(891,421,90,147,150,'table tn9 row 93')
+
+statement ok
+INSERT INTO t1 VALUES(280,32,366,793,436,'table tn1 row 124')
+
+statement ok
+INSERT INTO t7 VALUES(288,222,770,142,815,'table tn7 row 106')
+
+statement ok
+INSERT INTO t1 VALUES(76,802,420,35,504,'table tn1 row 125')
+
+statement ok
+INSERT INTO t3 VALUES(197,70,800,170,303,'table tn3 row 126')
+
+statement ok
+INSERT INTO t4 VALUES(746,733,791,770,805,'table tn4 row 109')
+
+statement ok
+INSERT INTO t4 VALUES(793,289,274,166,790,'table tn4 row 110')
+
+statement ok
+INSERT INTO t3 VALUES(865,584,887,425,333,'table tn3 row 127')
+
+statement ok
+INSERT INTO t9 VALUES(104,289,575,111,218,'table tn9 row 94')
+
+statement ok
+INSERT INTO t7 VALUES(757,514,575,924,553,'table tn7 row 107')
+
+statement ok
+INSERT INTO t3 VALUES(275,226,991,260,310,'table tn3 row 128')
+
+statement ok
+INSERT INTO t4 VALUES(661,114,119,713,132,'table tn4 row 111')
+
+statement ok
+INSERT INTO t1 VALUES(640,779,852,481,896,'table tn1 row 126')
+
+statement ok
+INSERT INTO t2 VALUES(382,313,869,454,217,'table tn2 row 112')
+
+statement ok
+INSERT INTO t5 VALUES(749,847,210,42,718,'table tn5 row 108')
+
+statement ok
+INSERT INTO t7 VALUES(722,562,145,346,638,'table tn7 row 108')
+
+statement ok
+INSERT INTO t8 VALUES(620,704,973,60,864,'table tn8 row 108')
+
+statement ok
+INSERT INTO t3 VALUES(303,779,647,81,272,'table tn3 row 129')
+
+statement ok
+INSERT INTO t8 VALUES(312,862,321,945,56,'table tn8 row 109')
+
+statement ok
+INSERT INTO t5 VALUES(796,159,527,344,802,'table tn5 row 109')
+
+statement ok
+INSERT INTO t9 VALUES(457,152,547,668,750,'table tn9 row 95')
+
+statement ok
+INSERT INTO t7 VALUES(290,257,375,315,422,'table tn7 row 109')
+
+statement ok
+INSERT INTO t7 VALUES(356,660,954,575,918,'table tn7 row 110')
+
+statement ok
+INSERT INTO t9 VALUES(548,832,711,420,792,'table tn9 row 96')
+
+statement ok
+INSERT INTO t2 VALUES(262,628,45,643,655,'table tn2 row 113')
+
+statement ok
+INSERT INTO t5 VALUES(740,605,696,443,390,'table tn5 row 110')
+
+statement ok
+INSERT INTO t1 VALUES(552,310,629,254,931,'table tn1 row 127')
+
+statement ok
+INSERT INTO t9 VALUES(240,149,476,987,713,'table tn9 row 97')
+
+statement ok
+INSERT INTO t9 VALUES(907,251,60,164,245,'table tn9 row 98')
+
+statement ok
+INSERT INTO t1 VALUES(996,297,177,577,602,'table tn1 row 128')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+statement ok
+CREATE INDEX t1i0 ON t1(a1,b1,c1,d1,e1,x1)
+
+statement ok
+CREATE INDEX t1i1 ON t1(b1,c1,d1,e1,x1)
+
+statement ok
+CREATE INDEX t1i2 ON t1(c1,d1,e1,x1)
+
+statement ok
+CREATE INDEX t1i3 ON t1(d1,e1,x1)
+
+statement ok
+CREATE INDEX t1i4 ON t1(e1,x1)
+
+statement ok
+CREATE INDEX t2a2 ON t2(a2)
+
+statement ok
+CREATE INDEX t2b2 ON t2(b2)
+
+statement ok
+CREATE INDEX t2c2 ON t2(c2)
+
+statement ok
+CREATE INDEX t2d2 ON t2(d2)
+
+statement ok
+CREATE INDEX t2e2 ON t2(e2)
+
+statement ok
+CREATE INDEX t3a3 ON t3(a3)
+
+statement ok
+CREATE INDEX t4b4 ON t4(b4)
+
+statement ok
+CREATE INDEX t5c5 ON t5(c5)
+
+statement ok
+CREATE INDEX t6d6 ON t6(d6)
+
+statement ok
+CREATE INDEX t7e7 ON t7(e7)
+
+statement ok
+CREATE INDEX t8all ON t8(e8 DESC, d8 ASC, c8 DESC, b8 ASC, a8 DESC)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+query T valuesort
+  SELECT e1 FROM t1
+   WHERE a1 in (524,981,732,23,276)
+      OR (556=b1 OR 976=c1 OR 355=b1)
+      OR (696=e1 AND c1=441)
+EXCEPT
+  SELECT c7 FROM t7
+   WHERE NOT (b7 in (726,634,495,868,222,30)
+           OR (b7=878 AND 795=a7 AND 661=c7)
+           OR (d7=324 OR 441=c7))
+UNION ALL
+  SELECT a3 FROM t3
+   WHERE (809=d3)
+EXCEPT
+  SELECT e4 FROM t4
+   WHERE NOT ((423=a4))
+EXCEPT
+  SELECT b2 FROM t2
+   WHERE NOT ((d2=265 OR 153=d2))
+UNION
+  SELECT c6 FROM t6
+   WHERE (a6=436 AND b6=880)
+      OR c6 in (28,506,146,452)
+      OR (151=d6 AND 270=c6 AND a6=973)
+UNION
+  SELECT c9 FROM t9
+   WHERE a9 in (41,18,28,251,474,830,841,962,803,610,416)
+UNION
+  SELECT a5 FROM t5
+   WHERE (894=c5 AND a5=921 AND 557=d5 AND b5=657 AND e5=772)
+EXCEPT
+  SELECT e8 FROM t8
+   WHERE NOT (c8 in (541,404,394,790,297,775,979,501,961))
+----
+24 values hashing to 39a19f66db70c1ef76aa77cc337dcee0
+
+query T valuesort
+  SELECT b9 FROM t9
+   WHERE (d9=679)
+      OR (e9=133 OR 764=a9 OR d9=987)
+INTERSECT
+  SELECT d7 FROM t7
+   WHERE NOT (d7 in (105,939,148,590,94))
+INTERSECT
+  SELECT e1 FROM t1
+   WHERE NOT ((563=b1 AND 733=e1))
+INTERSECT
+  SELECT b2 FROM t2
+   WHERE NOT (a2 in (442,76,910,544,223,733,718)
+           OR (a2=817 AND e2=753 AND 177=d2 AND 276=b2)
+           OR e2 in (564,753,963,655,698,721,953,899,955,115,939))
+INTERSECT
+  SELECT e8 FROM t8
+   WHERE NOT (e8 in (942,919,874,296,586,377,272,204,463,440,44,423)
+           OR d8 in (269,675,339,197,743,179,291,811))
+UNION ALL
+  SELECT c5 FROM t5
+   WHERE (342=a5)
+      OR (b5=499 AND 18=c5)
+      OR (e5=737 AND d5=883 AND a5=392)
+UNION ALL
+  SELECT e3 FROM t3
+   WHERE (c3=220 AND 727=a3 AND 711=d3 AND 108=e3)
+      OR (240=b3 AND d3=825 AND a3=899 AND 319=e3 AND c3=863)
+----
+108
+18
+319
+37
+50
+544
+
+query T valuesort
+  SELECT a7 FROM t7
+   WHERE b7 in (820,129,392,510,813)
+INTERSECT
+  SELECT a1 FROM t1
+   WHERE NOT ((862=b1 AND c1=207 AND 276=a1 AND 110=e1 AND 936=d1)
+           OR (a1=629 AND d1=504 AND 584=b1 AND 253=c1))
+UNION ALL
+  SELECT d4 FROM t4
+   WHERE (894=a4 AND 1=e4 AND b4=551 AND c4=178)
+EXCEPT
+  SELECT e6 FROM t6
+   WHERE NOT ((225=e6 OR a6=148)
+           OR b6 in (834,583,511,662,392,230,974,710,214,880,601,650,348,449)
+           OR a6 in (680,384,132,657,35,522,870,829,811,540))
+EXCEPT
+  SELECT d2 FROM t2
+   WHERE NOT ((27=c2 AND e2=434 AND b2=812)
+           OR (b2=755))
+UNION
+  SELECT e3 FROM t3
+   WHERE (e3=145 AND c3=963 AND d3=1)
+      OR (b3=246 OR 378=a3)
+      OR (d3=2 AND a3=935 AND 58=b3 AND e3=892 AND 701=c3)
+UNION
+  SELECT e5 FROM t5
+   WHERE (499=e5)
+UNION
+  SELECT e9 FROM t9
+   WHERE (332=d9 AND 807=c9 AND 672=e9 AND b9=759 AND a9=662)
+      OR (399=d9)
+UNION ALL
+  SELECT c8 FROM t8
+   WHERE (b8=603 OR c8=154 OR b8=325)
+      OR a8 in (46,894,838,650,171,359,328,467)
+----
+22 values hashing to 43269fb25ff9d58c0cb46fb6ddd810ec
+
+query T valuesort
+  SELECT a2 FROM t2
+   WHERE (c2=981)
+      OR e2 in (788,706,428,123,936,37)
+EXCEPT
+  SELECT c5 FROM t5
+   WHERE NOT (d5 in (769,309,369,542,98,117,132,772,745,282)
+           OR (965=d5 OR e5=885 OR 72=e5))
+EXCEPT
+  SELECT b9 FROM t9
+   WHERE NOT ((413=a9 AND e9=788 AND d9=450 AND 379=b9 AND c9=62)
+           OR (913=b9 AND 947=e9))
+UNION
+  SELECT b3 FROM t3
+   WHERE c3 in (600,961,656,220,763,711,102,40,127,580,887)
+      OR (792=c3)
+      OR c3 in (845,285,339,494,697,338,970,651,844,84,826,777,455)
+EXCEPT
+  SELECT c6 FROM t6
+   WHERE NOT ((c6=11 AND d6=271 AND a6=740 AND e6=574 AND b6=0)
+           OR (d6=271 OR 21=d6 OR 35=a6))
+EXCEPT
+  SELECT e7 FROM t7
+   WHERE NOT ((575=d7 OR e7=970 OR 916=d7))
+EXCEPT
+  SELECT e1 FROM t1
+   WHERE NOT (d1 in (457,55,416,130,25,508,319,4))
+EXCEPT
+  SELECT c4 FROM t4
+   WHERE NOT (d4 in (706,277,917,728,568,549)
+           OR (661=d4 AND e4=739))
+----
+22 values hashing to d3c029b4eb7abc33629b77de67bf01d2
+
+query T valuesort
+  SELECT b9 FROM t9
+   WHERE (c9=60 OR 240=a9)
+EXCEPT
+  SELECT e3 FROM t3
+   WHERE NOT (a3 in (429,935,594,282,30,615,559,576)
+           OR a3 in (164,513,751,763,364,995,353,5,490,637))
+EXCEPT
+  SELECT d7 FROM t7
+   WHERE NOT ((87=a7)
+           OR (290=e7 OR b7=949))
+EXCEPT
+  SELECT e1 FROM t1
+   WHERE NOT ((e1=732 OR 211=b1)
+           OR (113=e1 AND 172=d1 AND 622=a1 AND b1=853 AND c1=762)
+           OR a1 in (445,742,358,918,492,996))
+UNION
+  SELECT a5 FROM t5
+   WHERE (54=a5)
+      OR c5 in (147,678,819,978,598,485,293,915,941,855,809,634)
+UNION ALL
+  SELECT b4 FROM t4
+   WHERE (357=b4)
+      OR (619=c4 OR 261=b4)
+      OR (993=c4)
+UNION
+  SELECT a6 FROM t6
+   WHERE a6 in (474,1,683,66,718,680)
+      OR (230=e6 AND 393=d6 AND c6=54 AND 774=b6 AND a6=839)
+EXCEPT
+  SELECT d8 FROM t8
+   WHERE NOT ((899=d8 OR b8=102))
+EXCEPT
+  SELECT a2 FROM t2
+   WHERE NOT ((262=a2 OR 373=d2)
+           OR (d2=448)
+           OR (e2=781 AND c2=878 AND a2=709 AND d2=448 AND b2=605))
+----
+20 values hashing to 76e508dc44a68a4f6b6a1a8b3281ca77
+
+query T valuesort
+  SELECT a7 FROM t7
+   WHERE d7 in (79,391,265,666,781,603,325,399,902,183)
+      OR (e7=302 OR b7=250 OR 341=d7)
+      OR c7 in (232,488,934,301,705,857,843)
+UNION
+  SELECT d9 FROM t9
+   WHERE (597=d9 OR 258=a9)
+UNION
+  SELECT c3 FROM t3
+   WHERE (474=b3)
+      OR (818=a3)
+      OR (b3=456 OR 863=c3)
+EXCEPT
+  SELECT b5 FROM t5
+   WHERE NOT (c5 in (261,681,527,941,923,774,734,855,934,27,941,313,442))
+----
+24 values hashing to 723f7415859108eb6f29a8100ff108f5
+
+query T valuesort
+  SELECT d5 FROM t5
+   WHERE (822=b5 OR 9=a5 OR 758=e5)
+EXCEPT
+  SELECT a3 FROM t3
+   WHERE NOT ((a3=532 OR 617=b3 OR e3=765)
+           OR (874=b3))
+EXCEPT
+  SELECT c9 FROM t9
+   WHERE NOT ((468=a9)
+           OR (142=d9 OR 18=a9 OR 711=c9)
+           OR d9 in (665,909,737,681,345,678,922,720,549,489))
+----
+1
+152
+742
+841
+
+query T valuesort
+  SELECT d2 FROM t2
+   WHERE b2 in (311,38,161,351,897,226,599,985,170,859,634,674)
+      OR (805=b2 OR 555=d2 OR 140=c2)
+UNION ALL
+  SELECT a9 FROM t9
+   WHERE e9 in (418,426,15,291,942,687,936,819,486,486,107,854)
+      OR b9 in (688,864,19,152,64,50,379,142,210,13)
+      OR c9 in (975,64,273,739)
+UNION
+  SELECT e5 FROM t5
+   WHERE (e5=558 AND b5=433 AND c5=729 AND 837=a5 AND d5=787)
+UNION
+  SELECT b8 FROM t8
+   WHERE (e8=487 OR c8=196 OR e8=620)
+      OR (956=e8 AND 667=d8)
+UNION ALL
+  SELECT a1 FROM t1
+   WHERE (b1=696)
+----
+48 values hashing to cc06bd39f60b99c5736e3125a4a9e1a9
+
+query T valuesort
+  SELECT b2 FROM t2
+   WHERE (e2=852)
+      OR b2 in (676,279,634,414,532,585,729,888,414,805,554,285,543)
+EXCEPT
+  SELECT a9 FROM t9
+   WHERE NOT ((e9=792 OR c9=118))
+UNION
+  SELECT d4 FROM t4
+   WHERE (d4=524)
+      OR (c4=794 OR 16=a4 OR e4=951)
+      OR (451=c4)
+----
+18 values hashing to 615a8a395a4096685d20b835967504c7
+
+query T valuesort
+  SELECT c9 FROM t9
+   WHERE (639=c9 OR 335=a9)
+UNION ALL
+  SELECT b1 FROM t1
+   WHERE d1 in (820,874,277,837)
+EXCEPT
+  SELECT d3 FROM t3
+   WHERE NOT ((e3=169 OR 162=a3)
+           OR (476=c3 OR d3=168 OR 688=c3))
+EXCEPT
+  SELECT d8 FROM t8
+   WHERE NOT ((497=e8 OR c8=354 OR 64=e8)
+           OR (225=c8 OR 388=a8)
+           OR e8 in (233,469,349,578,223,919,476))
+EXCEPT
+  SELECT b2 FROM t2
+   WHERE NOT ((434=e2 AND d2=541 AND c2=27 AND 802=a2 AND 812=b2)
+           OR (818=b2)
+           OR e2 in (983,205,147,131,698))
+UNION ALL
+  SELECT e7 FROM t7
+   WHERE (976=e7 OR 148=d7)
+      OR (a7=62 OR 499=e7)
+UNION
+  SELECT a4 FROM t4
+   WHERE (b4=810 AND e4=12 AND c4=483 AND 271=a4)
+      OR d4 in (681,277,574,929,989,55,593,987,409,661,246,60)
+      OR e4 in (480,438,223,6,372,397,778,377,858,381)
+EXCEPT
+  SELECT b5 FROM t5
+   WHERE NOT ((b5=424 OR 140=c5 OR 989=b5)
+           OR (c5=936 AND 729=b5 AND e5=943 AND a5=485 AND 964=d5))
+UNION
+  SELECT b6 FROM t6
+   WHERE c6 in (500,561,961,12,864,832)
+      OR (d6=2 AND 974=b6 AND 564=a6 AND c6=242 AND 100=e6)
+      OR a6 in (787,222,672,821,572,799,300,66,751,1,829,683)
+----
+49 values hashing to e137c8ecf7375bc7a9ea7f6ec17e7940
+
+query T valuesort
+  SELECT b2 FROM t2
+   WHERE b2 in (442,181,640,226,592,113,501,674,148,546,714,796,211,632)
+UNION
+  SELECT d1 FROM t1
+   WHERE (96=d1 AND a1=189 AND 363=e1 AND 683=c1)
+      OR (e1=693 OR c1=207 OR c1=765)
+EXCEPT
+  SELECT d4 FROM t4
+   WHERE NOT (c4 in (948,927,671)
+           OR (a4=243))
+EXCEPT
+  SELECT b6 FROM t6
+   WHERE NOT ((a6=740 AND c6=11 AND 574=e6 AND d6=271 AND 0=b6)
+           OR (128=a6)
+           OR (35=a6 AND 348=b6 AND c6=66 AND 678=e6))
+UNION
+  SELECT d8 FROM t8
+   WHERE e8 in (592,273,384,809,942,223,919,488,199,105)
+      OR d8 in (534,682,627,637,675,456,845,743,384)
+      OR (667=d8)
+UNION ALL
+  SELECT d5 FROM t5
+   WHERE (d5=856 OR 721=a5)
+EXCEPT
+  SELECT d3 FROM t3
+   WHERE NOT (d3 in (81,74,260,118,737,429,553,850,247,913,95,1))
+EXCEPT
+  SELECT d9 FROM t9
+   WHERE NOT ((a9=905 OR c9=110)
+           OR c9 in (118,894,834,240,975,547,151,252,90)
+           OR a9 in (511,660,488,919,378,982,803,847))
+----
+31 values hashing to 83248851264e52c0deec94854c1d9d9e
+
+query T valuesort
+  SELECT e5 FROM t5
+   WHERE (b5=391 OR 758=e5 OR a5=556)
+      OR e5 in (894,902,887,758,232,589,716)
+      OR e5 in (522,225,180,104,929,851,441,885,697,888,772,764)
+EXCEPT
+  SELECT d1 FROM t1
+   WHERE NOT ((e1=717 AND 384=b1 AND 195=a1 AND 161=d1)
+           OR (a1=536))
+UNION ALL
+  SELECT d4 FROM t4
+   WHERE b4 in (982,220,713,357,469,877,442,476,634,294)
+      OR b4 in (577,721,40,765,261,860,921,587,802,660,389)
+EXCEPT
+  SELECT e6 FROM t6
+   WHERE NOT ((662=b6 AND d6=750 AND 491=c6))
+----
+37 values hashing to 1e006bc097742c4f2d5b23ecfe7f3477
+
+query T valuesort
+  SELECT b4 FROM t4
+   WHERE (273=e4 OR a4=469)
+INTERSECT
+  SELECT b9 FROM t9
+   WHERE NOT (c9 in (457,278,188,809,936,272,327,569,39,118,180,836,843)
+           OR (c9=863 AND 16=b9 AND 683=a9 AND 591=d9)
+           OR (389=a9))
+EXCEPT
+  SELECT c1 FROM t1
+   WHERE NOT ((315=c1 OR a1=147 OR 158=e1))
+UNION ALL
+  SELECT c6 FROM t6
+   WHERE d6 in (463,161,974,446,186,35,869,72,488,600,66,147)
+----
+14 values hashing to 3ebaeea6559b6bd6bdfa77ee906b9917
+
+query T valuesort
+  SELECT a3 FROM t3
+   WHERE d3 in (889,797,386,444,314,896)
+      OR (c3=145)
+      OR b3 in (827,355,649)
+UNION
+  SELECT d1 FROM t1
+   WHERE (338=a1 OR 300=e1 OR e1=89)
+      OR (e1=48)
+      OR (168=c1 AND 241=a1)
+EXCEPT
+  SELECT d9 FROM t9
+   WHERE NOT ((413=a9))
+EXCEPT
+  SELECT e8 FROM t8
+   WHERE NOT ((a8=54 AND b8=324 AND 231=c8)
+           OR d8 in (330,624,179,466,761,472,534,735,366,192,108,269,767))
+----
+13 values hashing to c58e4e9e9efc6b21339249cafc12cb39
+
+query T valuesort
+  SELECT d6 FROM t6
+   WHERE c6 in (320,28,718,328)
+UNION ALL
+  SELECT a5 FROM t5
+   WHERE c5 in (766,894,384,152,747,443,222)
+UNION
+  SELECT c4 FROM t4
+   WHERE (d4=31)
+      OR d4 in (546,736,55,309,661,260)
+EXCEPT
+  SELECT d2 FROM t2
+   WHERE NOT ((b2=812 OR c2=810))
+EXCEPT
+  SELECT a7 FROM t7
+   WHERE NOT ((e7=595)
+           OR (592=a7 AND 436=e7 AND c7=688 AND d7=539)
+           OR (488=c7 OR 92=c7 OR d7=709))
+EXCEPT
+  SELECT d8 FROM t8
+   WHERE NOT (d8 in (610,845,715)
+           OR (c8=332 OR 541=c8 OR a8=328)
+           OR c8 in (117,961,668,691,789))
+UNION ALL
+  SELECT a1 FROM t1
+   WHERE (c1=393)
+      OR e1 in (558,355,443,87,11,855,582,763,313,117,695,181,795,209)
+EXCEPT
+  SELECT e3 FROM t3
+   WHERE NOT ((580=c3 OR 888=b3 OR 560=a3)
+           OR (c3=467)
+           OR (a3=576))
+----
+31 values hashing to fe5dae988cb0a1ee303a03415cb1622c
+
+query T valuesort
+  SELECT c6 FROM t6
+   WHERE (45=a6 OR e6=6)
+      OR (d6=60 AND b6=963 AND 595=e6 AND 295=c6)
+INTERSECT
+  SELECT a8 FROM t8
+   WHERE NOT ((a8=327 OR c8=230)
+           OR (427=c8 AND 610=d8 AND 359=a8))
+----
+
+query T valuesort
+  SELECT c9 FROM t9
+   WHERE (b9=361 OR 435=a9 OR 227=b9)
+      OR (c9=639 OR d9=224)
+UNION ALL
+  SELECT e3 FROM t3
+   WHERE c3 in (244,887,898)
+      OR d3 in (889,599,645,662,624,139)
+      OR a3 in (282,929,913,255,997,947,197,754,30,865,720)
+----
+25 values hashing to 9fc5f67ec16ab9568255b896808f2e74
+
+query T valuesort
+  SELECT b1 FROM t1
+   WHERE (b1=55 AND 693=e1 AND d1=459)
+      OR a1 in (785,678,499,498,20,936,637,371,451,591)
+      OR (c1=846)
+UNION ALL
+  SELECT c3 FROM t3
+   WHERE c3 in (549,692,826,800,555,860,75)
+      OR (353=c3)
+UNION
+  SELECT e2 FROM t2
+   WHERE (244=c2 OR 137=d2)
+      OR (501=b2)
+EXCEPT
+  SELECT a5 FROM t5
+   WHERE NOT ((443=c5 AND 691=d5 AND 98=e5 AND 587=b5 AND 153=a5)
+           OR b5 in (975,321,424,729,326,205,858,861,736,260,143,771,998,530)
+           OR e5 in (937,18,437,708))
+EXCEPT
+  SELECT a6 FROM t6
+   WHERE NOT ((929=d6 AND e6=77 AND b6=350)
+           OR (e6=574 OR b6=604 OR 677=c6))
+----
+19 values hashing to 794dcdc1430e1358fa61ae4dbc885e5e
+
+query T valuesort
+  SELECT d6 FROM t6
+   WHERE c6 in (677,620,528)
+      OR c6 in (910,729,864,123)
+      OR (d6=974)
+EXCEPT
+  SELECT a9 FROM t9
+   WHERE NOT (c9 in (884,39,936,534,64,975,793,98)
+           OR b9 in (818,118,63,289,228,142,122,703,214,751,456,680,524,789)
+           OR (495=d9 AND 619=e9 AND 402=c9))
+EXCEPT
+  SELECT b7 FROM t7
+   WHERE NOT ((712=d7 AND a7=120 AND c7=565 AND e7=120 AND b7=455))
+UNION ALL
+  SELECT d8 FROM t8
+   WHERE (474=a8 OR d8=439 OR 563=c8)
+      OR (394=b8 AND 113=a8 AND e8=729)
+      OR (579=e8)
+EXCEPT
+  SELECT e3 FROM t3
+   WHERE NOT ((647=c3 AND 779=b3 AND d3=81)
+           OR c3 in (601,455,317)
+           OR (890=c3 OR e3=896))
+----
+18 values hashing to e26b9d38172087364d39c426d1361e13
+
+query T valuesort
+  SELECT d9 FROM t9
+   WHERE e9 in (954,943,995,264,978,868,647,19,445,621,736,418)
+      OR (150=e9)
+      OR (c9=800)
+INTERSECT
+  SELECT b3 FROM t3
+   WHERE NOT ((231=d3 OR b3=41 OR e3=333))
+INTERSECT
+  SELECT d5 FROM t5
+   WHERE NOT ((d5=479 AND b5=526 AND c5=56 AND e5=725))
+UNION
+  SELECT c2 FROM t2
+   WHERE (333=c2 OR a2=56 OR 179=c2)
+      OR e2 in (706,40,815,148,579,564)
+      OR (c2=560 OR d2=216 OR 843=d2)
+----
+13 values hashing to 13e7558d952a6090609e20e38e695838
+
+query T valuesort
+  SELECT b4 FROM t4
+   WHERE (b4=644 AND 82=a4 AND 617=d4)
+      OR (c4=319)
+      OR a4 in (29,746,847,845,997,422,502,271,447,474)
+EXCEPT
+  SELECT b7 FROM t7
+   WHERE NOT ((506=b7)
+           OR (523=c7)
+           OR (226=d7))
+UNION
+  SELECT e5 FROM t5
+   WHERE (c5=721 OR a5=602 OR 234=b5)
+EXCEPT
+  SELECT b1 FROM t1
+   WHERE NOT (e1 in (288,254,747,695,717,795,158)
+           OR (a1=173 AND 872=e1 AND d1=86)
+           OR e1 in (221,813,628,558))
+EXCEPT
+  SELECT e9 FROM t9
+   WHERE NOT ((50=b9 AND 924=a9)
+           OR a9 in (847,964,28,389,41,263,56,610,549,559,251,972,548,919)
+           OR (542=e9 AND b9=446 AND d9=790 AND a9=685 AND c9=992))
+EXCEPT
+  SELECT d8 FROM t8
+   WHERE NOT (a8 in (331,661,359,46,15,586,54,242,328,400,883))
+EXCEPT
+  SELECT d3 FROM t3
+   WHERE NOT (b3 in (376,156,720,983,198,273))
+EXCEPT
+  SELECT e6 FROM t6
+   WHERE NOT ((c6=500 OR c6=441)
+           OR (e6=601))
+----
+104
+180
+644
+653
+733
+810
+964
+
+query T valuesort
+  SELECT c1 FROM t1
+   WHERE (594=b1)
+      OR e1 in (87,113,858,646,158,546,299,166)
+      OR e1 in (117,717,795,695)
+INTERSECT
+  SELECT b9 FROM t9
+   WHERE NOT (e9 in (486,987,687,788,575,944,704)
+           OR (662=c9 AND 612=b9 AND a9=803 AND e9=452)
+           OR (56=a9 AND e9=107 AND b9=171))
+EXCEPT
+  SELECT b6 FROM t6
+   WHERE NOT ((345=e6)
+           OR e6 in (523,850,711,211,90,237,175))
+EXCEPT
+  SELECT c7 FROM t7
+   WHERE NOT ((b7=660 AND 918=e7 AND 954=c7 AND a7=356)
+           OR (356=e7 AND b7=305 AND 879=a7)
+           OR (364=c7 AND 709=d7 AND 27=a7))
+UNION
+  SELECT d5 FROM t5
+   WHERE (958=a5)
+UNION ALL
+  SELECT b4 FROM t4
+   WHERE (184=e4 AND 841=a4 AND b4=76 AND 917=d4 AND c4=732)
+      OR (e4=692 AND 82=a4 AND c4=417 AND 644=b4 AND 617=d4)
+UNION ALL
+  SELECT c8 FROM t8
+   WHERE e8 in (421,495,972,533,416,329,981,260,476,242,874,41,175)
+----
+16 values hashing to 2074764de192d28c4078d7dc77609d58
+
+query T valuesort
+  SELECT d7 FROM t7
+   WHERE (374=b7 OR 688=c7)
+      OR (c7=729 OR d7=328 OR 717=b7)
+      OR (e7=356 OR e7=884)
+EXCEPT
+  SELECT e6 FROM t6
+   WHERE NOT (c6 in (35,216,572,961,441,135,4,752,807,446,609,992)
+           OR a6 in (474,355,680,116,531,683,643,469,104,653))
+EXCEPT
+  SELECT e9 FROM t9
+   WHERE NOT ((821=a9)
+           OR e9 in (230,150,263,197,127,418,388,15,679,307,477,161))
+EXCEPT
+  SELECT a3 FROM t3
+   WHERE NOT (b3 in (847,595,914,651,505,318,405,127,876,226,234,566,145,713)
+           OR c3 in (929,360,524,220,117,477,792,455,80,472)
+           OR (844=e3 AND c3=986 AND a3=929 AND 269=b3))
+UNION
+  SELECT d4 FROM t4
+   WHERE (b4=700 AND 631=e4)
+      OR (b4=387 OR 768=c4 OR d4=713)
+      OR b4 in (563,713,2,901,243,139,748,882)
+----
+16 values hashing to 34c1d1715d13000bb50a76d3572f8ce0
+
+query T valuesort
+  SELECT d6 FROM t6
+   WHERE (d6=613 OR e6=24)
+      OR (b6=906 OR 604=a6)
+INTERSECT
+  SELECT b9 FROM t9
+   WHERE NOT ((b9=819 AND a9=389))
+UNION
+  SELECT c4 FROM t4
+   WHERE (a4=31)
+      OR (e4=698)
+      OR c4 in (422,581,403,273,674,971)
+UNION ALL
+  SELECT b8 FROM t8
+   WHERE (792=e8 AND a8=445 AND c8=418 AND d8=327 AND b8=325)
+      OR (675=d8 AND c8=119 AND e8=497 AND b8=792 AND a8=46)
+UNION
+  SELECT a2 FROM t2
+   WHERE (b2=985 OR 2=d2 OR e2=125)
+UNION
+  SELECT e5 FROM t5
+   WHERE (a5=667 AND b5=320)
+EXCEPT
+  SELECT c7 FROM t7
+   WHERE NOT (e7 in (970,356,624,860,851,462,976,561,971,436,827)
+           OR (795=c7))
+UNION ALL
+  SELECT a3 FROM t3
+   WHERE (363=d3 AND 677=b3 AND 975=e3 AND a3=341 AND c3=555)
+      OR (b3=790 OR 477=c3 OR 584=b3)
+      OR (193=e3)
+----
+17 values hashing to 0925549e0b8776aaaf2dd733f9ebd79b
+
+query T valuesort
+  SELECT d5 FROM t5
+   WHERE e5 in (34,894,209,154)
+UNION ALL
+  SELECT a4 FROM t4
+   WHERE (847=b4)
+      OR c4 in (712,84,609,804,403)
+      OR (b4=58 AND 188=c4 AND 170=a4 AND e4=480 AND 449=d4)
+----
+12 values hashing to e3d6a21a23e7c63a7f4c54dc4a4e1d1e
+
+query T valuesort
+  SELECT c8 FROM t8
+   WHERE (370=d8 AND e8=476 AND 648=c8 AND 184=a8 AND 906=b8)
+      OR (e8=497 AND 792=b8 AND 119=c8 AND 675=d8)
+      OR (b8=186)
+UNION ALL
+  SELECT a6 FROM t6
+   WHERE (992=c6 AND 390=b6 AND e6=707 AND 45=a6)
+      OR c6 in (910,717,992,216,159,413,295,369,297,506,561)
+----
+14 values hashing to 50c310244eed628c752e060185728870
+
+query T valuesort
+  SELECT b1 FROM t1
+   WHERE e1 in (125,146,89,615,504,546)
+INTERSECT
+  SELECT b7 FROM t7
+   WHERE NOT ((d7=988 AND 807=c7)
+           OR a7 in (936,722,565,684,795)
+           OR d7 in (765,675,328,226,724,397,105,485,549,787))
+UNION ALL
+  SELECT c9 FROM t9
+   WHERE (a9=468 AND 399=d9 AND 335=e9 AND c9=188)
+      OR (115=a9 AND 621=e9 AND b9=64 AND 95=c9 AND d9=439)
+      OR (239=b9 OR 944=e9)
+UNION
+  SELECT a6 FROM t6
+   WHERE (d6=901 OR 893=e6 OR 528=c6)
+      OR a6 in (740,233,414)
+EXCEPT
+  SELECT e3 FROM t3
+   WHERE NOT (a3 in (190,996,245,490,865,353)
+           OR b3 in (914,28,295,296,445,392,566,888,811,480,145,685,27,146))
+UNION ALL
+  SELECT b4 FROM t4
+   WHERE c4 in (832,357,220)
+      OR (b4=175 AND 252=e4)
+UNION ALL
+  SELECT a2 FROM t2
+   WHERE (b2=857)
+EXCEPT
+  SELECT b5 FROM t5
+   WHERE NOT (a5 in (339,513,685,335,9,878,757,675,821,5,342,319,24,929)
+           OR (69=a5 AND e5=480)
+           OR (b5=69))
+UNION
+  SELECT b8 FROM t8
+   WHERE d8 in (534,554,811,456,474,108,192,2)
+      OR (d8=326 OR 377=e8)
+      OR (d8=60)
+----
+28 values hashing to 357f9d31b9a5ca17d08dc9400b01748f
+
+query T valuesort
+  SELECT c1 FROM t1
+   WHERE (788=c1 OR 346=c1 OR 899=d1)
+      OR (148=e1 OR a1=249 OR d1=376)
+      OR (233=b1 AND 55=d1 AND 12=e1 AND c1=617 AND a1=544)
+UNION ALL
+  SELECT a4 FROM t4
+   WHERE (877=d4 AND b4=68 AND c4=47 AND e4=858)
+UNION ALL
+  SELECT e5 FROM t5
+   WHERE (e5=812 AND 805=d5 AND 362=a5 AND b5=193 AND c5=44)
+EXCEPT
+  SELECT c8 FROM t8
+   WHERE NOT (d8 in (523,936,269,715,534)
+           OR d8 in (811,761,580,96,880)
+           OR b8 in (219,366,487,503,228,934,975,705))
+EXCEPT
+  SELECT c7 FROM t7
+   WHERE NOT ((709=a7 AND d7=341)
+           OR (854=a7 AND 234=e7 AND 939=d7))
+EXCEPT
+  SELECT d9 FROM t9
+   WHERE NOT ((c9=273 OR d9=679 OR 148=a9)
+           OR (987=d9)
+           OR (347=d9 AND 19=e9))
+EXCEPT
+  SELECT c2 FROM t2
+   WHERE NOT ((498=d2 OR 878=c2 OR d2=621)
+           OR (223=a2)
+           OR (b2=351 AND 76=a2 AND c2=887))
+EXCEPT
+  SELECT a3 FROM t3
+   WHERE NOT ((d3=850 AND 159=b3))
+UNION
+  SELECT d6 FROM t6
+   WHERE (a6=251 AND d6=578 AND b6=565 AND c6=673)
+      OR (e6=766)
+----
+172
+197
+246
+578
+617
+812
+
+query T valuesort
+  SELECT a2 FROM t2
+   WHERE (e2=228 OR b2=211 OR d2=546)
+EXCEPT
+  SELECT d9 FROM t9
+   WHERE NOT (c9 in (955,171,126,98,332,146,90,469)
+           OR (a9=611))
+UNION ALL
+  SELECT e1 FROM t1
+   WHERE e1 in (125,497,463,313,14,645,779,148,483,568,166,402)
+      OR (523=c1 AND e1=161 AND 147=a1 AND b1=253 AND 432=d1)
+EXCEPT
+  SELECT a5 FROM t5
+   WHERE NOT ((34=e5)
+           OR b5 in (159,179,731,186,723,91,380,606,69,860))
+UNION
+  SELECT d8 FROM t8
+   WHERE (d8=499)
+      OR (e8=700 AND a8=841 AND c8=563 AND d8=344 AND 702=b8)
+      OR e8 in (56,272,63,635,106)
+UNION
+  SELECT e4 FROM t4
+   WHERE d4 in (449,373,617,277,657,349,905,260,943,247)
+      OR (d4=713 AND b4=114 AND 132=e4)
+EXCEPT
+  SELECT d6 FROM t6
+   WHERE NOT ((d6=822 AND b6=511)
+           OR (752=c6)
+           OR (c6=717 OR 495=e6))
+----
+28 values hashing to 2da2446ce5f5ef55b427f27ac62f4d97
+
+query T valuesort
+  SELECT c2 FROM t2
+   WHERE (692=e2)
+      OR (e2=777 OR 177=c2)
+UNION ALL
+  SELECT c1 FROM t1
+   WHERE a1 in (231,76,280,967,536,754,406,918,936)
+      OR (572=b1 AND 122=e1 AND 314=a1 AND 12=c1 AND 335=d1)
+EXCEPT
+  SELECT a6 FROM t6
+   WHERE NOT ((971=a6 AND b6=710 AND 241=e6 AND 561=c6 AND 463=d6))
+EXCEPT
+  SELECT c9 FROM t9
+   WHERE NOT (a9 in (559,215,11,14,548,378,218,683,416,905,104,919))
+EXCEPT
+  SELECT a5 FROM t5
+   WHERE NOT ((602=c5 OR 53=a5 OR b5=665)
+           OR (e5=437 AND d5=282 AND a5=878 AND b5=774))
+----
+11 values hashing to d02ba841e80481d12978271a4ecc9c95
+
+query T valuesort
+  SELECT d9 FROM t9
+   WHERE (843=c9 OR 251=e9 OR 653=e9)
+      OR c9 in (257,643,457,601,639,587,732,391)
+      OR (d9=463 AND 457=c9 AND 146=e9 AND b9=214 AND a9=273)
+UNION
+  SELECT b5 FROM t5
+   WHERE d5 in (542,479,742,114,806,667)
+      OR (69=d5 AND 443=c5 AND a5=519)
+      OR e5 in (661,732,702,716,188,270)
+EXCEPT
+  SELECT e2 FROM t2
+   WHERE NOT ((d2=315 OR 72=b2)
+           OR (2=a2 OR 73=b2))
+UNION ALL
+  SELECT e7 FROM t7
+   WHERE (a7=642)
+      OR (452=a7 AND 175=b7 AND 288=c7 AND 272=e7 AND d7=131)
+      OR d7 in (296,988,500,666,801,549,199,364,196)
+----
+36 values hashing to 44a0cf0130015d0195eabce7901f0f52
+
+query T valuesort
+  SELECT c9 FROM t9
+   WHERE (a9=69 OR d9=763)
+      OR (995=e9 AND d9=270 AND c9=579 AND 426=b9)
+INTERSECT
+  SELECT e2 FROM t2
+   WHERE NOT ((318=c2))
+INTERSECT
+  SELECT b3 FROM t3
+   WHERE NOT ((d3=115 OR 665=e3)
+           OR a3 in (996,784,282,865,386,12,560,899,41,162,383,995))
+----
+
+query T valuesort
+  SELECT c2 FROM t2
+   WHERE (72=b2 AND 966=c2 AND d2=256)
+      OR (a2=980)
+UNION ALL
+  SELECT d5 FROM t5
+   WHERE b5 in (640,897,661,531,759,605,661)
+      OR (471=c5 AND 132=d5 AND 41=e5)
+      OR (923=c5 AND 79=b5 AND 937=e5 AND 117=d5)
+UNION ALL
+  SELECT d4 FROM t4
+   WHERE (82=c4 AND 175=b4 AND 596=a4)
+----
+12 values hashing to b2944464551d5eefe3aa2d2b937b366f
+
+query T valuesort
+  SELECT e5 FROM t5
+   WHERE e5 in (894,470,25,311)
+INTERSECT
+  SELECT a6 FROM t6
+   WHERE NOT (d6 in (467,578,196,129,500,197,73,822,2,256,613))
+UNION
+  SELECT e1 FROM t1
+   WHERE b1 in (619,259,896,255,1,995,440,278,43,594,350,779,94)
+UNION
+  SELECT d7 FROM t7
+   WHERE d7 in (52,328,837,265,547,782)
+      OR (e7=439 AND 925=d7)
+      OR (782=d7 OR a7=97)
+UNION
+  SELECT b2 FROM t2
+   WHERE c2 in (411,282,444,449,141,247,966,496,290,22,900)
+      OR c2 in (496,421,925,466,374,290,24,907,512,136,372,900,283,688)
+UNION
+  SELECT d9 FROM t9
+   WHERE (30=e9 OR 439=d9 OR c9=973)
+      OR (c9=151 AND a9=685 AND b9=63)
+      OR (619=e9)
+UNION ALL
+  SELECT b3 FROM t3
+   WHERE (a3=335 OR 319=e3)
+      OR (782=d3 AND 7=c3 AND b3=701 AND 702=e3 AND 979=a3)
+      OR (249=e3)
+EXCEPT
+  SELECT a8 FROM t8
+   WHERE NOT (c8 in (563,32,448,799,998,93,907,599,486,381,279,297,275)
+           OR a8 in (90,306,388,579,184,848,12,923,406,841))
+----
+49 values hashing to df2d79507a6ad29631c6c3221a1b775f
+
+query T valuesort
+  SELECT e3 FROM t3
+   WHERE (c3=134 OR 986=c3)
+      OR (865=a3)
+      OR d3 in (495,487,480)
+EXCEPT
+  SELECT c4 FROM t4
+   WHERE NOT (c4 in (536,667,214,791,675,2,177,344,482,804,725,783)
+           OR (6=e4 OR d4=356)
+           OR (c4=345))
+UNION ALL
+  SELECT e5 FROM t5
+   WHERE (242=a5 AND 822=b5 AND 599=c5 AND e5=327)
+UNION
+  SELECT e1 FROM t1
+   WHERE (179=b1)
+UNION ALL
+  SELECT a8 FROM t8
+   WHERE (93=d8 AND 249=c8 AND 47=a8 AND e8=488 AND 366=b8)
+EXCEPT
+  SELECT b2 FROM t2
+   WHERE NOT (d2 in (10,488,23)
+           OR c2 in (450,992,103,247,374,496,758,193,560,182,728,233,45,220)
+           OR e2 in (955,148,463,815,411,899,428,621,629,696,923,138))
+----
+327
+333
+457
+47
+558
+724
+844
+929
+
+query T valuesort
+  SELECT d2 FROM t2
+   WHERE (b2=846)
+INTERSECT
+  SELECT e7 FROM t7
+   WHERE NOT ((c7=659 AND e7=183 AND 622=a7 AND 178=b7 AND 94=d7)
+           OR (663=e7 OR 948=c7 OR 114=a7)
+           OR e7 in (27,79,900,562))
+INTERSECT
+  SELECT d9 FROM t9
+   WHERE NOT ((827=b9 OR e9=255))
+INTERSECT
+  SELECT b5 FROM t5
+   WHERE NOT ((d5=779 OR e5=561))
+UNION ALL
+  SELECT c4 FROM t4
+   WHERE (b4=323 OR 356=d4)
+      OR d4 in (100,364,973,31,943,44,309,777)
+EXCEPT
+  SELECT c6 FROM t6
+   WHERE NOT ((942=c6))
+UNION ALL
+  SELECT a8 FROM t8
+   WHERE (b8=984)
+      OR b8 in (503,466,656,351,725,469,352,162,564,405)
+----
+22 values hashing to ec091e5f0dfa5434ab5690c30c014909
+
+query T valuesort
+  SELECT e7 FROM t7
+   WHERE (a7=130 OR 691=a7)
+      OR (22=a7)
+UNION ALL
+  SELECT e6 FROM t6
+   WHERE (c6=961 OR a6=731 OR a6=474)
+      OR b6 in (512,427,696,575,223,421,541,781,126,782,350,63,452,0)
+      OR (b6=348 AND d6=488 AND 678=e6 AND a6=35)
+EXCEPT
+  SELECT d4 FROM t4
+   WHERE NOT ((150=d4)
+           OR (e4=617 AND 546=d4 AND 157=c4)
+           OR (139=a4 OR 491=e4))
+EXCEPT
+  SELECT d9 FROM t9
+   WHERE NOT ((227=b9 OR e9=858)
+           OR (788=e9 AND d9=450 AND 379=b9)
+           OR d9 in (23,732,332,597,161,660,450,360,601,606,602))
+UNION
+  SELECT c8 FROM t8
+   WHERE (b8=6 OR d8=756)
+UNION ALL
+  SELECT a2 FROM t2
+   WHERE (b2=501 AND 9=a2)
+      OR d2 in (256,813,241,790,663)
+      OR (a2=785 AND e2=788 AND d2=886 AND 141=c2 AND b2=90)
+----
+28 values hashing to 6adb02548aa30184f3e9d0f5534bc09e
+
+query T valuesort
+  SELECT a6 FROM t6
+   WHERE d6 in (366,911,21,667,852,807,424,885,767,405)
+UNION
+  SELECT e9 FROM t9
+   WHERE (b9=751 AND e9=19 AND a9=919)
+      OR d9 in (463,618,591)
+EXCEPT
+  SELECT c3 FROM t3
+   WHERE NOT ((651=e3)
+           OR (524=d3 AND 524=c3 AND 393=a3 AND e3=192 AND b3=720))
+UNION
+  SELECT b7 FROM t7
+   WHERE (660=b7)
+      OR (192=d7 AND b7=896 AND a7=277 AND 975=e7 AND 781=c7)
+UNION
+  SELECT a1 FROM t1
+   WHERE (b1=914)
+      OR e1 in (402,125,747,135,221,963,772,811,12,568)
+UNION
+  SELECT a8 FROM t8
+   WHERE (e8=592)
+UNION ALL
+  SELECT a5 FROM t5
+   WHERE (a5=485 AND 943=e5 AND d5=964 AND 936=c5)
+EXCEPT
+  SELECT a4 FROM t4
+   WHERE NOT (d4 in (185,100,449,820,881))
+EXCEPT
+  SELECT a2 FROM t2
+   WHERE NOT ((c2=4 AND d2=235)
+           OR (b2=811 AND 809=a2 AND 548=e2 AND d2=833)
+           OR (560=c2))
+----
+17 values hashing to 156b786c1e3477ede9655f4c5d244890
+
+query T valuesort
+  SELECT a2 FROM t2
+   WHERE (310=d2 OR 360=c2)
+      OR (d2=80 OR 812=b2 OR b2=799)
+EXCEPT
+  SELECT d4 FROM t4
+   WHERE NOT ((678=b4 OR 565=e4 OR a4=922)
+           OR (e4=296)
+           OR (698=e4 AND d4=31))
+EXCEPT
+  SELECT e5 FROM t5
+   WHERE NOT ((b5=729 OR 929=e5 OR 219=d5)
+           OR (18=e5))
+UNION
+  SELECT c8 FROM t8
+   WHERE (347=a8 OR b8=365 OR 310=e8)
+      OR (899=c8 OR 105=b8)
+UNION ALL
+  SELECT e7 FROM t7
+   WHERE (78=c7)
+      OR (135=c7 OR 243=c7 OR e7=562)
+      OR (e7=7 AND 59=b7 AND c7=12)
+----
+15 values hashing to 22fd8cd8a6f1dbf22107a0afbd529235
+
+query T valuesort
+  SELECT e5 FROM t5
+   WHERE (569=b5 AND d5=757 AND a5=976 AND c5=313 AND 209=e5)
+      OR (d5=787 AND e5=558 AND b5=433)
+UNION
+  SELECT e1 FROM t1
+   WHERE (b1=981 AND 172=c1 AND e1=299 AND 283=a1)
+----
+209
+299
+558
+
+query T valuesort
+  SELECT d2 FROM t2
+   WHERE (696=e2 AND b2=968 AND d2=10 AND c2=61)
+      OR a2 in (223,853,98)
+INTERSECT
+  SELECT e4 FROM t4
+   WHERE NOT ((b4=387 AND 147=e4 AND a4=933)
+           OR (979=b4 AND d4=781 AND 589=a4 AND c4=201)
+           OR (e4=596 OR 318=a4 OR 903=b4))
+UNION
+  SELECT b8 FROM t8
+   WHERE (112=d8 OR b8=984)
+      OR b8 in (807,511,219,997,503,287)
+      OR d8 in (833,60,512,223,781,141,472,511,48,989)
+----
+17 values hashing to 5ea51fac2034e07ec371745671ba2a13
+
+query T valuesort
+  SELECT d6 FROM t6
+   WHERE (633=e6 AND 351=b6 AND a6=1 AND c6=424 AND 729=d6)
+      OR (798=e6 OR c6=424 OR e6=531)
+INTERSECT
+  SELECT b1 FROM t1
+   WHERE NOT (c1 in (402,15,553,230,885,608,200,775,498,626,979,765,379,639)
+           OR (90=e1))
+INTERSECT
+  SELECT d7 FROM t7
+   WHERE NOT ((442=d7)
+           OR d7 in (842,52,781,183,500,148,265,539,886,196,324)
+           OR (a7=97 OR 122=e7))
+UNION ALL
+  SELECT a2 FROM t2
+   WHERE (535=e2 OR a2=993)
+      OR (a2=805 AND c2=87)
+      OR (466=c2)
+UNION ALL
+  SELECT c5 FROM t5
+   WHERE (d5=1 AND a5=319)
+      OR (d5=616 AND 188=e5)
+----
+101
+147
+209
+543
+805
+993
+
+query T valuesort
+  SELECT a2 FROM t2
+   WHERE (548=e2 OR e2=777 OR 307=e2)
+INTERSECT
+  SELECT b1 FROM t1
+   WHERE NOT ((c1=772 AND e1=210 AND a1=868)
+           OR a1 in (88,668,338,231,330,23)
+           OR (e1=52))
+UNION
+  SELECT e8 FROM t8
+   WHERE (806=e8 OR e8=455)
+UNION ALL
+  SELECT b3 FROM t3
+   WHERE e3 in (235,265,401)
+----
+234
+236
+455
+549
+806
+853
+
+query T valuesort
+  SELECT b6 FROM t6
+   WHERE (b6=601 AND 269=d6 AND 540=a6 AND e6=431)
+INTERSECT
+  SELECT c4 FROM t4
+   WHERE NOT ((e4=12)
+           OR (816=b4 AND 510=a4 AND 415=e4 AND c4=319))
+INTERSECT
+  SELECT c9 FROM t9
+   WHERE NOT ((751=c9 OR c9=739))
+UNION
+  SELECT a5 FROM t5
+   WHERE (255=d5)
+      OR (b5=657 AND a5=921 AND d5=557 AND 894=c5)
+----
+296
+921
+
+query T valuesort
+  SELECT d9 FROM t9
+   WHERE (115=a9)
+      OR (864=b9 AND d9=568 AND 955=c9)
+EXCEPT
+  SELECT c7 FROM t7
+   WHERE NOT (c7 in (232,145,764,948,954,944,589,682,709,813,966,564))
+UNION ALL
+  SELECT b8 FROM t8
+   WHERE a8 in (597,653,848,855)
+UNION
+  SELECT d3 FROM t3
+   WHERE e3 in (813,494,470,138,192,265)
+      OR (611=a3 OR d3=515 OR 913=e3)
+      OR (364=a3 AND e3=466 AND d3=850 AND 777=c3)
+EXCEPT
+  SELECT a1 FROM t1
+   WHERE NOT ((d1=35)
+           OR (b1=486))
+----
+13 values hashing to 94c5a09c478260687c2a37704bc7e079
+
+query T valuesort
+  SELECT e6 FROM t6
+   WHERE (351=b6 AND a6=1 AND 729=d6 AND c6=424 AND e6=633)
+      OR (882=b6 OR d6=500 OR d6=428)
+EXCEPT
+  SELECT b7 FROM t7
+   WHERE NOT ((325=a7))
+UNION ALL
+  SELECT c5 FROM t5
+   WHERE b5 in (548,729,56,338,723,502,847,930,665,84,260,606,685,506)
+UNION ALL
+  SELECT e9 FROM t9
+   WHERE (e9=383)
+      OR (b9=667 OR 554=d9 OR a9=511)
+      OR d9 in (25,129,608,855,467,808,568,628,305,283,389,922)
+UNION ALL
+  SELECT e3 FROM t3
+   WHERE (527=e3)
+----
+34 values hashing to 733854d00530bfad0121c88c2c58705f
+
+query T valuesort
+  SELECT a7 FROM t7
+   WHERE (843=c7 AND d7=842 AND 945=e7 AND a7=684)
+      OR (552=e7 AND 702=d7)
+      OR (b7=83)
+EXCEPT
+  SELECT c4 FROM t4
+   WHERE NOT ((d4=166 AND 274=c4)
+           OR (e4=617 OR b4=721))
+EXCEPT
+  SELECT b6 FROM t6
+   WHERE NOT ((237=e6 OR a6=474)
+           OR a6 in (132,764,64,531,129,129,610,116))
+EXCEPT
+  SELECT d2 FROM t2
+   WHERE NOT ((328=d2 AND a2=751)
+           OR (c2=511 AND b2=279))
+EXCEPT
+  SELECT e8 FROM t8
+   WHERE NOT ((188=c8 OR d8=845))
+UNION ALL
+  SELECT b9 FROM t9
+   WHERE (c9=323 AND b9=912 AND 912=d9 AND a9=611 AND e9=737)
+      OR b9 in (228,936,342,410,16,214,819,227,821,818,122,680,122)
+      OR (584=a9 AND c9=110 AND d9=678 AND b9=2)
+UNION ALL
+  SELECT b3 FROM t3
+   WHERE (581=a3 OR d3=662)
+      OR (407=b3 AND 337=a3 AND 860=c3 AND 467=e3)
+EXCEPT
+  SELECT e1 FROM t1
+   WHERE NOT ((936=d1 OR 96=e1))
+UNION ALL
+  SELECT a5 FROM t5
+   WHERE d5 in (752,957,855,282,24)
+      OR (937=d5 AND e5=187 AND a5=342 AND c5=50)
+      OR (a5=53 AND 856=d5 AND 196=c5)
+----
+25 values hashing to 33457dd3121b635d6d6a007af7a8ec51
+
+query T valuesort
+  SELECT a8 FROM t8
+   WHERE a8 in (341,882,553,386,150,66)
+UNION
+  SELECT d1 FROM t1
+   WHERE (a1=862 OR 265=d1)
+      OR a1 in (767,231,552)
+      OR b1 in (942,633,594,60,486,696,211,310,113,432,729,350,440,422)
+UNION
+  SELECT d7 FROM t7
+   WHERE (869=a7 AND 177=d7 AND c7=523 AND 979=e7 AND b7=868)
+      OR (249=c7)
+UNION
+  SELECT c3 FROM t3
+   WHERE a3 in (515,296,776,637,364,696,353)
+      OR (792=c3 AND e3=972 AND 837=b3 AND a3=383 AND d3=38)
+UNION
+  SELECT c6 FROM t6
+   WHERE (e6=550 AND b6=296 AND 786=d6 AND 752=c6 AND 64=a6)
+      OR (629=b6 OR 767=d6 OR b6=267)
+      OR (731=e6 AND c6=506 AND d6=355 AND 116=a6 AND b6=230)
+EXCEPT
+  SELECT c9 FROM t9
+   WHERE NOT ((a9=685 OR d9=686 OR 602=d9))
+UNION
+  SELECT d4 FROM t4
+   WHERE (c4=584 AND 136=a4 AND b4=379)
+      OR (2=b4 OR 917=d4 OR c4=794)
+      OR (b4=35 OR 690=c4 OR b4=700)
+UNION
+  SELECT b5 FROM t5
+   WHERE (a5=867 AND 34=e5 AND 856=c5 AND 861=b5 AND 565=d5)
+EXCEPT
+  SELECT e2 FROM t2
+   WHERE NOT (d2 in (914,537,60))
+----
+44 values hashing to 5cfb7e0e7edeed99a5ba5bd534833439
+
+query T valuesort
+  SELECT e1 FROM t1
+   WHERE (b1=682 OR d1=519)
+INTERSECT
+  SELECT c4 FROM t4
+   WHERE NOT ((e4=37 AND 439=a4 AND b4=535 AND 451=c4 AND d4=979)
+           OR a4 in (948,651,558,442,580,355,509,792,793,579,605)
+           OR (312=e4 AND 44=d4 AND a4=139 AND 294=b4))
+INTERSECT
+  SELECT b7 FROM t7
+   WHERE NOT ((d7=722 AND 202=b7 AND c7=441 AND 79=e7)
+           OR a7 in (998,894,452,884,452,430,869,85,722,35))
+UNION
+  SELECT d3 FROM t3
+   WHERE (876=b3 OR c3=299)
+EXCEPT
+  SELECT b8 FROM t8
+   WHERE NOT ((b8=981 OR 321=c8))
+UNION ALL
+  SELECT b9 FROM t9
+   WHERE (318=a9)
+      OR (150=e9 OR c9=793)
+      OR (b9=703 OR 25=d9)
+----
+127
+13
+211
+355
+421
+703
+743
+
+query T valuesort
+  SELECT a2 FROM t2
+   WHERE d2 in (225,215,8,158,749,334)
+INTERSECT
+  SELECT b1 FROM t1
+   WHERE NOT (c1 in (272,607,416,915,871,885,289,788)
+           OR (b1=179 AND d1=799 AND 4=c1 AND a1=88 AND 558=e1))
+UNION
+  SELECT d5 FROM t5
+   WHERE (c5=579 AND a5=536 AND 104=e5 AND d5=570)
+UNION ALL
+  SELECT d9 FROM t9
+   WHERE d9 in (618,602,606,111,347,86,628,662)
+      OR a9 in (847,457,982,41,365,258,160,685,335,326,907,11,924,553)
+      OR (b9=245)
+EXCEPT
+  SELECT c6 FROM t6
+   WHERE NOT ((a6=610 OR a6=64 OR c6=415))
+UNION
+  SELECT c7 FROM t7
+   WHERE (266=b7 AND 478=c7 AND 684=d7 AND 325=a7 AND 688=e7)
+UNION ALL
+  SELECT b3 FROM t3
+   WHERE e3 in (848,120,896,87,193,821,989,932,3,527)
+      OR (393=e3 OR b3=269)
+UNION
+  SELECT c4 FROM t4
+   WHERE (c4=482 OR 415=e4 OR a4=29)
+      OR (952=a4 AND b4=966 AND 728=d4)
+----
+42 values hashing to 654290ba7bcd07553359e7ff58a7bf8d
+
+query T valuesort
+  SELECT b5 FROM t5
+   WHERE (c5=101 OR a5=929)
+      OR d5 in (255,69,42,171,557)
+      OR (273=b5 OR 445=a5)
+EXCEPT
+  SELECT e7 FROM t7
+   WHERE NOT ((c7=377 OR b7=250)
+           OR (781=b7))
+EXCEPT
+  SELECT d4 FROM t4
+   WHERE NOT ((721=b4)
+           OR (e4=531 AND b4=966))
+----
+193
+273
+33
+685
+703
+789
+847
+934
+
+query T valuesort
+  SELECT c5 FROM t5
+   WHERE (725=e5 AND d5=479)
+      OR (d5=858 OR 320=b5)
+EXCEPT
+  SELECT b9 FROM t9
+   WHERE NOT ((736=e9 OR c9=232)
+           OR e9 in (278,995,567)
+           OR a9 in (488,982,5,450,28,535))
+EXCEPT
+  SELECT e2 FROM t2
+   WHERE NOT ((125=e2))
+UNION ALL
+  SELECT e1 FROM t1
+   WHERE (d1=213 AND c1=775 AND a1=853)
+UNION ALL
+  SELECT c4 FROM t4
+   WHERE c4 in (609,451,806,773,274,804,398,422)
+UNION
+  SELECT c7 FROM t7
+   WHERE b7 in (250,541,407,374,222,634,396,422)
+----
+19 values hashing to df16ae1898a0802276478482cebf82cc
+
+query T valuesort
+  SELECT c6 FROM t6
+   WHERE e6 in (554,585,67,808,466,731,40,24,595,261)
+INTERSECT
+  SELECT e4 FROM t4
+   WHERE NOT ((563=b4)
+           OR (d4=356 OR 735=b4)
+           OR (74=c4))
+INTERSECT
+  SELECT c9 FROM t9
+   WHERE NOT ((647=e9 AND b9=880 AND 253=c9 AND 326=a9)
+           OR (987=d9))
+EXCEPT
+  SELECT c7 FROM t7
+   WHERE NOT ((547=d7 AND b7=105 AND c7=206)
+           OR a7 in (147,48,642,622,350,916,430,912,165,958,706,233)
+           OR (782=e7 OR 891=d7))
+EXCEPT
+  SELECT c2 FROM t2
+   WHERE NOT ((168=b2 OR 688=c2))
+EXCEPT
+  SELECT a1 FROM t1
+   WHERE NOT ((a1=371 AND c1=871 AND 275=d1 AND e1=146 AND b1=49)
+           OR (c1=885 AND 89=e1 AND a1=738 AND 569=b1 AND 105=d1))
+EXCEPT
+  SELECT e3 FROM t3
+   WHERE NOT ((70=a3)
+           OR (559=a3 AND 584=c3 AND 283=d3 AND e3=83))
+----
+
+query T valuesort
+  SELECT e3 FROM t3
+   WHERE (283=d3 OR c3=863 OR 401=e3)
+UNION
+  SELECT a8 FROM t8
+   WHERE d8 in (456,116,682,731,108,769,161,50)
+      OR e8 in (682,422,63,918,620,383,203,381,956,579,64,14)
+      OR (e8=223 AND 725=b8 AND d8=116 AND 431=c8 AND a8=239)
+----
+25 values hashing to 419d230af7d82aec17d4ef861f156c8e
+
+query T valuesort
+  SELECT a2 FROM t2
+   WHERE d2 in (158,60,844)
+UNION ALL
+  SELECT a6 FROM t6
+   WHERE (e6=91 OR 969=e6 OR e6=31)
+----
+223
+251
+392
+652
+801
+874
+
+query T valuesort
+  SELECT b7 FROM t7
+   WHERE (e7=955)
+UNION ALL
+  SELECT a5 FROM t5
+   WHERE (b5=874 OR c5=774)
+----
+235
+503
+818
+
+query T valuesort
+  SELECT b1 FROM t1
+   WHERE (299=c1 AND 781=b1 AND e1=300)
+INTERSECT
+  SELECT d3 FROM t3
+   WHERE NOT ((e3=848 AND b3=566 AND 515=d3 AND 898=c3 AND a3=515))
+UNION
+  SELECT d5 FROM t5
+   WHERE (b5=33 AND d5=171 AND 470=e5 AND c5=72)
+UNION
+  SELECT b2 FROM t2
+   WHERE (e2=217 OR 836=d2 OR 692=c2)
+      OR c2 in (725,275,692,4,360,900,312)
+      OR d2 in (317,651,931)
+UNION
+  SELECT b6 FROM t6
+   WHERE (e6=67)
+UNION
+  SELECT a7 FROM t7
+   WHERE (777=d7 OR e7=689)
+      OR (c7=333 AND 87=a7 AND d7=225)
+EXCEPT
+  SELECT d9 FROM t9
+   WHERE NOT ((445=e9 AND 122=b9))
+----
+16 values hashing to fda9e4e7274d7de7f03bfe19ecb7794e
+
+query T valuesort
+  SELECT c1 FROM t1
+   WHERE (330=a1 OR d1=186)
+UNION ALL
+  SELECT e3 FROM t3
+   WHERE (c3=435 AND 339=b3 AND e3=425 AND 358=d3 AND a3=476)
+      OR (d3=307 OR d3=923 OR c3=368)
+EXCEPT
+  SELECT a7 FROM t7
+   WHERE NOT (c7 in (764,288,770,688,575,364,635)
+           OR (c7=288))
+----
+218
+402
+425
+623
+959
+
+query T valuesort
+  SELECT e8 FROM t8
+   WHERE (a8=954)
+      OR a8 in (957,386,807,994,150,826)
+INTERSECT
+  SELECT e2 FROM t2
+   WHERE NOT (c2 in (268,272,837,444,4,810))
+INTERSECT
+  SELECT b3 FROM t3
+   WHERE NOT (c3 in (986,777,476,467,750,887,885,326,565,317,641,81)
+           OR d3 in (437,737,307,560,729,764,683,273,220,944,950)
+           OR d3 in (624,354,403,983,483,118,38,415))
+----
+
+query T valuesort
+  SELECT c8 FROM t8
+   WHERE b8 in (705,665,324,624,564,677,647,300,454,365)
+      OR (d8=486 AND 127=a8)
+EXCEPT
+  SELECT b3 FROM t3
+   WHERE NOT ((d3=503 OR d3=503))
+----
+10 values hashing to ce491ed272fe01c6e9fbc369aafb1f81
+
+query T valuesort
+  SELECT b4 FROM t4
+   WHERE (c4=971 AND 366=d4)
+      OR (605=a4 AND 184=b4 AND e4=760 AND c4=2 AND 507=d4)
+UNION ALL
+  SELECT a1 FROM t1
+   WHERE a1 in (895,231,337,996,371,853,992,76)
+      OR d1 in (105,679,761,565,947,294,899,96,806,254,691,349,602)
+      OR (645=b1)
+UNION
+  SELECT b5 FROM t5
+   WHERE (d5=521)
+      OR (e5=561 AND d5=98 AND 261=c5 AND 853=a5 AND b5=26)
+EXCEPT
+  SELECT d8 FROM t8
+   WHERE NOT ((463=e8)
+           OR (504=a8 AND c8=979 AND 124=d8))
+UNION ALL
+  SELECT c3 FROM t3
+   WHERE (b3=41 AND 591=a3 AND 403=d3)
+      OR (135=e3 AND 295=b3)
+EXCEPT
+  SELECT a9 FROM t9
+   WHERE NOT ((a9=847 AND b9=19 AND d9=129)
+           OR e9 in (149,82,621,647,245,699,845,788,267,61))
+EXCEPT
+  SELECT a6 FROM t6
+   WHERE NOT (d6 in (734,911,367)
+           OR b6 in (276,214,606,223,681,954,549)
+           OR (825=b6 OR a6=877 OR b6=882))
+UNION
+  SELECT e2 FROM t2
+   WHERE (b2=285)
+EXCEPT
+  SELECT e7 FROM t7
+   WHERE NOT (e7 in (605,156,288,860,462,782,595,561,462,929,688,782,303,562)
+           OR a7 in (430,134,277,715)
+           OR (886=d7 AND b7=30))
+----
+20 values hashing to 31a358fd9e98ec935828a0ecb3329846
+
+query T valuesort
+  SELECT d5 FROM t5
+   WHERE (731=d5 AND c5=249 AND b5=620 AND a5=882 AND 225=e5)
+      OR (589=e5 AND 335=a5 AND 343=d5)
+      OR b5 in (665,391,26,789,193,989,717,292,273)
+UNION
+  SELECT a8 FROM t8
+   WHERE (e8=106 OR d8=767 OR 880=d8)
+UNION ALL
+  SELECT b2 FROM t2
+   WHERE d2 in (265,126,80,215)
+EXCEPT
+  SELECT b7 FROM t7
+   WHERE NOT ((180=a7)
+           OR (488=c7 AND 324=a7 AND 583=b7 AND e7=67))
+UNION ALL
+  SELECT c9 FROM t9
+   WHERE e9 in (750,383,107,150,868,301,978,542,679,418,426)
+UNION
+  SELECT e3 FROM t3
+   WHERE c3 in (265,86,645,898,777,651,127,40)
+----
+38 values hashing to 70bf14ea1842b40fef6ef040ed7e6d35
+
+query T valuesort
+  SELECT b7 FROM t7
+   WHERE (773=a7 AND 798=b7 AND e7=462 AND c7=906 AND 772=d7)
+UNION ALL
+  SELECT a9 FROM t9
+   WHERE (477=e9 OR d9=305 OR 17=a9)
+      OR (b9=864 AND 535=a9 AND 955=c9 AND d9=568)
+      OR (944=e9)
+EXCEPT
+  SELECT b8 FROM t8
+   WHERE NOT (d8 in (811,805,494,731,815,472,58,456,624,945,81)
+           OR (c8=431 AND 116=d8)
+           OR c8 in (119,690,74,88,513,160,273,394,229,691,693,419,720,354))
+----
+17
+215
+258
+511
+535
+549
+798
+824
+
+query T valuesort
+  SELECT a4 FROM t4
+   WHERE (c4=293)
+      OR (136=d4 AND a4=558 AND 465=e4 AND b4=442 AND 712=c4)
+      OR (349=d4 OR 100=d4 OR 584=c4)
+INTERSECT
+  SELECT c8 FROM t8
+   WHERE NOT (a8 in (855,66,637,47,672,894,913,472,702,728)
+           OR (384=d8 OR 640=b8 OR d8=624))
+INTERSECT
+  SELECT d7 FROM t7
+   WHERE NOT ((e7=156 OR e7=976 OR d7=367)
+           OR (232=c7 OR 896=a7))
+UNION
+  SELECT b9 FROM t9
+   WHERE d9 in (142,224,960,316,164,597,345,360,959,686,965,744)
+      OR (e9=549)
+EXCEPT
+  SELECT e3 FROM t3
+   WHERE NOT ((e3=187)
+           OR a3 in (965,996,347,829,515,5,566)
+           OR (d3=635 AND 295=b3 AND 84=c3 AND 135=e3 AND a3=720))
+EXCEPT
+  SELECT c6 FROM t6
+   WHERE NOT ((495=e6))
+----
+11 values hashing to 75c4906182ded0f043f93d910735ad94
+
+query T valuesort
+  SELECT c5 FROM t5
+   WHERE b5 in (620,674,321,511,412,975,390)
+      OR (476=a5 OR e5=729)
+      OR (a5=153)
+EXCEPT
+  SELECT a4 FROM t4
+   WHERE NOT (a4 in (948,185,661,598,223,367,72,510,422,574,651,950,792)
+           OR (725=e4)
+           OR (b4=644 AND 82=a4 AND c4=417 AND d4=617))
+EXCEPT
+  SELECT a9 FROM t9
+   WHERE NOT (c9 in (118,87,323,90,739,347,575,767,547,87,734,688,973,457)
+           OR (a9=335 AND b9=170 AND e9=82))
+EXCEPT
+  SELECT b6 FROM t6
+   WHERE NOT (c6 in (65,490,534,416,295,84,491,122,864,187)
+           OR d6 in (790,192,488,151,991,197,974,750,469,34,185))
+----
+11 values hashing to 4e756e1993b8e0b6ba74f2a98ca45f77
+
+query T valuesort
+  SELECT c8 FROM t8
+   WHERE (108=d8)
+      OR (e8=561 OR 431=e8)
+INTERSECT
+  SELECT a2 FROM t2
+   WHERE NOT ((a2=262 OR a2=223)
+           OR (61=c2)
+           OR d2 in (790,209,405,126,292,46))
+UNION
+  SELECT b3 FROM t3
+   WHERE (869=c3 AND b3=832 AND e3=155)
+UNION
+  SELECT a6 FROM t6
+   WHERE d6 in (376,196,852,129,2,500,613,458,924)
+      OR (367=d6 AND 876=b6 AND 237=e6 AND 293=a6 AND 522=c6)
+      OR c6 in (769,258,415,480,411,187,637,416,910,749,270,572,287,297)
+EXCEPT
+  SELECT b5 FROM t5
+   WHERE NOT ((13=e5 OR d5=856 OR a5=757))
+UNION
+  SELECT c7 FROM t7
+   WHERE (b7=120 OR d7=684 OR 572=d7)
+----
+27 values hashing to 9f3f472bd2522b6524d1253a404e23d7
+
+query T valuesort
+  SELECT d1 FROM t1
+   WHERE (e1=55 OR 846=c1)
+      OR c1 in (762,523,465,683,871,864,905,67,776,39,607)
+      OR d1 in (679,298,130,212,992,586,761)
+INTERSECT
+  SELECT d5 FROM t5
+   WHERE NOT ((e5=975)
+           OR (a5=917 AND 424=b5 AND 585=e5 AND d5=437 AND 152=c5))
+UNION ALL
+  SELECT c9 FROM t9
+   WHERE (d9=525 OR 959=d9 OR 853=c9)
+      OR d9 in (681,694,926,345,602,899,601,628,467,86,495)
+      OR a9 in (177,335,14,297,349,821,982,215,553)
+EXCEPT
+  SELECT e8 FROM t8
+   WHERE NOT (a8 in (306,327,591,650,254,359,900,586,638,923,564)
+           OR d8 in (366,486,542,706,48))
+----
+18 values hashing to db400eb8c2aeb597101896332f82ec69
+
+query T valuesort
+  SELECT c7 FROM t7
+   WHERE c7 in (709,729,344,78,488,262,249,22,92,931,498,98,206,238)
+      OR (e7=122 AND a7=691 AND 409=b7)
+      OR (b7=407 OR d7=886 OR c7=853)
+INTERSECT
+  SELECT b8 FROM t8
+   WHERE NOT ((d8=554 AND 838=a8 AND b8=102 AND c8=196 AND e8=423)
+           OR (d8=511 AND 920=a8 AND c8=79 AND 803=b8))
+----
+98
+
+query T valuesort
+  SELECT a9 FROM t9
+   WHERE (960=d9)
+      OR (a9=297)
+EXCEPT
+  SELECT e7 FROM t7
+   WHERE NOT ((736=a7 AND d7=885 AND 717=b7 AND 506=e7 AND c7=14))
+EXCEPT
+  SELECT b1 FROM t1
+   WHERE NOT (a1 in (314,544,477,862,629,931,337,847)
+           OR (c1=585 AND e1=921 AND d1=581 AND a1=967 AND 128=b1)
+           OR (446=b1 AND 323=d1 AND c1=814 AND e1=732))
+UNION
+  SELECT a6 FROM t6
+   WHERE (c6=441)
+      OR a6 in (255,680,811)
+      OR (b6=158)
+UNION
+  SELECT e2 FROM t2
+   WHERE (318=c2)
+      OR (b2=279 AND 721=e2 AND c2=511 AND a2=445)
+      OR (b2=177 AND 933=c2 AND 682=e2 AND a2=93 AND d2=209)
+----
+9 values hashing to 9e89893c98f45f0279978259a543b295
+
+query T valuesort
+  SELECT b7 FROM t7
+   WHERE a7 in (982,285,386)
+      OR (c7=135 OR 924=d7 OR d7=722)
+UNION
+  SELECT b4 FROM t4
+   WHERE (d4=665 AND 752=a4 AND e4=85 AND c4=0)
+      OR (a4=662)
+UNION
+  SELECT e3 FROM t3
+   WHERE (892=e3)
+      OR a3 in (784,971,952,262,879,566,162,895)
+EXCEPT
+  SELECT a6 FROM t6
+   WHERE NOT ((729=c6 AND 283=e6)
+           OR (696=a6 OR 568=a6 OR 992=c6))
+EXCEPT
+  SELECT a9 FROM t9
+   WHERE NOT ((b9=848 AND 467=d9 AND 146=c9)
+           OR (b9=127 OR d9=790 OR b9=125))
+UNION ALL
+  SELECT e2 FROM t2
+   WHERE e2 in (223,671,688,939,556,386,673,777,706,521,524,945)
+      OR (808=e2 OR 720=e2)
+      OR (527=b2 OR a2=637)
+----
+32 values hashing to dc42ed5c2e42e1272bece64162ba42c2
+
+query T valuesort
+  SELECT b6 FROM t6
+   WHERE (696=a6 AND d6=970 AND c6=543 AND 1=e6 AND 144=b6)
+UNION
+  SELECT c3 FROM t3
+   WHERE a3 in (997,275,197,244)
+      OR (247=c3)
+EXCEPT
+  SELECT a7 FROM t7
+   WHERE NOT ((827=e7 AND b7=781)
+           OR (c7=705 AND d7=367 AND 500=a7 AND b7=832)
+           OR (391=d7))
+EXCEPT
+  SELECT e1 FROM t1
+   WHERE NOT (c1 in (553,882,523,246,284,955,703,530,670,788,416)
+           OR b1 in (556,422,414,432,5,594,914,128,60,404,233,346,179))
+UNION ALL
+  SELECT c4 FROM t4
+   WHERE (b4=884 AND 364=d4 AND 586=c4 AND e4=405 AND 662=a4)
+      OR (565=e4 AND 210=a4 AND c4=694 AND d4=60)
+      OR (e4=352)
+UNION
+  SELECT a5 FROM t5
+   WHERE (342=a5 AND 858=b5 AND 37=c5 AND 271=e5 AND d5=811)
+      OR (d5=33 AND e5=708)
+      OR (d5=745 AND 319=a5 AND e5=702 AND c5=3 AND 544=b5)
+----
+11 values hashing to dd23ca0cb2d78589b9f967cfed81f64c
+
+query T valuesort
+  SELECT c6 FROM t6
+   WHERE (d6=277 AND 34=c6 AND 267=b6 AND 300=a6 AND 95=e6)
+      OR (e6=24 AND 399=c6 AND d6=321 AND b6=650)
+      OR (b6=461 AND c6=480 AND 128=a6 AND d6=186)
+INTERSECT
+  SELECT e3 FROM t3
+   WHERE NOT (e3 in (177,547,913,876,163,914,862,218,846,871,592,600,848,853))
+UNION ALL
+  SELECT d7 FROM t7
+   WHERE e7 in (503,197,31,455,918,887,372,156,976,460,282,127)
+----
+17 values hashing to b52b0560b35f1a53294df7d8e3794953
+
+query T valuesort
+  SELECT e8 FROM t8
+   WHERE (d8=197 AND 6=b8 AND a8=400 AND 381=e8)
+      OR a8 in (514,579,66,248,314,15,838,701,957,946)
+      OR (44=e8 OR 241=a8 OR a8=597)
+UNION ALL
+  SELECT e4 FROM t4
+   WHERE (469=b4 OR 925=b4)
+      OR (674=c4 AND e4=237 AND 721=b4 AND 628=d4 AND a4=16)
+      OR (d4=988 AND 581=c4 AND 381=e4 AND b4=627 AND 982=a4)
+UNION ALL
+  SELECT b5 FROM t5
+   WHERE (d5=779 AND e5=885)
+      OR b5 in (930,403,640,499,665,231)
+UNION ALL
+  SELECT d9 FROM t9
+   WHERE (b9=446 AND e9=542 AND a9=685 AND d9=790 AND c9=992)
+----
+28 values hashing to c24c88b794c3bb8cdb70717ecb9c1f9b
+
+query T valuesort
+  SELECT a3 FROM t3
+   WHERE (a3=965 OR 396=a3 OR 406=e3)
+UNION ALL
+  SELECT b2 FROM t2
+   WHERE (544=a2)
+      OR a2 in (718,56,217,76,415,35,522,283,733,455,691,691,382,268)
+----
+18 values hashing to 9e0e5a28bb42c3c67b1a50a0832f55ce
+
+query T valuesort
+  SELECT b2 FROM t2
+   WHERE (932=b2)
+      OR (a2=304)
+      OR (a2=56)
+UNION ALL
+  SELECT a3 FROM t3
+   WHERE (a3=386 AND 265=c3 AND e3=136 AND b3=788 AND 548=d3)
+EXCEPT
+  SELECT d4 FROM t4
+   WHERE NOT ((151=e4 OR b4=551 OR 927=c4)
+           OR b4 in (434,289,407,700,644,765,829)
+           OR b4 in (40,94,286))
+EXCEPT
+  SELECT b8 FROM t8
+   WHERE NOT (d8 in (849,93,472,936,484,706,950,883,523,101,880,667)
+           OR (d8=651 OR 741=b8))
+UNION
+  SELECT d9 FROM t9
+   WHERE b9 in (26,262,66,446,301,361,16,832,122,703,170,524)
+      OR c9 in (240,579,857,370,101,327,739)
+----
+23 values hashing to c80223a8b081ba354a1800a9203d8c12

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceFiles": [
+    {
+      "path": "ext/fts5/test/fts5fuzz1.test",
+      "sha256": "b09519c8601fd00a88542a0c51547c38306f7ef8cd3814a7b294cad404eb8874",
+      "disposition": "existing-owner",
+      "owner": "fts-reviews.json",
+      "review": "Retains the completed M19.7\u2013M19.9 source and branch owners; no duplicate coverage claim."
+    },
+    {
+      "path": "ext/misc/fuzzer.c",
+      "sha256": "194e26460df5a8ea8b6d12c0cb9c1d5732d4605786f02c9de190a8e9d8f0e061",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Optional fuzzer virtual-table extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "ext/rtree/rtreefuzz001.test",
+      "sha256": "180097ca2ac3e8f87c61eef03837c380edef05849cc4599e1c80f6ccd7b48150",
+      "disposition": "existing-owner",
+      "owner": "rtree-schedules.json",
+      "review": "Retains the completed M19.7\u2013M19.9 source and branch owners; no duplicate coverage claim."
+    },
+    {
+      "path": "ext/session/changesetfuzz.c",
+      "sha256": "222c54ff6dc3f04f908b8f26c1f241130852d02f93d7a7d086b83c5231093951",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Session/changeset extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "ext/session/changesetfuzz1.test",
+      "sha256": "c5b852c36304c33f5c3f3a1b7823f3ccd648f0be6912949ad66a3355f9d34979",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Session/changeset extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "test/dbfuzz.c",
+      "sha256": "1ad05f3ab918c9b3749299c2cf721e0d4bbf2d3cf7faf3bc16f9ea9f2b111444",
+      "disposition": "driver",
+      "owner": "Worker/FuzzCorpus.cs; Worker/FuzzInvariants.cs; Worker/PublicSeedCorpus.cs",
+      "review": "Reviewed original driver semantics; native original fuzzcheck run and verbatim decoder/invariant controls retained separately."
+    },
+    {
+      "path": "test/dbfuzz001.test",
+      "sha256": "dd40330597ca69efe67a9e07eac59b6a824fb670b956ea47d7fc4a961731b8a4",
+      "disposition": "execute",
+      "owner": "public-tcl.json.gz",
+      "review": "Complete original expanded Tcl population in both WAL durability modes; exact reviewed counterparts in exclusions.json."
+    },
+    {
+      "path": "test/dbfuzz2-seed1.db",
+      "sha256": "f35f0d90318a38c851430859f492c007101a2a26dc8e20ac33851c5e0bce4431",
+      "disposition": "execute",
+      "owner": "public-seeds.json",
+      "review": "Original database bytes. Full applicable dbfuzz2 command sequence; additional deterministic optfuzz optimizer comparisons."
+    },
+    {
+      "path": "test/dbfuzz2.c",
+      "sha256": "dc2eaeda9fc373f7940c8ca3ca7bc33d204379bd182c710bedb068288d7c7ae6",
+      "disposition": "driver",
+      "owner": "Worker/FuzzCorpus.cs; Worker/FuzzInvariants.cs; Worker/PublicSeedCorpus.cs",
+      "review": "Reviewed original driver semantics; native original fuzzcheck run and verbatim decoder/invariant controls retained separately."
+    },
+    {
+      "path": "test/fts3fuzz001.test",
+      "sha256": "89330d117317df76d4e860fc8ac93bf413e8c64c58a098f295e7c58e76257195",
+      "disposition": "existing-owner",
+      "owner": "fts-reviews.json",
+      "review": "Retains the completed M19.7\u2013M19.9 source and branch owners; no duplicate coverage claim."
+    },
+    {
+      "path": "test/fuzz-oss1.test",
+      "sha256": "60dab5d0dd632fa444cb57a5168862c0d1fb2c672f231950d601d257485f7a04",
+      "disposition": "execute",
+      "owner": "public-tcl.json.gz",
+      "review": "Complete original expanded Tcl population in both WAL durability modes; exact reviewed counterparts in exclusions.json."
+    },
+    {
+      "path": "test/fuzz.test",
+      "sha256": "cda5168320388ab16c498dbae7a850a486182666b4dfc6677392456db3e17ddd",
+      "disposition": "execute",
+      "owner": "public-tcl.json.gz",
+      "review": "Complete original expanded Tcl population in both WAL durability modes; exact reviewed counterparts in exclusions.json."
+    },
+    {
+      "path": "test/fuzz2.test",
+      "sha256": "a2d3609df66a4e0e8a6f050f388231edc030322862c60c6b7744394cf38ff7da",
+      "disposition": "execute",
+      "owner": "public-tcl.json.gz",
+      "review": "Complete original expanded Tcl population in both WAL durability modes; exact reviewed counterparts in exclusions.json."
+    },
+    {
+      "path": "test/fuzz3.test",
+      "sha256": "2e78e835441ceb94d9fa6c6bd893649d7e1f24f8f390ea93dcb0b388316c34bf",
+      "disposition": "execute",
+      "owner": "public-tcl.json.gz",
+      "review": "Complete original expanded Tcl population in both WAL durability modes; exact reviewed counterparts in exclusions.json."
+    },
+    {
+      "path": "test/fuzz4.test",
+      "sha256": "6aa4061ef9f933fb617c9d11e21ba717c77d6aedd67b3bd9230cac02e93d8333",
+      "disposition": "execute",
+      "owner": "public-tcl.json.gz",
+      "review": "Complete original expanded Tcl population in both WAL durability modes; exact reviewed counterparts in exclusions.json."
+    },
+    {
+      "path": "test/fuzz_common.tcl",
+      "sha256": "50199e5798fc959c9b6d3e288d80c59ddcf598cf62df07fade0b9a5cdc459dcb",
+      "disposition": "helper",
+      "owner": "public-tcl.json.gz; public-seeds/fuzz-malloc-inputs.json",
+      "review": "Original generator executes through unchanged Tcl sources, including all native-accepted fuzzy malloc expressions."
+    },
+    {
+      "path": "test/fuzz_malloc.test",
+      "sha256": "19f6b9483a6e42805e3163cda233eb07079521e76e3fb7dffc8fa74431f2c28b",
+      "disposition": "execute",
+      "owner": "public-seeds.json; PublicTclCorpusPorts",
+      "review": "All 120 accepted original inputs, original native allocator campaign, complete transient/persistent managed resource schedules."
+    },
+    {
+      "path": "test/fuzzcheck.c",
+      "sha256": "c8a470317e3983662497d3952e8b6bcb0cf714e0009968a93c4db21a2c3ec04c",
+      "disposition": "driver",
+      "owner": "Worker/FuzzCorpus.cs; Worker/FuzzInvariants.cs; Worker/PublicSeedCorpus.cs",
+      "review": "Reviewed original driver semantics; native original fuzzcheck run and verbatim decoder/invariant controls retained separately."
+    },
+    {
+      "path": "test/fuzzdata1.db",
+      "sha256": "34d4b9d3224c1cbeb2bb97391695d15a9ccbd1780e9a4def693a26b2b5701fb9",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata2.db",
+      "sha256": "572ff9b357eb0a7f6cd117a5661ddbca9995c6982fc2d40aae4cbbe7d3c593ec",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata3.db",
+      "sha256": "90db568422dabee25ddee7c27f7bf91d73c8abbb3e40548cf304561be89c0e39",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata4.db",
+      "sha256": "588b89db58ed4b53d1e1530419de7e70d46f176efa5a6df8e7e78fb7f0e51e28",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata5.db",
+      "sha256": "ca4f78c0881b2d729d07dd908e4b2dc1c6bb4e6d96cd45902de8c1600342e3df",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata6.db",
+      "sha256": "08725e1d4bc4d466bc990a3c4e870df69e6f302e3b80d2673f2e50fc073d68e5",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata7.db",
+      "sha256": "2ce3f8a5ae0ff79b4609361c789945373a574fd585bc56e29345c717db84c2ca",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzdata8.db",
+      "sha256": "47c78d3c9fd424b7be8c3d36fc2ebad788dc12b272c15a8d9de8b7fb6015a1db",
+      "disposition": "execute",
+      "owner": "fuzz-corpus.json.gz",
+      "review": "All original DB/SQL combinations; raw and decoded payload hashes, actual driver selection and configuration."
+    },
+    {
+      "path": "test/fuzzer1.test",
+      "sha256": "2576b82d7d6322acba7c29d04eda42b1fea2e625d2746369fc9c25f2728948cb",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Optional fuzzer virtual-table extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "test/fuzzer2.test",
+      "sha256": "36ec2204c3264af849e5146d17c3abf5f4526cc62c0d26bd0a638321a664974b",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Optional fuzzer virtual-table extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "test/fuzzerfault.test",
+      "sha256": "98e894a98031b318e43d4b4ed0f75640cdfe604729e6f38fcce13d1322dcb026",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Optional fuzzer virtual-table extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "test/fuzzinvariants.c",
+      "sha256": "d084fca34e83e633f99f454af1a1e0d3c3403a0b3fa88e8e9228cdbb9ac74c37",
+      "disposition": "driver",
+      "owner": "Worker/FuzzCorpus.cs; Worker/FuzzInvariants.cs; Worker/PublicSeedCorpus.cs",
+      "review": "Reviewed original driver semantics; native original fuzzcheck run and verbatim decoder/invariant controls retained separately."
+    },
+    {
+      "path": "test/optfuzz-db01.c",
+      "sha256": "44af28ef8f688c1ca5ede390fd221b9fdbc9183d44a1378394a8a155f6c3b1ff",
+      "disposition": "execute",
+      "owner": "public-seeds.json",
+      "review": "Original database bytes. Full applicable dbfuzz2 command sequence; additional deterministic optfuzz optimizer comparisons."
+    },
+    {
+      "path": "test/optfuzz-db01.txt",
+      "sha256": "dcbcc21adced7b072439e9a90794a5760335485d50117d57f1506df890095a9d",
+      "disposition": "recipe",
+      "owner": "public-seeds/optfuzz.db",
+      "review": "Generation recipe; use the authoritative embedded C image instead of regenerating volatile random data."
+    },
+    {
+      "path": "test/optfuzz.c",
+      "sha256": "d1b281a4ca1704fdf73fd9c397a12909cf30fdc3a0bf733eea9062cb3ddf98f7",
+      "disposition": "driver",
+      "owner": "Worker/FuzzCorpus.cs; Worker/FuzzInvariants.cs; Worker/PublicSeedCorpus.cs",
+      "review": "Reviewed original driver semantics; native original fuzzcheck run and verbatim decoder/invariant controls retained separately."
+    },
+    {
+      "path": "test/ossfuzz.c",
+      "sha256": "847fa9e644b96d15c308500488ed447ff3523168c6a595fc35a59668892c1dfa",
+      "disposition": "driver",
+      "owner": "Worker/FuzzCorpus.cs; Worker/FuzzInvariants.cs; Worker/PublicSeedCorpus.cs",
+      "review": "Reviewed original driver semantics; native original fuzzcheck run and verbatim decoder/invariant controls retained separately."
+    },
+    {
+      "path": "test/sessionfuzz-data1.db",
+      "sha256": "21e7fdf80f68522f22732e40143ea3b65115058341b53cb4fbea656d357ad115",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Session/changeset extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "test/sessionfuzz.c",
+      "sha256": "015c1bcc436ee9812f75f8783c6034e9dd8fd2d344e37dc61babfbb072ca1a43",
+      "disposition": "excluded-feature",
+      "owner": null,
+      "review": "Session/changeset extension is disabled by default and outside the PumaDB product profile."
+    },
+    {
+      "path": "tool/fuzzershell.c",
+      "sha256": "a762c3326c040a443bb57d052df6b999773481784ac946fd422fc5064c20aa3d",
+      "disposition": "driver-outside-library",
+      "owner": "fuzz-corpus.json.gz; public-seeds.json",
+      "review": "CLI AFL/SQL harness with caller-supplied files, no separate retained input corpus. Library SQL inputs are owned above; CLI option parsing and optional generate_series are outside scope."
+    }
+  ],
+  "profile": {
+    "supportedDbConfigMasks": "0x0001,0x0002,0x0004,0x0008,0x0020,0x0040,0x0200,0x2000",
+    "excludedDbConfigMasks": {
+      "0x0010": "Trigger EQP opcode instrumentation; no SQLite bytecode ABI in the managed engine.",
+      "0x0080": "Legacy ALTER TABLE mode is outside the modern product profile.",
+      "0x0100": "Optional STMT_SCANSTATUS instrumentation.",
+      "0x0400": "Experimental STRICT_AGGREGATE is absent from the pinned default SQLite build.",
+      "0x0800/0x1000": "Legacy double-quoted string literals remain disabled in the strict product profile."
+    },
+    "optimizerControls": "Original mask retained; managed engine applies its supported test controls. Additional optfuzz queries run with all supported controls on and off.",
+    "optionalNativeModules": "Original fuzzcheck enables extra modules, recovery, bytecode/internal helpers and MEMSYS5. Its passing run is supplemental native evidence; module-dependent SQL errors in the product-profile driver are not feature parity claims.",
+    "memory": "runSql private files: 10,000,000 bytes; combined/dbfuzz2: 104,857,600 bytes. Native combined hard heap: 100,000,000; OSS: 20,000,000. Original fuzzdata5 MEMSYS5 config is 10,000,000 and verified in the unchanged native driver. Managed GC/RSS and owned-resource failure schedules do not model individual native malloc positions.",
+    "journaling": "Original bytes retained. Private managed writable images convert only recognized 1/1 rollback headers to 2/2 WAL headers; original combined native driver converts 2/2 to 1/1. Read-only sample/WAL images are copied unchanged.",
+    "corruption": "Fuzz drivers accept SQL/corruption errors, reject crashes/leaks/invariant violations; valid samples and deterministic optimizer controls compare complete typed results.",
+    "hostBoundaries": "No debug output, host temp-directory mutation, process-global hard-heap PRAGMA, or non-WAL journal transitions in the product-profile driver. Authorizer receipts name every denied operation."
+  }
+}

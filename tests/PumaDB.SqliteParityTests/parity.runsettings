@@ -1,0 +1,7 @@
+<RunSettings>
+  <NUnit>
+    <!-- The adapter otherwise discards selection filters above 2,000 cases.
+         Original generated SQLite schedules exceed that limit individually. -->
+    <AssemblySelectLimit>2147483647</AssemblySelectLimit>
+  </NUnit>
+</RunSettings>

@@ -1,0 +1,489 @@
+[
+  {
+    "path": "src/PumaDB/Api/Database.Maintenance.cs",
+    "beforeSha256": "0c6557c57a4d9b1811321b10da6d2f86fe5534e050eb96c54f190de7baadfaac",
+    "afterSha256": "735afd2b84a3dd1677749ab71522eba6f9a1dc058bcee5bf907fa39528597344",
+    "reason": "M20.9 differential regression: retain SQLITE_ABORT_ROLLBACK and byte length until failed reopen, matching SQLite 3.54 vdbeblob.c. No change to successful I/O paths.",
+    "tests": [
+      "tests/PumaDB.Tests/M20BlobRollbackTests.cs",
+      "tests/PumaDB.Data.Sqlite.Tests/BlobAndBackupContractTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Dml.cs",
+    "beforeSha256": "968f6f7eb2df41a87264afa8fc51cc6cb69b005e48548aed3f932df77d1230cb",
+    "afterSha256": "fc98b6d3725e02ccd31fa0074ec0d5e49728a3d38b4182c09e8c64cee1a8fed1",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Planner.cs",
+    "beforeSha256": "b8712f62490e2fedfca0e838cb54fc24f2977bd60bb1d1a7969d513dde930b5e",
+    "afterSha256": "978ad3792b20acd032c964998385eeb846c25d33b0dbe793d68cc2b0f2befe11",
+    "reason": "M21.2: lazy table index-membership metadata in the existing schema owner, followed by M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs",
+      "tests/PumaDB.Tests/M21PreparationTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Query.cs",
+    "beforeSha256": "b8d9b5eb68f127b1f9dec7f4cdc96e22159bc83dd90010bcd107883826e9fd62",
+    "afterSha256": "4100423f5cf99890b32f1e83bad8b36185558b5dee1788cab462216173bafc23",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.QueryPreparation.cs",
+    "beforeSha256": "de669fef51035a28a01606e403edf6fb2db44204f1d70eafb8e611fea76f259d",
+    "afterSha256": "22f540821ec3ab299d91aaa85543b74f0234ec21823e833284d3c4c134f718b0",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Storage.cs",
+    "beforeSha256": "dfa36b6ee9f3083aa9e67d35bae1f968b2b87a79760a6d8f662e8416fe1727c7",
+    "afterSha256": "693dd0102bc9860d92901fe5ed8f31a46281e367e731d499bf950c5840a462a1",
+    "reason": "M21.2: lazy table index-membership metadata in the existing schema owner, followed by M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs",
+      "tests/PumaDB.Tests/M21PreparationTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.WindowStorage.cs",
+    "beforeSha256": "c4c167a61ec06e2c714ccebced95410d5f0ca5136ba618519b5110abdca93f99",
+    "afterSha256": "8234a88b629bfc313b52a4b1e4f9c59051c23f3309211eebcc3154d8900a8999",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Vm/BoundExpression.cs",
+    "beforeSha256": "0e362fa0900dc19e0f480fee539717a6447f48599fee5a5c7f3be996ea1b95b8",
+    "afterSha256": "5cdd3e47bb99614f526329acf336f1a7382b58f85e88f1a967d2eb9693336853",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Vm/ProjectionProgram.cs",
+    "beforeSha256": "774c10276bd97677829ac1a7cb6bac64d55adb10d862ad319b245729e3a87ec3",
+    "afterSha256": "ac05b3181702b68bc9078e1bb6491d4587720eee6e6eb973db69f53088989349",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Vm/SqlRow.cs",
+    "beforeSha256": "af8fcbe5e3f78d63e6e9af3dccbdd42d507f6695802f3669f49d93b50ff195a7",
+    "afterSha256": "65779f47dc52e6c051bfd7334b8357f442430c72b7cc3d287a93cd3235ba8c14",
+    "reason": "M21.4: concrete RowPart arrays replace interface row-part vectors; correlated preparation copies its prefix once and trigger metadata uses an exact array. No public result reuse or additional executor.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M17QueryExecutionTests.cs",
+      "tests/PumaDB.Tests/QuerySpillTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Json/JsonBinary.Editor.cs",
+    "beforeSha256": "4a83f99ddc684715cfbe8fe3389ed967c3d98971fbf302b8df44aa6ee001f199",
+    "afterSha256": "e4c419343ca42a5ed931adbbc9ec7538b9b1fdcc55c7a38f818b4024cea0d859",
+    "reason": "M21.5: reuse decoded label/child offsets and one UTF-8 root conversion within the existing parser, editor and virtual-table cursor. Full text validation and owned results remain intact.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M18JsonTests.cs",
+      "tests/PumaDB.Tests/JsonFunctionTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Json/JsonBinary.Paths.cs",
+    "beforeSha256": "726c843fee3e9fd50837f328ff9ee31dac7d45dac0850af70f9cbdf5d9823049",
+    "afterSha256": "d67aeae4c81f4e72621b0240b4cb64fcfbff5be4d79ed3cdae1cb9a0ca4db766",
+    "reason": "M21.5: reuse decoded label/child offsets and one UTF-8 root conversion within the existing parser, editor and virtual-table cursor. Full text validation and owned results remain intact.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M18JsonTests.cs",
+      "tests/PumaDB.Tests/JsonFunctionTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Json/JsonBinary.Values.cs",
+    "beforeSha256": "cce672cbdcf023fc84e90a5beac6d06ba9d62c27f49fa3adf3c4c851c7379232",
+    "afterSha256": "30395538a524f83f78960cf63dbb2d1a3d74d3b8007ca8d5141317913464494a",
+    "reason": "M21.5: reuse decoded label/child offsets and one UTF-8 root conversion within the existing parser, editor and virtual-table cursor. Full text validation and owned results remain intact.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M18JsonTests.cs",
+      "tests/PumaDB.Tests/JsonFunctionTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Json/JsonTableModule.cs",
+    "beforeSha256": "25cd775e4a6999864c596087214e0dcdc7e470bc480d0e6e0eaaa8775cdd3ae2",
+    "afterSha256": "cea0b0fef28a7f019dfb3e45994af517cb06dd3c1a03613da0cc2bc52e924910",
+    "reason": "M21.5: reuse decoded label/child offsets and one UTF-8 root conversion within the existing parser, editor and virtual-table cursor. Full text validation and owned results remain intact.",
+    "tests": [
+      "tests/PumaDB.Tests/M21ExecutionJsonTests.cs",
+      "tests/PumaDB.Tests/M18JsonTests.cs",
+      "tests/PumaDB.Tests/JsonFunctionTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Vm/SqlSemanticValidator.cs",
+    "beforeSha256": "d84b46dc29325cc69da4785fa32b5671b4ca511e71f39420d56c1a1355639d30",
+    "afterSha256": "a4ae4455eb71480045aef72b83c2bc286c4db5af0e82ae573438252a838a71a0",
+    "reason": "M21.2: reuse the existing resolved column binding for declared-column metadata, with lexical fallback; no semantic parser replacement.",
+    "tests": [
+      "tests/PumaDB.Tests/M21PreparationTests.cs",
+      "tests/PumaDB.Tests/QueryPlannerTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/Fts5Merge.cs",
+    "beforeSha256": "45345105b42410639f99b2c99cc8fc770f43ea4528cb197832f4e023bd6a973a",
+    "afterSha256": "eadf548de677ddfe37f02966c525b32533e3b511969257f21160423df9b395a7",
+    "reason": "M21.8: reuse the existing merge term boundary and append ordinary two-byte row headers with one buffer reservation; preserve native term-boundary budgets, leaf format and atomic publication.",
+    "tests": [
+      "tests/PumaDB.Tests/M21FtsOptimizationTests.cs",
+      "tests/PumaDB.Tests/M17FtsMergeTests.cs",
+      "tests/PumaDB.Tests/M18FtsPositionsTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/Fts5PackedPosting.cs",
+    "beforeSha256": "bce9f9d2c7279b00d97c6f1671088c511d4aeb871dcb5ecbd43a2ec10452444a",
+    "afterSha256": "982abb56a7b0d9e11bcef3816e3ee2d7a537957e7527501a25b9f6f98e53a1fd",
+    "reason": "M21.6: accept the cached row ordinal already owned by its cursor instead of repeating a rowid binary search; existing immutable position ownership remains.",
+    "tests": [
+      "tests/PumaDB.Tests/M21FtsOptimizationTests.cs",
+      "tests/PumaDB.Tests/M17FtsMergeTests.cs",
+      "tests/PumaDB.Tests/M18FtsPositionsTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/Fts5QueryCache.cs",
+    "beforeSha256": "e8680db3931c1040a62e5362854da40a4f7ce2118d09e77edc0708e9bfdf6cf2",
+    "afterSha256": "2b9f7446ec4419385c1c1ce310a3443210a3cf01b82c3e730a178a38b7567b1a",
+    "reason": "M21.6: retain the rare decoded exact-phrase path while allowing packed cached terms through the existing expression stream.",
+    "tests": [
+      "tests/PumaDB.Tests/M21FtsOptimizationTests.cs",
+      "tests/PumaDB.Tests/M17FtsMergeTests.cs",
+      "tests/PumaDB.Tests/M18FtsPositionsTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/Fts5Reader.cs",
+    "beforeSha256": "dd8980c60ad70fda2472fabef96e5fff2deb0a669112b6849336856fc4b006f1",
+    "afterSha256": "76065dd29004bcfe27aa23ab7cb48bff988d865c2480c5e033a890df2618b687",
+    "reason": "M21.6: borrow an existing immutable packed posting within the current expression cursor and refresh its existing LRU position; no second retained graph or larger cache policy.",
+    "tests": [
+      "tests/PumaDB.Tests/M21FtsOptimizationTests.cs",
+      "tests/PumaDB.Tests/M17FtsMergeTests.cs",
+      "tests/PumaDB.Tests/M18FtsPositionsTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/FtsModule.cs",
+    "beforeSha256": "989bec3e05aa6ccd3396a7dc59ce2ff098b3ade287a9956f299f6e43444523ea",
+    "afterSha256": "f5133e38386c9bfad3392619fae5063470ed80482999a32bc02c34485a484781",
+    "reason": "M21.6: use the already positioned packed row ordinal for auxiliary hits; keep lazy content authorization and ownership.",
+    "tests": [
+      "tests/PumaDB.Tests/M21FtsOptimizationTests.cs",
+      "tests/PumaDB.Tests/M17FtsMergeTests.cs",
+      "tests/PumaDB.Tests/M18FtsPositionsTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/FtsQuery.Streaming.cs",
+    "beforeSha256": "519de99992974ca7f8162efd518d5087ca23bce0eba952f3c60e1fb5ebf3965e",
+    "afterSha256": "2bff2e62cbbb18e2c5bbe482a2c40ef8aa7c64faf7ace2b47ab253d44922cce2",
+    "reason": "M21.6: reuse query-local prefix names, avoid exact-term expansion lists, and consume single packed cached terms through existing TermStream owners; preserve separate advancing cursors and small/multi-alternative decoded fallbacks.",
+    "tests": [
+      "tests/PumaDB.Tests/M21FtsOptimizationTests.cs",
+      "tests/PumaDB.Tests/M17FtsMergeTests.cs",
+      "tests/PumaDB.Tests/M18FtsPositionsTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/RtreeReadNodes.cs",
+    "beforeSha256": "f67ac55fa5762dcd787e58576d6668fed66c2e003f1b955ed9aeade4240ca817",
+    "afterSha256": "98efc6834d30f9818d115be3665d2efed68cb9a90b5a91c50b8b115dbe625b94",
+    "reason": "M21.9 compact RTREE cache entries retain independent packed snapshots and the existing byte budget.",
+    "tests": [
+      "tests/PumaDB.Tests/M21RtreeLocalityTests.cs",
+      "tests/PumaDB.Tests/M17RtreeMutationTests.cs",
+      "tests/PumaDB.Tests/M16PackedRtreeTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/RtreeModule.cs",
+    "beforeSha256": "42597c1561a8aeeebac8edf2fa54a9bff3660da007542df03c1944031854eb32",
+    "afterSha256": "af3360a1edbabc171a3d72b90c037d0061fc1a198f2f7968937c0455248bdafc",
+    "reason": "M21.9 compact RTREE cache entries retain independent packed snapshots and the existing byte budget.",
+    "tests": [
+      "tests/PumaDB.Tests/M21RtreeLocalityTests.cs",
+      "tests/PumaDB.Tests/M17RtreeMutationTests.cs",
+      "tests/PumaDB.Tests/M16PackedRtreeTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Extensions/RtreeCursor.cs",
+    "beforeSha256": "8a8fac628eb0efef305a67856ec28129723bc89f28516b4eea0d7ec731a087dd",
+    "afterSha256": "9c3ef377ce35f74b4f39c34f0d94bdd3ed9e1cdf3e8d5ecb04cc0b14953fc0cd",
+    "reason": "M21.9 compact RTREE cache entries retain independent packed snapshots and the existing byte budget.",
+    "tests": [
+      "tests/PumaDB.Tests/M21RtreeLocalityTests.cs",
+      "tests/PumaDB.Tests/M17RtreeMutationTests.cs",
+      "tests/PumaDB.Tests/M16PackedRtreeTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Storage/BtreePayload.cs",
+    "beforeSha256": "2fc602d4e31ad4dbc70cf9198af87d52bc7224a4ac20c3b0900b5001fad80d86",
+    "afterSha256": "84972f41cc5cfa0604d94b628fc0a777eee19c5e37add556ba62255fbaa746b3",
+    "reason": "M21.10 BLOB bookmarks search resident cell pointers and reuse full content-version validation; complete overflow validation and owned leases remain intact.",
+    "tests": [
+      "tests/PumaDB.Tests/M21StorageLocalityTests.cs",
+      "tests/PumaDB.Tests/BtreePayloadTests.cs",
+      "tests/PumaDB.Tests/M20BlobRollbackTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Configuration.cs",
+    "beforeSha256": "1d4d1a4a827225873cda6acb4f5a355b9536e2aec049318edf7e47b8d687af91",
+    "afterSha256": "666816a9d859f24f77a3403e6066ee2ed7dd3686f73d47d04ee28cab60b74b61",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/SqliteFilename.cs",
+    "beforeSha256": "8a023df6dfaa7fd0ceaf6b5029911956c100a9abae499ca31ba223ad45955656",
+    "afterSha256": "dd2aa66f91b4eb4104a7c52bf1a35130ce0a24d41983b413697c9446961f7210",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Platform/IVfs.cs",
+    "beforeSha256": "ed6aa43a329fc00f80e9eda22867dd33ffce7cd4c7eae86316e07dfbb6b10668",
+    "afterSha256": "5d7f87dc087fb25aec7cf1260cf89ee50b2e7396d7e55440653ee2caa6f08efa",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Platform/MacOsVfs.cs",
+    "beforeSha256": "f3cd2d2cbbb92c34fafd956a1f70c68008a971b7991dc8780a2b1080b45304fe",
+    "afterSha256": "73657a004e72759b9091fae22f94800754e4d9ff8fe71776d348348ea7e94ca5",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Platform/LinuxVfs.cs",
+    "beforeSha256": "0e7300becdd3105880cf82c47578415ffa24db0315546ddf07dd79c8d687b0e2",
+    "afterSha256": "eb750c04c32aab58ae08844702d1d615b87ffc829627ab5015982095b5edac38",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Platform/WindowsVfs.cs",
+    "beforeSha256": "47c67af3504165e225a9b808bbe8fd7258b06fb4f9021b58200fab72a42698dd",
+    "afterSha256": "00d1eee10cc866ffa773500111e840aac7004b9a5b32084e44ffb64a2abab6c5",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Storage/PagePager.cs",
+    "beforeSha256": "520b83180829d6017ddee011ace5066e14c3acc13df98ca306a9dc81efad069b",
+    "afterSha256": "6f8eed085cc6ca36cf028571bfdd76862d7fcf885acb8017f0026f6a801577e8",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Storage/PagerOptions.cs",
+    "beforeSha256": "2df836fbdb4e4ff0c4ec0d49b2cae606ad5f36cfb8fd5ed673515ef448de4a66",
+    "afterSha256": "5b33ce604ea84397d597143ca4b0dcafe104ed1138d1b54e18e412c808e115e2",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Storage/WalLog.cs",
+    "beforeSha256": "8acc6cd04d855ab0103031ab7d96e8d32108993c890b7af6e55884fd9405053d",
+    "afterSha256": "c1892ef80e08d75d26f57bfb2a568767ed588f9a906539f864670b26e8f93329",
+    "reason": "M21 PSOW follow-up requested by the user: match SQLite native-disk powersafe-overwrite defaults with an explicit conservative option and URI psow override. FULL sync and publication ordering remain; custom VFS files retain the conservative default.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.PagerWorkloads/Program.cs",
+    "beforeSha256": "7ac5c55de32d958c7798d4ce453e9f2068b6ec966232959195a987dab054b866",
+    "afterSha256": "1629c97b85dcd3842da608a6651e62a58a0c2b3cbc4a7ad2a25d805f1b2c2607",
+    "reason": "M21 PSOW follow-up: keep original workload identities, geometry, timed loops, warmups and native references; explicitly retain managed PSOW=false for conservative pager controls, correct policy metadata, and forward capability metadata in transparent I/O counters. Archived M21 harnesses/results remain unchanged. M21.11 final qualification uses reflection only in untimed option setup so identical drivers can also load the frozen pre-option engine; its conservative default supplies the same explicit PSOW=0 contract.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.PagerWorkloads/PagerIoDiagnostics.cs",
+    "beforeSha256": "2e60ff574337c10b18c8607395e577d9cd02d8e32af1df0986c186651b07b27d",
+    "afterSha256": "5ba43a5e990a73c02d7f6f254fe970e9b0bfbf2a3959f6c0939a0426d48a03da",
+    "reason": "M21 PSOW follow-up: keep original workload identities, geometry, timed loops, warmups and native references; explicitly retain managed PSOW=false for conservative pager controls, correct policy metadata, and forward capability metadata in transparent I/O counters. Archived M21 harnesses/results remain unchanged.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.PagerWorkloads/README.md",
+    "beforeSha256": "c87bc4485b2741c5446e6fd76d203c43a365d0268fb44dae16008719d56657a4",
+    "afterSha256": "62998394d94393925bef8ce2df1eb90e5cd49606bb3580e90bf054cff31ed2af",
+    "reason": "M21 PSOW follow-up: keep original workload identities, geometry, timed loops, warmups and native references; explicitly retain managed PSOW=false for conservative pager controls, correct policy metadata, and forward capability metadata in transparent I/O counters. Archived M21 harnesses/results remain unchanged. Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs",
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.SqlBench/M15DiagnosticsNative.cs",
+    "beforeSha256": "011e418aa673bdd29cb989194776a71e92a467e098019716188e2f457b52e462",
+    "afterSha256": "82f6966bcd2b4a1a133f593551667891250082d6c1334df8ab0037a6e77f47b1",
+    "reason": "M21 PSOW follow-up: keep original workload identities, geometry, timed loops, warmups and native references; explicitly retain managed PSOW=false for conservative pager controls, correct policy metadata, and forward capability metadata in transparent I/O counters. Archived M21 harnesses/results remain unchanged.",
+    "tests": [
+      "tests/PumaDB.Tests/PowerSafeOverwriteTests.cs",
+      "tests/PumaDB.Tests/M19WalSectorTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.CacheInvestigation/README.md",
+    "beforeSha256": "23d9f6270435751430db1bbc947667b7062d7fb990440215fcd1292a4112ba2d",
+    "afterSha256": "223f1abf3ff3f972853d655c46663403af71de18d851c6da854412f39705b96c",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.CodecInvestigation/README.md",
+    "beforeSha256": "4ea2b5a2a50695164aa838e9edb81bb01c7d7adf4a078ce8948a6d9884236fa9",
+    "afterSha256": "a5f9b390c71ad7cb3d5622d2aad45736be91b3b83d46cca0564b9b53da3a143d",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/PumaDB.StorageInvestigation/README.md",
+    "beforeSha256": "b270afc9ca14eaa99711a0346c07b5741018fe85bd8fd2b825aaf747e0837d44",
+    "afterSha256": "5fbf43b4a564a3ca2701ea36d27651e6bb3087a8c17e38a0a0b360cad6e5a51a",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "benchmarks/README.md",
+    "beforeSha256": "c5d5e5980d699cdcb5e8d35e199efae8318f8414845b9f4ab1d1032491e27427",
+    "afterSha256": "463272af716aa8fb17d582ed17f5f0caed0bbe3d6faca20f58789bba104cd2bd",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "docs/performance/performance-m19-final-linux-scenarios.md",
+    "beforeSha256": "9f659906a0245212ec01bb3874869764177c5947224bc4baeb6b2538a93ec5ab",
+    "afterSha256": "0b60fe8ab879191ec06e1b340d465cefc285dda692d53f36368899d9909b9f40",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "docs/performance/performance-m19-final-macos-scenarios.md",
+    "beforeSha256": "53582e9a8a4b6508c270b46aaec41eab4dbac1fa4bdc9ea71d71ac8f632c2d8e",
+    "afterSha256": "f489b4766c2875ed20c9a41f7713c658c9aabd2f298efd76640f0c96858bfac3",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "docs/performance/performance-m19-final-windows-scenarios.md",
+    "beforeSha256": "d129b43398405644038ba629d96ee544a2772ff62fd8e552d5e5f038c253c225",
+    "afterSha256": "c464884b80f53233899d0c0e002920667bba2ffdca50af00a7d075b6bb00e0ed",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "docs/performance/performance-status.md",
+    "beforeSha256": "4009cb7778fe7c5cc7c3d7ea49e49bc00126be1469deeb2f1ce7aa885b314b26",
+    "afterSha256": "1ea9368f1820b18460c3f828acab39a1153f5880acfda0275d8dcae15b785dd7",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  },
+  {
+    "path": "docs/testing/m19-three-platform-qualification.md",
+    "beforeSha256": "74fa312c8864fea50d5984fca9b9be03630addb0c19572406c63dc2eb82e3c6e",
+    "afterSha256": "95044b5089eeb42a185b7764b699155731ac12cdd8d193098a528c47e94c65b3",
+    "reason": "Publication cleanup displays local evidence filenames as text. Historical measurements are preserved.",
+    "tests": [
+      "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
+    ]
+  }
+]

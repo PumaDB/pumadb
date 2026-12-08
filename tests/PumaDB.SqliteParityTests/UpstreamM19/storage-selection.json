@@ -1,0 +1,5021 @@
+{
+  "schemaVersion": 1,
+  "milestone": "M19.10",
+  "files": [
+    {
+      "path": "ext/expert/expert1.test",
+      "sourceSha256": "9b7dba51b4e5e0efbc80c70dcfe7dc1b41c556c979a4e165e30b78fc5f5b2743",
+      "lines": 671,
+      "selectedBy": [
+        "historical-storage-review-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 11
+        }
+      ]
+    },
+    {
+      "path": "ext/jni/src/tests/000-000-sanity.test",
+      "sourceSha256": "58a118aad661dd08d4708f5a45c972ec3c48c05a8864b45c42844af67dee10cc",
+      "lines": 53,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSourceTests.cs",
+          "until": null,
+          "cases": 6
+        }
+      ]
+    },
+    {
+      "path": "ext/misc/mmapwarm.c",
+      "sourceSha256": "74e187f06fba74270e7ead4233291c7df40b57ff45ad7ab705af0ad21dba82a2",
+      "lines": 108,
+      "selectedBy": [
+        "original-supporting-file-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "mptest/config01.test",
+      "sourceSha256": "64e8f789a20283a6d90352a535395b7e8ffb3ba78e98d524c7875ce8523b864d",
+      "lines": 46,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "mptest/config02.test",
+      "sourceSha256": "f53e2119801d41d1fb246edffe7fb62695c7237b6712b32ba87dd192a28633ed",
+      "lines": 123,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "mptest/crash01.test",
+      "sourceSha256": "7d1123a8dabe1f7a21b12a5bcb232074d63f0bf247b2e85d7549852553e9a424",
+      "lines": 106,
+      "selectedBy": [
+        "original-inventory-route",
+        "process-driver-enumeration",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "mptest/crash02.subtest",
+      "sourceSha256": "ef8d659435040a4f50c164ab67cc663cd8371747d6cd7d9c4c16870db79e6bd0",
+      "lines": 53,
+      "selectedBy": [
+        "original-inventory-route",
+        "process-driver-enumeration",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "mptest/mptest.c",
+      "sourceSha256": "e8d5b5bf2a84d428b0115283383a9a42c865d3b65ca7aae35241a8f124448913",
+      "lines": 1474,
+      "selectedBy": [
+        "original-supporting-file-route",
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "mptest/multiwrite01.test",
+      "sourceSha256": "87ac7ce1a99c1ed3f59b5af05371af7735978e0f1b0e6bcfd7794f11f96402e4",
+      "lines": 415,
+      "selectedBy": [
+        "original-inventory-route",
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/aggfault.test",
+      "sourceSha256": "09f9b2abe5613ce8e2f32a33659a7d025fef24ac21d10e4c68d36fc110cc061d",
+      "lines": 43,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/altercorrupt.test",
+      "sourceSha256": "c7f6147eef826156b2c102ddf67a5ac4cbd5c09457f17b771078705672156a39",
+      "lines": 181,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/alterfault.test",
+      "sourceSha256": "fbb9c41fa7aca22fd882731af07b24782c0fdd7533acac56e995a28ef7f5db7f",
+      "lines": 78,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/altermalloc.test",
+      "sourceSha256": "cb95ff9a5708274163108b810ded27ca6e41d06511ced3543f041957dab62a51",
+      "lines": 71,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/altermalloc2.test",
+      "sourceSha256": "99c54cdfc3fff536ac809343ec998e080c9eddf5f4c855067f712c8a37bf0dbd",
+      "lines": 127,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/altermalloc3.test",
+      "sourceSha256": "b71840759ed3294d5daf91492bba05fe6998d3420874f95128b2d24b7b9656bb",
+      "lines": 90,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/atomic.test",
+      "sourceSha256": "94154788d927493be405b33527ab7484be94b27ad9d21912b98fa8cf93675683",
+      "lines": 41,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/atomic2.test",
+      "sourceSha256": "b60a72ce39628f0b7cea67c91aa1b5a84915f118690cc1a7ac1d21a296615637",
+      "lines": 95,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/attachmalloc.test",
+      "sourceSha256": "7906b66d14b81f8207c07978d78eb48b514041e402e26d26680c95d847034fb5",
+      "lines": 78,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/autovacuum.test",
+      "sourceSha256": "634854ef65b56417376c1de9259bef48239e0ed341e0356c0ee781c9c9e56021",
+      "lines": 715,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/autovacuum2.test",
+      "sourceSha256": "4deca53ee6b88fb67e60482a1f6df0dd9805605813dcbac3c81ce9d51e8b0691",
+      "lines": 87,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/autovacuum_ioerr2.test",
+      "sourceSha256": "32066a900dc43c503fceb73bceef92a5bf61e36e818c65f91b4ffe16b4036e4c",
+      "lines": 132,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/avfs.test",
+      "sourceSha256": "a7b8027f2c5eb15a24a77bc84447f433e3240c1c0fe4564ab0c479cfff3cb8dc",
+      "lines": 398,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/avtrans.test",
+      "sourceSha256": "3de9424813f9a9c06df8498ed563b2048459eaffdd3a88dd48f72aecc6947c06",
+      "lines": 927,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/backcompat.test",
+      "sourceSha256": "52fe83133b4953ea08591367fa4f8f5ffab92e53a7e2a6d15016fb8dcbaa418d",
+      "lines": 524,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/backup.test",
+      "sourceSha256": "d427923535f4218cadbb4d53b966bc2a18b6ec122b8526a776a0688a29fc7391",
+      "lines": 1004,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 746
+        }
+      ]
+    },
+    {
+      "path": "test/backup2.test",
+      "sourceSha256": "fd320554bb02470b070f25785784e6837759fa2e68804a231b6501e5932fbfc6",
+      "lines": 187,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 15
+        }
+      ]
+    },
+    {
+      "path": "test/backup4.test",
+      "sourceSha256": "09cf27a7c15ce5a4c3f6b93228f7736873ec3e0c4a5a114ce45a3da287e18dde",
+      "lines": 108,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 11
+        }
+      ]
+    },
+    {
+      "path": "test/backup5.test",
+      "sourceSha256": "db348b6576d9fef8f5c51cdcad4f53c18fc77484475bbf1d9edb0eda3746bf24",
+      "lines": 171,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 19
+        }
+      ]
+    },
+    {
+      "path": "test/backup_ioerr.test",
+      "sourceSha256": "259b84d4b8f8fc4decdbbedc0306273c5a891f8101011b7e8b2c461207d78cdb",
+      "lines": 286,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/backup_malloc.test",
+      "sourceSha256": "e27f35dd410966064a0c3c1155d1f8cdaed45d18ce1526b4b438bdcae4a0f7f2",
+      "lines": 119,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/basexx1.test",
+      "sourceSha256": "ab3d5e49ca4bc5700d9b6ecffd52bf0dc2e427ec65c2a675132c743dc864b3a3",
+      "lines": 168,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/bigfile.test",
+      "sourceSha256": "4a83304c641c3a10730ff8ca2bb5ab31ecb2f694d3230c7637433b44b341c398",
+      "lines": 203,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/bigfile2.test",
+      "sourceSha256": "d05e0a5e2ff80e589b48fc0de173db207516e4c29a34d7fc836dabdd1e173a41",
+      "lines": 62,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/bigmmap.test",
+      "sourceSha256": "691f1c6a9ce672560ed5b34062721d24369932cdf6e7e31eaec39110a038e33d",
+      "lines": 108,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/bigrow.test",
+      "sourceSha256": "b9aa1b4f030a46c429b68586f661ac661d0f721e36b2b816ada1f3b92ca32ae7",
+      "lines": 234,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/bigsort.test",
+      "sourceSha256": "9064dc8f167f03ec9a5a794795121212066cfb7199c409b067124ac92bd5af41",
+      "lines": 57,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/bitvec.test",
+      "sourceSha256": "be5bd1b1fd3a2b571a8c5e409d8ec2d96b4b6d6275c0dd0de6fe8fd5b710aac9",
+      "lines": 195,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/btree01.test",
+      "sourceSha256": "1fd11fd45dfc290a320292894900d32ff24fec8ad9197a48652de5f2d12a0198",
+      "lines": 156,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/btree02.test",
+      "sourceSha256": "02c4615e9b379fda6171e542653529a712ad5d2055b2da52bceb69d02e4b8c32",
+      "lines": 62,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/btreefault.test",
+      "sourceSha256": "40256eb8cdb7e2e7a9fb65304904b3e25d4f7bfecd13ea14afc091da9119304c",
+      "lines": 106,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/c/changeblob1.c",
+      "sourceSha256": "c2d35b623973f81cd2ed2259ddf2f1f2a25dbc7e2387a953870c3e0a87f4bd61",
+      "lines": 35,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/c/malloc1.c",
+      "sourceSha256": "662f0662a0901a23bb22fb838b11cab699b332a5dbbb5e7a015cdb4cd85564d4",
+      "lines": 14,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/c/snprintf1.c",
+      "sourceSha256": "95194cabf9dd369023ae32fc8ae2fac64401b63aff9953e69f8c9e3434de020b",
+      "lines": 18,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/cache.test",
+      "sourceSha256": "fa1f0ba579ebf63c9fd657a120cde461832055a1c91bf8d487e840853a41b1fa",
+      "lines": 140,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 189
+        }
+      ]
+    },
+    {
+      "path": "test/cacheflush.test",
+      "sourceSha256": "d4da6d8a3fe3e77328ed4ebd4ab0a2be7331b52474c2e3206d4ee4fd424897e9",
+      "lines": 323,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 42
+        }
+      ]
+    },
+    {
+      "path": "test/cachespill.test",
+      "sourceSha256": "080b52c5674b354d87e5489bfe623343c71ad71e1488611881f33c5a7c1e06a2",
+      "lines": 77,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/capi3.test",
+      "sourceSha256": "cb5b0e146391e343b040f78af41783508b4460e96223e252be6ec8a69e187ae9",
+      "lines": 1278,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 234
+        }
+      ]
+    },
+    {
+      "path": "test/capi3c.test",
+      "sourceSha256": "7b81d30097f9e94c0b194ec1408a754ce0fc010b500e132ca744e9a42a80609b",
+      "lines": 1401,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 278
+        }
+      ]
+    },
+    {
+      "path": "test/carray01.test",
+      "sourceSha256": "ac33fa0d3cb36f7becbdebff5b66a482adf2de01777569ee3f31a7dd1c90987f",
+      "lines": 181,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/carray02.test",
+      "sourceSha256": "9e0910586d0bb62120c5f17c39161fb6e5de0a316df6f7a5d445e5d378f84dcd",
+      "lines": 162,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/carrayfault.test",
+      "sourceSha256": "1a2563f6951003611791336de9d9b76b3db6ca8eb70cad99ce4a10bc885be66f",
+      "lines": 87,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/cffault.test",
+      "sourceSha256": "8488d3b99a3f0078c82d46f8f7da12eca3dade30849fc3fa24a876cf6c1ca7eb",
+      "lines": 158,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/checkfault.test",
+      "sourceSha256": "51a2a6d6f3c03f47ea3a7c911262ad33f44314bc814210d9fcc11aa7ba88068d",
+      "lines": 41,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/chunksize.test",
+      "sourceSha256": "887d1b18232a4b53743359d6097a8ba7394de4bbb4ba01949c64a9b89c1c94e6",
+      "lines": 41,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/cksumvfs.test",
+      "sourceSha256": "c29211a8d8b0876788fb035f8890de908958984e43e7188df601cf461b346574",
+      "lines": 100,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/closure01.test",
+      "sourceSha256": "45811d3a16ec8f52b8d7be90dd1990541e945e3ded536e9eb2d3b79bd401a1c5",
+      "lines": 348,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSqlTests.cs",
+          "until": null,
+          "cases": 7
+        }
+      ]
+    },
+    {
+      "path": "test/collate1.test",
+      "sourceSha256": "eb255e8960c297aca2d374dbc69cf820f9d8b619fce303209b90fdfffdba6f43",
+      "lines": 452,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19ReopenedScheduleTests.cs",
+          "until": null,
+          "cases": 58
+        }
+      ]
+    },
+    {
+      "path": "test/corrupt.test",
+      "sourceSha256": "4667d31b7c9c471ea64b24c34458943d19a1b96ebac20c2af449d1524e203e3d",
+      "lines": 349,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt2.test",
+      "sourceSha256": "65bae4637169603802a3c92b481762fb1224b225bae1cda405cff172dd1449fe",
+      "lines": 611,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt3.test",
+      "sourceSha256": "04a42eec89908d6eb680d756a2ef8a5a6fb99a751ea997c743e0b36c53df3732",
+      "lines": 121,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/corrupt4.test",
+      "sourceSha256": "cec451569d4b13cf0f6a35fb486dd54236f4b4f6fd6690abef617abf66d61af1",
+      "lines": 149,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt5.test",
+      "sourceSha256": "c3e100a6c7917587a66b4e419b1643aa395587fa130e252c948e3bdb6e52a103",
+      "lines": 50,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt6.test",
+      "sourceSha256": "4c754b5c2f3e21283c02809743123aa7f6db2ebade1024632f962aab32510790",
+      "lines": 259,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt7.test",
+      "sourceSha256": "e9dbdab69c823c94b4866762e7450fc64a42782dec3b1e692862adadc11fce70",
+      "lines": 112,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt8.test",
+      "sourceSha256": "32ce1ebaca1a52850afa97d7ecdd9cf40f8fea297a92f46d66f38dad77105f9e",
+      "lines": 108,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corrupt9.test",
+      "sourceSha256": "951a048d6b6e4e70b2f74fa3a61cdea7ba17dc5bdc90e81f74fbb3b80f01418d",
+      "lines": 140,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptA.test",
+      "sourceSha256": "7aa909fe3c05ee7d62b7f5abd8174a101ba02398e0a3466f66ff7ba84374bcfe",
+      "lines": 83,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptB.test",
+      "sourceSha256": "a3336a654998b04dc74728f9f7b85ccfcbfbb5cc284f3646149fb8adbef1c31e",
+      "lines": 193,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptC.test",
+      "sourceSha256": "c7a15216561d4ebb53d198f672e38149dbf3e31f765063d83dd729f843ad3300",
+      "lines": 428,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptD.test",
+      "sourceSha256": "055b88463684ac267a43fe9aa43f4293549a640488aece56cae18f611409b2aa",
+      "lines": 145,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptE.test",
+      "sourceSha256": "401af28c43e9a9c41849550495c20587e60c9c74f564ff0ce2931eaa1d8b4ba8",
+      "lines": 152,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptF.test",
+      "sourceSha256": "93cea3e964fb1d2bc6fd89be3fe2e9373c612feaf03d3a989b56a9846d37f71d",
+      "lines": 153,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptG.test",
+      "sourceSha256": "7538562c5a8912b4a342ea40bb06c20ce151069fb516d1a7e9a6e5ef5dbdd538",
+      "lines": 75,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptH.test",
+      "sourceSha256": "2059dd9d92846a9198ce7b0691a192c2143f0736986a7884671f403e062738ab",
+      "lines": 176,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptI.test",
+      "sourceSha256": "00e90b71441728d12c6e1503d794fe74c399c8dee8fa93b30dac9f648a780889",
+      "lines": 258,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptJ.test",
+      "sourceSha256": "4ca53d41c9095fdbf10b8f29e23ed51b138bc949c5d2ad784a6c6bd64c36ee03",
+      "lines": 80,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptK.test",
+      "sourceSha256": "4c5f89ca8a6f7ddbfb388cafe14442631171338d0cb77c427bab899fac536bd4",
+      "lines": 234,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptL.test",
+      "sourceSha256": "42c88bd8b38e45fddd62da4e21c30d064a67fe87529bf37d67e0c10adfb5ea3b",
+      "lines": 1593,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptM.test",
+      "sourceSha256": "9f40940baf71e38e5b60034b4b65826d6a31c8547dad914964474e8cc627a3e2",
+      "lines": 186,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/corruptN.test",
+      "sourceSha256": "46e200f410f51a2eba3694eca4473b267fec2a2fad2c88852b6d7de4624bc643",
+      "lines": 297,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash.test",
+      "sourceSha256": "4a5128570b2c7d4ac244c3625565fbb9ed0b18f4c172de147eef2e6887b6e527",
+      "lines": 411,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash2.test",
+      "sourceSha256": "d7b9ad4ed18217b1a745ab8cc51a1e05dd103fabb0dd74e83744a0baac3e9705",
+      "lines": 133,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash3.test",
+      "sourceSha256": "0e920e20b9950ff64c85087f1e8c9296b7bc9b2c61083d44bc0acaa2bc6b8e78",
+      "lines": 190,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash4.test",
+      "sourceSha256": "12cd0839c39207b6dd9eda6b0c6683247a982a569da773a3c4b288435c181750",
+      "lines": 102,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash5.test",
+      "sourceSha256": "11894a834552b974d86c558834105b4e8c0b823a411479400111286f46563ab0",
+      "lines": 127,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/crash6.test",
+      "sourceSha256": "5344e7e7d689a51644307fb1061dec1ff0d9514c82789a6c456631efa140361e",
+      "lines": 118,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash7.test",
+      "sourceSha256": "cc82ccfbdbe87d21caabd7b162a446454eac8853336dfac0a61dd92b4b57fc19",
+      "lines": 116,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash8.test",
+      "sourceSha256": "7dcfd26960505510dc26f41b6e5e44d32ffd0181866b1fec7557df4e37b5746e",
+      "lines": 419,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/crash9.test",
+      "sourceSha256": "0a40d967495798d50d36111f9cfbe855923d09dd9815908e850f4ca37d2f295e",
+      "lines": 71,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/crashM.test",
+      "sourceSha256": "083c02499f57758dc761d9a199a512e75cbe0a76dd59eca224c88e6d0a175feb",
+      "lines": 80,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/crashtest1.c",
+      "sourceSha256": "4a806c669bbb0a855821b30838cc1375164cebd2aef3710e275f301d80d7193a",
+      "lines": 96,
+      "selectedBy": [
+        "original-supporting-file-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/csv01.test",
+      "sourceSha256": "cd61abc37ffb591e8ffda6bfff9eb5e43b10c09af336f372530b050722714ba5",
+      "lines": 289,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/cursorhint.test",
+      "sourceSha256": "0a0f088ccffa5fdf24ee186ae45aff79ba9dcb307bc221fb31cd68d02202eddf",
+      "lines": 214,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/cursorhint2.test",
+      "sourceSha256": "cc47d685b775591bbe9d9c805de7122249ad6232153106ddc1e134b9efd2041b",
+      "lines": 206,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/dataversion1.test",
+      "sourceSha256": "f44af30de818dbb7f01804d6e8da316cb50d76f1fa61c71821c6ccec56c091b3",
+      "lines": 87,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 8
+        }
+      ]
+    },
+    {
+      "path": "test/dbdata.test",
+      "sourceSha256": "db485291a5de2ba9b8714aaab0a01471f34971e0c0a173c1758ad43e0b0ad95d",
+      "lines": 115,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedStorageSqlTests.cs",
+          "until": null,
+          "cases": 3
+        }
+      ]
+    },
+    {
+      "path": "test/dbpage.test",
+      "sourceSha256": "d27b1ce8f51a0c2c4f1bccfd545edad39e32377dd7e509264fae8db12bef6992",
+      "lines": 269,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSqlTests.cs",
+          "until": null,
+          "cases": 1
+        },
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedStorageSqlTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/dbpagefault.test",
+      "sourceSha256": "85ef3aae177c6aebf6122b3c576abf30bbbb1d9a4c0787bfbeaf79ded3b0a0e8",
+      "lines": 112,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/decimal.test",
+      "sourceSha256": "d36e43919e1401b1e9634844d8b927ae03de51772d23ad11b01fdbdb31f6fd01",
+      "lines": 259,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/default.test",
+      "sourceSha256": "2375fccb7c6d15d91cf77ff51f359a20aaa359057c4986b8dde8c37b87360f40",
+      "lines": 221,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/descidx2.test",
+      "sourceSha256": "702656a44f20f9e6cf11cbf679aa395d13bc84a885263ae747d55d54a35c25e4",
+      "lines": 186,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/diskfull.test",
+      "sourceSha256": "8d78aca6f6348b4a0d63c3fb39c85e2e3c0cfe12680fae24819c0072eca2c783",
+      "lines": 115,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/e_vacuum.test",
+      "sourceSha256": "c3d4c553f1e3b45a4477db60e22b572d903773ca5f9c9baff6f870429f24bf5e",
+      "lines": 347,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 18
+        }
+      ]
+    },
+    {
+      "path": "test/e_wal.test",
+      "sourceSha256": "4f147857e3cf4130b00edb005a8c661db9125ee59b21de089c288adfa83536f3",
+      "lines": 231,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/e_walauto.test",
+      "sourceSha256": "ba4e7b75adb2626d560ffdeb6ca49939a96511825108c19aa175e0b15970942f",
+      "lines": 214,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/e_walckpt.test",
+      "sourceSha256": "60f1e0fb565d51911491b625b9fff1f29a37f66bd5810ddf41e2109424d667bd",
+      "lines": 754,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/e_walhook.test",
+      "sourceSha256": "716a8873effe6c708554d11d48a30e7cdde005f16ea4a7bfd8f30e8503e5ce58",
+      "lines": 200,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/exclusive.test",
+      "sourceSha256": "ae30893901260e617d31d386d640dbcb93b9e40badb16c7308cc141333391d12",
+      "lines": 540,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/exclusive2.test",
+      "sourceSha256": "45728ea9aed7d7d6b8d8419292889d32d38df5ad911efbe5904885e7fad8f846",
+      "lines": 324,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/existsfault.test",
+      "sourceSha256": "25bdc1906b3bf599c57a75ed82f965aff389c2ac403816b7904bd8afeff82d57",
+      "lines": 49,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/exprfault.test",
+      "sourceSha256": "923d4dda2a3be80d7cd5c4275b8fa5d52ae7f757b1a05660eed3a972290e4c6d",
+      "lines": 66,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/exprfault2.test",
+      "sourceSha256": "89d6e12b8894a6c091f2c5de134fb985f3725721ff54abf8248f27082edbf8b7",
+      "lines": 35,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/external_reader.test",
+      "sourceSha256": "2e283e17d35cb699dc420c952b625dd99889cac298f9a871df4e7a48f2729d60",
+      "lines": 74,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/fallocate.test",
+      "sourceSha256": "6708444d77d97cc605f2b9986e01c591205ea8fbb2e618cf7bbe56b12e0bf5ee",
+      "lines": 157,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/filectrl.test",
+      "sourceSha256": "59efb71d89c81a69b54805b654dec93087060416da1778347a9212fdd597b438",
+      "lines": 72,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/filefmt.test",
+      "sourceSha256": "adb8e44ca2ee0d9cc77d4a451194c3f50548377a4f4cf7f37c839d1f429ef2d1",
+      "lines": 254,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/filterfault.test",
+      "sourceSha256": "f4091657ede7a65160a5e6ec725802c6ac2d70704d8b638a214a08bf948b3a8e",
+      "lines": 44,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/fkey_malloc.test",
+      "sourceSha256": "51894a6a4250c0133a0e9d5bcb3046974151f33d073511b54f53ed424cf7e99b",
+      "lines": 134,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/gcfault.test",
+      "sourceSha256": "615da97bec75783fc2d388a9b54e01cb8512b4e84a0419f0bc9308f9e70830fa",
+      "lines": 56,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/ieee754.test",
+      "sourceSha256": "a845c8a772f335cd6d51b81c73e1bf38b1427b172dbac3600fa66d00fcf01c54",
+      "lines": 72,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/imposter1.test",
+      "sourceSha256": "eab490f094fd0b07cc8a01f878d1f915a957a4c9165f6f28d63a8a3bb1f69124",
+      "lines": 142,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/incrblob2.test",
+      "sourceSha256": "d94759ad2997f4a42c786a4dbc54230c5ced7495a5af793a0597946a41be7998",
+      "lines": 453,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 72
+        }
+      ]
+    },
+    {
+      "path": "test/incrblob3.test",
+      "sourceSha256": "74e0487c71d95b3d4e90ee10147e64a5341907079cf721694af6bbd461239c40",
+      "lines": 314,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 56
+        }
+      ]
+    },
+    {
+      "path": "test/incrblob_err.test",
+      "sourceSha256": "c58c596fdf6b503ca6b5c7111477b3809b91479e57c329ffd93ba1bb311daf1a",
+      "lines": 140,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/incrblobfault.test",
+      "sourceSha256": "f497fd8e03dfa6b1dd2a13fc163b74b7c91e1da298fda6279a6c967499739f1f",
+      "lines": 74,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/incrcorrupt.test",
+      "sourceSha256": "30b39eedbc34d73936c716951975cf7970586e033cf47c082a8e868bc9f21c5a",
+      "lines": 126,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/incrvacuum.test",
+      "sourceSha256": "3bb20e699b1a7f5e4787d5a7f98cec6b7cdf306916fec654235020b70c2a1d82",
+      "lines": 892,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 60
+        }
+      ]
+    },
+    {
+      "path": "test/incrvacuum2.test",
+      "sourceSha256": "3411133f3aeb4905c61d8e2c1c76599b17f4642394b116353cbd2f188d5b1532",
+      "lines": 305,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/incrvacuum3.test",
+      "sourceSha256": "b481339b0fb145364533a848f56fc19a8e27efca048ba9a71ddeab2093bae56a",
+      "lines": 153,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/incrvacuum_ioerr.test",
+      "sourceSha256": "4d5590fb9df257262f7081021df70ab9da8ad5adc9eea1949ffca66e7279dff0",
+      "lines": 182,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/index5.test",
+      "sourceSha256": "78248dc7c4fb0524e1baaf4e26a32a1043ce67bcca276ca6eec31255dc47ae8f",
+      "lines": 80,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "admission",
+          "owner": "tests/PumaDB.SqliteParityTests/Infrastructure/M19SourceTests.cs",
+          "until": "index5-1.1",
+          "cases": 1
+        },
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19IndexBuildFixtureTests.cs",
+          "until": null,
+          "cases": 1
+        }
+      ]
+    },
+    {
+      "path": "test/indexfault.test",
+      "sourceSha256": "e2a2f8d2953bb201caefd237ff90aee78c7023871ee95f7f0a7aaa1cbfe30386",
+      "lines": 352,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/init.test",
+      "sourceSha256": "1d4e7243217e0ce2e0acd664ecbbfa05b56cb3eb6c234369135fa71b21d47622",
+      "lines": 82,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/insertfault.test",
+      "sourceSha256": "8edce8a5031c4a2659ef9ad20942cbe030ec70670c99f824a9e3f4c325f65d18",
+      "lines": 36,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/instrfault.test",
+      "sourceSha256": "8e3f4ce5a2c026bc36734c47b5a887538ef5d993032233ac59aee6de39263a17",
+      "lines": 92,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/intarray.test",
+      "sourceSha256": "74529360b398aa9126df48f96f8dcf3c1eba25eef5e64c4af549de6f7457ffab",
+      "lines": 116,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSqlTests.cs",
+          "until": null,
+          "cases": 1
+        }
+      ]
+    },
+    {
+      "path": "test/interrupt2.test",
+      "sourceSha256": "a3f2abc44557cee6486652e5bc28d2248762bcd5f01af3dc00109e93a3ed1558",
+      "lines": 175,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/io.test",
+      "sourceSha256": "49c344416c2fe97730f2e3f609ae98bf1798fed74755f13d97dacacfcb7dc129",
+      "lines": 645,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/ioerr.test",
+      "sourceSha256": "8e086f642a69b149843ca3097d4cba52fe051c7c47b91544bf68bfde63ebd107",
+      "lines": 466,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/ioerr2.test",
+      "sourceSha256": "96bbcf10703aa2785eeac8331c7803a9b0d807248c1e4e9e82d551d1ae67d2a4",
+      "lines": 176,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/ioerr3.test",
+      "sourceSha256": "2067d2f53025f2d1b189bd3fff8f3b4fdb02fcdf63d0230e594d42dbcd32646d",
+      "lines": 42,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/ioerr4.test",
+      "sourceSha256": "b20f9fbc9d205d0fe36067ef10fc4ee1e3a9cc78784d018de952f0f1ecc315b5",
+      "lines": 100,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/ioerr5.test",
+      "sourceSha256": "b925e5a02f98334fa65c4e936c716de07974cdfae4a521ea375536c38166d5c4",
+      "lines": 216,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/ioerr6.test",
+      "sourceSha256": "32998c007a496f89c900a82ab5395ffeb2015ea06698eb6deaac1d3c0812256e",
+      "lines": 91,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/journal1.test",
+      "sourceSha256": "de5545c37d0d7c161edbf998d3bce09395caa1d43701f1e136098e2a8738402b",
+      "lines": 72,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/journal2.test",
+      "sourceSha256": "bf5430b138fd083c11f595a8d0d9683cebb387e4fd016d309a7e62da5d0855c6",
+      "lines": 233,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/journal3.test",
+      "sourceSha256": "bba8eaa2f9f3b4cbea77662257ddd65bae05849480d6808db4cf95f109583cfd",
+      "lines": 69,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/jrnlmode.test",
+      "sourceSha256": "31f8d2d026ff5c02e814257547e9ff2c93c4b27ad9e0c66e4209bc82700ae35a",
+      "lines": 585,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/jrnlmode2.test",
+      "sourceSha256": "30b16bc336cb7b9049a8b0c4004543daedc2abb2d3691b475169fbe68970ea7a",
+      "lines": 128,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/jrnlmode3.test",
+      "sourceSha256": "2af53e30fbfdb7c7a928c4a4a302559ab397ccb4d2eb7dd192472e0f319056e6",
+      "lines": 149,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/loadext.test",
+      "sourceSha256": "1fb5bf4db4734d38555125319084e7fd217e3ec5010feb798279d5e572478230",
+      "lines": 302,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 7
+        }
+      ]
+    },
+    {
+      "path": "test/lock.test",
+      "sourceSha256": "647ac385d902f1c18d4f618ce386afbd680cd517334dfd12b4f08741ddd57a8d",
+      "lines": 453,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lock2.test",
+      "sourceSha256": "42b48d3a0cc6c362119e2617b5dbb0a55b832a7602a06bf144bfa8124f69283c",
+      "lines": 111,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lock3.test",
+      "sourceSha256": "59a58848820f956f28072b53b6825450f8c1f56d99b0afd1a1819de6b5be3544",
+      "lines": 79,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lock4.test",
+      "sourceSha256": "06ccc981b55e7ea5cdfcde46fbc7a22613048003600ec337fc7177af6dbf9108",
+      "lines": 126,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lock5.test",
+      "sourceSha256": "c23ca9b90486e4ef1a4239c5670c6310f39ac47432dd24f2415607d5783dc1ed",
+      "lines": 319,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lock6.test",
+      "sourceSha256": "14334b2f31d32c3f719a9d0b953a7ffdda9a47fc611b47c103ee6a0177b06fd8",
+      "lines": 167,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/lock7.test",
+      "sourceSha256": "5a1eded8f176a7e383938fb3e79117a5564f3d1a406ede38ca6e6ec1ea84500c",
+      "lines": 60,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lock_common.tcl",
+      "sourceSha256": "33348e101fdd2ab54d74cc2ab5de73d456fe46ac6c2a328349cdfa9dcaddd289",
+      "lines": 207,
+      "selectedBy": [
+        "original-supporting-file-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/lookaside.test",
+      "sourceSha256": "c57e45ea895576eac950d40c36989b941c50222c57c6b659535031064e117753",
+      "lines": 136,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/main.test",
+      "sourceSha256": "8356a001d1f2154012c82538d0e897c15d5956f6cd2b68cef92e277febf8ce28",
+      "lines": 481,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19ReopenedScheduleTests.cs",
+          "until": null,
+          "cases": 93
+        }
+      ]
+    },
+    {
+      "path": "test/malloc.test",
+      "sourceSha256": "c04c13c87e2bce22a5bdba1f40fc002acd11c16b2233fb55c20a19fa5b5cdded",
+      "lines": 954,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/malloc3.test",
+      "sourceSha256": "d66596099885467b6cb71c9311ff6f5fa54a926b17a2293ede47cce1c327e663",
+      "lines": 703,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/malloc4.test",
+      "sourceSha256": "f73483e18e0adfb012a88ef92b0e5a6b76777ed9d1c27bfe9635cc02f97258d4",
+      "lines": 194,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/malloc5.test",
+      "sourceSha256": "68159fdf9a9ae542cd130c2f3dfb4763b69e6675081a2d6e6759b83887b69651",
+      "lines": 421,
+      "selectedBy": [
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/malloc6.test",
+      "sourceSha256": "343f889a0562fa033a44aaa0f7305d72a349c63704dc4832e52909dfc646b4ed",
+      "lines": 55,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/malloc7.test",
+      "sourceSha256": "0cc7c5750b1e7294eed7e79b94125a6c260b2539815bf2873290642299f48a98",
+      "lines": 48,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/malloc8.test",
+      "sourceSha256": "278ce5dd355b78bd6b3ece2dea26d76fb4a478e580230ebc2ab5be3362de4e6c",
+      "lines": 95,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/malloc9.test",
+      "sourceSha256": "409eb77f012f30b924eaff5cb8aa8dc63ddf6128f9b1844fb951a06835ac7926",
+      "lines": 51,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocA.test",
+      "sourceSha256": "e2532952678ae95dc8798ece384a5249d611486e2bf0025fb791889ed88d842c",
+      "lines": 127,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocAll.test",
+      "sourceSha256": "74cc03a1d13bf4e7725ad824e223e4b2415d1359a02af95e50bf2062f2effba2",
+      "lines": 66,
+      "selectedBy": [
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocB.test",
+      "sourceSha256": "c7ab978b4ab9dc2b9b1ac03cc0e0ef6dffe8b11f3fca8d469c4a8960d117b569",
+      "lines": 51,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocC.test",
+      "sourceSha256": "3b06aaa8ba3f8a138265110fafd36b373e622c6f0d775185b1fdd3c4ea009afe",
+      "lines": 122,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocD.test",
+      "sourceSha256": "88a7abe90249b8f3360c0350ce9e16e49cfd04fbb912d8145d6309c9b4864e2c",
+      "lines": 65,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocE.test",
+      "sourceSha256": "6a44f2d624f859a2c66012d3c0fa86d36449f53f07b3f3c87389c83cf98beb3f",
+      "lines": 48,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocF.test",
+      "sourceSha256": "663f456ea7dfc13526e1b8d61b0de1538787d405167e0f8b890be4a673e24fe7",
+      "lines": 76,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocG.test",
+      "sourceSha256": "0a00465df50362929b5f55788a84703dc85e6819d8a870e0b529bda2f9cce7dd",
+      "lines": 73,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocH.test",
+      "sourceSha256": "87199fc6a0a098398d2abd53fbbaa345b5bc5ab29e9d6d780864e92236c42012",
+      "lines": 73,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocI.test",
+      "sourceSha256": "949fe50d6d3f6b72ccb701d38d300035a3e735c64a0bd169ec2ad3d72b9f42ff",
+      "lines": 75,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocJ.test",
+      "sourceSha256": "ddede16caf5b4288c57e29fc65bb36438d3869d9f74c135a1145fa31570192f7",
+      "lines": 73,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocK.test",
+      "sourceSha256": "77fa7b3a65b441879fd14caeb0eb1d0c4fa8833eff679387ba233914c0df214d",
+      "lines": 175,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 3
+        }
+      ]
+    },
+    {
+      "path": "test/mallocL.test",
+      "sourceSha256": "028b93f9285d1e659a4204db1094db413933964003bd50896d2fee86370ec954",
+      "lines": 42,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mallocM.test",
+      "sourceSha256": "c818465444a5044bec38bd98162ee42fc5434215b8b547b36d533b00a1398a73",
+      "lines": 48,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/mem5.test",
+      "sourceSha256": "c4258db1087c23de41fe58fcea62960d0878d1f09d4c380622190ad9d68852b9",
+      "lines": 66,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/memdb1.test",
+      "sourceSha256": "96b9e8bbead03fbad2390b621afaef4c11495bf877858bfd03ac5ce1c76f8e4b",
+      "lines": 480,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 23
+        }
+      ]
+    },
+    {
+      "path": "test/memsubsys1.test",
+      "sourceSha256": "578f088b8047e56cbc2b0c26defd2ffa41a5c6e00d6ed46682b904dbbc1a6290",
+      "lines": 182,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 11
+        }
+      ]
+    },
+    {
+      "path": "test/memsubsys2.test",
+      "sourceSha256": "ff8d56478f8bb0d66ac1592ad7780e82378b602ad93d6a0a7b7dae7441404e57",
+      "lines": 181,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/misc7.test",
+      "sourceSha256": "7d553bbbcb5f189881e4d6f20ca1c4a79bfbbafb6948339ed3dd20b593318177",
+      "lines": 596,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19ReopenedScheduleTests.cs",
+          "until": null,
+          "cases": 14
+        }
+      ]
+    },
+    {
+      "path": "test/mjournal.test",
+      "sourceSha256": "9b13d56d3b5b7972c37b60d9c29f8a919f56369abe036c69a164d131652d1a6e",
+      "lines": 298,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/mmap1.test",
+      "sourceSha256": "94a74b40985a9d78c2a7fbae528a097bcf205adbb8a4c484ce2a114ad9464c35",
+      "lines": 323,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mmap2.test",
+      "sourceSha256": "5af65cb39fbf9c226c2d2529210fecf6cc1f8522b0d7b972feb7fbb218994d9c",
+      "lines": 87,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mmap3.test",
+      "sourceSha256": "e02c9100a51cb9f09a7fdf4edd2b3b3b6b5df7a7cce1ee22ed4e3bcd806afa39",
+      "lines": 101,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mmap4.test",
+      "sourceSha256": "7ba49cf2c8e1b7b25f7b0986c360c05a0d4198281738ac6f35b3410e10d22d29",
+      "lines": 104,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mmapcorrupt.test",
+      "sourceSha256": "a2efff4db5460cede36502c914c303a968528ce116adda300aaa897d83953863",
+      "lines": 55,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mmapfault.test",
+      "sourceSha256": "5f9327cf102c48fd564ebc98519d81fb0343113669de2ae1477b6b7b2cba06f0",
+      "lines": 76,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mmapwarm.test",
+      "sourceSha256": "c7bfb79eb137edcd98706f7748bdc4a6e975b5769dff27f7eab317ba68cf4dfd",
+      "lines": 81,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/multiplex.test",
+      "sourceSha256": "5bb958551f86c10933b8793848fa3a3d0a20683123bcf79cef16c9028d115a2d",
+      "lines": 615,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSourceTests.cs",
+          "until": "multiplex-4.1.12",
+          "cases": 315
+        }
+      ]
+    },
+    {
+      "path": "test/multiplex2.test",
+      "sourceSha256": "8ca9d9416d1e0c93fd10ab7f3797ac276bdca9966130b27b0e4f5fd850c3e5fd",
+      "lines": 70,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSourceTests.cs",
+          "until": null,
+          "cases": 8
+        }
+      ]
+    },
+    {
+      "path": "test/multiplex3.test",
+      "sourceSha256": "487a74d94c80e24dda8c657942ace4b00ca9b7bcb1d3ebc5060b0e8d961ee427",
+      "lines": 168,
+      "selectedBy": [
+        "mixed-source-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/multiplex4.test",
+      "sourceSha256": "febfd3b48fbf009c1c0200c8aa984987405ec81662f459365c16f9001e8ba5c6",
+      "lines": 132,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/mutex1.test",
+      "sourceSha256": "00f8d9cb96ade576136bf1a55c2af8ec65de3c3bff4d32229ff09beb446cfe7e",
+      "lines": 230,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/mutex2.test",
+      "sourceSha256": "73a38479ffa90d54f639bab12935cf5a56ed265d4e45c09bb5bcd86c97825974",
+      "lines": 105,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/nockpt.test",
+      "sourceSha256": "ef978c711a9f9c07536da3fbd7de68ead8dbcdb7533d02fbdc10bed3380c1933",
+      "lines": 149,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/nolock.test",
+      "sourceSha256": "9acc50398a231fd56f65ab573007c657ac2b629bd9fe4ae7aad3d595c33f0a81",
+      "lines": 261,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/normalize.test",
+      "sourceSha256": "3ad5886dff04e4fab29dcafe339bec90018be932ad92719972dd8b1b6e9a18fc",
+      "lines": 394,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/notify1.test",
+      "sourceSha256": "d9c8ea86138796305d9776b7cd1d194bdafe8579e97a49f9130e09b9ef17aad9",
+      "lines": 500,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/notify2.test",
+      "sourceSha256": "f56061da18883c3139dded16ff9261234f92a0f9930339cd44a47c68b7c36dda",
+      "lines": 267,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/notify3.test",
+      "sourceSha256": "6a717404ccfb40947da261af42becf1e5a40e815da7ff2a950ad5c843b3e0b75",
+      "lines": 152,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/notnullfault.test",
+      "sourceSha256": "1bfb4ff042f39f969c5b6311cc9a12b505f70f8cf86d98014d7ecbb8aec9fcc4",
+      "lines": 55,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/oserror.test",
+      "sourceSha256": "9703fd9f03828713dbf898f148e73e47e02e02e44bc15aa70320648584fd6adc",
+      "lines": 145,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pager1.test",
+      "sourceSha256": "dc24febf648d5f0cebbf8e59d7cd8ffce017f3284fe7753e1e827fff7f9cb9b5",
+      "lines": 2956,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pager2.test",
+      "sourceSha256": "9d2959f21b09a54dbbb46267f75181dd8d4664b3a0bdf6b6c9ec9927a0cc835e",
+      "lines": 171,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pager3.test",
+      "sourceSha256": "34288d8396f4aca5e0c53d8a04a922319a706e02d26b7d01401a2b575eed4020",
+      "lines": 37,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pager4.test",
+      "sourceSha256": "05d34955fa68519e28d2d4806d9a8c1d17a54f393940489d4b35d74c722849b9",
+      "lines": 99,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pagerfault.test",
+      "sourceSha256": "58c2f3e1670338a5f9f391b6e54efa7b8c4530260e5285bf33393e1cd2db3cb9",
+      "lines": 1553,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pagerfault2.test",
+      "sourceSha256": "ed53595fd14dae383f9b13e9b339f3799f5a75103f6ce8878582a36d6c31c90a",
+      "lines": 98,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pagerfault3.test",
+      "sourceSha256": "9e2790a84ac7079e34b18fca0f607adacb4cd368f6c0c82fbc61fd8ece874431",
+      "lines": 63,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/pageropt.test",
+      "sourceSha256": "f2a88ab7d1bc653f9a20a05655c35b82cf2015a688388c6d746ae434f79b5421",
+      "lines": 209,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/pagesize.test",
+      "sourceSha256": "52a50083563b01a62ddceb79ca6de9ef138c2246cae55979c7ef58be3aa07bff",
+      "lines": 237,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pcache.test",
+      "sourceSha256": "c60978188d2db3ce364d94b37e4320ed647630ddac354e0e585481a9c95c1810",
+      "lines": 182,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/pcache2.test",
+      "sourceSha256": "8c4aa95e39f99cce7ca3b3c318d078ade4063af2ef9647a3f836a4013537d9c8",
+      "lines": 103,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pendingrace.test",
+      "sourceSha256": "9e94dbb1562fc97732d828b18c30b2ede6a45fd3bdce7a3927392226def274c6",
+      "lines": 123,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/pragma.test",
+      "sourceSha256": "4835bbdbbd076a4ec0834941612ef79b7fe55357a241cc6c6bff67e112674b83",
+      "lines": 2094,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 179
+        }
+      ]
+    },
+    {
+      "path": "test/pragma4.test",
+      "sourceSha256": "a7895a52570c6dee453a23d27a1a9cb1ee64fcf1fa6f0ff165c4cf33182d445f",
+      "lines": 335,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 91
+        }
+      ]
+    },
+    {
+      "path": "test/pragma6.test",
+      "sourceSha256": "496758161b7d08fbecbf4bb4f27fe4541ad2eb666308b7569ec8495712ff46dc",
+      "lines": 74,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/pragmafault.test",
+      "sourceSha256": "57a020c095f3d611af15bdbd2717283ef01b3a1da42d98bc613d4a0e44256adf",
+      "lines": 39,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/printf.test",
+      "sourceSha256": "462fe7c7a619cc2853f49d8bea302a27814121455be0423169426fd50c87de37",
+      "lines": 3948,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 1434
+        }
+      ]
+    },
+    {
+      "path": "test/quota-glob.test",
+      "sourceSha256": "1ddf773450aae69a158dfb01719bc8303469915027c4d7995a27281a45e6f895",
+      "lines": 87,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/quota.test",
+      "sourceSha256": "f6eec1a9dde6bf0667ca0ee07f59d2310b1bd540e8164d555d29eac9164674b4",
+      "lines": 532,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedSourceTests.cs",
+          "until": "quota-4.9.2",
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/quota2.test",
+      "sourceSha256": "3ebfe91b14abab477bebaa6b654dbde2ffeda755e017a2223cd8d59627d8c1c7",
+      "lines": 302,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/rdonly.test",
+      "sourceSha256": "50a2bc07ccdab270268d805986cabc002ffc92c546c3a5d4168e8228ba486f2b",
+      "lines": 95,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/readonly.test",
+      "sourceSha256": "5d549d73dc76543b81d0d053aa7954b3c9035aaf40acc904a05ce21f657c1b53",
+      "lines": 58,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/reservebytes.test",
+      "sourceSha256": "448c0467813923be414eadc6791e8c9b02457ccda0b7f2eca4ef084ffe6ec4fe",
+      "lines": 51,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/resetdb.test",
+      "sourceSha256": "0c4b4666845b961094cda30d3774016d10fbd69f1efb8bfdd217b3a33916113a",
+      "lines": 300,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/returningfault.test",
+      "sourceSha256": "5f1d81ac0a23bd4c369b8de1bb03b4190050d61dee89152fe1f990fc3528e333",
+      "lines": 85,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/rollback.test",
+      "sourceSha256": "dd6b879085aaa3d08c77e529070d261e60cb7f7e125169eb242392f47ed4b052",
+      "lines": 152,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/rollback2.test",
+      "sourceSha256": "42d58be88845626a5f18cb7044e3bace4fb31ca77d0586cada236ce229d6b011",
+      "lines": 156,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/rollbackfault.test",
+      "sourceSha256": "0941871cd54fe7769518e3b3b8fc606a6f39701ae668fe3f6645a3e173e6a84c",
+      "lines": 82,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/rowallock.test",
+      "sourceSha256": "fb19e5dfdb5aea766f9be06bab21a13413cd412a0d0717e55c0b9c113194f728",
+      "lines": 67,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/rowvaluefault.test",
+      "sourceSha256": "02771262cd69870dcdf050739792c616f0362d4b1109608764606b4a5daf1401",
+      "lines": 89,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/savepoint.test",
+      "sourceSha256": "0a3f77c5067a3c71593e6cbd95e77dcef4b1bbd70f28a69df6b04b8ddfa0eba9",
+      "lines": 1058,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19ReopenedScheduleTests.cs",
+          "until": null,
+          "cases": 115
+        }
+      ]
+    },
+    {
+      "path": "test/savepoint2.test",
+      "sourceSha256": "381ef737785962e5941409d14c2527dcf4294838826b927d1de59b19a0bc3215",
+      "lines": 154,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "admission",
+          "owner": "tests/PumaDB.SqliteParityTests/Infrastructure/M19SourceTests.cs",
+          "until": "",
+          "cases": 181
+        }
+      ]
+    },
+    {
+      "path": "test/savepoint4.test",
+      "sourceSha256": "bf2e9f57e42b1a2b18ae5e5ea4161c93adb3496d4013937b9d590f8df2963893",
+      "lines": 169,
+      "selectedBy": [
+        "original-inventory-route",
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/savepoint5.test",
+      "sourceSha256": "7b9cc535ec5e96f60e64f1231e3deac326cbc63ffef15b7f445c5e06c5837db1",
+      "lines": 46,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/savepoint6.test",
+      "sourceSha256": "7e23dee9221c09f3e0dc81aa043f329c362ba32cc0d2a26b8179e3b585ba6e52",
+      "lines": 292,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "admission",
+          "owner": "tests/PumaDB.SqliteParityTests/Infrastructure/M19SourceTests.cs",
+          "until": "",
+          "cases": 8006
+        }
+      ]
+    },
+    {
+      "path": "test/savepoint7.test",
+      "sourceSha256": "b0afc063d316c5e4c8b8dbaa4e2f70a22f0e87e13ec4a7ab90f5eaf36c34d06d",
+      "lines": 132,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/savepointfault.test",
+      "sourceSha256": "52e130818c4e4b273104485031e2688c37bce32d06bf3a8582721c1c0b4249db",
+      "lines": 137,
+      "selectedBy": [
+        "original-inventory-route",
+        "query-schema-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/scanstatus.test",
+      "sourceSha256": "dbb396dec42b3bbb6de248c5b3ef3ffa06fb5185ae4efb5f63180cbead18d762",
+      "lines": 417,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/scanstatus2.test",
+      "sourceSha256": "35e9b70760e634fdf89dc0da6c1150b85406c973ae6b07dcd7393acc50c1d04e",
+      "lines": 351,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/schemafault.test",
+      "sourceSha256": "8c57083f52fb036a8a800f4481f4e7af707e3dfd645c203cdc4878346cbb93e2",
+      "lines": 31,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/securedel2.test",
+      "sourceSha256": "40b78a77a6bd1719ec55e0cbb4f51982632d7618c64a5b007398ffdb8fb6d91d",
+      "lines": 94,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/shared.test",
+      "sourceSha256": "b805bb7fb09967568d791bcaf3742eb2e1f28d336b3c303aab031e5d0664d1f9",
+      "lines": 1184,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 70
+        }
+      ]
+    },
+    {
+      "path": "test/shared2.test",
+      "sourceSha256": "8245d90a4f89b8ee1746e1cc2f42732f822014b09c74755c22a6ce69ade45163",
+      "lines": 139,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/shared3.test",
+      "sourceSha256": "e77682b89d11146057768f8bdb4bf1a73afc80582348fb53a25a149b3476cfad",
+      "lines": 142,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 7
+        }
+      ]
+    },
+    {
+      "path": "test/shared4.test",
+      "sourceSha256": "f49935e3e82029ad975992c028dce6022d064486a0aa7b8d50a6e400e169c717",
+      "lines": 236,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 16
+        }
+      ]
+    },
+    {
+      "path": "test/shared6.test",
+      "sourceSha256": "5af782814d186f8c4fe084e2efe14c8811c5655da5ba35bfdc9a9d43c7c50411",
+      "lines": 255,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/shared7.test",
+      "sourceSha256": "658a22dc475498da77ab7cbc5a703842742b3ee2799e7b0a96acaa211ef6a1ff",
+      "lines": 58,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/shared8.test",
+      "sourceSha256": "6b15aefd955d150ceb105c689e3413d3ff07bff977cc18202a3c312ce488c041",
+      "lines": 113,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 1
+        }
+      ]
+    },
+    {
+      "path": "test/shared9.test",
+      "sourceSha256": "8ea355388b4da7ec1e7baa2d0aa7523d3cd6c591b1f5b4221e4733fdb9d04e52",
+      "lines": 230,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 13
+        }
+      ]
+    },
+    {
+      "path": "test/sharedA.test",
+      "sourceSha256": "faf195b69f3b3aa670d73be820e11f7190610b1a8ec754a38917d9f093c14f74",
+      "lines": 198,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "path": "test/sharedB.test",
+      "sourceSha256": "1a876f0c7dbf32d614043bbe488f32fdba31811730c63b3f5a916eab322aded0",
+      "lines": 65,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "manual-equivalents:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 101
+        }
+      ]
+    },
+    {
+      "path": "test/shared_err.test",
+      "sourceSha256": "f9b11f4ccd1c348e811c35bdd7738452ba56301962cc6943692497e5155249ad",
+      "lines": 528,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/sharedlock.test",
+      "sourceSha256": "766d2dd0db21f4b3563e6d7b676e8984cc6646252d1a0b58b1a4b2cd8df0e456",
+      "lines": 82,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/shmlock.test",
+      "sourceSha256": "a606679d03db68db7fff4f5ab31ec42edbb97c24ebf5b2055c8e8002f5df055b",
+      "lines": 180,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/shortread1.test",
+      "sourceSha256": "c7c869eab8b484991ab6d6a2288d230c82c9f82fc4878e67c01b8e112f8e4fc8",
+      "lines": 52,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/snapshot.test",
+      "sourceSha256": "8e8b8bb193986c5e6243ecf4273c05a9bd6e3b42454a4ddfc3e18d45281857f9",
+      "lines": 497,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/snapshot2.test",
+      "sourceSha256": "5c144c9b5421b48fc2b4b88c1273efd1a46b1362d7a68ad0e201060f314fc8c3",
+      "lines": 240,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/snapshot3.test",
+      "sourceSha256": "6f0aa771e29d71d2708cba5a4df4b98477c03b6a9334c4db610c3acf11be2d0c",
+      "lines": 141,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/snapshot4.test",
+      "sourceSha256": "a23f67d7422dec3c3e4cab88ab6c5c66aa7433b9a9091b8bd3af306244d37837",
+      "lines": 74,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/snapshot_fault.test",
+      "sourceSha256": "01450cf0bf134bf33cbb6d57a4679712d0878d494a4ff73428e7f305d8b00aa1",
+      "lines": 252,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/snapshot_up.test",
+      "sourceSha256": "649ae012ea442bb22f70d7dedc4c7b6a712318cc5b20b57821aae89db781b1a8",
+      "lines": 185,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/soak.test",
+      "sourceSha256": "a88707780f72e74f9b32e5a248e183dc8820632f84d985946362a37c8186027c",
+      "lines": 90,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/softheap1.test",
+      "sourceSha256": "03f8465b08d0bb76df3653d946f0b90688e97b9de91591a62229e1b62534a434",
+      "lines": 74,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/sortfault.test",
+      "sourceSha256": "bbdbcad34f56037ec1246212db4430c9700c0e75918197ad1b79b5a34af79cc1",
+      "lines": 171,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/spellfix.test",
+      "sourceSha256": "b4727b8d19847b034daf7ad68120a57e49a16ff26bbe7672fe3e0e5c098ebfa0",
+      "lines": 462,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/spellfix2.test",
+      "sourceSha256": "81fc16b57369a35db521ce860d89dd59182beddd63f4dd0b7505b521a86dc656",
+      "lines": 118,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/spellfix3.test",
+      "sourceSha256": "2b3342735536fe023f1fa4a42d8926dcb3328d47de960d3e2278b61f40a3a135",
+      "lines": 52,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/spellfix4.test",
+      "sourceSha256": "ea50a2fa4ec05104ea8a84ecf6dba90fd418b2ed68a41b5e93363a60af003a27",
+      "lines": 363,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/sqllog.test",
+      "sourceSha256": "342396776368ffb5af63e3415013d76f080d6e2ebfb0e182960795908fe1fab1",
+      "lines": 113,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/stat.test",
+      "sourceSha256": "2f8645c48ada2681e784133cdedeacff5f10aa754585af4cc7321e46dab415ac",
+      "lines": 345,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19MixedStorageSqlTests.cs",
+          "until": null,
+          "cases": 9
+        }
+      ]
+    },
+    {
+      "path": "test/statfault.test",
+      "sourceSha256": "9d19059778a6aef1c2123e4eb63a99825d45e146e0ef4f7c95305a8d9dbfbd68",
+      "lines": 54,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/stmt.test",
+      "sourceSha256": "795634b8a2ce634b413ff602ae21d3fb440c22a2a23141c00888d4b723705caf",
+      "lines": 104,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/stmtvtab1.test",
+      "sourceSha256": "d795ec413bec5b3936c92dcc576230beaa1198204ec3bd42ba51f0d7cc8564d5",
+      "lines": 82,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/superlock.test",
+      "sourceSha256": "0cf1d74f8cc48f8c8d1f88ac652380fe7fc004665090183772e4bc731c09ef40",
+      "lines": 268,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/swarmvtab.test",
+      "sourceSha256": "6b0837f0197e3674422b65de760fd9a9843cf152c178ff91c0061486ecd1e69c",
+      "lines": 246,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/swarmvtab2.test",
+      "sourceSha256": "c883d5a7c67b7d8aff66700a2a2bbe543882716419fb73441f2f064bab234ded",
+      "lines": 75,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/swarmvtab3.test",
+      "sourceSha256": "c8a63d9e4f3eeae1d670ee7e1eeafc8350ff82096acb820a8ceb45173dfd16c8",
+      "lines": 235,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/swarmvtabfault.test",
+      "sourceSha256": "afc8c379a69bc91483aa4e818c5aff86eefb9a148441373d52329b7c36b85d25",
+      "lines": 65,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/symlink.test",
+      "sourceSha256": "01cea4b2d2c274b7643756b21b996b945917f9dc75e7ab8c0db955e3d659a309",
+      "lines": 238,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/symlink2.test",
+      "sourceSha256": "bc168b6348908eaea3da7d46d132c3370437faf519047c0e91c6b12c88ffa929",
+      "lines": 118,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/sync.test",
+      "sourceSha256": "b3ff2cd16c28efab0a8b53c5f20ce1bb32f28884bb931c2b31fbbc4504052d8a",
+      "lines": 105,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/sync2.test",
+      "sourceSha256": "e17b2e67461bc350e5a214d2456e38d43c3a708c04bb790952cb5aa8d0e57518",
+      "lines": 161,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/syscall.test",
+      "sourceSha256": "0f547c45b16a7421cb242677467368f9198ab799a8ec1d98bac05e70f80960a8",
+      "lines": 278,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/sysfault.test",
+      "sourceSha256": "da496003a0e221c5ed7dc13155f53b26331c6fc11c5198c63d11bc1905d1c005",
+      "lines": 278,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tableapi.test",
+      "sourceSha256": "6a948bdb4140593b0ab8f6fa1dacc088e8ae1f8fff75f82ae0f4b29742529c94",
+      "lines": 252,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 28
+        }
+      ]
+    },
+    {
+      "path": "test/tempdb.test",
+      "sourceSha256": "b9ebddc6a19cc5ce1b5bb3857361310dc088858be1bf963279c52cc6175811a9",
+      "lines": 98,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19ReopenedScheduleTests.cs",
+          "until": null,
+          "cases": 5
+        }
+      ]
+    },
+    {
+      "path": "test/tempdb2.test",
+      "sourceSha256": "4c4bd6c17298ef8d8b76c4eea4cfd94794fad48b752f3718980217f5b893e9ca",
+      "lines": 99,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tempfault.test",
+      "sourceSha256": "ed159d1ad967ca72d39ae618fc912f637d251a51e368a00d2069c8626c9cebc0",
+      "lines": 134,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/temptrigfault.tes",
+      "sourceSha256": "a26030968e584250d02434c947446b808d9bef4b37e7455c0342c93ebd1ad39e",
+      "lines": 120,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread001.test",
+      "sourceSha256": "f8ceff317a41dc108ec08b869d3bad2be9f078caa997867e20ba7ca61216faad",
+      "lines": 147,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread002.test",
+      "sourceSha256": "22db01f9faff37218d456037197c62a17aaa5bc538bb59fdbccee1bdc09a2361",
+      "lines": 105,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread003.test",
+      "sourceSha256": "c473b105e9e1a97214a38fdd9cdd8d290d022e1de5085f8214a58b738eeb5ac4",
+      "lines": 189,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread004.test",
+      "sourceSha256": "5d49cf91350c513356de35ed99adb1a6d72d130f7b769b5ac7c9fbce82c8134d",
+      "lines": 79,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread005.test",
+      "sourceSha256": "21c89546b02195f5aa01be1557d643d936c9f2f8ba8a3a112805ddc817c55e0b",
+      "lines": 238,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread1.test",
+      "sourceSha256": "b8b46a2ddc906b311610b276ef1c2abadb62fce58937321f7eb0f0e81d90b56b",
+      "lines": 173,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread2.test",
+      "sourceSha256": "98b0773dae4cb4c32431fd317d96845e21a4667a6aabf1896c77ff3d0888d67f",
+      "lines": 120,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/thread3.test",
+      "sourceSha256": "ebf519a5733459a8955e7f6d67c0b2b24bf15da6d28df1e5a8837cbacc1956a3",
+      "lines": 77,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/threadtest1.c",
+      "sourceSha256": "60d243a7874a39c70211255001049f6c51753313e813e8473b841d41da73e507",
+      "lines": 289,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/threadtest2.c",
+      "sourceSha256": "df83053a6d82b96c5c46515b1ee5459fbf1385b0cb6c053ac539634b0cdb1dbc",
+      "lines": 133,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/threadtest3.c",
+      "sourceSha256": "42a59be2a38dbe07fcc95cbc75c00d475f66b8144f0905d3b25a4ab3d660b829",
+      "lines": 1584,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/threadtest4.c",
+      "sourceSha256": "d14496379a038233796701d856f0d752e5da31a9433b527ac31e00f94e332d17",
+      "lines": 484,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/threadtest5.c",
+      "sourceSha256": "e0fe5db88580e1ced451e5d69556959db9ed5d5dca0c483c692f6ea0cc8285ba",
+      "lines": 339,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt-2d1a5c67d.test",
+      "sourceSha256": "b349dfb6e8f6269910328df8f23757de06a174a5f7a06d19b4dd62341b6acaaa",
+      "lines": 129,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt-313723c356.test",
+      "sourceSha256": "b206ebc90c5a3b265d8af7411eaeaef921dfff1720daf26ce89b932d5fe13b80",
+      "lines": 57,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt-5d863f876e.test",
+      "sourceSha256": "c5225947748abdb546d9022f6969635722970bd6fb83af55a41db936f22ef07b",
+      "lines": 55,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt-9d68c883.test",
+      "sourceSha256": "1da187c7514fe87cd173a159c2ed3d79639742755a6fd7f8c7337b5bdfe62fb1",
+      "lines": 55,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt-9f2eb3abac.test",
+      "sourceSha256": "ece7985fd4430885a1ac0087a56b93073c44ac174e15a91725d2ba866bef91b9",
+      "lines": 78,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "admission",
+          "owner": "tests/PumaDB.SqliteParityTests/Infrastructure/M19SourceTests.cs",
+          "until": "tkt-9f2eb3abac-1.2",
+          "cases": 2
+        }
+      ]
+    },
+    {
+      "path": "test/tkt-f3e5abed55.test",
+      "sourceSha256": "f7b54d16ab9396cb13e508e9ba9f00b2402ce3041d1755bbb9304c8594052955",
+      "lines": 116,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt-f7b4edec.test",
+      "sourceSha256": "17d0f36826aceb337f4fb09158d942955f03637a733ca43afe06af4f5f0778b8",
+      "lines": 75,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 3
+        }
+      ]
+    },
+    {
+      "path": "test/tkt-fc62af4523.test",
+      "sourceSha256": "e707aeae8afcc8491d310a0762a8176667b9c91f79f18660e930d9725f2bc1bc",
+      "lines": 84,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt1512.test",
+      "sourceSha256": "345d81acc978f6405cedfeb3357b1693291430dd889e02f91fe3d08444c1d79f",
+      "lines": 54,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt1667.test",
+      "sourceSha256": "fcdbb5e66bfdf3911970a9d723060d40593b435463a05de6ac34e90c3c085982",
+      "lines": 83,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt2409.test",
+      "sourceSha256": "f3724c084dd324a1a15e18474ed5bcfa242015b97a52759125d692b193935546",
+      "lines": 229,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt2565.test",
+      "sourceSha256": "2148ad41de0faaf9a7c6d7fbe859d2ca5d875aaefe510046ece0cbd674f94135",
+      "lines": 92,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt2686.test",
+      "sourceSha256": "7e4c49507ee6b1d8e602ef0b101f90a00dd0c603b803b4a728e04701b24ceeae",
+      "lines": 81,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt2854.test",
+      "sourceSha256": "8b9b35619f22f641eb278882427f90cf0562a72430197a1e6a65b58294457b8e",
+      "lines": 139,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt2920.test",
+      "sourceSha256": "44ccd8f03845b439f736314e87838147a0718254890bea3b461a471898bac895",
+      "lines": 78,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt3093.test",
+      "sourceSha256": "4c966656e8498a512c2fe06c7f6ab96bc829d7ff7bab0256af35a78df0ecd7a4",
+      "lines": 86,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 5
+        }
+      ]
+    },
+    {
+      "path": "test/tkt3457.test",
+      "sourceSha256": "8746c0600b5d7d2a7ec43c32d949191469ace21480b133893189b0c26d279422",
+      "lines": 105,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/tkt3793.test",
+      "sourceSha256": "ab6b851ef24cca0a8a69fc6318245117ab83229d3f3fb0b7030892f6c9a670d7",
+      "lines": 112,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt3918.test",
+      "sourceSha256": "e319599af0a9276fea842f69223390edcf1e442db63b8335b4a763031dd39da9",
+      "lines": 59,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tkt4018.test",
+      "sourceSha256": "758553ca4102cee195977cd219cea0d9add8186f6a2c8d1c852a90aa8896af2e",
+      "lines": 90,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/trans.test",
+      "sourceSha256": "372c4b5533b02c6e32232878a3468df12c1be6e281393f4fb3968428261ef19e",
+      "lines": 994,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail",
+        "mixed-source-reviews:explicit-retained-tail",
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19ReopenedScheduleTests.cs",
+          "until": null,
+          "cases": 246
+        }
+      ]
+    },
+    {
+      "path": "test/tt3_checkpoint.c",
+      "sourceSha256": "753cb6ab938d631268d164c9051f465f74540fe8bca744148d4396dd19f73e2b",
+      "lines": 148,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tt3_index.c",
+      "sourceSha256": "1974eda17d4a58467ca4781edc712ed48e5597c324f7006eab8be4b3e9e9c4fa",
+      "lines": 74,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tt3_lookaside1.c",
+      "sourceSha256": "b41cf2e748fe44bb08ec6af334262d182531c4f5463def12525c16a65863f3ac",
+      "lines": 99,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tt3_shared.c",
+      "sourceSha256": "6f78affdb079c14dde96b70807b8dadaa1dd82c9ff68f055d4a6cd153ef94014",
+      "lines": 55,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tt3_stress.c",
+      "sourceSha256": "b64b507c38dac64b8a1f1683eb654c3d32f25adb8f725dc3002ab75d25be0d0f",
+      "lines": 364,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/tt3_vacuum.c",
+      "sourceSha256": "ca485fde486e8aed7e240943d52f7ff1633b3b168e850b7450dd029f61499595",
+      "lines": 90,
+      "selectedBy": [
+        "process-driver-enumeration"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/unionallfault.test",
+      "sourceSha256": "f6001591680223ed7ac6d3084f7840b6cacea574dedf5432a8c92986baf6e717",
+      "lines": 36,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/unionvtab.test",
+      "sourceSha256": "2d17d4270405c10d70074909c4738b5bd762cb8747e5272949f81210605f7033",
+      "lines": 468,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/unionvtabfault.test",
+      "sourceSha256": "272b2c61b093d64f02ad138601196acdf5801e54884206d82f7614d59d399e26",
+      "lines": 83,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/unixexcl.test",
+      "sourceSha256": "8dca658880c6a3b6eac27a7fe85fdc31e81839c8a9eca7d979d8edba19790d0a",
+      "lines": 129,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/upfromfault.test",
+      "sourceSha256": "9b88ccb978b23f7ae5fd9612efd7aa41e2348071e2f53d56d88056a128e33e87",
+      "lines": 139,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/upsertfault.test",
+      "sourceSha256": "97257f0332105c07afc24e7250800d71e36e385d665d1c1d1ce0a83883dbc5e5",
+      "lines": 38,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum-into.test",
+      "sourceSha256": "8b8f86f599760000af933d3b1651b2e493f27f53eaad6f23d6bd81927c6a533d",
+      "lines": 220,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum.test",
+      "sourceSha256": "4bd5ca67a0cb33c13947ac37861d93eb141337a546a51ed2a6b110707743c9b2",
+      "lines": 425,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum2.test",
+      "sourceSha256": "c3219d44520112b3f55a26b2b3f3216949c25a187b925637b5a683b92b23eb36",
+      "lines": 251,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum3.test",
+      "sourceSha256": "ca8e9222ede2bd83954a3401c17b05261f5a8f27c0d6179c5768cd5f94de8ce2",
+      "lines": 350,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum4.test",
+      "sourceSha256": "a9278046eaea2165c3c942bde447039b8c5f8a06453d3e0dbbbc7ce64799b139",
+      "lines": 69,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum5.test",
+      "sourceSha256": "93f10520fd2f317a3f0a82b5a5aec152d0921afb22249434fa0f5b2b0179a020",
+      "lines": 155,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuum6.test",
+      "sourceSha256": "0ae92b3a330eae2bc6712cea4ee57450a5241d2546f51d71ce041e799efe82d4",
+      "lines": 113,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vacuummem.test",
+      "sourceSha256": "7606cec52b0ea90ba668d14bfb3cce15ad94121a8d2728412c036a4623e00991",
+      "lines": 74,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/valuesfault.test",
+      "sourceSha256": "849f06cd825aeeb6fb4d6568c2103d07cdaefbf859216a4984803bf9b031b002",
+      "lines": 37,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/varint.test",
+      "sourceSha256": "cd3f720aa3f71b476f52c60bde99a9a3d17e7a7ee26500fe43f71a146d4cfbc7",
+      "lines": 34,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/vtab1.test",
+      "sourceSha256": "217d690e1cccfd9c9df47c20c571759af9c8551a97c0b9d51f85e7cf1dee6096",
+      "lines": 1593,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 219
+        }
+      ]
+    },
+    {
+      "path": "test/vtab2.test",
+      "sourceSha256": "750eb837610feaca6fe71b13cfdc2dd7be9e37b8756a465ab8391e4081713fb2",
+      "lines": 163,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 15
+        }
+      ]
+    },
+    {
+      "path": "test/vtabK.test",
+      "sourceSha256": "2e28a0e730e615d352adb65904b4914a8ec3655e7a2d5479dba7c78295f06bea",
+      "lines": 83,
+      "selectedBy": [
+        "manual-equivalents:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "manual-equivalents",
+          "owner": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "until": null,
+          "cases": 1
+        }
+      ]
+    },
+    {
+      "path": "test/vtab_err.test",
+      "sourceSha256": "5cb6ebd85a563c532619d1b9531b80e454d993eb577a2342a993e8dcfe970182",
+      "lines": 87,
+      "selectedBy": [
+        "builtins-api-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal.test",
+      "sourceSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "lines": 1550,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal2.test",
+      "sourceSha256": "314bbc33c07bfc7352d033bf7c316b1318739415d6c6371b2a4dde884e3548ba",
+      "lines": 1320,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal3.test",
+      "sourceSha256": "a886c47be7e7dd724f4585700ba35cb5d0ee1692210345b9a1bbc155150b8fe1",
+      "lines": 652,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal4.test",
+      "sourceSha256": "8c4753b6f7c2cea79cd01977905e87464dcbc999bdbda26dc37519d733cc2120",
+      "lines": 64,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal5.test",
+      "sourceSha256": "f4cf51448442e0feaf613057db23f813f5b2b6c19b95b723d838fa8576ff1f80",
+      "lines": 478,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal6.test",
+      "sourceSha256": "ede830bee9207c04b0c719c773a6158c55a62262126c28b376e9d7039b98c5e3",
+      "lines": 269,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal64k.test",
+      "sourceSha256": "0a21cf50ccfd843d44d48d928570925ceba824604991e5e165f28e7f9f1183c6",
+      "lines": 63,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal7.test",
+      "sourceSha256": "507a11f809018fec283ae9f12d43ee45b261e9ab8c4f1f1f76e0921d32aef998",
+      "lines": 118,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal8.test",
+      "sourceSha256": "73c0d28f042199c61450c75e243ad9bac5d7192632ebbebc55f15ff326b88df5",
+      "lines": 91,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal9.test",
+      "sourceSha256": "fd2e0954508104666b0aeef9b9937b8b05f89b74b7ebf5e2bece244fb26ac47d",
+      "lines": 94,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wal_common.tcl",
+      "sourceSha256": "9c492f22559ff4caee11d2ead5153748af6805b3764301b867a21180b25e2952",
+      "lines": 129,
+      "selectedBy": [
+        "original-supporting-file-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walbak.test",
+      "sourceSha256": "5a8de85e2e9fa3360905a147819cd1473146f851933c1221cc9350436ffebdd2",
+      "lines": 359,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walbig.test",
+      "sourceSha256": "b8ce42915808171d080db35910508f4959ba455ec5de8aaa317cf9f5fbe4ea11",
+      "lines": 78,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walblock.test",
+      "sourceSha256": "eba2071c92f4dcc24246f6a09ef96c3555e023c742617ec66b1bbd25ba83269a",
+      "lines": 114,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/walckptnoop.test",
+      "sourceSha256": "982c9c59ceb6a57484edb8fb478b21169e46c2ac2279b1a2bf0722f8e631fe47",
+      "lines": 114,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walcksum.test",
+      "sourceSha256": "f669d19d8e58ad50558ba3d930ac44a9856f3f792f6bc65ad03d18d0a793d5c1",
+      "lines": 483,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walcrash.test",
+      "sourceSha256": "488170ee7c3cb7455d173b598c03fb2461dc371f52087d06e454e23893c0eac6",
+      "lines": 296,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walcrash2.test",
+      "sourceSha256": "d97daeb2f6e17324d18750f63118b6f429a8921446594eb27c1d2afca4e34b38",
+      "lines": 98,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walcrash3.test",
+      "sourceSha256": "a3ab85396c1f4c45e92de3aaf8e096f512b74a2ff4836069d6ca20b57f5a9c6e",
+      "lines": 128,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walcrash4.test",
+      "sourceSha256": "1113fa4c5cc3f0c1f87f053c65b340acda72d844f53efa08d26482c38dcf1f63",
+      "lines": 85,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walfault.test",
+      "sourceSha256": "bca460e7cacab4f67790d54a52adccd1cf81272c2fd4c3230cde2ba98760f931",
+      "lines": 590,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walfault2.test",
+      "sourceSha256": "bdbd8db1a3ebd2a1911bbaaa24a2add180d1968a7cebd9e1d6019c57787c9566",
+      "lines": 91,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walhook.test",
+      "sourceSha256": "ce4b93e7d6ab39184e0dbb28c49be15f9255376a3b38b4b0f2186141d160effe",
+      "lines": 109,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/waliter.test",
+      "sourceSha256": "0c33f9daa1edd2861b87281654e52dee1ec17194a63470c6fbb527b8e5fd0a83",
+      "lines": 122,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walmode.test",
+      "sourceSha256": "aac371d1487da2f75b96417c1083641154db010b719b8204c4d2f0bd836d5e70",
+      "lines": 393,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walnoshm.test",
+      "sourceSha256": "9d6379ce086e8ba8cf839cefcb4c05ff740a114eca6ac7e3e51e9e4413b55e12",
+      "lines": 185,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/waloverwrite.test",
+      "sourceSha256": "c7ac56d31a749b6dc0b4aca32fdefd05abcb31bf1e10c0c2d71de1b8f08fac46",
+      "lines": 162,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walpersist.test",
+      "sourceSha256": "c0731893aa697417b619b452ac11e814e38a505615363a9b5d13bfb1d8686636",
+      "lines": 142,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walprotocol.test",
+      "sourceSha256": "341ae438ea2032a49de27140dea112bd0ee5702fc2385d18c9b20c745d15030c",
+      "lines": 201,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walprotocol2.test",
+      "sourceSha256": "3d78034889603b19420f475f660a2568820cdacd113856cb5a5bfa34d0bcae4d",
+      "lines": 97,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walrestart.test",
+      "sourceSha256": "855f3e894894089f5d231190f3229c59d43386bb0051b3836a285aea7e35327a",
+      "lines": 89,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walro.test",
+      "sourceSha256": "5dc4e9626d8e148afc36416dbfab39446be9606ded7b8f30bc230cce768b2a55",
+      "lines": 300,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walro2.test",
+      "sourceSha256": "9d6fde9c65466d8d1e9dcdb38b19e94c0cbf808f4ac541069bb88a5dbe6eccf7",
+      "lines": 411,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walrofault.test",
+      "sourceSha256": "e3c770961cd0ac0f6a5386d7fc868743ea84822860f6320e26cc9bd1596d620e",
+      "lines": 60,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walseh1.test",
+      "sourceSha256": "1d67293f2afb3b421fc845e62deca0b7796dcca4163d280184add81ea799819b",
+      "lines": 148,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walsetlk.test",
+      "sourceSha256": "9a22b6c9db41ef832ee2c097549cac0be16ae05a85c1cd2c556e94c69e861d0d",
+      "lines": 350,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walsetlk2.test",
+      "sourceSha256": "9e7c61ae3721787d9efc862fe2c9ca61736723b4203250661c48d94385f8325f",
+      "lines": 269,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/walsetlk3.test",
+      "sourceSha256": "a55ca8bd1420cb3ad6dfa6bd7981e60bb5509f2dc0430ee36a30cc91c37cd061",
+      "lines": 135,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/walsetlk_recover.test",
+      "sourceSha256": "26651fb0e6f703e3f375a4eb0a7bed4a5024d68d2d51bbf3bdf47066cd190013",
+      "lines": 104,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walsetlk_snapshot.test",
+      "sourceSha256": "70f25ba85fd4bbfde644b540e99a2b24c500c8f84f4ff4e4ce67d4ef6bf0708d",
+      "lines": 109,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail",
+        "storage-family"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/walshared.test",
+      "sourceSha256": "efa580c67b8940e830cf52ffc7f7f027028b2b1d27330ed064f60a859000614c",
+      "lines": 62,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walslow.test",
+      "sourceSha256": "690cf1171e0a792d6d2e22edf45e25a888c242a25ae7844bd40d45768d62a451",
+      "lines": 230,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walthread.test",
+      "sourceSha256": "26c5295c8626d32bcadd5377b118cc8a7773350c2a86fea9609cba809ad30ef0",
+      "lines": 532,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/walvfs.test",
+      "sourceSha256": "43cb27a8e59039cbeeb4b766568538a2f91dfa63b1ab18b359b063d7fe40189f",
+      "lines": 437,
+      "selectedBy": [
+        "original-inventory-route",
+        "storage-family"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wherefault.test",
+      "sourceSha256": "7bd91e0ed691cc23dd8917a2c56e2b65c0f13b285dee6f8dbdf1381b07be29c8",
+      "lines": 83,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/wherelfault.test",
+      "sourceSha256": "69ac9698e75709a2ca288031088adcfeac15d4d256f917627d47a75f702d6c9e",
+      "lines": 82,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/win32heap.test",
+      "sourceSha256": "e9aa6fec8851eec6a7488db31c319c5ec3849c9820c8908c5a80fe2dbb1ac0cf",
+      "lines": 73,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-guards",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/win32lock.test",
+      "sourceSha256": "c2e78d10f8ef9a427d5ffc4664bf22a2bf0fafdd9e3f072a9fc313d0f485c04c",
+      "lines": 184,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/win32longpath.test",
+      "sourceSha256": "cdf99f0e1c6369fad51bcc314896a5223002c532aaec1b0bce97fa5ee4d1550a",
+      "lines": 147,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/win32nolock.test",
+      "sourceSha256": "bf7db141c5d0edc38d81554c3185da6b75aa507efbc1253913d4f0af19574f6d",
+      "lines": 126,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/win32shm.test",
+      "sourceSha256": "8e77243b1c8c0fea045f57b98144a2736a0f61d4e8d50fedba95035d07c442e3",
+      "lines": 79,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/windowfault.test",
+      "sourceSha256": "f63a08789af7262480713dd53f18d5afc09d1eb8dbc6b5f9c0915b3db047304d",
+      "lines": 334,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/withM.test",
+      "sourceSha256": "7aa5ef2c4ad54afdb1707717715e09a11338f3ac774f129ee2aa563f532dd31c",
+      "lines": 74,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/writecrash.test",
+      "sourceSha256": "75ea0d6a60a0b92ca56f5564295f4abc1cfd7c052b7208d9d91edfafd5dbcf09",
+      "lines": 68,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/zeroblobfault.test",
+      "sourceSha256": "d0baa54734fec256a03097047f835c775f600a73019accefaa4a25d9c4ebec4c",
+      "lines": 28,
+      "selectedBy": [
+        "original-inventory-route"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/zerodamage.test",
+      "sourceSha256": "87b9796a7aaba64405026ba189452530580e3ed986bcf43215f2790418049f40",
+      "lines": 122,
+      "selectedBy": [
+        "query-schema-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": []
+    },
+    {
+      "path": "test/zipfile.test",
+      "sourceSha256": "e05b518cc8aa40c4aa7084543da1b83ffac5724bed604c2694f7576c00ae514f",
+      "lines": 1025,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/zipfile2.test",
+      "sourceSha256": "f19e6cbf0c0033ef8f146645d5566198486dcc6fc81e1a4ab151d6d8f5094439",
+      "lines": 320,
+      "selectedBy": [
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "test/zipfilefault.test",
+      "sourceSha256": "1f1ea6bfb02e65b9d3f91a70da8f81c633e5ca5fdb2b85bcc9db9fba5974f1a8",
+      "lines": 166,
+      "selectedBy": [
+        "original-inventory-route",
+        "scope-reviews:explicit-retained-tail"
+      ],
+      "previousRecords": [
+        {
+          "ledger": "source-boundaries",
+          "owner": null,
+          "until": null,
+          "cases": 0
+        }
+      ]
+    },
+    {
+      "path": "tool/rollback-test.c",
+      "sourceSha256": "344001e781de6cd4edc93d81ed3bf23f2daf7ef5075b0add5f825344065a7aef",
+      "lines": 155,
+      "selectedBy": [
+        "original-supporting-file-route"
+      ],
+      "previousRecords": []
+    }
+  ],
+  "boundary": "Selection is independent of implemented owners. Existing records may own only a prefix or omit a retained storage tail. Selection and previous-record presence are not completion credit."
+}

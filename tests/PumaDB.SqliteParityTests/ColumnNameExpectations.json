@@ -1,0 +1,17 @@
+[
+  {
+    "Case": "selectE.test:88:selectE-2.2",
+    "Step": 1,
+    "Reason": "PumaDB retains the unaliased COLLATE expression span; SQLite labels this compound result with its base column. Explicit aliases remain exact.",
+    "Native": [
+      [
+        "a"
+      ]
+    ],
+    "PumaDB": [
+      [
+        "a COLLATE nocase"
+      ]
+    ]
+  }
+]

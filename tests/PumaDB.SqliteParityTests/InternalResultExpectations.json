@@ -1,0 +1,155 @@
+[
+  {
+    "Case": "altercons2.test:219:altercons2-11.1.2",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint c2 already exists', 1)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons2.test:231:altercons2-11.2.2",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons2.test:194:altercons2-10.1",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:202:altercons-5.3.3.2:{\"tn\":\"3\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:354:altercons-8.1.1",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ],
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ],
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ],
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:265:altercons-6.3.1.2:{\"tn\":\"1\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint nn already exists', 1)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:202:altercons-5.3.2.2:{\"tn\":\"2\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:257:altercons-6.2.2",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint nn already exists', 1)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:202:altercons-5.3.4.2:{\"tn\":\"4\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons2.test:105:altercons2-3.1",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:265:altercons-6.3.3.2:{\"tn\":\"3\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:265:altercons-6.3.2.2:{\"tn\":\"2\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint nn already exists', 1)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:202:altercons-5.3.5.2:{\"tn\":\"5\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons2.test:214:altercons2-11.1.1",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint c1 already exists', 1)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:316:altercons-7.2",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  },
+  {
+    "Case": "altercons.test:202:altercons-5.3.1.2:{\"tn\":\"1\"}",
+    "Step": 1,
+    "Columns": [
+      [
+        "sqlite_fail('constraint failed', 19)"
+      ]
+    ]
+  }
+]

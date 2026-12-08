@@ -1,0 +1,329 @@
+{
+  "sqliteVersion": "3.53.4",
+  "reviews": [
+    {
+      "path": "test/null.test",
+      "sha256": "c5475fb2a61b92bd95686c929c38974fc1fe755944feb11be0186d6b7751fdc3",
+      "anchorLine": 98,
+      "anchor": "null-3.1",
+      "taskOrExclusion": "M16.05",
+      "decision": "Keep NULL arithmetic, CASE, aggregates, DISTINCT and UNION semantics. Preserve NULL versus empty text and integer versus real. Rebuild the seven-row setup independently; no reliance on unordered output.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/coalesce.test",
+      "sha256": "2e73faeed4f7e6894e676f606390cdaccfdcf80b3e0a39f6d15511dee4fae69c",
+      "anchorLine": 72,
+      "anchor": "pragma vdbe_listing=on",
+      "taskOrExclusion": "M16.05",
+      "decision": "Keep coalesce-1.0..1.8 results and ORDER BY a. Remove only the vdbe_listing diagnostic in 1.8 (X06); preserve its CASE/COALESCE query and expected rows.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/conflict.test",
+      "sha256": "7fa79fcb4b02685a1f422bd0d4f54907e2368ec497cacb567fd7a923facd869f",
+      "anchorLine": 54,
+      "anchor": "sqlite_opentemp_count",
+      "taskOrExclusion": "M16.10",
+      "decision": "Keep conflict outcomes, table contents and transaction survival. Omit temporary-file-count assertions, which describe the native implementation. Expand each command variant with isolated setup.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/select1.test",
+      "sha256": "d4d18eee37ac4bfbb8240ef59cc4c6b55db78655488da4eb4640ed497485713f",
+      "anchorLine": 21,
+      "anchor": "select1-1.1",
+      "taskOrExclusion": "M16.06",
+      "decision": "Retain scalar/SELECT/result and column-name cases. Check duplicate ownership against the existing 103-case corpus before porting; compound/subquery capability blocks need explicit expansion.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/where7.test",
+      "sha256": "4a97d30e84d713e5452abd46c01e9157c69d590a5448cbaa5e3512504828949a",
+      "anchorLine": 25,
+      "anchor": "proc count_steps",
+      "taskOrExclusion": "M16.17",
+      "decision": "Do not compare native scan/sort step counters. Recover SQL result assertions from count_steps wrappers only after preserving setup and duplicate/order semantics; the large generated population is not a default suite.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/window3.test",
+      "sha256": "acbc32508a01d5611887662ddab89b657edb6d06878832c1547edffe1dfae6f7",
+      "anchorLine": 72,
+      "anchor": "do_execsql_test 1.1.2.1",
+      "taskOrExclusion": "M16.08",
+      "decision": "Generated 5 MiB window population must be partitioned by frame/peer/order semantic coverage. File size is a screening signal, not measured runtime; preserve threshold-specific cases and do not wholesale import.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/window1.test",
+      "sha256": "dc9a5374e8dc9a786ccece5a345aebc6895ef13ced00e0b86063e2e5b9afb88e",
+      "anchorLine": 16,
+      "anchor": "set testprefix",
+      "taskOrExclusion": "M16.08",
+      "decision": "Port bounded window partitions/frames and error cases. Expand loops and tied-order expectations explicitly; do not infer admission from veryquick membership.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/with1.test",
+      "sha256": "02524973b270d2adda54e33940484448a75c871e57cc25b082b7cf038d2c7092",
+      "anchorLine": 24,
+      "anchor": "do_execsql_test 1.0",
+      "taskOrExclusion": "M16.08",
+      "decision": "Retain ordinary/recursive CTE results and supported materialization behavior. Audit recursive termination, row limits and setup dependencies before enabling each case.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/date.test",
+      "sha256": "28b1afbcbc245e6154008073ecf7e0b0b7080941b64565cee1c12b0ffd094c44",
+      "anchorLine": 264,
+      "anchor": "SQLITE_TESTCTRL_LOCALTIME_FAULT",
+      "taskOrExclusion": "M16.11",
+      "decision": "Keep fixed date/time/Julian/Unix values and errors. Exclude native clock/localtime fault controls; separate host-zone/current-time properties from invariant expected strings.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/pragma.test",
+      "sha256": "4835bbdbbd076a4ec0834941612ef79b7fe55357a241cc6c6bff67e112674b83",
+      "anchorLine": 84,
+      "anchor": "sqlite3_connection_pointer",
+      "taskOrExclusion": "M16.16",
+      "decision": "Mixed public PRAGMAs, native configuration/status and legacy settings. Map each pragma to the feature inventory; preserve result/state tests, not native pointers or allocator counters.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/alter.test",
+      "sha256": "bbaed129498087083e7d37a6eb0c88bb22080d44a09a3670deae6765d7a1ec1e",
+      "anchorLine": 29,
+      "anchor": "alter-1.1",
+      "taskOrExclusion": "M16.09",
+      "decision": "Keep supported ALTER/schema/trigger/TEMP results and atomic rejection. Review legacy DQS/writable-schema branches separately; do not exclude all ALTER tests.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/altercons.test",
+      "sha256": "bcf1f3179f52de214044c70f9a62a31b1f5bc995bc4ec2ac281840e9b2eee460",
+      "anchorLine": 199,
+      "anchor": "sqlite3_errcode",
+      "taskOrExclusion": "M16.09",
+      "decision": "3.53 constraint changes are in scope. Replace native error-hook assertions with public managed primary/extended codes and unchanged-schema checks.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/altercol.test",
+      "sha256": "09ff79c94b768924689b81122d0000f3baa9b856a819bafc53748f5d72d7a89f",
+      "anchorLine": 463,
+      "anchor": "register_echo_module",
+      "taskOrExclusion": "M16.09",
+      "decision": "Preserve supported column/schema transformations. The echo virtual-table module is test-only native infrastructure, not an automatic managed extension requirement.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/analyze.test",
+      "sha256": "2f291e5db46757f9959f08c19c91f1cbe4664199ef40e8a379ea865ab313f656",
+      "anchorLine": 255,
+      "anchor": "PRAGMA writable_schema=on",
+      "taskOrExclusion": "M16.16",
+      "decision": "Retain ANALYZE/stat1 logical properties and data preservation. Omit writable_schema mutations and exact implementation-specific statistics/plan assumptions unless the profile promises them.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/analyze3.test",
+      "sha256": "d63370fdacbe88bf3c8ae3d604e2083de4b4aef25770c9d862990d5edb4c67f9",
+      "anchorLine": 125,
+      "anchor": "do_eqp_test",
+      "taskOrExclusion": "M16.17",
+      "decision": "Keep result equivalence around ANALYZE and indexes. Drop EQP prose, QPSG controls and optional STAT4 assumptions; do not fabricate identical plans.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/backup.test",
+      "sha256": "d427923535f4218cadbb4d53b966bc2a18b6ec122b8526a776a0688a29fc7391",
+      "anchorLine": 78,
+      "anchor": "sqlite3_backup B",
+      "taskOrExclusion": "M16.15",
+      "decision": "Native incremental backup/step API is not the synchronous provider surface. Select snapshot, destination-content and error/cleanup semantics; exclude step-count/page-scheduling identity. Upstream quick excludes this file.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/wal.test",
+      "sha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "anchorLine": 39,
+      "anchor": "proc sqlite3_wal",
+      "taskOrExclusion": "M16.19",
+      "decision": "Requires public transaction/checkpoint adaptations and deterministic separate-process fixtures. Keep supported WAL semantics in a Mac-gated bounded lane; exclude native VFS/SHM byte-counter assumptions.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/boundary2.test",
+      "sha256": "d8d1a3b2e80dc5a0ba3b01d4806efca815b9a4243876c54363b178e8f0f11446",
+      "anchorLine": 24,
+      "anchor": "boundary2-1.1",
+      "taskOrExclusion": "M16.05",
+      "decision": "Keep exact signed-64-bit boundaries and comparison/affinity cases. Split the combinatorial matrix by semantic categories; never reduce the boundary values themselves.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/in2.test",
+      "sha256": "b9d5dc90a9ec6c9407e8186362aed1e18bbe79e7d21bd3f9ddd2185059682b4d",
+      "anchorLine": 25,
+      "anchor": "set ::N 2000",
+      "taskOrExclusion": "M16.06",
+      "decision": "The repeated IN B-tree balancing workload uses 2000 rows and about 2000 generated queries. Hold wholesale import; a reduced reproducer needs evidence that the original balancing threshold still occurs.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/json101.test",
+      "sha256": "41e5af8c25402e6e348bbf0d964dc48aac34f16d47c9763e26d260d7dcec2f7a",
+      "anchorLine": 18,
+      "anchor": "json101-1.1.00",
+      "taskOrExclusion": "M16.12",
+      "decision": "JSON/JSON5/table-valued behavior is supported. Expand relevant capability blocks; keep typed NULL/text distinctions and malformed-input errors. Cross-reference existing json101 corpus ports.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/jsonb01.test",
+      "sha256": "45c8d3aed766428a0f413ba7a7ce81663d59d1e5e2c9bd2a7ba140a980b5d85a",
+      "anchorLine": 56,
+      "anchor": "jsonb01-3.0",
+      "taskOrExclusion": "M16.12",
+      "decision": "Keep the 18 path-removal cases plus the small malformed JSONB regressions, including the July 2026 FLOAT5 bug. Preserve blob bytes and errors; no indefinite fuzz loop.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/strict1.test",
+      "sha256": "d6dc5534018bc01ba7837e6b56da1d1ccf7d369350bd67b5517f7dc4fd9e7680",
+      "anchorLine": 22,
+      "anchor": "strict1-1.1",
+      "taskOrExclusion": "M16.09",
+      "decision": "STRICT/ANY coercion and constraint outcomes are supported. Keep typed values and rollback; isolate optional virtual-table sections.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/returning1.test",
+      "sha256": "942dba4df94ab94978a975aadeb37d77fdf71ad5c71c4137e1a7f17316c96a5e",
+      "anchorLine": 374,
+      "anchor": "SQLITE_TESTCTRL_INTERNAL_FUNCTIONS",
+      "taskOrExclusion": "M16.10",
+      "decision": "Keep RETURNING rows, mutation counts and post-error state. Native internal-function enabling is not part of the managed public contract.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/fkey1.test",
+      "sha256": "a407aef580644667c06d12db92c5545b6fe44d09061af0b65bde5eba4e9c280c",
+      "anchorLine": 122,
+      "anchor": "DBSTATUS_DEFERRED_FKS",
+      "taskOrExclusion": "M16.10",
+      "decision": "Keep FK enablement, violations and deferred transaction behavior. Replace DBSTATUS counters with observable commit/rollback and foreign_key_check outcomes.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/cast.test",
+      "sha256": "6b4260f6e79f0f37f512210170f8d8363259999ece5da9b60fc48977c253457b",
+      "anchorLine": 305,
+      "anchor": "sqlite3_connection_pointer",
+      "taskOrExclusion": "M16.05",
+      "decision": "Retain numeric/text/blob conversion SQL and expected storage classes. Isolate C pointer/binding-length probes; adapt only equivalent public managed parameter behavior.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/upsert1.test",
+      "sha256": "33c6cdb8359a9bf21ab1838d222d04ac60ee93d12cae75cdf62e25a32d745db1",
+      "anchorLine": 266,
+      "anchor": "ENABLE_QPSG",
+      "taskOrExclusion": "M16.10",
+      "decision": "Keep target/conflict/update outcomes and schema cases. Exclude the native planner-stability switch while preserving semantic checks.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "test/without_rowid1.test",
+      "sha256": "c25cfba9e06cb0c695435708d59303a101afc43bd35d97d108946691c6d7a1fc",
+      "anchorLine": 481,
+      "anchor": "PRAGMA writable_schema=ON",
+      "taskOrExclusion": "M16.09",
+      "decision": "WITHOUT ROWID is supported. Retain PK/collation/data cases; exclude direct catalog editing and unimplemented native diagnostics.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/fts5/test/fts5simple.test",
+      "sha256": "528bf8cdcebd12380751e366ef51ed6ec5add5b829e78e3999f061cc4476b3e1",
+      "anchorLine": 58,
+      "anchor": "do_execsql_test 3.0",
+      "taskOrExclusion": "M16.13",
+      "decision": "Keep built-in FTS5 prefix/integrity/mutation cases. Expand Tcl strings and resets; duplicate upstream IDs (5.1 etc.) require source-line/group identity, not ID alone.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/fts5/test/fts5rank.test",
+      "sha256": "08d26d42ffa35fd8bfbe49db944789cf6f655f3fb98bdb72512f36541d6d757e",
+      "anchorLine": 58,
+      "anchor": "sqlite3_fts5_create_function",
+      "taskOrExclusion": "M16.13",
+      "decision": "Keep built-in bm25/rank/highlight cases including 1.* and default rank 2.1. Custom firstinst() auxiliary registrations in 2.2+ require exclusion/adaptation, not blanket removal of ranking tests.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/fts5/test/fts5locale.test",
+      "sha256": "6b652457347192bf102cbf33b8aa8b2dc7a4ab52abef9cd9fdb4e8f5133ed89e",
+      "anchorLine": 60,
+      "anchor": "sqlite3_fts5_create_tokenizer",
+      "taskOrExclusion": "X03",
+      "decision": "Custom locale/tokenizer ABI is outside the profile. Exclude this contract; retain locale=0 and supported built-in tokenizer behavior in other files.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/fts5/test/fts5tokendata.test",
+      "sha256": "442c25f6f9126876c659121cfcec09c218517c634155fdd2438d0bc8fb6a24e9",
+      "anchorLine": 26,
+      "anchor": "sqlite3_fts5_register_origintext",
+      "taskOrExclusion": "X03",
+      "decision": "Tagged custom-tokenizer payloads/origin text depend on native registration. Exclude these custom-tokenizer semantics; do not infer that built-in tokendata option parsing is unsupported.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/fts5/test/fts5vocab.test",
+      "sha256": "868460d17f9efb64db3ad328cb2920acbaa412367d741f51836fedd380fbc69f",
+      "anchorLine": 64,
+      "anchor": "USING fts5vocab",
+      "taskOrExclusion": "M16.13",
+      "decision": "fts5vocab row/col/instance is implemented by PumaDB and must stay in the candidate set. Retain content/detail/NULL semantics; review custom helper portions separately.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/fts5/test/fts5tokenizer.test",
+      "sha256": "28ee4aaddfd3a8e0dcad02b937beb5184482ca27b05477e93e423943bd76fc6b",
+      "anchorLine": 68,
+      "anchor": "sqlite3_fts5_create_tokenizer",
+      "taskOrExclusion": "M16.13",
+      "decision": "Mixed built-in tokenizer SQL and C/Tcl custom registrations: port built-in sections, exclude unsupported native tokenizer ABI sections.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/rtree/rtree1.test",
+      "sha256": "fb81a3bf99c74c69770b44a81fc6009030e70b998e57b535e5c5f3c076359bcc",
+      "anchorLine": 57,
+      "anchor": "rtree-1.1.1",
+      "taskOrExclusion": "M16.14",
+      "decision": "Keep RTree schema/shadow tables, constraints, CRUD, bounds and ATTACH semantics. Replace Tcl filesystem setup and test-only integrity helpers with supported observable checks.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/rtree/rtree2.test",
+      "sha256": "5e89c70ce675521e4ebd76435f6375c8bc711fa67a9280a0c5a2cfbf1408b57f",
+      "anchorLine": 85,
+      "anchor": "do_rtree_integrity_test",
+      "taskOrExclusion": "M16.14",
+      "decision": "Expand rtree/rtree_i32 dimensions as bounded cases. Keep public integrity/coordinate behavior; do not require an identical native node packing.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    },
+    {
+      "path": "ext/rtree/rtree8.test",
+      "sha256": "e9a5c35e4b59a3ab2b95ea826c49c6349a2cabf4a20bcc38f0d5449ef18af401",
+      "anchorLine": 83,
+      "anchor": "sqlite3_prepare db",
+      "taskOrExclusion": "M16.14",
+      "decision": "Adapt prepared read/write transaction behavior to managed commands/readers, preserving original stepping/lifetime intent where publicly expressible.",
+      "reviewKind": "Manual source/section review; not whole-file case admission or runtime measurement"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "source": "ext/jni/src/org/sqlite/jni/fts5/TesterFts5.java",
+  "sourceSha256": "116d596bc11df87627d8844ad0d4210664a9f38742efb45e2374044c14e8331c",
+  "schedules": [
+    {
+      "method": "test2",
+      "cases": [
+        {
+          "ordinal": 1,
+          "line": 570,
+          "sql": "CREATE VIRTUAL TABLE ft USING fts5(a, b);INSERT INTO ft(rowid, a, b) VALUES(-9223372036854775808, 'x', 'x');INSERT INTO ft(rowid, a, b) VALUES(0, 'x', 'x');INSERT INTO ft(rowid, a, b) VALUES(1, 'x y z', 'x y z');INSERT INTO ft(rowid, a, b) VALUES(2, 'x y z', 'x z');INSERT INTO ft(rowid, a, b) VALUES(3, 'x y z', 'x y z');INSERT INTO ft(rowid, a, b) VALUES(9223372036854775807, 'x', 'x');",
+          "expected": null,
+          "error": false
+        },
+        {
+          "ordinal": 2,
+          "line": 583,
+          "sql": "SELECT rowid==fts5_rowid(ft) FROM ft('x')",
+          "expected": "[1, 1, 1, 1, 1, 1]",
+          "error": false
+        },
+        {
+          "ordinal": 3,
+          "line": 589,
+          "sql": "SELECT fts5_columncount(ft) FROM ft('x')",
+          "expected": "[2, 2, 2, 2, 2, 2]",
+          "error": false
+        },
+        {
+          "ordinal": 4,
+          "line": 595,
+          "sql": "SELECT fts5_columnsize(ft, 0) FROM ft('x') ORDER BY rowid",
+          "expected": "[1, 1, 3, 3, 3, 1]",
+          "error": false
+        },
+        {
+          "ordinal": 5,
+          "line": 599,
+          "sql": "SELECT fts5_columnsize(ft, 1) FROM ft('x') ORDER BY rowid",
+          "expected": "[1, 1, 3, 2, 3, 1]",
+          "error": false
+        },
+        {
+          "ordinal": 6,
+          "line": 603,
+          "sql": "SELECT fts5_columnsize(ft, -1) FROM ft('x') ORDER BY rowid",
+          "expected": "[2, 2, 6, 5, 6, 2]",
+          "error": false
+        },
+        {
+          "ordinal": 7,
+          "line": 611,
+          "sql": "SELECT fts5_columnsize(ft, 2) FROM ft('x') ORDER BY rowid",
+          "expected": null,
+          "error": true
+        },
+        {
+          "ordinal": 8,
+          "line": 619,
+          "sql": "SELECT fts5_columntext(ft, 0) FROM ft('x') ORDER BY rowid",
+          "expected": "[x, x, x y z, x y z, x y z, x]",
+          "error": false
+        },
+        {
+          "ordinal": 9,
+          "line": 623,
+          "sql": "SELECT fts5_columntext(ft, 1) FROM ft('x') ORDER BY rowid",
+          "expected": "[x, x, x y z, x z, x y z, x]",
+          "error": false
+        },
+        {
+          "ordinal": 10,
+          "line": 631,
+          "sql": "SELECT fts5_columntext(ft, 2) FROM ft('x') ORDER BY rowid",
+          "expected": "[null, null, null, null, null, null]",
+          "error": true
+        },
+        {
+          "ordinal": 11,
+          "line": 643,
+          "sql": "SELECT fts5_columntotalsize(ft, 0) FROM ft('x') ORDER BY rowid",
+          "expected": "[12, 12, 12, 12, 12, 12]",
+          "error": false
+        },
+        {
+          "ordinal": 12,
+          "line": 647,
+          "sql": "SELECT fts5_columntotalsize(ft, 1) FROM ft('x') ORDER BY rowid",
+          "expected": "[11, 11, 11, 11, 11, 11]",
+          "error": false
+        },
+        {
+          "ordinal": 13,
+          "line": 651,
+          "sql": "SELECT fts5_columntotalsize(ft, -1) FROM ft('x') ORDER BY rowid",
+          "expected": "[23, 23, 23, 23, 23, 23]",
+          "error": false
+        },
+        {
+          "ordinal": 14,
+          "line": 659,
+          "sql": "SELECT fts5_columntotalsize(ft, 2) FROM ft('x') ORDER BY rowid",
+          "expected": null,
+          "error": true
+        },
+        {
+          "ordinal": 15,
+          "line": 666,
+          "sql": "SELECT rowid, fts5_rowcount(ft) FROM ft('z')",
+          "expected": "[1, 6, 2, 6, 3, 6]",
+          "error": false
+        }
+      ]
+    },
+    {
+      "method": "test3",
+      "cases": [
+        {
+          "ordinal": 1,
+          "line": 681,
+          "sql": "CREATE VIRTUAL TABLE ft USING fts5(a, b);INSERT INTO ft(a, b) VALUES('the one', 1);INSERT INTO ft(a, b) VALUES('the two', 2);INSERT INTO ft(a, b) VALUES('the three', 3);INSERT INTO ft(a, b) VALUES('the four', '');",
+          "expected": null,
+          "error": false
+        },
+        {
+          "ordinal": 2,
+          "line": 691,
+          "sql": "SELECT fts5_aux1(ft, a) FROM ft('the')",
+          "expected": "[null, the one, the two, the three]",
+          "error": false
+        },
+        {
+          "ordinal": 3,
+          "line": 695,
+          "sql": "SELECT fts5_aux2(ft, b) FROM ft('the')",
+          "expected": "[null, 1, 2, 3]",
+          "error": false
+        },
+        {
+          "ordinal": 4,
+          "line": 699,
+          "sql": "SELECT fts5_aux1(ft, a), fts5_aux2(ft, b) FROM ft('the')",
+          "expected": "[null, null, the one, 1, the two, 2, the three, 3]",
+          "error": false
+        },
+        {
+          "ordinal": 5,
+          "line": 703,
+          "sql": "SELECT fts5_aux1(ft, b), fts5_aux1(ft) FROM ft('the')",
+          "expected": "[null, 1, 1, 2, 2, 3, 3, null]",
+          "error": false
+        }
+      ]
+    },
+    {
+      "method": "test4",
+      "cases": [
+        {
+          "ordinal": 1,
+          "line": 717,
+          "sql": "CREATE VIRTUAL TABLE ft USING fts5(a, b);INSERT INTO ft(a, b) VALUES('one two three', 'two three four');INSERT INTO ft(a, b) VALUES('two three four', 'three four five');INSERT INTO ft(a, b) VALUES('three four five', 'four five six');",
+          "expected": null,
+          "error": false
+        },
+        {
+          "ordinal": 2,
+          "line": 725,
+          "sql": "SELECT fts5_inst(ft) FROM ft('two')",
+          "expected": "[{0 0 1} {0 1 0}, {0 0 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 3,
+          "line": 729,
+          "sql": "SELECT fts5_inst(ft) FROM ft('four')",
+          "expected": "[{0 1 2}, {0 0 2} {0 1 1}, {0 0 1} {0 1 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 4,
+          "line": 734,
+          "sql": "SELECT fts5_inst(ft) FROM ft('a OR b OR four')",
+          "expected": "[{2 1 2}, {2 0 2} {2 1 1}, {2 0 1} {2 1 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 5,
+          "line": 738,
+          "sql": "SELECT fts5_inst(ft) FROM ft('two four')",
+          "expected": "[{0 0 1} {0 1 0} {1 1 2}, {0 0 0} {1 0 2} {1 1 1}]",
+          "error": false
+        },
+        {
+          "ordinal": 6,
+          "line": 743,
+          "sql": "SELECT fts5_pinst(ft) FROM ft('two')",
+          "expected": "[{0 0 1} {0 1 0}, {0 0 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 7,
+          "line": 747,
+          "sql": "SELECT fts5_pinst(ft) FROM ft('four')",
+          "expected": "[{0 1 2}, {0 0 2} {0 1 1}, {0 0 1} {0 1 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 8,
+          "line": 751,
+          "sql": "SELECT fts5_pinst(ft) FROM ft('a OR b OR four')",
+          "expected": "[{2 1 2}, {2 0 2} {2 1 1}, {2 0 1} {2 1 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 9,
+          "line": 755,
+          "sql": "SELECT fts5_pinst(ft) FROM ft('two four')",
+          "expected": "[{0 0 1} {0 1 0} {1 1 2}, {0 0 0} {1 0 2} {1 1 1}]",
+          "error": false
+        },
+        {
+          "ordinal": 10,
+          "line": 760,
+          "sql": "SELECT fts5_pcolinst(ft) FROM ft('two')",
+          "expected": "[{0 0} {0 1}, {0 0}]",
+          "error": false
+        },
+        {
+          "ordinal": 11,
+          "line": 764,
+          "sql": "SELECT fts5_pcolinst(ft) FROM ft('four')",
+          "expected": "[{0 1}, {0 0} {0 1}, {0 0} {0 1}]",
+          "error": false
+        },
+        {
+          "ordinal": 12,
+          "line": 768,
+          "sql": "SELECT fts5_pcolinst(ft) FROM ft('a OR b OR four')",
+          "expected": "[{2 1}, {2 0} {2 1}, {2 0} {2 1}]",
+          "error": false
+        },
+        {
+          "ordinal": 13,
+          "line": 772,
+          "sql": "SELECT fts5_pcolinst(ft) FROM ft('two four')",
+          "expected": "[{0 0} {0 1} {1 1}, {0 0} {1 0} {1 1}]",
+          "error": false
+        },
+        {
+          "ordinal": 14,
+          "line": 777,
+          "sql": "SELECT fts5_phrasesize(ft, 0) FROM ft('four five six') LIMIT 1;",
+          "expected": "[1]",
+          "error": false
+        },
+        {
+          "ordinal": 15,
+          "line": 781,
+          "sql": "SELECT fts5_phrasesize(ft, 0) FROM ft('four + five + six') LIMIT 1;",
+          "expected": "[3]",
+          "error": false
+        }
+      ]
+    },
+    {
+      "method": "test5",
+      "cases": [
+        {
+          "ordinal": 1,
+          "line": 794,
+          "sql": "CREATE VIRTUAL TABLE ft USING fts5(x, b);INSERT INTO ft(x) VALUES('one two three four five six seven eight');INSERT INTO ft(x) VALUES('one two one four one six one eight');INSERT INTO ft(x) VALUES('one two three four five six seven eight');",
+          "expected": null,
+          "error": false
+        },
+        {
+          "ordinal": 2,
+          "line": 801,
+          "sql": "SELECT fts5_phrasehits(ft, 0) FROM ft('one') LIMIT 1",
+          "expected": "[6]",
+          "error": false
+        }
+      ]
+    },
+    {
+      "method": "test6",
+      "cases": [
+        {
+          "ordinal": 1,
+          "line": 812,
+          "sql": "CREATE VIRTUAL TABLE ft USING fts5(x, b);INSERT INTO ft(x) VALUES('one two three four five six seven eight');",
+          "expected": null,
+          "error": false
+        },
+        {
+          "ordinal": 2,
+          "line": 817,
+          "sql": "SELECT fts5_tokenize(ft, 'abc def ghi') FROM ft('one')",
+          "expected": "[abc+def+ghi]",
+          "error": false
+        },
+        {
+          "ordinal": 3,
+          "line": 821,
+          "sql": "SELECT fts5_tokenize(ft, 'it''s BEEN a...') FROM ft('one')",
+          "expected": "[it+s+been+a]",
+          "error": false
+        }
+      ]
+    }
+  ],
+  "boundary": "Exact SQL and Java-rendered original goldens. JNI handles/pointers are replaced by public owned auxiliary contexts. Native result order and all error cases are retained."
+}

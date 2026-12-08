@@ -1,0 +1,847 @@
+{
+  "version": 1,
+  "milestone": "M19.9",
+  "profile": "macOS arm64, full/default RTREE and rtree_i32, WAL/NORMAL and WAL/FULL",
+  "files": [
+    {
+      "path": "ext/rtree/rtree1.test",
+      "sha256": "0d58c07b68cc4db024251ae608fcf14b38a8ea30cf887fc717a674a9f93a7e69",
+      "lines": 874,
+      "status": "complete",
+      "remaining": [],
+      "review": "Creation/arity diagnostics, all float and i32 declarations, INSERT/UPDATE/DELETE, rowid reuse/replacement, all 25 conflict policies, duplicate named occurrences, rename and malformed-table checks, precision/NaN/infinity/subnormal and September 2026 saturation regressions. Native statement-journal instrumentation has an explicit transaction-state equivalent.",
+      "guards": [
+        {
+          "line": 46,
+          "text": "ifcapable !rtree {"
+        },
+        {
+          "line": 777,
+          "text": "if {$tcl_platform(machine)!=\"i686\" || $tcl_platform(os)!=\"Linux\"} {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 46,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 777,
+          "text": "if {$tcl_platform(machine)!=\"i686\" || $tcl_platform(os)!=\"Linux\"} {",
+          "disposition": "fixture",
+          "reason": "The original floating-point host guard is evaluated honestly. This macOS arm64 run executes the branch; no Linux i686 result is simulated."
+        }
+      ],
+      "assertions": 298
+    },
+    {
+      "path": "ext/rtree/rtree2.test",
+      "sha256": "5e89c70ce675521e4ebd76435f6375c8bc711fa67a9280a0c5a2cfbf1408b57f",
+      "lines": 147,
+      "status": "complete",
+      "remaining": [],
+      "review": "Full NROW=1000, NDEL=10, NSELECT=100 generator for both rtree_i32 and rtree and every dimension 1..5; all successful/rejected inserts and complete ordinary-table differential queries. The quick 100/10 variant does not replace the full original.",
+      "guards": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {"
+        },
+        {
+          "line": 30,
+          "text": "if {[info exists G(isquick)] && $G(isquick)} {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 30,
+          "text": "if {[info exists G(isquick)] && $G(isquick)} {",
+          "disposition": "fixture",
+          "reason": "Quick mode is false; execute the original full generator, never its smaller alternative."
+        }
+      ],
+      "assertions": 4050
+    },
+    {
+      "path": "ext/rtree/rtree3.test",
+      "sha256": "69ed9e4f955526a4b357fd694f573831197cd3be8771db47ae0a57c05224bd71",
+      "lines": 270,
+      "status": "complete",
+      "remaining": [],
+      "review": "All 27 actual transient/persistent allocator blocks, callback registration/query faults, insert/update/delete, transaction rollback and node split cases. Two rtree3-3.prep legacy blocks execute zero operations because the SQL was supplied as an option; preserve their inert originals without claiming injected coverage. Add an independent working seven-column auxiliary fault schedule with 100 writes, full rollback/commit checks and reopen. The independent auxiliary supplement now executes actual 60-row deletion with rollback and committed deletion under every resource failure and terminal success. It checks exact owned values, both tails, reopen and both integrity checks. Native and managed schedules explicitly assert WAL/NORMAL and WAL/FULL on every reopened connection; all six auxiliary fault blocks are required.",
+      "guards": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "owner": "OriginalAndAuxiliaryFaultSchedulesReachEveryResourceBoundary"
+    },
+    {
+      "path": "ext/rtree/rtree4.test",
+      "sha256": "b530c36e37f6460dc8faa73253a1fac2144771b75fe393ff9b95df2655bdb048",
+      "lines": 254,
+      "status": "complete",
+      "remaining": [],
+      "review": "Full NROW=2500 randomized tree generator at each dimension 1..5, seeded 1234, scrambled mutation order, complete query and integrity assertions. Keep all 112470 assertions; no quick 250-row replacement. Default floating-coordinate generator is retained; SQLITE_RTREE_INT_ONLY alternate build is excluded.",
+      "guards": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {"
+        },
+        {
+          "line": 27,
+          "text": "if {[info exists G(isquick)] && $G(isquick)} {"
+        },
+        {
+          "line": 31,
+          "text": "ifcapable !rtree_int_only {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 27,
+          "text": "if {[info exists G(isquick)] && $G(isquick)} {",
+          "disposition": "fixture",
+          "reason": "Quick mode is false; execute the original full generator, never its smaller alternative."
+        },
+        {
+          "line": 31,
+          "text": "ifcapable !rtree_int_only {",
+          "disposition": "fixture",
+          "reason": "SQLITE_RTREE_INT_ONLY is not enabled. Retain the original default-float branch; rtree_i32 remains enabled and is tested independently in both module generators."
+        }
+      ],
+      "assertions": 112470
+    },
+    {
+      "path": "ext/rtree/rtree5.test",
+      "sha256": "b553b3af36e8d9c9da146cfdcab8bf43d2964792ef4399cc8aaaefba4b7c792d",
+      "lines": 83,
+      "status": "complete",
+      "remaining": [],
+      "review": "rtree_i32 coercion, integer storage class, exact versus fractional comparison, signed 32-bit extrema and full integrity check. Non-integer-only equality branch is active.",
+      "guards": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {"
+        },
+        {
+          "line": 53,
+          "text": "ifcapable !rtree_int_only {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 53,
+          "text": "ifcapable !rtree_int_only {",
+          "disposition": "fixture",
+          "reason": "SQLITE_RTREE_INT_ONLY is not enabled. Retain the original default-float branch; rtree_i32 remains enabled and is tested independently in both module generators."
+        }
+      ],
+      "assertions": 16
+    },
+    {
+      "path": "ext/rtree/rtree6.test",
+      "sha256": "5bf9837a9acfddb9dc89ba8a20e6cc360ae670f2d5a5f4f0bbf21ab93882ec32",
+      "lines": 183,
+      "status": "complete",
+      "remaining": [],
+      "review": "Inequality strategy selection, redundant 24/35-constraint queries, ordering/join behavior and complete results. Compare actual semantic coordinate/operator sets and strict reviewed join alternatives rather than private VFilter/idxStr spelling.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable {!rtree || rtree_int_only} {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable {!rtree || rtree_int_only} {",
+          "disposition": "fixture",
+          "reason": "SQLITE_RTREE_INT_ONLY is not enabled. Retain the original default-float branch; rtree_i32 remains enabled and is tested independently in both module generators."
+        }
+      ],
+      "assertions": 19
+    },
+    {
+      "path": "ext/rtree/rtree7.test",
+      "sha256": "01619de116f2ed0b7ca5969805c4d466f3effc0c05113da1a3f087ca3c6f4aa7",
+      "lines": 73,
+      "status": "complete",
+      "remaining": [],
+      "review": "VACUUM, page-size changes 512/1024/2048, reopen/reconnect and node geometry survive complete original SQL. File operations execute against actual owned database files.",
+      "guards": [
+        {
+          "line": 23,
+          "text": "ifcapable !rtree||!vacuum {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 23,
+          "text": "ifcapable !rtree||!vacuum {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 7
+    },
+    {
+      "path": "ext/rtree/rtree8.test",
+      "sha256": "e9a5c35e4b59a3ab2b95ea826c49c6349a2cabf4a20bcc38f0d5449ef18af401",
+      "lines": 209,
+      "status": "complete",
+      "remaining": [],
+      "review": "Nested and concurrently active cursors, reader/write locking, reinsert/delete node underflow, mapping corruption and exact original node counts. Initial 512-byte geometry is selected before WAL creates page one.",
+      "guards": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 82
+    },
+    {
+      "path": "ext/rtree/rtree9.test",
+      "sha256": "cdd7ca8c2b3e72feef1e75240e05fe56723a39ea99917df80e9df47d8c70ec4a",
+      "lines": 129,
+      "status": "complete",
+      "remaining": [],
+      "review": "Native cube/circle geometry fixtures, argument/coordinate checks, custom constraints, complete result sets and native callback failure paths use public owned geometry APIs.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        },
+        {
+          "line": 21,
+          "text": "ifcapable rtree_int_only { finish_test; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 21,
+          "text": "ifcapable rtree_int_only { finish_test; return }",
+          "disposition": "fixture",
+          "reason": "SQLITE_RTREE_INT_ONLY is not enabled. Retain the original default-float branch; rtree_i32 remains enabled and is tested independently in both module generators."
+        }
+      ],
+      "assertions": 119
+    },
+    {
+      "path": "ext/rtree/rtreeA.test",
+      "sha256": "7887a2726e627499c6ff2277544608eb693ec2ecfc2eb95ac7b17d23b6a0c6ca",
+      "lines": 291,
+      "status": "complete",
+      "remaining": [],
+      "review": "Missing/truncated node tables, damaged parent mappings, incorrect depth/cell count and all manually packed bytes. Exact malformed diagnostics retained, with explicitly stronger full-node validation for section 8.2.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 54
+    },
+    {
+      "path": "ext/rtree/rtreeB.test",
+      "sha256": "7ccd92996be26ac735c3fd580bfda9db1559a4d6dc50568749d6c5e973ce84ed",
+      "lines": 60,
+      "status": "complete",
+      "remaining": [],
+      "review": "64-bit rowids through INT64_MAX and the January 2026 rtreenode truncated-record boundary. Default float declaration retained; alternate integer-only compile branch is outside the selected profile.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        },
+        {
+          "line": 22,
+          "text": "ifcapable rtree_int_only {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 22,
+          "text": "ifcapable rtree_int_only {",
+          "disposition": "fixture",
+          "reason": "SQLITE_RTREE_INT_ONLY is not enabled. Retain the original default-float branch; rtree_i32 remains enabled and is tested independently in both module generators."
+        }
+      ],
+      "assertions": 5
+    },
+    {
+      "path": "ext/rtree/rtreeC.test",
+      "sha256": "c9c61ebfa1dfd2ed0a89960b652924bdf3f5b4c9172668478ecd01e7e8420646",
+      "lines": 378,
+      "status": "complete",
+      "remaining": [],
+      "review": "Virtual/ordinary joins, rowid/coordinate pruning, ANALYZE row estimates, LEFT/CROSS join boundaries, BETWEEN commutation and all original output populations. Explicit native-plan translations keep original native goldens independent.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        },
+        {
+          "line": 269,
+          "text": "ifcapable rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 269,
+          "text": "ifcapable rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 40
+    },
+    {
+      "path": "ext/rtree/rtreeD.test",
+      "sha256": "5f589d31487f69937e6852a5b2fe9a9cffba4cdb913c7cecec224fbabd1f318b",
+      "lines": 55,
+      "status": "complete",
+      "remaining": [],
+      "review": "Both separate-process and in-process multi-client permutations. Preserve construction while an EXCLUSIVE writer is pending; native original expects rollback BUSY, modern WAL readers require exactly committed RTREE and ordinary-table rows.",
+      "guards": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree||!builtin_test {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree||!builtin_test {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 8
+    },
+    {
+      "path": "ext/rtree/rtreeE.test",
+      "sha256": "168b49e7d8cf43e53d711c4899734fbde5534173bac3a4f1f788c950b00554a4",
+      "lines": 143,
+      "status": "complete",
+      "remaining": [],
+      "review": "Scored Qcircle and breadth-first traversal, all scoring/filter modes and internal/leaf constraints. Real callback queue/level/rowid behavior retained; initial 512-byte geometry preserved before WAL.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        },
+        {
+          "line": 21,
+          "text": "ifcapable rtree_int_only { finish_test; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 21,
+          "text": "ifcapable rtree_int_only { finish_test; return }",
+          "disposition": "fixture",
+          "reason": "SQLITE_RTREE_INT_ONLY is not enabled. Retain the original default-float branch; rtree_i32 remains enabled and is tested independently in both module generators."
+        }
+      ],
+      "assertions": 216
+    },
+    {
+      "path": "ext/rtree/rtreeF.test",
+      "sha256": "01627cc6396c1c399b02716a40781c2850d5a355da0b927e76c9667a9fbb74b0",
+      "lines": 84,
+      "status": "complete",
+      "remaining": [],
+      "review": "Trigger WHEN subquery and DELETE against an RTREE reproduce the original preparation/assertion regression with exact rows.",
+      "guards": [
+        {
+          "line": 33,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 33,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 7
+    },
+    {
+      "path": "ext/rtree/rtreeG.test",
+      "sha256": "3ff69d6e4a779ccc0b35c17f8b3718035c8f736ce6e261cf224df3846f7c3a53",
+      "lines": 69,
+      "status": "complete",
+      "remaining": [],
+      "review": "Recursive shadow trigger preparation diagnostics and actual global log callback installation/lifetime, including all original messages.",
+      "guards": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 20,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 10
+    },
+    {
+      "path": "ext/rtree/rtreeH.test",
+      "sha256": "c807f5754dacadb6b24d04615168fce8170b77dd16aeb93aa5fd45bfd428555c",
+      "lines": 122,
+      "status": "complete",
+      "remaining": [],
+      "review": "Auxiliary columns across all operations and storage classes, schema visibility, rowid changes and constraints; duplicate section 300 identities remain separate occurrences.",
+      "guards": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 21
+    },
+    {
+      "path": "ext/rtree/rtreeI.test",
+      "sha256": "8c5f0f4e9a7f4f67287923410034962802479c22666a76256cc5d7c268e81419",
+      "lines": 106,
+      "status": "complete",
+      "remaining": [],
+      "review": "Row-value inequalities and OMIT semantics, including commuted forms; RAISE(IGNORE) node publication at the 4096-byte split boundary must fail atomically with CORRUPT_VTAB.",
+      "guards": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 18
+    },
+    {
+      "path": "ext/rtree/rtreeJ.test",
+      "sha256": "b791be8836bd155885fc2287f0c75e11d2b04e6d3a09dc6fb3a60a66c5ede412",
+      "lines": 273,
+      "status": "complete",
+      "remaining": [],
+      "review": "ROLLBACK, unaffected rollback, COMMIT, SAVEPOINT and direct node/rowid/parent restoration with live cursors. Original ABORT diagnostics and all restored rows retained; three aborted query partial buffers have documented earlier managed invalidation. Duplicate 2.1/2.6 identities remain distinct.",
+      "guards": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 19,
+          "text": "ifcapable !rtree { finish_test ; return }",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 22
+    },
+    {
+      "path": "ext/rtree/rtreecheck.test",
+      "sha256": "80b317332a133c40a4240de4db710d978c89dd6237e0a8a8cba7c4e9714185d7",
+      "lines": 204,
+      "status": "complete",
+      "remaining": [],
+      "review": "Raw-node integrity reporting for coordinates, parent bounds, missing/mismatched mapping counts and node shape, PRAGMA integration, function signatures and UTF16 recursive schema opening. All original diagnostics are exact.",
+      "guards": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {"
+        },
+        {
+          "line": 192,
+          "text": "if {[permutation]==\"inmemory_journal\"} {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 192,
+          "text": "if {[permutation]==\"inmemory_journal\"} {",
+          "disposition": "fixture",
+          "reason": "The retained WAL schedule uses the original else branch. The inmemory_journal branch has identical SQL and golden, with a different name, and belongs to an excluded journal permutation."
+        }
+      ],
+      "assertions": 21
+    },
+    {
+      "path": "ext/rtree/rtreecirc.test",
+      "sha256": "5b5894dce4cde549e832302c55d30ca2efaac7516e30df8e4c3e85c017b81013",
+      "lines": 66,
+      "status": "complete",
+      "remaining": [],
+      "review": "All three shadow-table recursive trigger programs are validated at connection time, including write programs that a small tree has not yet needed; exact no-such-table diagnostic.",
+      "guards": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 7
+    },
+    {
+      "path": "ext/rtree/rtreeconnect.test",
+      "sha256": "788b741d9f29549a738806f8907f6ae2fc3acfaf76af2aa294b5d27197c8bbff",
+      "lines": 56,
+      "status": "complete",
+      "remaining": [],
+      "review": "Schema mutation and SQLITE_SCHEMA while xConnect runs are exercised through real reconnect/prepare behavior and original SQL results.",
+      "guards": [
+        {
+          "line": 24,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 24,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 3
+    },
+    {
+      "path": "ext/rtree/rtreedoc.test",
+      "sha256": "f0da68951533d5b2f3a6c3ebb1722c8f437e31ccfc72dc3b4140f835564bad2f",
+      "lines": 1594,
+      "status": "complete",
+      "remaining": [],
+      "review": "Current full 1594-line documentation source supersedes the stale 47-case/span import. All 284 assertions remain: dimensional/column limits, generated keys, types, conservative bounds, full 896-row application data, work bounds, auxiliary columns, integer extremes and raw node/mapping integrity. Eight VM-count names map to stable work names. Overflow-generated rowid is positive, unused and stable across the next two reads; its raw entropy is retained in immutable events.",
+      "guards": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 284
+    },
+    {
+      "path": "ext/rtree/rtreedoc2.test",
+      "sha256": "7bd2fd93377a6f38054c9ba5229f769468bb3b40adc90c6e527c22efdc6d4d58",
+      "lines": 346,
+      "status": "complete",
+      "remaining": [],
+      "review": "All documented geometry/query parameters, context identity, mutable helper arguments, user-data/destructor lifetime and queue observations use actual managed callback objects; no native SQL result oracle in the managed bridge.",
+      "guards": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 43
+    },
+    {
+      "path": "ext/rtree/rtreedoc3.test",
+      "sha256": "9ca83677ce48065da767f741136c42af427be7593b2f8308591e8d6454c081bd",
+      "lines": 292,
+      "status": "complete",
+      "remaining": [],
+      "review": "Entire original Tcl priority-queue model runs, including every assertion inside callbacks and terminal queue-empty check outside the sole named do_test. Real coordinates, rowids, levels, scores, parent scores, within state and queue counts must agree.",
+      "guards": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 22,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 1
+    },
+    {
+      "path": "ext/rtree/rtreefuzz001.test",
+      "sha256": "180097ca2ac3e8f87c61eef03837c380edef05849cc4599e1c80f6ccd7b48150",
+      "lines": 1211,
+      "status": "complete",
+      "remaining": [],
+      "review": "All six exact embedded native images are retained and all eight default-profile assertions execute. Four earlier managed corruption rejections have strict source-bound diagnostic contracts. Only geopoly SQL 601/602 is excluded; its image setup still runs.",
+      "guards": [
+        {
+          "line": 19,
+          "text": "ifcapable !deserialize||!rtree {"
+        },
+        {
+          "line": 1197,
+          "text": "ifcapable geopoly {"
+        },
+        {
+          "line": 1209,
+          "text": "} ;# ifcapable geopoly"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 19,
+          "text": "ifcapable !deserialize||!rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        },
+        {
+          "line": 1197,
+          "text": "ifcapable geopoly {",
+          "disposition": "excluded-profile",
+          "reason": "ENABLE_GEOPOLY is disabled by default and outside the retained engine; only SQL 601/602 is omitted."
+        },
+        {
+          "line": 1209,
+          "text": "} ;# ifcapable geopoly",
+          "disposition": "excluded-profile",
+          "reason": "ENABLE_GEOPOLY is disabled by default and outside the retained engine; only SQL 601/602 is omitted."
+        }
+      ],
+      "assertions": 8
+    },
+    {
+      "path": "ext/rtree/tkt3363.test",
+      "sha256": "ba80ed0a4083779b57af431eb571bfe175f4c96be7853d2ffd7543453cbee2bf",
+      "lines": 50,
+      "status": "complete",
+      "remaining": [],
+      "review": "Original 49 high-coordinate point inserts and both indexed/unindexed unary-plus inequality counts retain the precision regression.",
+      "guards": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {"
+        }
+      ],
+      "guardReviews": [
+        {
+          "line": 21,
+          "text": "ifcapable !rtree {",
+          "disposition": "retained",
+          "reason": "RTREE, VACUUM, deserialize and built-in test helpers are enabled in the retained default profile."
+        }
+      ],
+      "assertions": 4
+    }
+  ],
+  "driver": {
+    "path": "test/rtree.test",
+    "sha256": "48f1da6951daff1f55073e44e55f0bc3b501c7e3f315c247ccc5e77fc1a17bbb",
+    "children": [
+      "ext/rtree/rtree1.test",
+      "ext/rtree/rtree2.test",
+      "ext/rtree/rtree3.test",
+      "ext/rtree/rtree4.test",
+      "ext/rtree/rtree5.test",
+      "ext/rtree/rtree6.test",
+      "ext/rtree/rtree7.test",
+      "ext/rtree/rtree8.test",
+      "ext/rtree/rtree9.test",
+      "ext/rtree/rtreeA.test",
+      "ext/rtree/rtreeB.test",
+      "ext/rtree/rtreeC.test",
+      "ext/rtree/rtreeD.test",
+      "ext/rtree/rtreeE.test",
+      "ext/rtree/rtreeF.test",
+      "ext/rtree/rtreeG.test",
+      "ext/rtree/rtreeH.test",
+      "ext/rtree/rtreeI.test",
+      "ext/rtree/rtreeJ.test",
+      "ext/rtree/rtreecheck.test",
+      "ext/rtree/rtreecirc.test",
+      "ext/rtree/rtreeconnect.test",
+      "ext/rtree/rtreedoc.test",
+      "ext/rtree/rtreedoc2.test",
+      "ext/rtree/rtreedoc3.test",
+      "ext/rtree/rtreefuzz001.test",
+      "ext/rtree/tkt3363.test"
+    ],
+    "review": "Suite driver delegates to the 27 children. Do not count driver execution as extra source coverage."
+  },
+  "helpers": [
+    {
+      "path": "ext/rtree/rtree_perf.tcl",
+      "sha256": "c033619345071f94ea2896064730a9c6fb7f0515e2f3f19b8c301f5a05616a71",
+      "review": "Development timing script: 10000 inserts/500 random searches, no assertion population. Dedicated paired RTREE metrics replace its wall-clock-only timing; no parity count credited."
+    },
+    {
+      "path": "ext/rtree/rtree_util.tcl",
+      "sha256": "c489ef73ec5689040ff8d454ed48fecb2cad0aa9944ca10547b83c98d7e326fc",
+      "review": "All node decoding, integrity, tree dump, packed-cell and query-plan helpers operate on the actual selected engine."
+    },
+    {
+      "path": "ext/rtree/test_rtreedoc.c",
+      "sha256": "3d04cdbdbf3535f283de2e2bcfd9582509728458efa0d7100efc937698d4bb58",
+      "review": "box/qbox callbacks ported with owned context identity, destructor scripts and original Tcl query model."
+    },
+    {
+      "path": "ext/rtree/util/randomshape.tcl",
+      "sha256": "f43ccf1f8f5e53b5357993068ece79275e8340083fd97316bc2bf651a1d2e4dc",
+      "review": "Generates random geopoly SQL/SVG inputs for manual exploration; excluded optional extension, no named RTREE assertions."
+    },
+    {
+      "path": "ext/rtree/viewrtree.tcl",
+      "sha256": "44ac68829b0ad51dade33df64db050f4f00c72ee4a6cb50b6ef613349692244f",
+      "review": "Interactive Tk node visualization helper, not an automated assertion suite; no parity count credited."
+    },
+    {
+      "path": "ext/rtree/visual01.txt",
+      "sha256": "6b14348d0f8f731e40a24570b774943bf6eb068b4359a32542266bb15098fdd9",
+      "review": "Geopoly CLI-to-SVG visual experiment, requires excluded ENABLE_GEOPOLY; no retained RTREE assertion population."
+    },
+    {
+      "path": "src/test_rtree.c",
+      "sha256": "00ca7bbe5f0e2e44425f5685b15e270ba9c5d9b43a52f73ccf4d7a0957007589",
+      "review": "cube, circle, Qcircle and breadthfirstsearch fixtures ported to owned callbacks with original scoring/within semantics, rowid lifetime and fault boundaries."
+    },
+    {
+      "path": "test/lock_common.tcl",
+      "sha256": "33348e101fdd2ab54d74cc2ab5de73d456fe46ac6c2a328349cdfa9dcaddd289",
+      "review": "rtreeD keeps both independent OS-process and in-process schedules with real connections and acknowledged SQL; WAL changes only the reviewed pending-writer reader expectation."
+    },
+    {
+      "path": "test/malloc_common.tcl",
+      "sha256": "93224261f935d8e59286bf60abe3375233bae2525597107e9a5ac7708eaf5f7d",
+      "review": "Unobserved native allocator traversal remains independent. Managed resource boundaries retain every original block, terminal success, ordinary assertions and callback ownership."
+    },
+    {
+      "path": "test/permutations.test",
+      "sha256": "f396422008839b881dfe0a0af45d48d1dd4e60ff6c913223d36f297535c04e84",
+      "review": "Driver and default RTREE feature population reviewed. This milestone selects default float/i32 plus WAL NORMAL/FULL; optional compile and rollback-only permutations are not product claims."
+    },
+    {
+      "path": "test/tester.tcl",
+      "sha256": "63764e523bf16394525659702e5e05240944c839972bb48c344ce4c703f1076c",
+      "review": "Execute original assertion and SQL helpers; instrument typed results and source completion; original default profile and both modern WAL durabilities remain separate."
+    }
+  ],
+  "schedules": {
+    "path": "artifacts/m19-corrections/rtree-schedules-011/qualification.json",
+    "sha256": "c30fe8de1f877d8421afe92e8241a022dace30394c8fb82a4a1cd640cba3b289"
+  },
+  "faults": {
+    "path": "artifacts/m19-corrections/rtree-faults-015/qualification.json",
+    "sha256": "9fde865bd7191a88f1f6a0ee693d81d77ad5789e71e97ae35a0c779ba69454ac"
+  }
+}

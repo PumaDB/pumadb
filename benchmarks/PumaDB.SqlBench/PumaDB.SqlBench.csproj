@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../../src/PumaDB/PumaDB.csproj" />
+    <Compile Include="../Fixtures/M16Fixtures.cs" Link="M16Fixtures.cs" />
+    <Compile Include="../Fixtures/M16ExecutionFixtures.cs" Link="M16ExecutionFixtures.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,22 @@
+[
+  {
+    "key": "Provider.SqliteConnection::get_Handle()",
+    "reason": "Native SQLitePCLRaw handle identity is unavailable in the managed engine. The member is deliberately omitted; no synthetic native pointer is exposed."
+  },
+  {
+    "key": "Provider.SqliteConnection::property Handle()",
+    "reason": "Native SQLitePCLRaw handle identity is unavailable in the managed engine. The member is deliberately omitted; no synthetic native pointer is exposed."
+  },
+  {
+    "key": "Provider.SqliteDataReader::get_Handle()",
+    "reason": "Native SQLitePCLRaw handle identity is unavailable in the managed engine. The member is deliberately omitted; no synthetic native pointer is exposed."
+  },
+  {
+    "key": "Provider.SqliteDataReader::property Handle()",
+    "reason": "Native SQLitePCLRaw handle identity is unavailable in the managed engine. The member is deliberately omitted; no synthetic native pointer is exposed."
+  },
+  {
+    "key": "Provider.SqliteException::ThrowExceptionForRC(System.Int32,SQLitePCL.sqlite3)",
+    "reason": "Native SQLitePCLRaw handle identity is unavailable in the managed engine. The member is deliberately omitted; no synthetic native pointer is exposed."
+  }
+]

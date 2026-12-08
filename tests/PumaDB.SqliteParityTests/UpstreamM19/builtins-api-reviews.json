@@ -1,0 +1,1671 @@
+{
+  "schemaVersion": 1,
+  "boundary": "Complete-source dispositions for previously unowned candidates. Current counterpart links certify retained applicability, not test execution; original renderer/native-ABI/fault assertions receive no invented passing or skipped credit. Recorded evidence elsewhere remains independently reconciled by its ownership ledger.",
+  "files": [
+    {
+      "path": "ext/intck/intck2.test",
+      "sourceSha256": "9142f9c7b636cf488f89cbbb25491d21e49295fde98c484b98b10e9f9e7b04db",
+      "sourceLines": 178,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "Every result and fault/busy assertion calls the optional incremental-check object and depends on its cursor/repair algorithm. Ordinary independent SQL in intck1 has separate retained owners; these four sources have no independent default-engine assertion outside that module schedule. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional ext/intck incremental integrity-check API",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "ext/intck/intckbusy.test",
+      "sourceSha256": "33cc780b86f9e142120ab0a5af47357af205ef6823fc1bfc570b5c946ca2dde3",
+      "sourceLines": 49,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "Every result and fault/busy assertion calls the optional incremental-check object and depends on its cursor/repair algorithm. Ordinary independent SQL in intck1 has separate retained owners; these four sources have no independent default-engine assertion outside that module schedule. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional ext/intck incremental integrity-check API",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "ext/intck/intckcorrupt.test",
+      "sourceSha256": "2375e75b7c0152aaeafc568676f7e5f1ca2835721c07614f6e6b9c2e883c4dd7",
+      "sourceLines": 236,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "Every result and fault/busy assertion calls the optional incremental-check object and depends on its cursor/repair algorithm. Ordinary independent SQL in intck1 has separate retained owners; these four sources have no independent default-engine assertion outside that module schedule. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional ext/intck incremental integrity-check API",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "ext/intck/intckfault.test",
+      "sourceSha256": "306deda30bd3a7f7035254c50e99d44aad759c97373eb485ee5c0c3eb385e83f",
+      "sourceLines": 42,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "Every result and fault/busy assertion calls the optional incremental-check object and depends on its cursor/repair algorithm. Ordinary independent SQL in intck1 has separate retained owners; these four sources have no independent default-engine assertion outside that module schedule. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional ext/intck incremental integrity-check API",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "mptest/config01.test",
+      "sourceSha256": "64e8f789a20283a6d90352a535395b7e8ffb3ba78e98d524c7875ce8523b864d",
+      "sourceLines": 46,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "mptest/config02.test",
+      "sourceSha256": "f53e2119801d41d1fb246edffe7fb62695c7237b6712b32ba87dd192a28633ed",
+      "sourceLines": 123,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/backup_ioerr.test",
+      "sourceSha256": "259b84d4b8f8fc4decdbbedc0306273c5a891f8101011b7e8b2c461207d78cdb",
+      "sourceLines": 286,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The complete 130\u2013160-page backup fixtures measure injected I/O faults and post-failure source/destination recovery. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/backup_malloc.test",
+      "sourceSha256": "e27f35dd410966064a0c3c1155d1f8cdaed45d18ce1526b4b438bdcae4a0f7f2",
+      "sourceLines": 119,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The complete backup schedule varies native allocation failures and checks cleanup; ordinary backup lifetimes have separate complete backup.test/backup2.test owners. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/dbstatus.test",
+      "sourceSha256": "a80ecac7667fb1eb8c00ebce25ca3fc6fca9fba8d61da44278ebd3f0fa8a158a",
+      "sourceLines": 457,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete retained cache-footprint and statement lifecycle/counter sections 1 and 5. Managed CacheBytes observes real cached pages; native malloc metadata remains native bytes. Statement memory positivity becomes an explicitly named actual PreparedStatements count; unsupported status identifiers invoke the real managed range exception. Fullscan/sort/autoindex/VM/reprepare/run counters remain real public measurements. Native lookaside/malloc accounting and shared-cache partition bytes have separate exact API/profile boundaries; all ordinary schema/statement SQL footprints have additional managed lifetime controls.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 13
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19StatusOwnershipTests.cs",
+          "methods": [
+            "EveryOriginalSchemaAndStatementFixtureReleasesItsOwnedResources"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Sections 2\u20134 and private portions of 1/5",
+          "reason": "Native lookaside/malloc bytes, shared-cache partition accounting and native statement-memory bytes are ABI-specific. All eight schema and five statement SQL lists execute twice in additional actual managed SchemaObjects/PreparedStatements lifecycle controls.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/dbstatus2.test",
+      "sourceSha256": "2af55631d2390199e5d3ca0882bccb9fd7b2e6440222970044927e5e8cba0040",
+      "sourceLines": 164,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "All SQL operations, 600/1000-byte BLOB fixtures and the full 75000-row sort/index workload remain. Native-only CACHE_HIT/MISS/WRITE/SPILL counter assertions have no managed IDs and are explicitly excluded, not fabricated. Public typed spill checks read actual live-statement SpillBytes and independently require zero live connection spill after disposal. Both sort every full row; the smaller index may fit the managed 1-MiB query budget while native spills. Every row is observed before/after indexing; independently random payload bytes are checked for exact ownership/consistency rather than compared across different input populations.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 19
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "1.5/1.6/1.8/1.9/2.1/2.3/2.4/2.5/2.8/2.9/3.0/3.1/3.3",
+          "reason": "These thirteen assertions exclusively inspect private CACHE_HIT/MISS/WRITE/SPILL counters. The complete ordinary SQL and every 75000-row sort/index input remain in the retained schedule.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/extension01.test",
+      "sourceSha256": "8d0cc9b90f6ec15431a607ad91d24ac8d2cf5f5ed051399bf30f99e1752e6a1b",
+      "sourceLines": 83,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "All eight results require readfile/writefile functions and their filesystem algorithm, not default-amalgamation SQL functions. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional fileio extension",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/filectrl.test",
+      "sourceSha256": "59efb71d89c81a69b54805b654dec93087060416da1778347a9212fdd597b438",
+      "sourceLines": 72,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Retain every public unknown-control/schema and last-OS-error assertion on disk, TEMP and memory owners (1.1\u20131.4). The native C helper executes independently; typed managed FileControl uses actual invalid enum values, unknown schema and actual LastError.NativeError. Native control 0 is unknown, whereas managed enum 0 is DataVersion, so 999 is the corresponding unknown operation. Native lock-proxy configuration, raw Win32 handles and sqlite3_malloc-owned temporary filenames are explicit absent ABI/profile boundaries, not passing managed assertions.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "1.5/1.6/2.*",
+          "reason": "Apple locking-style configuration, sqlite3_malloc-owned temporary filename and raw Win32-handle controls have no typed API equivalent; the default profiles also omit ENABLE_LOCKING_STYLE.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/func4.test",
+      "sourceSha256": "74388c9d5b7a55817d335f3989ec6c5edf4c9066efe7ffef358f9621e6b96b1f",
+      "sourceLines": 781,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "Every SQL result requires the optional totype extension; the tests do not independently assert default CAST behavior. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional ext/misc/totype conversion functions",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/incrblob_err.test",
+      "sourceSha256": "c58c596fdf6b503ca6b5c7111477b3809b91479e57c329ffd93ba1bb311daf1a",
+      "sourceLines": 140,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All 500-row 1020-byte incremental-BLOB fixtures and post-error tails belong to injected I/O and transaction cleanup. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/incrblobfault.test",
+      "sourceSha256": "f497fd8e03dfa6b1dd2a13fc163b74b7c91e1da298fda6279a6c967499739f1f",
+      "sourceLines": 74,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The complete 2048-row incremental-BLOB fault population requires deterministic fault injection. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/init.test",
+      "sourceSha256": "1d4e7243217e0ce2e0acd664ecbbfa05b56cb3eb6c234369135fa71b21d47622",
+      "sourceLines": 82,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Initialization/configuration allocation failures require a native/managed fault harness; no independent ordinary SQL assertion precedes the faults. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/interrupt2.test",
+      "sourceSha256": "a3f2abc44557cee6486652e5bc28d2248762bcd5f01af3dc00109e93a3ed1558",
+      "sourceLines": 175,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Cancellation is triggered at VFS writes/checkpoints and connection auto-close boundaries, rather than the public progress positions owned by interrupt.test. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/loadext.test",
+      "sourceSha256": "1fb5bf4db4734d38555125319084e7fd217e3ec5010feb798279d5e572478230",
+      "sourceLines": 302,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "M19.10 whole-source review retains all seven independent scalar/lifetime assertions, including 3.1 and 3.4. Native loader/global registry APIs and test-extension sqlite3_status wrappers remain excluded; allocation blocks 5/6 inject only into those unsupported native APIs.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 7
+        }
+      ],
+      "remaining": [],
+      "review": "M19.10 whole-source review retains all seven independent scalar/lifetime assertions, including 3.1 and 3.4. Native loader/global registry APIs and test-extension sqlite3_status wrappers remain excluded; allocation blocks 5/6 inject only into those unsupported native APIs."
+    },
+    {
+      "path": "test/loadext2.test",
+      "sourceSha256": "f7860ff8eda8672df47797892b1ecefc4798d8d96ca01817f84656d7289a915b",
+      "sourceLines": 168,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "All 22 lifecycle assertions register/cancel native extension entrypoints globally, change future connections and exercise broken initialization. The owned API intentionally registers callbacks per connection; its two-connection registration/removal lifetimes are retained by loadext and func3, without fabricating a global registry. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Process-global native auto-extension registry and entrypoint ABI",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/malloc.test",
+      "sourceSha256": "c04c13c87e2bce22a5bdba1f40fc002acd11c16b2233fb55c20a19fa5b5cdded",
+      "sourceLines": 954,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/malloc3.test",
+      "sourceSha256": "d66596099885467b6cb71c9311ff6f5fa54a926b17a2293ede47cce1c327e663",
+      "sourceLines": 703,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/malloc4.test",
+      "sourceSha256": "f73483e18e0adfb012a88ef92b0e5a6b76777ed9d1c27bfe9635cc02f97258d4",
+      "sourceLines": 194,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/malloc5.test",
+      "sourceSha256": "68159fdf9a9ae542cd130c2f3dfb4763b69e6675081a2d6e6759b83887b69651",
+      "sourceLines": 421,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 30,
+        "endLine": 34,
+        "sha256": "c0bc685ef0b108924ba58b7d698c82bc2f2d0ba4a4e4629a827d08593fd07275",
+        "text": "if {!$MEMDEBUG} {\n   puts \"Skipping malloc5 tests: not compiled with -DSQLITE_MEMDEBUG...\"\n   finish_test\n   return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "MEMDEBUG",
+        "ENABLE_MEMORY_MANAGEMENT"
+      ]
+    },
+    {
+      "path": "test/malloc6.test",
+      "sourceSha256": "343f889a0562fa033a44aaa0f7305d72a349c63704dc4832e52909dfc646b4ed",
+      "sourceLines": 55,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/malloc7.test",
+      "sourceSha256": "0cc7c5750b1e7294eed7e79b94125a6c260b2539815bf2873290642299f48a98",
+      "sourceLines": 48,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/malloc8.test",
+      "sourceSha256": "278ce5dd355b78bd6b3ece2dea26d76fb4a478e580230ebc2ab5be3362de4e6c",
+      "sourceLines": 95,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/malloc9.test",
+      "sourceSha256": "409eb77f012f30b924eaff5cb8aa8dc63ddf6128f9b1844fb951a06835ac7926",
+      "sourceLines": 51,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocA.test",
+      "sourceSha256": "e2532952678ae95dc8798ece384a5249d611486e2bf0025fb791889ed88d842c",
+      "sourceLines": 127,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocB.test",
+      "sourceSha256": "c7ab978b4ab9dc2b9b1ac03cc0e0ef6dffe8b11f3fca8d469c4a8960d117b569",
+      "sourceLines": 51,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocC.test",
+      "sourceSha256": "3b06aaa8ba3f8a138265110fafd36b373e622c6f0d775185b1fdd3c4ea009afe",
+      "sourceLines": 122,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocD.test",
+      "sourceSha256": "88a7abe90249b8f3360c0350ce9e16e49cfd04fbb912d8145d6309c9b4864e2c",
+      "sourceLines": 65,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocE.test",
+      "sourceSha256": "6a44f2d624f859a2c66012d3c0fa86d36449f53f07b3f3c87389c83cf98beb3f",
+      "sourceLines": 48,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocF.test",
+      "sourceSha256": "663f456ea7dfc13526e1b8d61b0de1538787d405167e0f8b890be4a673e24fe7",
+      "sourceLines": 76,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocG.test",
+      "sourceSha256": "0a00465df50362929b5f55788a84703dc85e6819d8a870e0b529bda2f9cce7dd",
+      "sourceLines": 73,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocH.test",
+      "sourceSha256": "87199fc6a0a098398d2abd53fbbaa345b5bc5ab29e9d6d780864e92236c42012",
+      "sourceLines": 73,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocI.test",
+      "sourceSha256": "949fe50d6d3f6b72ccb701d38d300035a3e735c64a0bd169ec2ad3d72b9f42ff",
+      "sourceLines": 75,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocJ.test",
+      "sourceSha256": "ddede16caf5b4288c57e29fc65bb36438d3869d9f74c135a1145fa31570192f7",
+      "sourceLines": 73,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocK.test",
+      "sourceSha256": "77fa7b3a65b441879fd14caeb0eb1d0c4fa8833eff679387ba233914c0df214d",
+      "sourceLines": 175,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Exact independent ordinary SQL assertions outside the allocator-fault loops. MallocK retains every 64-row UTF-16 collation/index/ANALYZE input, its guarded original skip-scan plan, the empty rowid table and the full 400-row UTF-16 generated/ANALYZE/delete fixture. MallocM retains its table fixture and all three empty-BLOB INSTR goldens. Native memory-failure loops remain M19.10; no injected result is counted as a normal execution.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 3
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All do_malloc_test loops and dependent tails",
+          "reason": "All generated allocator-failure positions retain the original inputs and successful cleanup in the fault milestone.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/mallocL.test",
+      "sourceSha256": "028b93f9285d1e659a4204db1094db413933964003bd50896d2fee86370ec954",
+      "sourceLines": 42,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/mallocM.test",
+      "sourceSha256": "c818465444a5044bec38bd98162ee42fc5434215b8b547b36d533b00a1398a73",
+      "sourceLines": 48,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Exact independent ordinary SQL assertions outside the allocator-fault loops. MallocK retains every 64-row UTF-16 collation/index/ANALYZE input, its guarded original skip-scan plan, the empty rowid table and the full 400-row UTF-16 generated/ANALYZE/delete fixture. MallocM retains its table fixture and all three empty-BLOB INSTR goldens. Native memory-failure loops remain M19.10; no injected result is counted as a normal execution.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All fault-generated assertions",
+          "reason": "Ordinary table/INSTR sections are retained; no allocator-failure position is counted as ordinary execution.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/mem5.test",
+      "sourceSha256": "c4258db1087c23de41fe58fcea62960d0878d1f09d4c380622190ad9d68852b9",
+      "sourceLines": 66,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 18,
+        "endLine": 21,
+        "sha256": "62055d9ccaef1e8b3b71070d5079426ccb620b88e79b55521b6ac90fb3e77947",
+        "text": "ifcapable !mem5 {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_MEMSYS5"
+      ]
+    },
+    {
+      "path": "test/memdb1.test",
+      "sourceSha256": "96b9e8bbead03fbad2390b621afaef4c11495bf877858bfd03ac5ce1c76f8e4b",
+      "sourceLines": 480,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original independent image-size, complete 100/400-row payload, VACUUM, read-only, 32768-byte budget, attached-copy EXCEPT, zero schema-cookie/RTREE collision, empty serialization and idle owner-replacement fixtures remain. Native executes the exact retained original sections. Owned Deserialize creates a new connection; idle test-owner replacement and BackupTo into an attached schema are explicit API compositions. Physical 116-page packing becomes the actual >100-page pressure check; the disk-size comparison checkpoints all committed WAL pages. Active-owner/in-place mutation, empty/invalid image and TEMP-trigger contracts have separate explicit dual controls; native corrupted-image recovery remains M19.10.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 23
+        },
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19ImageOwnershipTests.cs",
+          "methods": [
+            "EmptyAndMalformedImagesHaveExplicitEagerValidation",
+            "ActiveReadersKeepTheirOwnerWhenAnImageIsCopied"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "In-place replacement with active owners, malformed images and recovery",
+          "reason": "Fresh owned Deserialize has explicit separate empty/malformed/active-reader/backup/prepared-statement/TEMP-trigger assertions. Corrupted-image reconstruction and faults remain M19.10.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/memjournal.test",
+      "sourceSha256": "3e1b0e1f62ca3a7dc5b287cfd200319feb6c233ec9ed218818bf94e21ec6b6df",
+      "sourceLines": 48,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete original nested-savepoint schedule, including every original 500-iteration loop or 2000-row/101-iteration repeated rollback fixture, retained under both WAL durability policies. The incidental MEMORY-journal setup/result becomes WAL only in the modern schedule; the original native schedule retains its journal reference. Every original SQL assertion, integrity check and loop iteration remains.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/memjournal2.test",
+      "sourceSha256": "5110422844bf95fe14c22962086d47ce08335349d627ba655e1d41df723c4cc8",
+      "sourceLines": 61,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete original nested-savepoint schedule, including every original 500-iteration loop or 2000-row/101-iteration repeated rollback fixture, retained under both WAL durability policies. The incidental MEMORY-journal setup/result becomes WAL only in the modern schedule; the original native schedule retains its journal reference. Every original SQL assertion, integrity check and loop iteration remains.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 406
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/memleak.test",
+      "sourceSha256": "fed14799dd7fd80636eaf6727f6965eedc2bf6f81145b387377a9d460ac9da5f",
+      "sourceLines": 95,
+      "status": "later",
+      "tasks": [
+        "M19.13"
+      ],
+      "reason": "The meta-schedule repeats the complete suite three times and observes native allocation leakage; managed retained-resource diagnostics belong to the reliability/resource milestone. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/memsubsys1.test",
+      "sourceSha256": "578f088b8047e56cbc2b0c26defd2ffa41a5c6e00d6ed46682b904dbbc1a6290",
+      "sourceLines": 182,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "All five independent 8192-row SQL fixtures, all ten original count/integrity assertions and the 2048-byte page-size assertion are retained. Only native allocator pool/mutex configuration and private malloc/pagecache/scratch counters are excluded by the managed API boundary; no SQL population is reduced. Native independently executes the exact retained original SQL sections.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 11
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Native heap/pool/mutex configuration and private counters",
+          "reason": "All five 8192-row ordinary SQL fixtures are retained; native allocator arenas have no managed ABI equivalent.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/memsubsys2.test",
+      "sourceSha256": "ff8d56478f8bb0d66ac1592ad7780e82378b602ad93d6a0a7b7dae7441404e57",
+      "sourceLines": 181,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "All invoked assertions inspect native heap allocation and global status. build_test_db is a helper definition that is never called; it is not an omitted SQL workload. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Native malloc/free/realloc, MEMSTATUS and allocator configuration",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/mutex1.test",
+      "sourceSha256": "00f8d9cb96ade576136bf1a55c2af8ec65de3c3bff4d32229ff09beb446cfe7e",
+      "sourceLines": 230,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "All statements are fixtures for native mutex configuration/counter assertions; managed per-connection serialization has no mutex-method-table ABI. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Native mutex method table and enter/leave counters",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/mutex2.test",
+      "sourceSha256": "73a38479ffa90d54f639bab12935cf5a56ed265d4e45c09bb5bcd86c97825974",
+      "sourceLines": 105,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "All assertions exercise native initialization failure and configured mutex allocation, with no separately asserted SQL result. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Native initialization mutex and allocator configuration",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/notify1.test",
+      "sourceSha256": "d9c8ea86138796305d9776b7cd1d194bdafe8579e97a49f9130e09b9ef17aad9",
+      "sourceLines": 500,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 19,
+        "endLine": 22,
+        "sha256": "eedd8d866f51688336ecfe0cb1fbb97b95c9f8bb91425c96e08bc7da3891812b",
+        "text": "ifcapable !unlock_notify||!shared_cache {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_UNLOCK_NOTIFY"
+      ]
+    },
+    {
+      "path": "test/notify2.test",
+      "sourceSha256": "f56061da18883c3139dded16ff9261234f92a0f9930339cd44a47c68b7c36dda",
+      "sourceLines": 267,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 17,
+        "endLine": 17,
+        "sha256": "7dc623251222f58c14e1715999a1c1562671f9de832a545fe6d89c0d358bebe3",
+        "text": "ifcapable !unlock_notify||!shared_cache { finish_test ; return }\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_UNLOCK_NOTIFY"
+      ]
+    },
+    {
+      "path": "test/notify3.test",
+      "sourceSha256": "6a717404ccfb40947da261af42becf1e5a40e815da7ff2a950ad5c843b3e0b75",
+      "sourceLines": 152,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 20,
+        "endLine": 23,
+        "sha256": "1a62bb33cb94a1043fffe746d65f2154e5b89c0b6572a49184aea1b3664b106d",
+        "text": "ifcapable !unlock_notify||!shared_cache { \n  finish_test \n  return \n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_UNLOCK_NOTIFY"
+      ]
+    },
+    {
+      "path": "test/pcache.test",
+      "sourceSha256": "c60978188d2db3ce364d94b37e4320ed647630ddac354e0e585481a9c95c1810",
+      "sourceLines": 182,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 27,
+        "endLine": 30,
+        "sha256": "128498c02af2fc0fa491f65d079a0911038a4c467f9d3e844ea02c549d4acc60",
+        "text": "ifcapable {!memorymanage && threadsafe} {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_MEMORY_MANAGEMENT"
+      ],
+      "requiredCompileOptions": [
+        "THREADSAFE"
+      ]
+    },
+    {
+      "path": "test/pcache2.test",
+      "sourceSha256": "8c4aa95e39f99cce7ca3b3c318d078ade4063af2ef9647a3f836a4013537d9c8",
+      "sourceLines": 103,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "Every asserted result checks configured native pagecache-slot accounting, memory release or its bounds. The empty 4096-byte table in 2.2 is input to the pool assertion, not a separate query contract. Actual managed cache footprint and release are tested by dbstatus and memsubsys1. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Native fixed page-pool configuration and allocation counters",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/pragma6.test",
+      "sourceSha256": "496758161b7d08fbecbf4bb4f27fe4541ad2eb666308b7569ec8495712ff46dc",
+      "sourceLines": 74,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The three assertions operate on deliberately malformed serialized database images; retain their complete hex input and recovery checks. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/pragmafault.test",
+      "sourceSha256": "57a020c095f3d611af15bdbd2717283ef01b3a1da42d98bc613d4a0e44256adf",
+      "sourceLines": 39,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/resetdb.test",
+      "sourceSha256": "0c4b4666845b961094cda30d3774016d10fbd69f1efb8bfdd217b3a33916113a",
+      "sourceLines": 300,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Retain all four independent original setup and peer-read assertions with both complete 20-row BLOB/index fixtures, sums and integrity/page-size/page-count observations. The first fixture uses the supported WAL mode after configuring its original 4096-byte geometry. The complete second fixture asserts actual native 12-page versus owned 11-page packing independently, with identical rows, sums, 8192-byte pages and integrity. RESET_DATABASE in-place recovery, catalog corruption and active-owner reset are separate M19.10 work, not claimed as a supported managed configuration switch.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "RESET_DATABASE configuration, corrupt-header reset and active-owner reset",
+          "reason": "The four ordinary indexed 20-row fixtures are retained. In-place destructive reset/recovery is not implemented and remains explicit storage work.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/shared.test",
+      "sourceSha256": "b805bb7fb09967568d791bcaf3742eb2e1f28d336b3c303aab031e5d0664d1f9",
+      "sourceLines": 1184,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 70
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "1\u20134,6\u20137,10\u201311,16 and native cache configuration",
+          "reason": "All independent API sections 1.0,5,8,9,12\u201315 run both original auto-vacuum permutations, including all 14 nested owners and four attachments. Exact native shared-cache locks and named-memory/cache interaction remain storage work; memdb2 separately checks actual shared MemoryVfs snapshots.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/shared2.test",
+      "sourceSha256": "8245d90a4f89b8ee1746e1cc2f42732f822014b09c74755c22a6ce69ade45163",
+      "sourceLines": 139,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "1\u20133 and later shared dirty-read/interleaving sections",
+          "reason": "Ordinary sections 4.1\u20134.3/5.1 are retained; complete 64-row dirty-read and concurrent lock populations remain M19.10.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/shared3.test",
+      "sourceSha256": "e77682b89d11146057768f8bdb4bf1a73afc80582348fb53a25a149b3476cfad",
+      "sourceLines": 142,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 7
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Private cache_size=10 busy/shared lock behavior",
+          "reason": "All original UTF-16 ownership and final three 128\u00d7500-byte incremental-vacuum assertions are retained; private shared-cache contention remains storage work.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/shared4.test",
+      "sourceSha256": "f49935e3e82029ad975992c028dce6022d064486a0aa7b8d50a6e400e169c717",
+      "sourceLines": 236,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Retain all four databases/connections, all twelve attachment operations, all twelve original UNION ALL orderings, all sixteen cross-connection updates and all four final result sets. Only native shared-cache enable/restore is removed from the modern independent-cache WAL schedules. The complete original native schedule retains its shared-cache mutex protocol; no managed shared cache is claimed.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 16
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/shared6.test",
+      "sourceSha256": "5af782814d186f8c4fe084e2efe14c8811c5655da5ba35bfdc9a9d43c7c50411",
+      "sourceLines": 255,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "1.1.2 through shared-cache lock schedules before section 4",
+          "reason": "Setup 1.1.1 and complete 4.1/4.2/X prepared-owner/peer-DDL sections remain. The other outcomes depend on native shared-cache table/schema locks.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/shared7.test",
+      "sourceSha256": "658a22dc475498da77ab7cbc5a703842742b3ee2799e7b0a96acaa211ef6a1ff",
+      "sourceLines": 58,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions concern duplicate ATTACH handles under native shared-cache locking and schema identity. Actual WAL attachment/concurrency counterparts belong to storage ownership work; native shared-cache mode remains outside product scope. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/shared8.test",
+      "sourceSha256": "6b15aefd955d150ceb105c689e3413d3ff07bff977cc18202a3c312ce488c041",
+      "sourceLines": 113,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 1
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "1.1 onward",
+          "reason": "The complete ordinary view/scalar and four-row fixture precedes deliberate catalog destruction; the remainder tests corrupted shared schemas.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/shared9.test",
+      "sourceSha256": "8ea355388b4da7ec1e7baa2d0aa7523d3cd6c591b1f5b4221e4733fdb9d04e52",
+      "sourceLines": 230,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 13
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Busy-handler/thread/VFS tail after collation schedule",
+          "reason": "All attached view/trigger/FTS4 and CHECK/collation lifetimes are retained. The concurrent tail requires real thread/VFS callbacks.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/sharedA.test",
+      "sourceSha256": "faf195b69f3b3aa670d73be820e11f7190610b1a8ec754a38917d9f093c14f74",
+      "sourceLines": 198,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 4
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Section 2 native testvfs thread schedule",
+          "reason": "All four independent 64-row/index/rollback/close assertions remain; testvfs concurrency is retained for M19.10.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/sharedB.test",
+      "sourceSha256": "1a876f0c7dbf32d614043bbe488f32fdba31811730c63b3f5a916eab322aded0",
+      "sourceLines": 65,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every retained original SQL/callback/lifetime assertion is executed with actual private WAL connections. Shared8 retains the complete view/scalar registration and four rows before deliberate catalog destruction; shared9 retains every attached-schema view/trigger/FTS4 and connection-specific collation lifetime assertion; sharedA retains both index/rollback/close lifetimes and the full 64-row fixture; sharedB retains all 100 close/reopen iterations. Only the native shared-cache switch is removed. Remaining corrupted shared-catalog and process/thread/VFS schedules retain explicit M19.10 routes.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 101
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/shared_err.test",
+      "sourceSha256": "f9b11f4ccd1c348e811c35bdd7738452ba56301962cc6943692497e5155249ad",
+      "sourceLines": 528,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/sharedlock.test",
+      "sourceSha256": "766d2dd0db21f4b3563e6d7b676e8984cc6646252d1a0b58b1a4b2cd8df0e456",
+      "sourceLines": 82,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Actual overlapping cursor/shared-cache lock schedules need the concurrency harness; no lock result is simulated with a sequential API test. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/tclsqlite.test",
+      "sourceSha256": "50585fc01754db2c63a6734e159e82bb8eb4049960e9fe99fa9354a07b5509e1",
+      "sourceLines": 955,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete retained public SQL/API sections 1.3-1.6, 2-17.5 and 22.1: Unicode schema/metadata, bindings and NUL BLOBs, row callback error/break/continue/return, NULL values, typed scalar callbacks and recursion, nested transactions, busy handlers, profile callbacks and error offsets. Only wrong Tcl argument syntax, tcl_objproc and -withoutnulls presentation are omitted inside those sections. WAL uses real writer contention and independently verifies its allowed reader. Tcl-specific bind_fallback/dictionary presentation and command deletion are separately reviewed; managed close ownership has explicit native/owned controls. Original native executes all retained sections with original rollback goldens.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 85
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Tcl argument syntax, tcl_objproc, -withoutnulls, sections 18/20/21",
+          "reason": "bind_fallback variable lookup, dictionary presentation and Tcl command deletion are interpreter contracts. Actual prepared ownership, binding, callback RETURN/BREAK/error, nested transactions and connection close have explicit managed controls; no successful SQL callback result is synthesized.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/thread001.test",
+      "sourceSha256": "f8ceff317a41dc108ec08b869d3bad2be9f078caa997867e20ba7ca61216faad",
+      "sourceLines": 147,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread002.test",
+      "sourceSha256": "22db01f9faff37218d456037197c62a17aaa5bc538bb59fdbccee1bdc09a2361",
+      "sourceLines": 105,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread003.test",
+      "sourceSha256": "c473b105e9e1a97214a38fdd9cdd8d290d022e1de5085f8214a58b738eeb5ac4",
+      "sourceLines": 189,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread004.test",
+      "sourceSha256": "5d49cf91350c513356de35ed99adb1a6d72d130f7b769b5ac7c9fbce82c8134d",
+      "sourceLines": 79,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread005.test",
+      "sourceSha256": "21c89546b02195f5aa01be1557d643d936c9f2f8ba8a3a112805ddc817c55e0b",
+      "sourceLines": 238,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread1.test",
+      "sourceSha256": "b8b46a2ddc906b311610b276ef1c2abadb62fce58937321f7eb0f0e81d90b56b",
+      "sourceLines": 173,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread2.test",
+      "sourceSha256": "98b0773dae4cb4c32431fd317d96845e21a4667a6aabf1896c77ff3d0888d67f",
+      "sourceLines": 120,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/thread3.test",
+      "sourceSha256": "ebf519a5733459a8955e7f6d67c0b2b24bf15da6d28df1e5a8837cbacc1956a3",
+      "sourceLines": 77,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All original worker/process schedules require real concurrent ownership, callback/pointer handoff, crash or timed overlap. Retain full populations, including 250-row RETURNING where present, rather than substitute a sequential query. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/uri.test",
+      "sourceSha256": "e93a580bf80bbf7e13fa2475574c8966650697f22ac9d252252dd299cad0cf18",
+      "sourceLines": 345,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every original filename/existence vector, all fourteen query-parameter vectors in both original API positions, unknown-VFS and mode errors, nine mode/access combinations, all six authorities, and read-only main/writable attachment assertions remain. Native observes original VFS arguments; owned tests the public SqliteFilename parameter dictionary with explicit second-VFS dual metadata. Only native registry dispatch and shared-cache permutations are excluded. Ordinary opens/ATTACH use real Uri options; NUL inputs and full original file paths are retained.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 114
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Native named VFS registry dispatch/shared-cache permutations",
+          "reason": "Typed options and SqliteFilename retain all public URI values, flags and file results; managed Vfs is a directly supplied object rather than a global native name registry.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/vtab_err.test",
+      "sourceSha256": "5cb6ebd85a563c532619d1b9531b80e454d993eb577a2342a993e8dcfe970182",
+      "sourceLines": 87,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All assertions exercise native allocation/I/O failure, shared-cache failure or cleanup after those failures. No independent ordinary SQL fixture outside the fault population was found in the complete source review. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/vtab_shared.test",
+      "sourceSha256": "52bfbae045de847cb7b8bb6bfdda7b7d07c82d560b3fb5f9245bdea13c408894",
+      "sourceLines": 278,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every original connection, module registration, close/reopen, schema/rename and full row assertion remains. Native original executes shared-cache semantics; both modern engines use private WAL caches. The original uncommitted-reader LOCKED assertions become exact pre-commit snapshot rows. Cross-connection DROP executes inside a real transaction and rolls back to preserve the remaining schedule. FTS3-only setup becomes the retained FTS4 module in modern runs, with unchanged insert/select/drop lifetimes. No shared-cache implementation is claimed.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 32
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/win32heap.test",
+      "sourceSha256": "e9aa6fec8851eec6a7488db31c319c5ec3849c9820c8908c5a80fe2dbb1ac0cf",
+      "sourceLines": 73,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "The whole-source early return precedes the invoked assertion population. The required optional/debug allocator or unlock-notify build is absent from every frozen comparison profile; native helper definitions and shutdown/setup before the guard are not independent SQL assertions. Enabling the build option reopens the review.",
+      "guard": {
+        "startLine": 20,
+        "endLine": 23,
+        "sha256": "e7b782f8254f566f4c75ea5c07c64095c077fbcf7d8b3f45abd238b6aae9f9cd",
+        "text": "ifcapable !win32malloc {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "WIN32_MALLOC"
+      ]
+    },
+    {
+      "path": "test/cachespill.test",
+      "sourceSha256": "080b52c5674b354d87e5489bfe623343c71ad71e1488611881f33c5a7c1e06a2",
+      "sourceLines": 77,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The complete cache_size=100, 200\u00d7900-byte spill on/off and rollback schedule asserts physical main-file growth under rollback journals. Retain the corresponding real WAL spill/storage work in M19.10; do not label the file geometry as API parity. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/chunksize.test",
+      "sourceSha256": "887d1b18232a4b53743359d6097a8ba7394de4bbb4ba01949c64a9b89c1c94e6",
+      "sourceLines": 41,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The complete rollback and WAL 32768-byte chunk/create/insert/checkpoint schedule tests file allocation and FCNTL_CHUNK_SIZE, which is not a typed public managed allocator control. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/dataversion1.test",
+      "sourceSha256": "f44af30de818dbb7f01804d6e8da316cb50d76f1fa61c71821c6ccec56c091b3",
+      "sourceLines": 87,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "All eight data-version assertions remain: own commits change the main version, TEMP/attached changes do not, and a peer commit is observed only after a real main-schema read. Exact version equality/inequality is checked through the typed FileControl API without assuming equal numeric counters across engines.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 8
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/delete_db.test",
+      "sourceSha256": "9779b54ecae23bbae90dfebd81b027917331875a8e2a9bbd3bffa65b613cd15e",
+      "sourceLines": 222,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "The complete source checks the non-amalgamation deletion helper, journal/WAL/multiplex/8.3 sidecar names, missing files and filesystem failures. It does not call a shipped library deletion API. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "test_delete.c sqlite3_delete_database test utility",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/e_uri.test",
+      "sourceSha256": "a0f05f25e1486d254e75b7650402897f266aefd083e83bb077bb9ae3d235553e",
+      "sourceLines": 465,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "All retained original URI enablement/ATTACH, authority, fragment, absolute/relative path, UTF-8 percent bytes, mode/flag limits and real create/read/write vectors execute. Native path-parser xOpen callbacks return CANTOPEN after recording the exact parser output, so absolute test vectors never create/delete root files. Typed SqliteFilename observes the same real metadata without opening paths. SQLITE_CONFIG_URI is an explicit test-owner default for DatabaseOptions.Uri; the product has per-connection configuration. Native global VFS-name registry and shared-cache locks have no typed API equivalent. Failed-open diagnostics assert real CANTOPEN/OS errno before canonical comparison.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 55
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Eight section-5 VFS choices, section 10.2 cache=shared, all eighteen section-11 lock assertions",
+          "reason": "These require a global native VFS registry/shared-cache mode. All 55 remaining URI, authority, path, parameter and access-mode assertions execute against real typed APIs.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/e_vacuum.test",
+      "sourceSha256": "c3d4c553f1e3b45a4477db60e22b572d903773ca5f9c9baff6f870429f24bf5e",
+      "sourceLines": 347,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Retain complete public mode/default/reopen, transaction/savepoint/active-reader and rowid/INTO fixtures. Incremental vacuum retains every row of the seven two-database comparison transactions and the 256-row overflow/rollback fixtures. Exact physical fragmentation, file-size/page-count, VFS mmap/pending-byte, corrupt images and concurrent storage schedules remain explicitly M19.10; native eagerly-empty-file shape is not API parity. No retained input loop is sampled.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 18
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Sections 1\u20132 fragmentation/dbstat and 3.3.2 file geometry",
+          "reason": "All section-3 public SQL/lifetime cases are retained. Unindexed table rowids explicitly check native permitted renumbering versus managed preserved rowids. Exact physical layout belongs to storage validation.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/fallocate.test",
+      "sourceSha256": "6708444d77d97cc605f2b9986e01c591205ea8fbb2e618cf7bbe56b12e0bf5ee",
+      "sourceLines": 157,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The full 1-MiB allocation, 900-KiB BLOB/delete/autovacuum and 32-KiB WAL checkpoint/VACUUM/pinned-reader fixtures test file preallocation and physical sizes. Journal header mode assertions are outside the WAL product profile. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/incrvacuum.test",
+      "sourceSha256": "3bb20e699b1a7f5e4787d5a7f98cec6b7cdf306916fec654235020b70c2a1d82",
+      "sourceLines": 892,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Retain complete public mode/default/reopen, transaction/savepoint/active-reader and rowid/INTO fixtures. Incremental vacuum retains every row of the seven two-database comparison transactions and the 256-row overflow/rollback fixtures. Exact physical fragmentation, file-size/page-count, VFS mmap/pending-byte, corrupt images and concurrent storage schedules remain explicitly M19.10; native eagerly-empty-file shape is not API parity. No retained input loop is sampled.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 60
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "Initial physical empty-file shape; sections 3\u20137 except 5.3,10,12\u201314,16\u201317",
+          "reason": "All ordinary 1\u20132, full seven comparison transactions 5.3,8\u20139,11,15 fixtures remain. Exact page/WAL geometry, concurrent readers, mmap/pending-byte and corruption are storage work.",
+          "tasks": [
+            "M19.10"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/incrvacuum2.test",
+      "sourceSha256": "3411133f3aeb4905c61d8e2c1c76599b17f4642394b116353cbd2f188d5b1532",
+      "sourceLines": 305,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Retain exact shrink/page/WAL frame geometry, the entire 8192\u00d7400-byte population, 37-table/7000-byte drop schedule, million-byte BLOB and special pending-byte/64-KiB page cases in storage testing. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/incrvacuum3.test",
+      "sourceSha256": "b481339b0fb145364533a848f56fc19a8e27efca048ba9a71ddeab2093bae56a",
+      "sourceLines": 153,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All delete/WAL permutations, eight 256\u00d7400-byte populations, snapshot copies/savepoints and 128 surviving rows assert on-disk incremental-vacuum behavior and require the storage harness. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/prefixes.test",
+      "sourceSha256": "67abc512ede288227037d658ff48654500ff4ef98edfb668c9faabf3a8fb0820",
+      "sourceLines": 100,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "All eighteen original scalar/recursive CTE/Unicode/NULL/BLOB assertions and all 21 dictionary rows remain, including the 3.54 15000/5000-byte zero-BLOB regression. A test-only registered callback implements the original prefix_length algorithm; the optional prefixes virtual table is neither invoked by this source nor added to the product.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 18
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/qrf01.test",
+      "sourceSha256": "157a2738eb2ecc232bb85a041f4addc9131770c299434b5ecb9c40cd2405df6b",
+      "sourceLines": 1466,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every SQL input was extracted using the original Tcl variables and loop semantics, then independently executed and compared on both engines. This gives zero original renderer-assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19RendererSqlTests.cs",
+          "methods": [
+            "EveryOriginalFormatterSqlInputExecutesThroughThePublicApi"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All db format options/output goldens",
+          "reason": "Padding, widths, terminal rendering and invalid formatter-option behavior are a Tcl row-renderer API, not a product library feature. All embedded SQL inputs and full populations remain in qrf-sql-inputs.json.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/qrf02.test",
+      "sourceSha256": "63de861cbc334d2d308647de43f1e377c0934c78283bfafbee179a633f3ac3bd",
+      "sourceLines": 47,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every SQL input was extracted using the original Tcl variables and loop semantics, then independently executed and compared on both engines. This gives zero original renderer-assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19RendererSqlTests.cs",
+          "methods": [
+            "EveryOriginalFormatterSqlInputExecutesThroughThePublicApi"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All db format options/output goldens",
+          "reason": "Padding, widths, terminal rendering and invalid formatter-option behavior are a Tcl row-renderer API, not a product library feature. All embedded SQL inputs and full populations remain in qrf-sql-inputs.json.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/qrf03.test",
+      "sourceSha256": "9fca6337921f8314cf74c90f6b4268b2c391238365df4665c0d5b03a82ba7dc6",
+      "sourceLines": 176,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every SQL input was extracted using the original Tcl variables and loop semantics, then independently executed and compared on both engines. This gives zero original renderer-assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19RendererSqlTests.cs",
+          "methods": [
+            "EveryOriginalFormatterSqlInputExecutesThroughThePublicApi"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All db format options/output goldens",
+          "reason": "Padding, widths, terminal rendering and invalid formatter-option behavior are a Tcl row-renderer API, not a product library feature. All embedded SQL inputs and full populations remain in qrf-sql-inputs.json.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/qrf04.test",
+      "sourceSha256": "765eca20df05375203e795beb441df470daa1ddbe3c996eab1f9f9a9fbdcfd63",
+      "sourceLines": 750,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every SQL input was extracted using the original Tcl variables and loop semantics, then independently executed and compared on both engines. This gives zero original renderer-assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19RendererSqlTests.cs",
+          "methods": [
+            "EveryOriginalFormatterSqlInputExecutesThroughThePublicApi"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All db format options/output goldens",
+          "reason": "Padding, widths, terminal rendering and invalid formatter-option behavior are a Tcl row-renderer API, not a product library feature. All embedded SQL inputs and full populations remain in qrf-sql-inputs.json.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/qrf05.test",
+      "sourceSha256": "89281286594fb026e1182f60f1d28d83664357da441eb27e65e0d8d72f184908",
+      "sourceLines": 37,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every SQL input was extracted using the original Tcl variables and loop semantics, then independently executed and compared on both engines. This gives zero original renderer-assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19RendererSqlTests.cs",
+          "methods": [
+            "EveryOriginalFormatterSqlInputExecutesThroughThePublicApi"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All db format options/output goldens",
+          "reason": "Padding, widths, terminal rendering and invalid formatter-option behavior are a Tcl row-renderer API, not a product library feature. All embedded SQL inputs and full populations remain in qrf-sql-inputs.json.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/qrf06.test",
+      "sourceSha256": "39b8d06ffc3dc328ffff8eb0ddcd770794363b98ea9fafd5a00edc9e3d8b2788",
+      "sourceLines": 576,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Every SQL input was extracted using the original Tcl variables and loop semantics, then independently executed and compared on both engines. This gives zero original renderer-assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19RendererSqlTests.cs",
+          "methods": [
+            "EveryOriginalFormatterSqlInputExecutesThroughThePublicApi"
+          ]
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "All db format options/output goldens",
+          "reason": "Padding, widths, terminal rendering and invalid formatter-option behavior are a Tcl row-renderer API, not a product library feature. All embedded SQL inputs and full populations remain in qrf-sql-inputs.json.",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "path": "test/recover.test",
+      "sourceSha256": "e808ff7bb5c1de050edcd65d8caf4b95dd51c7fd87a77e3d475d80e6c09b5f1d",
+      "sourceLines": 182,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.12"
+      ],
+      "reason": "All seven independent ordinary CREATE/INSERT/DELETE/AUTOINCREMENT/WITHOUT ROWID SQL fixtures are retained with the original multiline and BLOB inputs. CLI .recover commands, lost-and-found catalog reconstruction and freelist salvage assertions depend on the separate recovery module and remain explicit M19.12/source-tool boundaries; they receive no SQL assertion credit.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 7
+        }
+      ],
+      "remaining": [
+        {
+          "scope": "CLI .recover, lost-and-found, freelist salvage and corrupted input",
+          "reason": "All seven independent CREATE/INSERT/DELETE/AUTOINCREMENT/WITHOUT ROWID fixtures remain. Recovery module/tool behavior is assigned to explicit recovery work.",
+          "tasks": [
+            "M19.12"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "test/stmtrand.test",
+      "sourceSha256": "a3440bffa0e43ce0443a7c3d0161e31b530e70650fb0e1a11fafe413395df896",
+      "sourceLines": 48,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "All four 30-row random-sequence goldens require ext/misc/stmtrand.c sharing the private -4418371 auxiliary slot. The typed callback API exposes valid argument-owned auxiliary data, not this native private cross-call slot; no ordinary assertion is independent of the extension. This is a whole-source contract disposition, not an executed test or a filename-based omission.",
+      "boundary": "Optional stmtrand extension and its private negative auxdata key",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/tkt2854.test",
+      "sourceSha256": "8b9b35619f22f641eb278882427f90cf0562a72430197a1e6a65b58294457b8e",
+      "sourceLines": 139,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The full 21-assertion three/four-connection attached/shared-cache exclusive/table/schema lock schedule requires actual concurrency/locking. Private WAL SQL lifetimes are retained separately, without claiming native shared-cache locks. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/tkt3080.test",
+      "sourceSha256": "6b1e68165ba65bb0015cc40401c50cc020d350c9dbb480c00c6d4807294c9552",
+      "sourceLines": 77,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete original regression population and SQL, including recursive callback/schema/virtual-table lifetimes, exact UTF-16 bytes, all 10K/100K/1M BLOB payloads and real busy/update hooks. Only shared-cache configuration is removed from modern private WAL connections. UTF/value helper callbacks use owned public byte/value accessors; native private pointer identity remains the native reference. Localtime fault inputs use a pinned clock; no rows, loop iterations or callback failures are synthesized.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 6
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/tkt3093.test",
+      "sourceSha256": "4c966656e8498a512c2fe06c7f6ab96bc829d7ff7bab0256af35a78df0ecd7a4",
+      "sourceLines": 86,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete original regression population and SQL, including recursive callback/schema/virtual-table lifetimes, exact UTF-16 bytes, all 10K/100K/1M BLOB payloads and real busy/update hooks. Only shared-cache configuration is removed from modern private WAL connections. UTF/value helper callbacks use owned public byte/value accessors; native private pointer identity remains the native reference. Localtime fault inputs use a pinned clock; no rows, loop iterations or callback failures are synthesized.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 5
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/tkt3121.test",
+      "sourceSha256": "c9e23386a36c8bd350abbfe653d3a00643dcdc98b99ce8f317932e11972972da",
+      "sourceLines": 50,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete original regression population and SQL, including recursive callback/schema/virtual-table lifetimes, exact UTF-16 bytes, all 10K/100K/1M BLOB payloads and real busy/update hooks. Only shared-cache configuration is removed from modern private WAL connections. UTF/value helper callbacks use owned public byte/value accessors; native private pointer identity remains the native reference. Localtime fault inputs use a pinned clock; no rows, loop iterations or callback failures are synthesized.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 2
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/tkt3793.test",
+      "sourceSha256": "ab6b851ef24cca0a8a69fc6318245117ab83229d3f3fb0b7030892f6c9a670d7",
+      "sourceLines": 112,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The full 1024-row, 50-character random input/cache_size=10 spill schedule checks 40 exact busy-callback identity positions and rollback behavior; it requires the real pressure/lock schedule. The complete source remains assigned, including setup, successful termination, cleanup and every generated fault/concurrency position. No passing or skipped assertion credit is added."
+    },
+    {
+      "path": "test/tkt3871.test",
+      "sourceSha256": "bf31ac1539b1fd3de919da62d4d8f4d4291a8f49bfdf4c74b77b4b2f862ed534",
+      "sourceLines": 53,
+      "status": "reviewed-equivalent",
+      "tasks": [],
+      "reason": "Complete original regression population and SQL, including recursive callback/schema/virtual-table lifetimes, exact UTF-16 bytes, all 10K/100K/1M BLOB payloads and real busy/update hooks. Only shared-cache configuration is removed from modern private WAL connections. UTF/value helper callbacks use owned public byte/value accessors; native private pointer identity remains the native reference. Localtime fault inputs use a pinned clock; no rows, loop iterations or callback failures are synthesized.",
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19BuiltinsApiScheduleTests.cs",
+          "ledger": "manual-equivalents",
+          "retainedAssertions": 5
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "path": "test/c/changeblob1.c",
+      "sourceSha256": "c2d35b623973f81cd2ed2259ddf2f1f2a25dbc7e2387a953870c3e0a87f4bd61",
+      "sourceLines": 35,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "All SQL and the 2147483647-byte changegroup BLOB/OOM assertion are inside SQLITE_ENABLE_SESSION. The default branch only returns zero. Session is disabled in every retained native profile; this is zero default-engine assertions, not a passing managed test.",
+      "guard": {
+        "startLine": 8,
+        "endLine": 34,
+        "sha256": "316a30feaf026224a0902f5f965642b8c94aed615f0801ed36e4bf6f11676c06"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_SESSION"
+      ]
+    },
+    {
+      "path": "test/c/malloc1.c",
+      "sourceSha256": "662f0662a0901a23bb22fb838b11cab699b332a5dbbb5e7a015cdb4cd85564d4",
+      "sourceLines": 14,
+      "status": "excluded-contract",
+      "tasks": [],
+      "reason": "The only checked operation is sqlite3_malloc(32), followed by sqlite3_free. The optional OMIT_AUTOINIT branch initializes the C library. There is no SQL, SQLite value/connection lifetime or public managed allocator API assertion; do not invent a managed malloc implementation.",
+      "boundary": "Native allocation/free and global initialization ABI",
+      "independentRetainedAssertions": []
+    },
+    {
+      "path": "test/c/snprintf1.c",
+      "sourceSha256": "95194cabf9dd369023ae32fc8ae2fac64401b63aff9953e69f8c9e3434de020b",
+      "sourceLines": 18,
+      "status": "reviewed-equivalent",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Both exact original capacities (17 and 16), %.3f, 2023.0 and 2023.000 execute through the public Span<byte> formatter with a 32-byte sentinel buffer, terminator and untouched suffix checks. The unchanged source is compiled against the pinned native library and independently executed by the same NUnit owners.",
+      "requiredAssertions": [
+        "capacity-17",
+        "capacity-16"
+      ],
+      "currentOwners": [
+        {
+          "path": "tests/PumaDB.SqliteParityTests/Cases/M19SnprintfTests.cs",
+          "methods": [
+            "OriginalSnprintfFloatingBufferCapacitiesPreserveTheGoldenAndBounds"
+          ],
+          "capacities": [
+            17,
+            16
+          ],
+          "retainedAssertions": 2
+        }
+      ],
+      "remaining": []
+    }
+  ],
+  "summary": {
+    "candidateSources": 424,
+    "dispositions": {
+      "excluded-contract": 14,
+      "excluded-profile": 8,
+      "later": 48,
+      "recorded-evidence": 314,
+      "reviewed-equivalent": 40
+    },
+    "unaccountedSources": 0,
+    "passingAssertionsAdded": 0,
+    "skippedAssertionsAdded": 0
+  }
+}

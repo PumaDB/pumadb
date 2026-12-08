@@ -1,0 +1,2320 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "ext/rtree/rtree1.test",
+      "sourceSha256": "0d58c07b68cc4db024251ae608fcf14b38a8ea30cf887fc717a674a9f93a7e69",
+      "modernSourceSha256": "47b01cedaba432639ae11290ce061214889be9a7f638f2794f2a4ff984fb1fba",
+      "patches": [
+        {
+          "startLine": 555,
+          "old": [
+            "    do_test $testname.2 [list sql_uses_stmt db $sql] $uses"
+          ],
+          "replacement": [
+            "    do_test $testname.2 [list sqlite3_get_autocommit db] [expr {$mode eq \"ROLLBACK\" && $error!=0}]"
+          ]
+        }
+      ],
+      "review": "Retain all 25 conflict schedules, both occurrences of section 12.3, every exact error, complete post-conflict rows and integrity check. Native OP_Transaction statement-journal flags execute independently. Modern equivalents check the real transaction/autocommit boundary after each original failure or success; they do not fabricate a managed journal flag.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 298,
+          "sqlCalls": 367,
+          "assertionsSha256": "24690ee7e34efcfc5b273d631eb54de44a3a980b14af67cc0c352c236c8cc346",
+          "traceSha256": "1285cb27b0c72bb1d353339a0a50806fc8f45cdb6d47df35b9105368bd661e43",
+          "inputsSha256": "dcc69e9e9896e14a35f4f0be183ceab13d79729e8660da891308b8d75a700b17",
+          "countersSha256": "a849831c1a17d2cfb47f0be568ac2294ce5ed98642d87bb090643a1736c2478b",
+          "semanticsSha256": "ee05d8fe3715a2d09da90e757b7d81ffc77b590d307f8098bc68054cc0d9a4ec"
+        },
+        "Normal/native": {
+          "assertions": 298,
+          "sqlCalls": 342,
+          "assertionsSha256": "139be95853ee73da90027ebde85249f9267fca8426271b20b17f708c7ef8c904",
+          "traceSha256": "bb93096cd52be85c6591027e0eab0c0451f57ea9a16ef0d3d12c351e8ac48b6c",
+          "inputsSha256": "4feb5761b21ce4a06f1044f0bcc2677f0c892ccde7acceab99f5ee7ee27ee8da",
+          "countersSha256": "58876b177664ab651047f0cabbd1cd913bcb45795ddb6b4da8e57f5364d3c5e3",
+          "semanticsSha256": "c85155ae4a2645b8b909fec204e8b110182771c9caced72c7a3eb51a1b9bc39e"
+        },
+        "Normal/puma": {
+          "assertions": 298,
+          "sqlCalls": 342,
+          "assertionsSha256": "139be95853ee73da90027ebde85249f9267fca8426271b20b17f708c7ef8c904",
+          "traceSha256": "37e7b69a04039155de35c3b9eca7b960ea56fd682ca1d6c52aefd90b0c5d90fa",
+          "inputsSha256": "4feb5761b21ce4a06f1044f0bcc2677f0c892ccde7acceab99f5ee7ee27ee8da",
+          "countersSha256": "8cbdc6adbebee80ce5d33d5b9c4445d83ca00d991a7792b322b46ad832f477f4",
+          "semanticsSha256": "c85155ae4a2645b8b909fec204e8b110182771c9caced72c7a3eb51a1b9bc39e"
+        },
+        "Full/native": {
+          "assertions": 298,
+          "sqlCalls": 342,
+          "assertionsSha256": "139be95853ee73da90027ebde85249f9267fca8426271b20b17f708c7ef8c904",
+          "traceSha256": "498be08c8819663a1c975a1c699342e7c01e708b9a1a1f93482e55b9d026bfb6",
+          "inputsSha256": "d1a020d0614de12b03444787adeff9ad86875506e8be7e9ae0ed6697fc3bcab0",
+          "countersSha256": "58876b177664ab651047f0cabbd1cd913bcb45795ddb6b4da8e57f5364d3c5e3",
+          "semanticsSha256": "f4b989a88741554d27e5a16bd16af7da602a8b824b233c970cec04b8ce739341"
+        },
+        "Full/puma": {
+          "assertions": 298,
+          "sqlCalls": 342,
+          "assertionsSha256": "139be95853ee73da90027ebde85249f9267fca8426271b20b17f708c7ef8c904",
+          "traceSha256": "0cf526cafa4783ab8f3d7f0289472fb6e3920cffb1884239c468733e6163df35",
+          "inputsSha256": "d1a020d0614de12b03444787adeff9ad86875506e8be7e9ae0ed6697fc3bcab0",
+          "countersSha256": "8cbdc6adbebee80ce5d33d5b9c4445d83ca00d991a7792b322b46ad832f477f4",
+          "semanticsSha256": "f4b989a88741554d27e5a16bd16af7da602a8b824b233c970cec04b8ce739341"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree1.test/original/native/events.jsonl",
+          "sha256": "669ca7f106aa306123681cd25f81cbea7564cfeaf28807d1bb206b9c9fec140f"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree1.test/Normal/native/events.jsonl",
+          "sha256": "ca874136ff7476ad22e48f258d2f7c810927f879fb2a19a109f4043eee8d4a14"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree1.test/Normal/puma/events.jsonl",
+          "sha256": "14445eaa01434f65ddf7f20bb47a888021af936edd3fb56ae74adbc7b2f2642a"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree1.test/Full/native/events.jsonl",
+          "sha256": "04b44e8a3ef5d4af2882673ce32783c9d77b8363ed430aa88b5cb8c2c6be68cc"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree1.test/Full/puma/events.jsonl",
+          "sha256": "8c9f85d90331b21e90ec3be27e652b81ba9ab51d2ecca32e059707fa70621fe1"
+        }
+      },
+      "populationFile": "rtree-populations/rtree1-83be3bb223c8d682.json.gz",
+      "populationSha256": "83be3bb223c8d682776d64f67a7165074f23d5b6b284eafd335d63a4977aa3e7"
+    },
+    {
+      "path": "ext/rtree/rtree2.test",
+      "sourceSha256": "5e89c70ce675521e4ebd76435f6375c8bc711fa67a9280a0c5a2cfbf1408b57f",
+      "modernSourceSha256": "5e89c70ce675521e4ebd76435f6375c8bc711fa67a9280a0c5a2cfbf1408b57f",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 4050,
+          "sqlCalls": 142959,
+          "assertionsSha256": "6a2cd213bbcea83190e6f21376c536e0c0742e0b0333ee80c7cd40ed94ec4d1e",
+          "traceSha256": "e2a9154bb5c27dab47d2499d0fd947eabd4f4bc8c5ed9af5a6235963146bfd99",
+          "inputsSha256": "cc3f29c080ff0534d003afa71c7226cb08f599b43652c7381463b6ebcc507c21",
+          "countersSha256": "7c4da64f5834a9272db2a3a4e9080a6c62eac0229de123fc6d1bc02264a9747d",
+          "semanticsSha256": "9e9aed716a398029c7e773597629c9a8323c613201c3ad306c26288f81c1b971"
+        },
+        "Normal/native": {
+          "assertions": 4050,
+          "sqlCalls": 142959,
+          "assertionsSha256": "6a2cd213bbcea83190e6f21376c536e0c0742e0b0333ee80c7cd40ed94ec4d1e",
+          "traceSha256": "af8695f0e3945169473bf5615d9b3dcb19392a8fad8495c67e1df0b4bebd6038",
+          "inputsSha256": "7a2538510bff2ee0924df074fb3b424dadcd09f5aeaad5c6f798f1f9ffe55e34",
+          "countersSha256": "7c4da64f5834a9272db2a3a4e9080a6c62eac0229de123fc6d1bc02264a9747d",
+          "semanticsSha256": "688867c585268e04f631b9eb3e6a6e3b58cbaaefbae48ea970cfa7a25e1b8d24"
+        },
+        "Normal/puma": {
+          "assertions": 4050,
+          "sqlCalls": 142959,
+          "assertionsSha256": "6a2cd213bbcea83190e6f21376c536e0c0742e0b0333ee80c7cd40ed94ec4d1e",
+          "traceSha256": "87537ab2956c6cd3b1c8fa0395b38b89c05a9fd39d9a3bcd073374ea3112583c",
+          "inputsSha256": "7a2538510bff2ee0924df074fb3b424dadcd09f5aeaad5c6f798f1f9ffe55e34",
+          "countersSha256": "dd557744c07b4b65c8b74eeb64a80069a1e5a81b827ead5916df90844c447621",
+          "semanticsSha256": "688867c585268e04f631b9eb3e6a6e3b58cbaaefbae48ea970cfa7a25e1b8d24"
+        },
+        "Full/native": {
+          "assertions": 4050,
+          "sqlCalls": 142959,
+          "assertionsSha256": "6a2cd213bbcea83190e6f21376c536e0c0742e0b0333ee80c7cd40ed94ec4d1e",
+          "traceSha256": "4bda64a202668d0b38d0f90d2bcec29136303fcf4acba56d5cf35542615d844f",
+          "inputsSha256": "e94dac6f4bf4f20470821a9bb41a2c874c3ea2531f280809a873e21a468908a9",
+          "countersSha256": "7c4da64f5834a9272db2a3a4e9080a6c62eac0229de123fc6d1bc02264a9747d",
+          "semanticsSha256": "6b89d6e02deeab32acc407bb9698c05bccb2d1b43603b02a3e1c8ba74ac6f88d"
+        },
+        "Full/puma": {
+          "assertions": 4050,
+          "sqlCalls": 142959,
+          "assertionsSha256": "6a2cd213bbcea83190e6f21376c536e0c0742e0b0333ee80c7cd40ed94ec4d1e",
+          "traceSha256": "ebf351568395aa3d75380d698627d0bf2ad0a52b055cbec826e843d33822676b",
+          "inputsSha256": "e94dac6f4bf4f20470821a9bb41a2c874c3ea2531f280809a873e21a468908a9",
+          "countersSha256": "dd557744c07b4b65c8b74eeb64a80069a1e5a81b827ead5916df90844c447621",
+          "semanticsSha256": "6b89d6e02deeab32acc407bb9698c05bccb2d1b43603b02a3e1c8ba74ac6f88d"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree2.test/original/native/events.jsonl",
+          "sha256": "ab5bab0a33fcb3360ff5b9d758807f287e2636581eaad0e80c9ace4555281b6a"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree2.test/Normal/native/events.jsonl",
+          "sha256": "f9b2d15489ca699c65771ae234c7f3da09255acaa4b6df5e2c8285fae5ab832b"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree2.test/Normal/puma/events.jsonl",
+          "sha256": "d9db12bcf931076d7f2cd5c3ddebcfea815a8ad4323f65c7bfc6a55dea94fa9b"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree2.test/Full/native/events.jsonl",
+          "sha256": "983c5b6a50231a9e30c654ca99d0a2bb5f6d26e3da623d9bfce5ecdbf28802eb"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree2.test/Full/puma/events.jsonl",
+          "sha256": "f4d2dd89c1f2741b804224e9d435f40a362b19b894e2cf9fee2ccb42677a953a"
+        }
+      },
+      "populationFile": "rtree-populations/rtree2-feae4b4829d67733.json.gz",
+      "populationSha256": "feae4b4829d677330a8479727a7fe5d176f9ca80d4620acd90b25b53019e5937"
+    },
+    {
+      "path": "ext/rtree/rtree4.test",
+      "sourceSha256": "b530c36e37f6460dc8faa73253a1fac2144771b75fe393ff9b95df2655bdb048",
+      "modernSourceSha256": "b530c36e37f6460dc8faa73253a1fac2144771b75fe393ff9b95df2655bdb048",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 112470,
+          "sqlCalls": 224941,
+          "assertionsSha256": "02478d94152d6170ff9f66f706bf9350a64a4950fd296fe82c50099b3631d767",
+          "traceSha256": "a8ac6e9d4c998e739bde386f7606aa2f7854176f0410e85eac106b8d2c5fdfd5",
+          "inputsSha256": "235adb5d78ea354c470b31ed58a8cbad115d97e87e41624af5d36b3913890b70",
+          "countersSha256": "e087b8fb3a47a42a378d4fdbcae49502ba3272c47c6810ddf7f8bbad76d71dd7",
+          "semanticsSha256": "849eb35c28025fc5f61353d34a7f0eae2a39c187b3eacfae4ca6ee4192eb8d91"
+        },
+        "Normal/native": {
+          "assertions": 112470,
+          "sqlCalls": 224941,
+          "assertionsSha256": "02478d94152d6170ff9f66f706bf9350a64a4950fd296fe82c50099b3631d767",
+          "traceSha256": "1cc73ce7b74e1a01acc169eb3214e27daf889a985a29e1fb53a91e5fb63037e1",
+          "inputsSha256": "9a29e395aa9c1906978ce8ab891727a04834a39d1bbbd5e6a39dc7a9921b8607",
+          "countersSha256": "e087b8fb3a47a42a378d4fdbcae49502ba3272c47c6810ddf7f8bbad76d71dd7",
+          "semanticsSha256": "74a4104a297dc29ac5fb4adfddbc1398fe8687a8be550417dcca6d5f238ed130"
+        },
+        "Normal/puma": {
+          "assertions": 112470,
+          "sqlCalls": 224941,
+          "assertionsSha256": "02478d94152d6170ff9f66f706bf9350a64a4950fd296fe82c50099b3631d767",
+          "traceSha256": "76d7c82d2e577ff7456e01e90d1a33fe21376e0c3f64661b57a431e97167342d",
+          "inputsSha256": "9a29e395aa9c1906978ce8ab891727a04834a39d1bbbd5e6a39dc7a9921b8607",
+          "countersSha256": "615777b6c67d29ad08ae76955cbdbd322e75ac32d732f2d3ce3596d050baf709",
+          "semanticsSha256": "74a4104a297dc29ac5fb4adfddbc1398fe8687a8be550417dcca6d5f238ed130"
+        },
+        "Full/native": {
+          "assertions": 112470,
+          "sqlCalls": 224941,
+          "assertionsSha256": "02478d94152d6170ff9f66f706bf9350a64a4950fd296fe82c50099b3631d767",
+          "traceSha256": "9e313bd2b4c9678e1e14b824fb8dc68565e561acac2241e2ba1b458b98a9b39b",
+          "inputsSha256": "1a812f217c8ea3c1d98f25ad1068416dcac6bf9d0f60001919e797ca455610fa",
+          "countersSha256": "e087b8fb3a47a42a378d4fdbcae49502ba3272c47c6810ddf7f8bbad76d71dd7",
+          "semanticsSha256": "aa53790f62d535792e5393e5ed7557a7ecc22488872cf47078aee5b1e79db97a"
+        },
+        "Full/puma": {
+          "assertions": 112470,
+          "sqlCalls": 224941,
+          "assertionsSha256": "02478d94152d6170ff9f66f706bf9350a64a4950fd296fe82c50099b3631d767",
+          "traceSha256": "4950433a2b0546555e626db54934eeeeb31a0b973d7e64d128f5ae65f68ff196",
+          "inputsSha256": "1a812f217c8ea3c1d98f25ad1068416dcac6bf9d0f60001919e797ca455610fa",
+          "countersSha256": "615777b6c67d29ad08ae76955cbdbd322e75ac32d732f2d3ce3596d050baf709",
+          "semanticsSha256": "aa53790f62d535792e5393e5ed7557a7ecc22488872cf47078aee5b1e79db97a"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree4.test/original/native/events.jsonl",
+          "sha256": "3348ccb1ade0e798ccf6718a3f9ff5e119c548ff6af9729f37048fadd15c1451"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree4.test/Normal/native/events.jsonl",
+          "sha256": "a0d1b18dbc2ee7fbfa3a66b3af2314ae6d817a7b1cff689aa8cf41b5c817582c"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree4.test/Normal/puma/events.jsonl",
+          "sha256": "85636fc6e65e34b3a9ff68b76c22d0a32dc24b6f97f8b1d1ea9f69186e38f869"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree4.test/Full/native/events.jsonl",
+          "sha256": "cf0b3d45ca5f69e52d19915d892a9d8282391f785d560f045df8d5cc1d5fc95f"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree4.test/Full/puma/events.jsonl",
+          "sha256": "53da30adcf1ac1a1c47bcf8abad7758d97b19d2f61da00fc38b6c048bc242fca"
+        }
+      },
+      "populationFile": "rtree-populations/rtree4-8514aaa0ff2e0ca6.json.gz",
+      "populationSha256": "8514aaa0ff2e0ca6351c96db0e1f3ace508be7ccc935722a494b86a329dd6f1d"
+    },
+    {
+      "path": "ext/rtree/rtree5.test",
+      "sourceSha256": "b553b3af36e8d9c9da146cfdcab8bf43d2964792ef4399cc8aaaefba4b7c792d",
+      "modernSourceSha256": "b553b3af36e8d9c9da146cfdcab8bf43d2964792ef4399cc8aaaefba4b7c792d",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 16,
+          "sqlCalls": 17,
+          "assertionsSha256": "a1228da87c0cfc2404a5af3ac2a357cb553b4c7b42a66d325bca794751bdf65a",
+          "traceSha256": "2b0db41d02a39ecdde47ff77d196f2ad32a5c11237848d58272884bfae793b0a",
+          "inputsSha256": "aa0312994276041f7e0671abdf8a2376e32a35a773b71119307799034aaca4ac",
+          "countersSha256": "9c7db1857041f1815bc6e3f879d280db3adc1e73491799b71e6f19c89ab65b1e",
+          "semanticsSha256": "836fdf7a59e4e232754121844cc28de850bb0cbd804812f32dbce63abc4cfc30"
+        },
+        "Normal/native": {
+          "assertions": 16,
+          "sqlCalls": 17,
+          "assertionsSha256": "a1228da87c0cfc2404a5af3ac2a357cb553b4c7b42a66d325bca794751bdf65a",
+          "traceSha256": "7b9982b9a316cdf5114972dc6142f49acb385e9d853f94446f3d775f9de0c984",
+          "inputsSha256": "cc1f2a088721be50d077c10b553e340cf7c3cc5704e2f5d1e39881b00f59d174",
+          "countersSha256": "9c7db1857041f1815bc6e3f879d280db3adc1e73491799b71e6f19c89ab65b1e",
+          "semanticsSha256": "ca3d1a692c63d5c25263aa1a85b63407d86d7e2339c2f26334b339f8afc4c318"
+        },
+        "Normal/puma": {
+          "assertions": 16,
+          "sqlCalls": 17,
+          "assertionsSha256": "a1228da87c0cfc2404a5af3ac2a357cb553b4c7b42a66d325bca794751bdf65a",
+          "traceSha256": "59c94b761484451547762ca368fe06ceedbe000b3c9e116fae6808a380cc613c",
+          "inputsSha256": "cc1f2a088721be50d077c10b553e340cf7c3cc5704e2f5d1e39881b00f59d174",
+          "countersSha256": "9c7db1857041f1815bc6e3f879d280db3adc1e73491799b71e6f19c89ab65b1e",
+          "semanticsSha256": "ca3d1a692c63d5c25263aa1a85b63407d86d7e2339c2f26334b339f8afc4c318"
+        },
+        "Full/native": {
+          "assertions": 16,
+          "sqlCalls": 17,
+          "assertionsSha256": "a1228da87c0cfc2404a5af3ac2a357cb553b4c7b42a66d325bca794751bdf65a",
+          "traceSha256": "421f9b42272338822911f40adb8ca80ce7969a0712de1b362e6e3f218d11096f",
+          "inputsSha256": "da4dbbea2cea884803a55fde2838db661e2b0c22148fcc24691af9766e517e8c",
+          "countersSha256": "9c7db1857041f1815bc6e3f879d280db3adc1e73491799b71e6f19c89ab65b1e",
+          "semanticsSha256": "07c44be963dfbece056e184a98728b75e852987a84444175d43b6b9a6c1e648c"
+        },
+        "Full/puma": {
+          "assertions": 16,
+          "sqlCalls": 17,
+          "assertionsSha256": "a1228da87c0cfc2404a5af3ac2a357cb553b4c7b42a66d325bca794751bdf65a",
+          "traceSha256": "8af07ca3e4c3a04e5f90cfdb73adbd0f8b927846e67768e30b876c84e6fc98fa",
+          "inputsSha256": "da4dbbea2cea884803a55fde2838db661e2b0c22148fcc24691af9766e517e8c",
+          "countersSha256": "9c7db1857041f1815bc6e3f879d280db3adc1e73491799b71e6f19c89ab65b1e",
+          "semanticsSha256": "07c44be963dfbece056e184a98728b75e852987a84444175d43b6b9a6c1e648c"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree5.test/original/native/events.jsonl",
+          "sha256": "7e4c9fe1330ff9be85b54612e0168892a05ff3c2c41595baec6fa4be8399aa95"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree5.test/Normal/native/events.jsonl",
+          "sha256": "e24b3a82551a94a641e3d430197b5a8fac6701bf6f328958c680c85b404e0aad"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree5.test/Normal/puma/events.jsonl",
+          "sha256": "914f44af2e71344ba7c5bb3361c3e0be3550ff35755080650039cc6bb58fc712"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree5.test/Full/native/events.jsonl",
+          "sha256": "172c87bd1ce87c337c1ff102739b6d5f0ed227716d823fe5d78795e41cbfca08"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree5.test/Full/puma/events.jsonl",
+          "sha256": "b99d8c3e7048a0d3a28ba640d5c6d6da72714d7ac684208d1c065868f7460f66"
+        }
+      },
+      "populationFile": "rtree-populations/rtree5-6574de5682b3532e.json.gz",
+      "populationSha256": "6574de5682b3532effc86813022700a7b3c9c919b01897e1ae9ece7a379f092a"
+    },
+    {
+      "path": "ext/rtree/rtree6.test",
+      "sourceSha256": "5bf9837a9acfddb9dc89ba8a20e6cc360ae670f2d5a5f4f0bbf21ab93882ec32",
+      "modernSourceSha256": "8c5478eb611a616a4d9c1d7c7660f7adb0bdc056f27e7ec8791a393face38362",
+      "patches": [
+        {
+          "startLine": 18,
+          "old": [],
+          "replacement": [
+            "",
+            "# Compare constraint meaning rather than the private idxStr encoding. Preserve",
+            "# join order, access kind and every coordinate/operator, including duplicates.",
+            "proc m19_rtree_detail {detail} {",
+            "  if {[regexp {VIRTUAL TABLE INDEX ([0-9]+):([^ ]*)} $detail all number terms]} {",
+            "    set converted {}",
+            "    if {$number==1 && $terms eq \"\"} {set converted {id}}",
+            "    if {$number==0 && $terms ne \"\"} {",
+            "      foreach term [split $terms ,] {",
+            "        lassign [split $term :] column op",
+            "        if {$column<=0 && $op==0} {lappend converted id; continue}",
+            "        set letters {A E D C B}",
+            "        if {$column<1 || $op<0 || $op>4} {error \"Unexpected RTREE plan: $detail\"}",
+            "        lappend converted \"[lindex $letters $op][expr {$column-1}]\"",
+            "      }",
+            "    } elseif {$terms ne \"\"} {",
+            "      set converted [regexp -all -inline {[A-E][0-9]} $terms]",
+            "      if {[join $converted \"\"] ne $terms} {error \"Unexpected native RTREE plan: $detail\"}",
+            "    }",
+            "    set normalized \"VIRTUAL TABLE CONSTRAINTS [join [lsort -unique $converted] ,]\"",
+            "    set detail [string map [list $all $normalized] $detail]",
+            "  }",
+            "  return $detail",
+            "}",
+            "proc m19_rtree_graph {graph} {",
+            "  set result {}",
+            "  foreach line [split $graph \\n] {",
+            "    set line [string trim $line \" \\t|`-\"]",
+            "    if {$line eq \"\" || $line eq \"QUERY PLAN\" || [string match {BLOOM FILTER *} $line]} continue",
+            "    lappend result [m19_rtree_detail $line]",
+            "  }",
+            "  return $result",
+            "}",
+            "proc m19_rtree_plan {name sql expected} {",
+            "  set actual [m19_rtree_graph [query_plan_graph $sql]]",
+            "  set expected [m19_rtree_graph $expected]",
+            "  if {$actual eq $expected} {return 1}",
+            "  # Reviewed cost alternatives still execute their complete populated SQL",
+            "  # companions. CROSS/LEFT boundaries and available constraints stay strict.",
+            "  set alternatives [dict create \\",
+            "    rtree6.2.4.2 {{SCAN t1 VIRTUAL TABLE CONSTRAINTS C0,E1} {SCAN t2}} \\",
+            "    rtreeC-5.2 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SEARCH t1 USING INDEX sqlite_autoindex_t1_1 (x=?)}} \\",
+            "    rtreeC-5.6 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SEARCH t1 USING INDEX sqlite_autoindex_t1_1 (x=?)}} \\",
+            "    rtreeC-5.8 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SEARCH t1 USING INDEX sqlite_autoindex_t1_1 (x=?)}} \\",
+            "    rtreeC-7.2.1 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SCAN xdir} {SCAN ydir LEFT-JOIN}} \\",
+            "    rtreeC-7.4.1 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SCAN xdir} {SCAN ydir}}]",
+            "  if {[dict exists $alternatives $name] && $actual eq [dict get $alternatives $name]} {return 1}",
+            "  error \"RTREE access plan changed: $actual; expected $expected\"",
+            "}",
+            "rename do_eqp_test m19_rtree_native_eqp",
+            "proc do_eqp_test {name sql expected} {",
+            "  fix_testname name",
+            "  uplevel 1 [list do_test $name [list m19_rtree_plan $name $sql $expected] 1]",
+            "}",
+            "proc m19_rtree_strategy {sql} {",
+            "  set ret {}",
+            "  db eval \"EXPLAIN QUERY PLAN $sql\" a {",
+            "    if {[regexp {VIRTUAL TABLE CONSTRAINTS (.*)} [m19_rtree_detail $a(detail)] all terms]} {",
+            "      lappend ret [join [split $terms ,] \"\"]",
+            "    }",
+            "  }",
+            "  return $ret",
+            "}",
+            ""
+          ]
+        },
+        {
+          "startLine": 34,
+          "old": [
+            "proc rtree_strategy {sql} {",
+            "  set ret [list]",
+            "  db eval \"explain $sql\" a {",
+            "    if {$a(opcode) eq \"VFilter\"} {",
+            "      lappend ret $a(p4)",
+            "    }",
+            "  }",
+            "  set ret",
+            "}"
+          ],
+          "replacement": [
+            "proc rtree_strategy {sql} {m19_rtree_strategy $sql}"
+          ]
+        },
+        {
+          "startLine": 147,
+          "old": [
+            "} {E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0}"
+          ],
+          "replacement": [
+            "} {E0}"
+          ]
+        },
+        {
+          "startLine": 158,
+          "old": [
+            "} {E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0E0}"
+          ],
+          "replacement": [
+            "} {E0}"
+          ]
+        }
+      ],
+      "review": "Retain every original query and data population. Compare actual EQP coordinate/operator sets, join order and access paths through a reviewed private-idxStr translation. Duplicate > constraints have one semantic set; the complete 24/35-term SQL and final rejecting tail are retained. Six explicit cost alternatives retain actual native originals and populated result companions; native Bloom opcode text is not a managed contract. BETWEEN bound commutation is fixed in production and required by the inner and forced CROSS join plans.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 19,
+          "sqlCalls": 21,
+          "assertionsSha256": "3dc2b4f5549e2200d11788c25eec204c92544af9bcc7974ccc047d1d533d6f5f",
+          "traceSha256": "ebf0eecbe7206ad55ade14e6a612dc126938d7d029912f06f7f69c3b556b8b69",
+          "inputsSha256": "3d7e148732bf2ad9c909bf054213346a734ac2496db9c454fd6692cdbf2c22ae",
+          "countersSha256": "a1f1a12aeb41fa62ee913f682557adf2c6bd2585d985be9ec8370e9d74f95e7c",
+          "semanticsSha256": "b5f3834ef824224e33850a6f9699f9783ac0d6fb880139e4ce1f77c06a44868d"
+        },
+        "Normal/native": {
+          "assertions": 19,
+          "sqlCalls": 21,
+          "assertionsSha256": "f1ba7a9433c9cb6578cceeee1d517d247c304ab4a72d1727d64ba68a3f6709c1",
+          "traceSha256": "877f5a6d79c2c231cdbda74b84833c51f25e5a890131232ad6fce6d36bb0f69d",
+          "inputsSha256": "5df1869c3f502d5e3ad6ebbebf831a563e2888707da4361d9b081ba4eb95e577",
+          "countersSha256": "7c7b8d9dc1e741f4bfda362c93de8e5348d19a50173109baf98061e44538893d",
+          "semanticsSha256": "de810f70f940fd7205d055fbcf87f751cfb5d3a19015a498805d6e1542c0cbff"
+        },
+        "Normal/puma": {
+          "assertions": 19,
+          "sqlCalls": 21,
+          "assertionsSha256": "f1ba7a9433c9cb6578cceeee1d517d247c304ab4a72d1727d64ba68a3f6709c1",
+          "traceSha256": "5bc76b72512b36d759279b8c47ea921784889f0b6ffda89c42638d6e4aab56c5",
+          "inputsSha256": "5df1869c3f502d5e3ad6ebbebf831a563e2888707da4361d9b081ba4eb95e577",
+          "countersSha256": "23dd2cc0057b33bcb7c7cfa8c65ca2ad9945eff089b449d36c3a41ed39d697f7",
+          "semanticsSha256": "de810f70f940fd7205d055fbcf87f751cfb5d3a19015a498805d6e1542c0cbff"
+        },
+        "Full/native": {
+          "assertions": 19,
+          "sqlCalls": 21,
+          "assertionsSha256": "f1ba7a9433c9cb6578cceeee1d517d247c304ab4a72d1727d64ba68a3f6709c1",
+          "traceSha256": "2e39d5186bf3b591bea8095bd7f3c7954c2bc28cf0af91b3ae73a937d50b92d0",
+          "inputsSha256": "f166e65a69316e35e323ec17307dea0810984b773bd5e003aa440ad8b4212b44",
+          "countersSha256": "7c7b8d9dc1e741f4bfda362c93de8e5348d19a50173109baf98061e44538893d",
+          "semanticsSha256": "d093baa431a336fc3015b67bb06a21a3f219cb77378a63d0db5ac26f268ffe48"
+        },
+        "Full/puma": {
+          "assertions": 19,
+          "sqlCalls": 21,
+          "assertionsSha256": "f1ba7a9433c9cb6578cceeee1d517d247c304ab4a72d1727d64ba68a3f6709c1",
+          "traceSha256": "e3a0e70f980bab752125f8a147f9801b9ef708982f35032eb5344a150a0a7acb",
+          "inputsSha256": "f166e65a69316e35e323ec17307dea0810984b773bd5e003aa440ad8b4212b44",
+          "countersSha256": "23dd2cc0057b33bcb7c7cfa8c65ca2ad9945eff089b449d36c3a41ed39d697f7",
+          "semanticsSha256": "d093baa431a336fc3015b67bb06a21a3f219cb77378a63d0db5ac26f268ffe48"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree6.test/original/native/events.jsonl",
+          "sha256": "37bfef0cac4fc9505719ddea277a0e9f1c58522b5db8c63fb689bb8869ab2d38"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree6.test/Normal/native/events.jsonl",
+          "sha256": "6cbb51d06e2259a40110ef0d3c9fb231e65bead578810bc63246421731eb23c6"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree6.test/Normal/puma/events.jsonl",
+          "sha256": "6b0d7acdab6673825b1458de0190675887a2fa62120b8aea9ab435294b794207"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree6.test/Full/native/events.jsonl",
+          "sha256": "059d6cfa87c83850f09db96fd863cc8df0fc48de8674b8b728d0fb0b66f72dd0"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree6.test/Full/puma/events.jsonl",
+          "sha256": "549e48ef5da68f18f55d017967bf1decec9bc1bb1588b14e8dfc4d634513a7a7"
+        }
+      },
+      "populationFile": "rtree-populations/rtree6-ba653dafa215bc73.json.gz",
+      "populationSha256": "ba653dafa215bc73bd76d8ecc46a94e6ae2f67636880b4db698d7e27186bc9b6"
+    },
+    {
+      "path": "ext/rtree/rtree7.test",
+      "sourceSha256": "01619de116f2ed0b7ca5969805c4d466f3effc0c05113da1a3f087ca3c6f4aa7",
+      "modernSourceSha256": "01619de116f2ed0b7ca5969805c4d466f3effc0c05113da1a3f087ca3c6f4aa7",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 7,
+          "sqlCalls": 58,
+          "assertionsSha256": "4d53c29cd2b7a560e7dbe9e52140b0d2c8feacc4b9a7605bd9085758c90c2d87",
+          "traceSha256": "5585d8f68c4ac6b7527a5d38a3e913f1d55dc7193fe1e9307d9ec4d9b88af025",
+          "inputsSha256": "f564edd26850e09f94c020a5e57693f2e9ef8c099861403c7c77f1414905123d",
+          "countersSha256": "124c969d90e19b8502f497fa676bd780dc1ebecf1264134749e5243fbf775b92",
+          "semanticsSha256": "922d562e056a0ddb47137a32d1433ae5e77f043c2275ac002493907981258089"
+        },
+        "Normal/native": {
+          "assertions": 7,
+          "sqlCalls": 58,
+          "assertionsSha256": "4d53c29cd2b7a560e7dbe9e52140b0d2c8feacc4b9a7605bd9085758c90c2d87",
+          "traceSha256": "731d9d872f57bdc8e385a37b74c655faed5f067610ff05701626897bc912b7ee",
+          "inputsSha256": "3fbf7a7b4dafd8f7fcba04a15697335dac7920fabb5a593c1f782fae7a5d7451",
+          "countersSha256": "124c969d90e19b8502f497fa676bd780dc1ebecf1264134749e5243fbf775b92",
+          "semanticsSha256": "47e9b2f3510a440b323ff8dfeb47c487029e7060ece042fdad2368705f16a3a6"
+        },
+        "Normal/puma": {
+          "assertions": 7,
+          "sqlCalls": 58,
+          "assertionsSha256": "4d53c29cd2b7a560e7dbe9e52140b0d2c8feacc4b9a7605bd9085758c90c2d87",
+          "traceSha256": "112f08d7cfdd4ebb313b73e11d2c6a46ed9f75601adb55dab9b7ae64292be123",
+          "inputsSha256": "3fbf7a7b4dafd8f7fcba04a15697335dac7920fabb5a593c1f782fae7a5d7451",
+          "countersSha256": "124c969d90e19b8502f497fa676bd780dc1ebecf1264134749e5243fbf775b92",
+          "semanticsSha256": "47e9b2f3510a440b323ff8dfeb47c487029e7060ece042fdad2368705f16a3a6"
+        },
+        "Full/native": {
+          "assertions": 7,
+          "sqlCalls": 58,
+          "assertionsSha256": "4d53c29cd2b7a560e7dbe9e52140b0d2c8feacc4b9a7605bd9085758c90c2d87",
+          "traceSha256": "a95ee4a232650e8d2fa2642652262b82431b3028a96756191cc13754cf7819b6",
+          "inputsSha256": "197cbe9ec853c35e4291a73194f925e110fe97d88d96ce0de5251b7cc6a0c4f6",
+          "countersSha256": "124c969d90e19b8502f497fa676bd780dc1ebecf1264134749e5243fbf775b92",
+          "semanticsSha256": "01e3092dce9e5d13e9db3ee1e427fbdd5276dd2010eb0f3e9505e277d2b951b2"
+        },
+        "Full/puma": {
+          "assertions": 7,
+          "sqlCalls": 58,
+          "assertionsSha256": "4d53c29cd2b7a560e7dbe9e52140b0d2c8feacc4b9a7605bd9085758c90c2d87",
+          "traceSha256": "6c687f1d5d0c32f39537187d4298bf65ec700eaabeced89ab39a101075173df0",
+          "inputsSha256": "197cbe9ec853c35e4291a73194f925e110fe97d88d96ce0de5251b7cc6a0c4f6",
+          "countersSha256": "124c969d90e19b8502f497fa676bd780dc1ebecf1264134749e5243fbf775b92",
+          "semanticsSha256": "01e3092dce9e5d13e9db3ee1e427fbdd5276dd2010eb0f3e9505e277d2b951b2"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree7.test/original/native/events.jsonl",
+          "sha256": "0014f4df520f46d43bd0226864007015adc8ea9e87730515501eb947849b349a"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree7.test/Normal/native/events.jsonl",
+          "sha256": "b266ab2f68e755022e65b63837e68a24b099de40386d9153864b1b7e0029171f"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree7.test/Normal/puma/events.jsonl",
+          "sha256": "fd4564df75b3bea1384197ed8ccf994f9551ad63458510d52581ab5d01a11d86"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree7.test/Full/native/events.jsonl",
+          "sha256": "a1d48c76f059583c76bd4ec55f98e9b1b4a4682640c56bc113c1a79c9f8c74ec"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree7.test/Full/puma/events.jsonl",
+          "sha256": "a9ce16d893d161735b2a613e1183ab9b64d9cb75f5b4bb2f03f8b67f7e793ece"
+        }
+      },
+      "populationFile": "rtree-populations/rtree7-f57a3f258ef1962b.json.gz",
+      "populationSha256": "f57a3f258ef1962bb607259b3b694af8ff420f475f7f510629ce15e1b3b816b2"
+    },
+    {
+      "path": "ext/rtree/rtree8.test",
+      "sourceSha256": "e9a5c35e4b59a3ab2b95ea826c49c6349a2cabf4a20bcc38f0d5449ef18af401",
+      "modernSourceSha256": "e9a5c35e4b59a3ab2b95ea826c49c6349a2cabf4a20bcc38f0d5449ef18af401",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 82,
+          "sqlCalls": 2539,
+          "assertionsSha256": "48ff7f9aadbb19ba8df52a795c5ebabe6086dd931931f8d4c251c0638b30e628",
+          "traceSha256": "98203a8d5c7b4a62fc223a44992968029ce94be8e5f10e3e97e4e349060a8810",
+          "inputsSha256": "fed6c1a2c18b688306e18bf67ef0c2564bf6cba34717a579afe61fde184189f3",
+          "countersSha256": "da87679dc8fc6339159cef9a80d05a0aebe1708c3664457756a5ae099ee04031",
+          "semanticsSha256": "28bd7d4ef806e4c2b98c2e36c163ff75f63a0b0a8da68cc70416a3016f803feb"
+        },
+        "Normal/native": {
+          "assertions": 82,
+          "sqlCalls": 2539,
+          "assertionsSha256": "48ff7f9aadbb19ba8df52a795c5ebabe6086dd931931f8d4c251c0638b30e628",
+          "traceSha256": "6a62022d9f03150c11a77766623b494781b0d8ca0f265087c4bfe361e4ca050c",
+          "inputsSha256": "c81a33059fc77b27a5d33a811c52c2a4f7c5cc47bcd7218a5a16d9c4a9302d52",
+          "countersSha256": "da87679dc8fc6339159cef9a80d05a0aebe1708c3664457756a5ae099ee04031",
+          "semanticsSha256": "bfa3d72a24df039ddf573c514699995b8f8453eed90d9cdc7ca310327abb46e6"
+        },
+        "Normal/puma": {
+          "assertions": 82,
+          "sqlCalls": 2539,
+          "assertionsSha256": "48ff7f9aadbb19ba8df52a795c5ebabe6086dd931931f8d4c251c0638b30e628",
+          "traceSha256": "33676a0bbcdb6bbfc6d0e4a0013290179c9d22ee25093dd50d874cebacc63366",
+          "inputsSha256": "c81a33059fc77b27a5d33a811c52c2a4f7c5cc47bcd7218a5a16d9c4a9302d52",
+          "countersSha256": "356c6058b5c0f844abb568846bfd8f577ff8bcfa3b501dd1e8259928ae2d6c2c",
+          "semanticsSha256": "bfa3d72a24df039ddf573c514699995b8f8453eed90d9cdc7ca310327abb46e6"
+        },
+        "Full/native": {
+          "assertions": 82,
+          "sqlCalls": 2539,
+          "assertionsSha256": "48ff7f9aadbb19ba8df52a795c5ebabe6086dd931931f8d4c251c0638b30e628",
+          "traceSha256": "3a9ccc33fe12e8e77fd2e6aca19b57aa4f2a66a3077476bd02f32f70c4ea5db7",
+          "inputsSha256": "152dd814b637c280a2d7ab21ee388cd76ae9475b53dfe450b86be8fec3c16115",
+          "countersSha256": "da87679dc8fc6339159cef9a80d05a0aebe1708c3664457756a5ae099ee04031",
+          "semanticsSha256": "98bc025ebda87486e9a83d8669d3e1361551ad3be8211c46802859b1a1228520"
+        },
+        "Full/puma": {
+          "assertions": 82,
+          "sqlCalls": 2539,
+          "assertionsSha256": "48ff7f9aadbb19ba8df52a795c5ebabe6086dd931931f8d4c251c0638b30e628",
+          "traceSha256": "6f1f1ec235bf666c42d6496f6224348dca3b72f0f0280581dbe1f063b5408bef",
+          "inputsSha256": "152dd814b637c280a2d7ab21ee388cd76ae9475b53dfe450b86be8fec3c16115",
+          "countersSha256": "356c6058b5c0f844abb568846bfd8f577ff8bcfa3b501dd1e8259928ae2d6c2c",
+          "semanticsSha256": "98bc025ebda87486e9a83d8669d3e1361551ad3be8211c46802859b1a1228520"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree8.test/original/native/events.jsonl",
+          "sha256": "b502be468461b6a652288d0a31a84bd5310d1e6a6ab47b00a94232b6ebb66984"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree8.test/Normal/native/events.jsonl",
+          "sha256": "de626a0409d6d34d5e91f8e46f2a7106778ddf86f79da5c9496a1dc7bc978949"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree8.test/Normal/puma/events.jsonl",
+          "sha256": "fef62a7a799fa0920614107453e1763ef044416b5eab302cb47b70c0a54375c5"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree8.test/Full/native/events.jsonl",
+          "sha256": "4391d22a2f6f8c8946d7fa3d1ae98b9dc0baf9efe1d4c06e34cfa81b97d4d0c2"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree8.test/Full/puma/events.jsonl",
+          "sha256": "1d2cbf5bcc166894c96465a72a40c43ac149f2b679080c46a974800248addebc"
+        }
+      },
+      "populationFile": "rtree-populations/rtree8-3c65faf80a349d77.json.gz",
+      "populationSha256": "3c65faf80a349d7734a67ba55f4264962ce8d531528156c32f00f5066d0ee48b"
+    },
+    {
+      "path": "ext/rtree/rtree9.test",
+      "sourceSha256": "cdd7ca8c2b3e72feef1e75240e05fe56723a39ea99917df80e9df47d8c70ec4a",
+      "modernSourceSha256": "cdd7ca8c2b3e72feef1e75240e05fe56723a39ea99917df80e9df47d8c70ec4a",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 119,
+          "sqlCalls": 2120,
+          "assertionsSha256": "7591024ac1d1788054fc1fec979afd9bf4057b72f083588263161b78a7e5cfb3",
+          "traceSha256": "aeb5c81d02b74a015e88866f011651e0040c6a6e92eb98ff3f32cdf0576c34bd",
+          "inputsSha256": "756e0387536a47de8b47b9319e2a9b4f5886e63552c2748233abbe9248c802bb",
+          "countersSha256": "c13da265f3700a974f0bac63a14f2fe490e34458f88f5ce7ce88ea2dd2fff7c9",
+          "semanticsSha256": "2ce8b00f1cfdab6c831f91c0a37d45001b9029ab34af38242855a92b46421491"
+        },
+        "Normal/native": {
+          "assertions": 119,
+          "sqlCalls": 2120,
+          "assertionsSha256": "7591024ac1d1788054fc1fec979afd9bf4057b72f083588263161b78a7e5cfb3",
+          "traceSha256": "33edb9288882f1a05ea0dadc30ca402b6cff9f0f9ffd7fe6dfa978154a0e3aae",
+          "inputsSha256": "81edc4e30f069fae538174b39d264acad954bb4941821db31343ab3e6ae3583c",
+          "countersSha256": "c13da265f3700a974f0bac63a14f2fe490e34458f88f5ce7ce88ea2dd2fff7c9",
+          "semanticsSha256": "48dae6579b9691f4466bdcfcc7878ae403d61566996528ca7a1985fe23a8717d"
+        },
+        "Normal/puma": {
+          "assertions": 119,
+          "sqlCalls": 2120,
+          "assertionsSha256": "7591024ac1d1788054fc1fec979afd9bf4057b72f083588263161b78a7e5cfb3",
+          "traceSha256": "0ac4c0a74b8040776e742178d854157b948190b85eaa455a18b86146d91108d5",
+          "inputsSha256": "81edc4e30f069fae538174b39d264acad954bb4941821db31343ab3e6ae3583c",
+          "countersSha256": "29b0131c502b36d5f54b8090e82f437a2cf9cecf8a3cad640a1ab0e6450d9655",
+          "semanticsSha256": "48dae6579b9691f4466bdcfcc7878ae403d61566996528ca7a1985fe23a8717d"
+        },
+        "Full/native": {
+          "assertions": 119,
+          "sqlCalls": 2120,
+          "assertionsSha256": "7591024ac1d1788054fc1fec979afd9bf4057b72f083588263161b78a7e5cfb3",
+          "traceSha256": "719145599dc07eec3ce39b698a0f58ff9bd2f963384a2ee615f1d8bbb477ac80",
+          "inputsSha256": "ce3a1ad640136cc66c9a12e814d6e9279e62c5a30c490dee253c3182debfbbe9",
+          "countersSha256": "c13da265f3700a974f0bac63a14f2fe490e34458f88f5ce7ce88ea2dd2fff7c9",
+          "semanticsSha256": "c02e65e6ad7b9f15137a9fa74785ed0995916e2b4692ff389cafe685d1211217"
+        },
+        "Full/puma": {
+          "assertions": 119,
+          "sqlCalls": 2120,
+          "assertionsSha256": "7591024ac1d1788054fc1fec979afd9bf4057b72f083588263161b78a7e5cfb3",
+          "traceSha256": "5e56bdde2f7e6b502beeda922f03e4b7d2fc725b67ec2a56ab2f9961bed603d9",
+          "inputsSha256": "ce3a1ad640136cc66c9a12e814d6e9279e62c5a30c490dee253c3182debfbbe9",
+          "countersSha256": "29b0131c502b36d5f54b8090e82f437a2cf9cecf8a3cad640a1ab0e6450d9655",
+          "semanticsSha256": "c02e65e6ad7b9f15137a9fa74785ed0995916e2b4692ff389cafe685d1211217"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree9.test/original/native/events.jsonl",
+          "sha256": "704daa33894284928e030e06840435698170c72283be39808ecf5a764f05d64a"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree9.test/Normal/native/events.jsonl",
+          "sha256": "d3a370f319585dc8e957289a0c20e5f61ff63e5357aaa994ae4d3878dff70264"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree9.test/Normal/puma/events.jsonl",
+          "sha256": "c842057fcbc3e5327c0f4ff7bfb6b1dda05da702457af63afc16d9e9f8229da2"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree9.test/Full/native/events.jsonl",
+          "sha256": "7600785ad9b8f83146d6696f5f6e0541a635f16e11a1331aaad90f2b19e5b2e1"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtree9.test/Full/puma/events.jsonl",
+          "sha256": "5c01c98e93236ca4794fa7886806f4f0db3a10d8f81f2c24b7366d1ee12fab08"
+        }
+      },
+      "populationFile": "rtree-populations/rtree9-4f65024e1c948fc5.json.gz",
+      "populationSha256": "4f65024e1c948fc5aeefd10d41628f4e0e44eeb772c42f2bbe03ed884529c89b"
+    },
+    {
+      "path": "ext/rtree/rtreeA.test",
+      "sourceSha256": "7887a2726e627499c6ff2277544608eb693ec2ecfc2eb95ac7b17d23b6a0c6ca",
+      "modernSourceSha256": "813f4e9d4636467d33f3f2880c72b91f9bd7b22c3d1d4f50cbe21c20bc737f1f",
+      "patches": [
+        {
+          "startLine": 287,
+          "old": [
+            "do_execsql_test 8.2 {",
+            "  SELECT count(*) FROM rt WHERE id = 1"
+          ],
+          "replacement": [
+            "do_test 8.2 {",
+            "  set result [catchsql {SELECT count(*) FROM rt WHERE id = 1}]",
+            "  if {$::m19_backend eq \"native\"} {",
+            "    expr {$result eq \"0 1\"}",
+            "  } else {",
+            "    expr {$result eq \"1 {database disk image is malformed}\" && [sqlite3_extended_errcode db] eq \"SQLITE_CORRUPT_VTAB\"}",
+            "  }"
+          ]
+        }
+      ],
+      "review": "Retain all 300 manually packed cells, unchanged native-endian floating coordinate bytes and original mapping mutations. On little-endian hosts some coordinate pairs are invalid: native point lookup returns count=1 without inspecting them, while the managed full-node validator rejects with exactly CORRUPT_VTAB. Keep that stronger validation, require the precise native success/managed rejection, and retain all other corruption goldens unchanged.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 54,
+          "sqlCalls": 4610,
+          "assertionsSha256": "9f4e3fec97eb826ec2aa75b692696d32ec3d8145df9066671bdc8a1bcb6193c7",
+          "traceSha256": "74bf1c685afecc4faaf64e72ebee8046eaa1494d29ed22e8fb751e22ad4b400d",
+          "inputsSha256": "c462b6aee0c2f48869d2950a543ccdddbe51c362a5eb2e521ab20af0b4096033",
+          "countersSha256": "4f5d02f7a30e74e4689b25b4ec3fc4212f8c7c8a1698395768284f083303f215",
+          "semanticsSha256": "fa50c599e088616ef29ed0c81d3d60a68a6c2cdfec8c36c838a4493f733c9671"
+        },
+        "Normal/native": {
+          "assertions": 54,
+          "sqlCalls": 4610,
+          "assertionsSha256": "4e457ba8da5bf79e9f7885151e76d882d97d09d03306eac9799c5e9ff27468c5",
+          "traceSha256": "dfbedc70b346dfe69992594763a6ca060dc513792093362180f6c27aa4b2684b",
+          "inputsSha256": "09b99ba2ca6b775eadd12f9ad7466c7345dab7a2bc1157a984f3f09b0e5d0c95",
+          "countersSha256": "4f5d02f7a30e74e4689b25b4ec3fc4212f8c7c8a1698395768284f083303f215",
+          "semanticsSha256": "93126981627e3c2754a9937ff404a802f2d2b4da940b5f14227550b1d9f24c64"
+        },
+        "Normal/puma": {
+          "assertions": 54,
+          "sqlCalls": 4610,
+          "assertionsSha256": "4e457ba8da5bf79e9f7885151e76d882d97d09d03306eac9799c5e9ff27468c5",
+          "traceSha256": "74083502e37913ba75673dc5de7e0b6248c78e28940c0adec1a5bce230103427",
+          "inputsSha256": "09b99ba2ca6b775eadd12f9ad7466c7345dab7a2bc1157a984f3f09b0e5d0c95",
+          "countersSha256": "6d71849cafbd28f1833c876490ceee725801c45491b0067e1cc5c92a9acc5e69",
+          "semanticsSha256": "93126981627e3c2754a9937ff404a802f2d2b4da940b5f14227550b1d9f24c64"
+        },
+        "Full/native": {
+          "assertions": 54,
+          "sqlCalls": 4610,
+          "assertionsSha256": "4e457ba8da5bf79e9f7885151e76d882d97d09d03306eac9799c5e9ff27468c5",
+          "traceSha256": "f27e98ec3ca8088e1e003fef9852d3595643eebf81aa7cc621acde9e9194fe30",
+          "inputsSha256": "4f4024136275d8a0e74f75d4a8304ffc23e671bef89fca1b6f0133315dd01ef5",
+          "countersSha256": "4f5d02f7a30e74e4689b25b4ec3fc4212f8c7c8a1698395768284f083303f215",
+          "semanticsSha256": "82a3958855c0362bd0aeefb110910ff334ae98eefaef65dee1511ee7e4c3d814"
+        },
+        "Full/puma": {
+          "assertions": 54,
+          "sqlCalls": 4610,
+          "assertionsSha256": "4e457ba8da5bf79e9f7885151e76d882d97d09d03306eac9799c5e9ff27468c5",
+          "traceSha256": "f43793fbd4de7ad844e33ba36032dc9a780c4d3a9912c41a9ba7ccca779ef390",
+          "inputsSha256": "4f4024136275d8a0e74f75d4a8304ffc23e671bef89fca1b6f0133315dd01ef5",
+          "countersSha256": "6d71849cafbd28f1833c876490ceee725801c45491b0067e1cc5c92a9acc5e69",
+          "semanticsSha256": "82a3958855c0362bd0aeefb110910ff334ae98eefaef65dee1511ee7e4c3d814"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeA.test/original/native/events.jsonl",
+          "sha256": "9b1b82b925992c5fe8e10632ef807a68a78df7e4e431f383338e1b4cce095156"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeA.test/Normal/native/events.jsonl",
+          "sha256": "082a7e8524af8e2998081d175e02563c40ef0670c7f8d0f8eaa5db451c4f8f63"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeA.test/Normal/puma/events.jsonl",
+          "sha256": "4ce74f45b37a1dccc1871b6cffa2c93f25afee1acff06584e551e57e6f4c623b"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeA.test/Full/native/events.jsonl",
+          "sha256": "344bdc2dfd008796ef94df5d917cf295633cd64c5a56d1d66f8b29b75e4df0ce"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeA.test/Full/puma/events.jsonl",
+          "sha256": "89fb5ef499ba45b5e148b3bce94b6d373cb9d7bfb8a917b0c111e3064a762244"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeA-16550790f9927932.json.gz",
+      "populationSha256": "16550790f99279322b03eb823d553c89289651572b3182f36781572be596fbb6"
+    },
+    {
+      "path": "ext/rtree/rtreeB.test",
+      "sourceSha256": "7ccd92996be26ac735c3fd580bfda9db1559a4d6dc50568749d6c5e973ce84ed",
+      "modernSourceSha256": "7ccd92996be26ac735c3fd580bfda9db1559a4d6dc50568749d6c5e973ce84ed",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 5,
+          "sqlCalls": 6,
+          "assertionsSha256": "b8df9cc64b032c8cb86c2bcc0ebff1205defb5b77c17b861d8589b0e4c63fe66",
+          "traceSha256": "8095ef1ff502058021d9ffc52c2bc06b86b8ea072de5e0cf5e5c9ec96190f107",
+          "inputsSha256": "85ba719d8f4a78159f7b4b6684a73494f0539ada7ba65e5246b75a7a8626d34f",
+          "countersSha256": "d0fee17335251d8e1d3610c9583c3c118d92fd7e9f7c343ae3e79574f58f5612",
+          "semanticsSha256": "6395142fbb8de3e4532b37ec59b0fea41d22981cac96e58a15a00bc558aae063"
+        },
+        "Normal/native": {
+          "assertions": 5,
+          "sqlCalls": 6,
+          "assertionsSha256": "b8df9cc64b032c8cb86c2bcc0ebff1205defb5b77c17b861d8589b0e4c63fe66",
+          "traceSha256": "500e63f1d5675752f3b752fa0c84c558e5a9833a99cbf31e2c0816e976e37cc3",
+          "inputsSha256": "f5831afd8556af1709a89ba116dd1848cfa12da9913111f622782b6c77dc06ec",
+          "countersSha256": "d0fee17335251d8e1d3610c9583c3c118d92fd7e9f7c343ae3e79574f58f5612",
+          "semanticsSha256": "5da0cd9ac28d162ea7cb9bea76d14809f26980b7d99d8d0168eb24b9a7b4d0f9"
+        },
+        "Normal/puma": {
+          "assertions": 5,
+          "sqlCalls": 6,
+          "assertionsSha256": "b8df9cc64b032c8cb86c2bcc0ebff1205defb5b77c17b861d8589b0e4c63fe66",
+          "traceSha256": "7c8dfb27a889fe11a9d8b2520e711910b36a9940f311e855d3a49b9c85b7dff4",
+          "inputsSha256": "f5831afd8556af1709a89ba116dd1848cfa12da9913111f622782b6c77dc06ec",
+          "countersSha256": "d0fee17335251d8e1d3610c9583c3c118d92fd7e9f7c343ae3e79574f58f5612",
+          "semanticsSha256": "5da0cd9ac28d162ea7cb9bea76d14809f26980b7d99d8d0168eb24b9a7b4d0f9"
+        },
+        "Full/native": {
+          "assertions": 5,
+          "sqlCalls": 6,
+          "assertionsSha256": "b8df9cc64b032c8cb86c2bcc0ebff1205defb5b77c17b861d8589b0e4c63fe66",
+          "traceSha256": "32df3d02171dff08d31de8294b79b282add8ee76ee238c6754cb0fab828683db",
+          "inputsSha256": "5db98786bf262fc8d636d3d90f1f451a26a2d891302dbd828f01cf97eb2f61af",
+          "countersSha256": "d0fee17335251d8e1d3610c9583c3c118d92fd7e9f7c343ae3e79574f58f5612",
+          "semanticsSha256": "0f8b8feeb3ae9b2c21980d1d5d18ec38942c2a656c293507a171e6a8843c3e6d"
+        },
+        "Full/puma": {
+          "assertions": 5,
+          "sqlCalls": 6,
+          "assertionsSha256": "b8df9cc64b032c8cb86c2bcc0ebff1205defb5b77c17b861d8589b0e4c63fe66",
+          "traceSha256": "00bfa2f2e3ef3e3fc46e9ebf19620ed1fbd3ed006a0553160f9809b4f8402545",
+          "inputsSha256": "5db98786bf262fc8d636d3d90f1f451a26a2d891302dbd828f01cf97eb2f61af",
+          "countersSha256": "d0fee17335251d8e1d3610c9583c3c118d92fd7e9f7c343ae3e79574f58f5612",
+          "semanticsSha256": "0f8b8feeb3ae9b2c21980d1d5d18ec38942c2a656c293507a171e6a8843c3e6d"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeB.test/original/native/events.jsonl",
+          "sha256": "6772c6648cd70b55b45b8507dc80414813656fd8f8a2861aa8514cc15d73b0a0"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeB.test/Normal/native/events.jsonl",
+          "sha256": "81b245bdfa69463ba91502820942761ca9f07aeb15225e225398b2d1de23c395"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeB.test/Normal/puma/events.jsonl",
+          "sha256": "9faaadd4e3880553b678c8105fb1d246317e9fcb3f2c07c033dcc4c1c3d10825"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeB.test/Full/native/events.jsonl",
+          "sha256": "5e1e192a6aa2d12da522e98a30ac54c9bf6b8b69ea3630287d2c0953083fdad9"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeB.test/Full/puma/events.jsonl",
+          "sha256": "8b499d30e31119c259c1940b331859b14d675fb17950c6eb030576dccc430ec1"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeB-7a17265ce239345e.json.gz",
+      "populationSha256": "7a17265ce239345edc3cd13b73453871f9653a3d92e5c2ba50852b5c19d146ca"
+    },
+    {
+      "path": "ext/rtree/rtreeC.test",
+      "sourceSha256": "c9c61ebfa1dfd2ed0a89960b652924bdf3f5b4c9172668478ecd01e7e8420646",
+      "modernSourceSha256": "e6e3644da7fd32da793566f52d9ba84c33845fe7287508321cf9fea17823e19b",
+      "patches": [
+        {
+          "startLine": 20,
+          "old": [],
+          "replacement": [
+            "",
+            "# Compare constraint meaning rather than the private idxStr encoding. Preserve",
+            "# join order, access kind and every coordinate/operator, including duplicates.",
+            "proc m19_rtree_detail {detail} {",
+            "  if {[regexp {VIRTUAL TABLE INDEX ([0-9]+):([^ ]*)} $detail all number terms]} {",
+            "    set converted {}",
+            "    if {$number==1 && $terms eq \"\"} {set converted {id}}",
+            "    if {$number==0 && $terms ne \"\"} {",
+            "      foreach term [split $terms ,] {",
+            "        lassign [split $term :] column op",
+            "        if {$column<=0 && $op==0} {lappend converted id; continue}",
+            "        set letters {A E D C B}",
+            "        if {$column<1 || $op<0 || $op>4} {error \"Unexpected RTREE plan: $detail\"}",
+            "        lappend converted \"[lindex $letters $op][expr {$column-1}]\"",
+            "      }",
+            "    } elseif {$terms ne \"\"} {",
+            "      set converted [regexp -all -inline {[A-E][0-9]} $terms]",
+            "      if {[join $converted \"\"] ne $terms} {error \"Unexpected native RTREE plan: $detail\"}",
+            "    }",
+            "    set normalized \"VIRTUAL TABLE CONSTRAINTS [join [lsort -unique $converted] ,]\"",
+            "    set detail [string map [list $all $normalized] $detail]",
+            "  }",
+            "  return $detail",
+            "}",
+            "proc m19_rtree_graph {graph} {",
+            "  set result {}",
+            "  foreach line [split $graph \\n] {",
+            "    set line [string trim $line \" \\t|`-\"]",
+            "    if {$line eq \"\" || $line eq \"QUERY PLAN\" || [string match {BLOOM FILTER *} $line]} continue",
+            "    lappend result [m19_rtree_detail $line]",
+            "  }",
+            "  return $result",
+            "}",
+            "proc m19_rtree_plan {name sql expected} {",
+            "  set actual [m19_rtree_graph [query_plan_graph $sql]]",
+            "  set expected [m19_rtree_graph $expected]",
+            "  if {$actual eq $expected} {return 1}",
+            "  # Reviewed cost alternatives still execute their complete populated SQL",
+            "  # companions. CROSS/LEFT boundaries and available constraints stay strict.",
+            "  set alternatives [dict create \\",
+            "    rtree6.2.4.2 {{SCAN t1 VIRTUAL TABLE CONSTRAINTS C0,E1} {SCAN t2}} \\",
+            "    rtreeC-5.2 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SEARCH t1 USING INDEX sqlite_autoindex_t1_1 (x=?)}} \\",
+            "    rtreeC-5.6 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SEARCH t1 USING INDEX sqlite_autoindex_t1_1 (x=?)}} \\",
+            "    rtreeC-5.8 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SEARCH t1 USING INDEX sqlite_autoindex_t1_1 (x=?)}} \\",
+            "    rtreeC-7.2.1 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SCAN xdir} {SCAN ydir LEFT-JOIN}} \\",
+            "    rtreeC-7.4.1 {{SCAN rt VIRTUAL TABLE CONSTRAINTS } {SCAN xdir} {SCAN ydir}}]",
+            "  if {[dict exists $alternatives $name] && $actual eq [dict get $alternatives $name]} {return 1}",
+            "  error \"RTREE access plan changed: $actual; expected $expected\"",
+            "}",
+            "rename do_eqp_test m19_rtree_native_eqp",
+            "proc do_eqp_test {name sql expected} {",
+            "  fix_testname name",
+            "  uplevel 1 [list do_test $name [list m19_rtree_plan $name $sql $expected] 1]",
+            "}",
+            "proc m19_rtree_strategy {sql} {",
+            "  set ret {}",
+            "  db eval \"EXPLAIN QUERY PLAN $sql\" a {",
+            "    if {[regexp {VIRTUAL TABLE CONSTRAINTS (.*)} [m19_rtree_detail $a(detail)] all terms]} {",
+            "      lappend ret [join [split $terms ,] \"\"]",
+            "    }",
+            "  }",
+            "  return $ret",
+            "}",
+            ""
+          ]
+        }
+      ],
+      "review": "Retain every original query and data population. Compare actual EQP coordinate/operator sets, join order and access paths through a reviewed private-idxStr translation. Duplicate > constraints have one semantic set; the complete 24/35-term SQL and final rejecting tail are retained. Six explicit cost alternatives retain actual native originals and populated result companions; native Bloom opcode text is not a managed contract. BETWEEN bound commutation is fixed in production and required by the inner and forced CROSS join plans.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 40,
+          "sqlCalls": 47,
+          "assertionsSha256": "f939029b9e38234c54c7d2cf7a765986b3492baa9f80718edf3edd8ad4ebb0b4",
+          "traceSha256": "4d4281277a0598c805efc15a4415d60712856df2ae00e213502a85302593a57e",
+          "inputsSha256": "ce34fb5cffcdf61a18e14ad8e7a2cc243578e552d0c3f17663959a6901509905",
+          "countersSha256": "14f6adc7c3e4a2e4fcd8000e1649f7bc7532a58d877f9d80092952e218ed6145",
+          "semanticsSha256": "b3f1ce43cf397aaef98505536f0ac5c768bc56be54a9c319e12a5f9556c2a822"
+        },
+        "Normal/native": {
+          "assertions": 40,
+          "sqlCalls": 47,
+          "assertionsSha256": "3291c16eb346155c0709b76918ae9587afb7dad30a3c366368d08807df157f8f",
+          "traceSha256": "ff14a07b29efa777b00821c0ef6d037138ed0d46c9a9fb68c17963577c5ba634",
+          "inputsSha256": "93f8f84935fdfe89b886361ccb32f9fd6f070d5ce970b919a617e3216c5aba84",
+          "countersSha256": "f2ca75f6e23138785605a9848e269fa20b0e922b338927faf9e4203f648167a6",
+          "semanticsSha256": "c0f25724f7e5ef1065e68509889e40590878cd12864e308203762b69c30423bd"
+        },
+        "Normal/puma": {
+          "assertions": 40,
+          "sqlCalls": 47,
+          "assertionsSha256": "3291c16eb346155c0709b76918ae9587afb7dad30a3c366368d08807df157f8f",
+          "traceSha256": "a18dd5c99ad7457cd60594c0da5a65d1e26b838138c18bbaed2e1781bf5f11c3",
+          "inputsSha256": "93f8f84935fdfe89b886361ccb32f9fd6f070d5ce970b919a617e3216c5aba84",
+          "countersSha256": "a03b8f7b544a70a3c4912cee19d06303dcb9527bc8ec661c8d30735f3297a6ff",
+          "semanticsSha256": "c0f25724f7e5ef1065e68509889e40590878cd12864e308203762b69c30423bd"
+        },
+        "Full/native": {
+          "assertions": 40,
+          "sqlCalls": 47,
+          "assertionsSha256": "3291c16eb346155c0709b76918ae9587afb7dad30a3c366368d08807df157f8f",
+          "traceSha256": "35750ba546c6ecbdc8e49ff552e10fc7ecad4bfa7dbc74d82c7e715ef2e50fc1",
+          "inputsSha256": "19473883f1bff01f4dc784d076d4e598f8b59f787436d8eb78a0f8abd392e978",
+          "countersSha256": "f2ca75f6e23138785605a9848e269fa20b0e922b338927faf9e4203f648167a6",
+          "semanticsSha256": "f810178a5d0cdd4f2f130d6f69e028680d97889abca3fdf353f0f34df603877a"
+        },
+        "Full/puma": {
+          "assertions": 40,
+          "sqlCalls": 47,
+          "assertionsSha256": "3291c16eb346155c0709b76918ae9587afb7dad30a3c366368d08807df157f8f",
+          "traceSha256": "3eeae7a5f5682b0e784bea12f0aa60fde257e0d3e94d366041f319e805a1821e",
+          "inputsSha256": "19473883f1bff01f4dc784d076d4e598f8b59f787436d8eb78a0f8abd392e978",
+          "countersSha256": "a03b8f7b544a70a3c4912cee19d06303dcb9527bc8ec661c8d30735f3297a6ff",
+          "semanticsSha256": "f810178a5d0cdd4f2f130d6f69e028680d97889abca3fdf353f0f34df603877a"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeC.test/original/native/events.jsonl",
+          "sha256": "0810415e95da864c8854f9a032846d7739cb876fabef98a46396697f1fc99a74"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeC.test/Normal/native/events.jsonl",
+          "sha256": "95661d96713187431253798487b928cb25ddb5218b41014436de91b660c75fcd"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeC.test/Normal/puma/events.jsonl",
+          "sha256": "b964457a1ff331f1bfbf815f73bce9f453b1d437191a67d432a2e0b7cd082de8"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeC.test/Full/native/events.jsonl",
+          "sha256": "868fed53cd403b1d5a9b91a58b9b25f8b78a9e690d00a905f596088213f2ef3d"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeC.test/Full/puma/events.jsonl",
+          "sha256": "c2265ef83d560be9d11d84941ff5e29227841b4046b90fc37e2e5583b24a0108"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeC-aa0db7191225ff34.json.gz",
+      "populationSha256": "aa0db7191225ff3461b72bb4239ceefb0c1c32667a3d0abedacc7b423fca74b3"
+    },
+    {
+      "path": "ext/rtree/rtreeD.test",
+      "sourceSha256": "5f589d31487f69937e6852a5b2fe9a9cffba4cdb913c7cecec224fbabd1f318b",
+      "modernSourceSha256": "43c5c34234b63780d9e063a9ddd982bda6781d4df00bacf19036d6b435605689",
+      "patches": [
+        {
+          "startLine": 33,
+          "old": [],
+          "replacement": [
+            "  sql1 {PRAGMA journal_mode=WAL;}"
+          ]
+        },
+        {
+          "startLine": 51,
+          "old": [
+            "    list [catch { sql2 { SELECT * FROM rt } } msg] $msg",
+            "  } {1 {database is locked}}"
+          ],
+          "replacement": [
+            "    set result [list [catch { sql2 { SELECT * FROM rt } } msg] $msg]",
+            "    if {[sql2 {SELECT * FROM t1}] ne \"1 2\"} {error {Reader saw uncommitted rows}}",
+            "    set result",
+            "  } {0 {1 2.0 3.0 4.0 5.0}}"
+          ]
+        }
+      ],
+      "review": "Preserve both independent-process and in-process multi-client permutations, the pending EXCLUSIVE writer, schema/RTREE construction and original reader query. Both modern owners explicitly select WAL and require the committed rectangle plus absence of the pending ordinary-table insert. The independent original keeps its rollback-journal SQLITE_BUSY golden.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 8,
+          "sqlCalls": 11,
+          "assertionsSha256": "7e946430037cb735143aa8199656909ac3a2eede99aeeebe5f62a2310758184f",
+          "traceSha256": "7337e29c1f912db29d65dffe40472b226e3950b78ecc4656fb95d4c273bd22b6",
+          "inputsSha256": "1b58c4ac1b977011a0caa45f63d2137626a57cbb9ac13f4692d6a852260c2070",
+          "countersSha256": "db47228c384fbf3402894cb8319a7242c59129283f9dc2e2739accb58e72c213",
+          "semanticsSha256": "4c347bcd08f4cd446d43d6e8abd9bf73ce640763cc7d9c8a7e71a112af0be231"
+        },
+        "Normal/native": {
+          "assertions": 8,
+          "sqlCalls": 15,
+          "assertionsSha256": "b1545828427fd78b4b7b425bc0a0c090999f889b449131af0464842a98ce53bb",
+          "traceSha256": "1b1fda25b73ac2ad18046827faf7b5f91b827fc0587fd0fca1a393e1da9cea18",
+          "inputsSha256": "ee71f460a7dee173d844fdd91ec5c126791b7ec2515ec7cb045725835b59c314",
+          "countersSha256": "05b3b0ab80da99ad994c4c359c0f1ee5877b263cb3b3d00bd8c73d2d081aefc8",
+          "semanticsSha256": "b6b90981a6e8deda53c8d30dfcdbac0dce3c64ec071465a56ad02af693939c5c"
+        },
+        "Normal/puma": {
+          "assertions": 8,
+          "sqlCalls": 15,
+          "assertionsSha256": "b1545828427fd78b4b7b425bc0a0c090999f889b449131af0464842a98ce53bb",
+          "traceSha256": "a5cdee103ec7c78b02d63c53471c2a8fd6588c8d8fdbed92a1926398905a2ade",
+          "inputsSha256": "ee71f460a7dee173d844fdd91ec5c126791b7ec2515ec7cb045725835b59c314",
+          "countersSha256": "05b3b0ab80da99ad994c4c359c0f1ee5877b263cb3b3d00bd8c73d2d081aefc8",
+          "semanticsSha256": "b6b90981a6e8deda53c8d30dfcdbac0dce3c64ec071465a56ad02af693939c5c"
+        },
+        "Full/native": {
+          "assertions": 8,
+          "sqlCalls": 15,
+          "assertionsSha256": "b1545828427fd78b4b7b425bc0a0c090999f889b449131af0464842a98ce53bb",
+          "traceSha256": "5eee87711fb202f57c93b53eed47a9bc6d4a95e71810d8c5595a6ef3226471c7",
+          "inputsSha256": "4adb5aa00ca7f6694cfe66134bd92b25560a0027ec426fc37f07273b64e767d5",
+          "countersSha256": "05b3b0ab80da99ad994c4c359c0f1ee5877b263cb3b3d00bd8c73d2d081aefc8",
+          "semanticsSha256": "7f333d5b4361ab789d1d74a32a7f1477f0df02c9ad0117766a22ae16ee65c37e"
+        },
+        "Full/puma": {
+          "assertions": 8,
+          "sqlCalls": 15,
+          "assertionsSha256": "b1545828427fd78b4b7b425bc0a0c090999f889b449131af0464842a98ce53bb",
+          "traceSha256": "cb169f1df346aaf5eab57f2651d0bcd840c3a56d89d18d5a2e6f7a71c0d0242e",
+          "inputsSha256": "4adb5aa00ca7f6694cfe66134bd92b25560a0027ec426fc37f07273b64e767d5",
+          "countersSha256": "05b3b0ab80da99ad994c4c359c0f1ee5877b263cb3b3d00bd8c73d2d081aefc8",
+          "semanticsSha256": "7f333d5b4361ab789d1d74a32a7f1477f0df02c9ad0117766a22ae16ee65c37e"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeD.test/original/native/events.jsonl",
+          "sha256": "0cefd66a917cf7700049f7f384bbc3a8537aa1488631736a91822a85d806d382"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeD.test/Normal/native/events.jsonl",
+          "sha256": "9439c1db7017bb481f65a54b9529500b4c3644eb163727753c082bd13118fe82"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeD.test/Normal/puma/events.jsonl",
+          "sha256": "64828e5c865fc71f775a9b4336466c92f9d6c4c732b2b836681818310f424eda"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeD.test/Full/native/events.jsonl",
+          "sha256": "9793916613e6cb050a9d00142f3fa6b98e48692561e6a5ed537eb7895174ed94"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeD.test/Full/puma/events.jsonl",
+          "sha256": "e8364a57f2c310bd66d81a3b432835d76b65996182ddc7e62bbf77af1c90775a"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeD-bd0829294fa88563.json.gz",
+      "populationSha256": "bd0829294fa8856310db629394aba183a0af964155d8ea5acda4fccf933de228"
+    },
+    {
+      "path": "ext/rtree/rtreeE.test",
+      "sourceSha256": "168b49e7d8cf43e53d711c4899734fbde5534173bac3a4f1f788c950b00554a4",
+      "modernSourceSha256": "168b49e7d8cf43e53d711c4899734fbde5534173bac3a4f1f788c950b00554a4",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 216,
+          "sqlCalls": 10420,
+          "assertionsSha256": "98d8563d78b914f0479d6a3ccbda887c2ed1ce6cb319ca7c7a415a76c2034236",
+          "traceSha256": "2f260830bb2cb91694207fcde868b6a3b5a8a72f3f9a8373ec83ff5a6c028f95",
+          "inputsSha256": "9acbaa20bb502c4fbcde329b7f6d9ab1db376dd8876ee1684f132c1b0b4f5bb8",
+          "countersSha256": "c93e60b41c1601c1e0edad59d4bb261cd6d581d82137535e66134b5287f4c888",
+          "semanticsSha256": "5aa20218557acd19f243d1f8609ee35642fac1f55e48927f765c9f2a1e23a72c"
+        },
+        "Normal/native": {
+          "assertions": 216,
+          "sqlCalls": 10420,
+          "assertionsSha256": "98d8563d78b914f0479d6a3ccbda887c2ed1ce6cb319ca7c7a415a76c2034236",
+          "traceSha256": "4f159059d38c4450c7d393432649c48a7ada675e4cfd414a4c1c30d210ada69b",
+          "inputsSha256": "c3a2b5912d0371c5fe171715096880a2ab0a33f0e68d4ef663b3d441b9613cfa",
+          "countersSha256": "c93e60b41c1601c1e0edad59d4bb261cd6d581d82137535e66134b5287f4c888",
+          "semanticsSha256": "f563b46330af4bac94fefd65db53dc6c779582497670558149402da2f8994890"
+        },
+        "Normal/puma": {
+          "assertions": 216,
+          "sqlCalls": 10420,
+          "assertionsSha256": "98d8563d78b914f0479d6a3ccbda887c2ed1ce6cb319ca7c7a415a76c2034236",
+          "traceSha256": "56bd7c5c8cdef6be2ec7d9711bc4f8e1ed79ea699613c01256a937f78b49f459",
+          "inputsSha256": "c3a2b5912d0371c5fe171715096880a2ab0a33f0e68d4ef663b3d441b9613cfa",
+          "countersSha256": "c93e60b41c1601c1e0edad59d4bb261cd6d581d82137535e66134b5287f4c888",
+          "semanticsSha256": "f563b46330af4bac94fefd65db53dc6c779582497670558149402da2f8994890"
+        },
+        "Full/native": {
+          "assertions": 216,
+          "sqlCalls": 10420,
+          "assertionsSha256": "98d8563d78b914f0479d6a3ccbda887c2ed1ce6cb319ca7c7a415a76c2034236",
+          "traceSha256": "a52be4b5997a768e2ae2479deea4ca1942d46cd5a881452d70e3e8615e0514f3",
+          "inputsSha256": "a86e4181d91bda966cbcb40f0753f57cadbbd98267786ceeb9e74b7fc189bc76",
+          "countersSha256": "c93e60b41c1601c1e0edad59d4bb261cd6d581d82137535e66134b5287f4c888",
+          "semanticsSha256": "4300df7319aff0648876db5bcad7713ca12f8b70ad268e9a04e98789937db7fd"
+        },
+        "Full/puma": {
+          "assertions": 216,
+          "sqlCalls": 10420,
+          "assertionsSha256": "98d8563d78b914f0479d6a3ccbda887c2ed1ce6cb319ca7c7a415a76c2034236",
+          "traceSha256": "b63956889f521cba144b6113bb1d108caed0669f071b889246aee6567c71069b",
+          "inputsSha256": "a86e4181d91bda966cbcb40f0753f57cadbbd98267786ceeb9e74b7fc189bc76",
+          "countersSha256": "c93e60b41c1601c1e0edad59d4bb261cd6d581d82137535e66134b5287f4c888",
+          "semanticsSha256": "4300df7319aff0648876db5bcad7713ca12f8b70ad268e9a04e98789937db7fd"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeE.test/original/native/events.jsonl",
+          "sha256": "63691f200e2e04bf1be704cd28614b63fb7fdde30a0549d704c58ddc4911ccf9"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeE.test/Normal/native/events.jsonl",
+          "sha256": "6654f012bcffb8f304e91a1c04aab44150dee3531354bdf383f24f1ea2320a83"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeE.test/Normal/puma/events.jsonl",
+          "sha256": "f6411126df06c1af56719fad0206ac02801f980f2299b6ab92fc1f60bf73b803"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeE.test/Full/native/events.jsonl",
+          "sha256": "7245c8dac05707327c8e161c7de54312fad35accf4fca8092c14a5daf8d06070"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeE.test/Full/puma/events.jsonl",
+          "sha256": "f901ca833368362b54ef5ff18bf018723b3094661ca2a387b0013952e812be8e"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeE-3c298922baee8514.json.gz",
+      "populationSha256": "3c298922baee851469b9bfec9ba9c5fe6385b3f515d220b8dc00e1821aa3efb7"
+    },
+    {
+      "path": "ext/rtree/rtreeF.test",
+      "sourceSha256": "01627cc6396c1c399b02716a40781c2850d5a355da0b927e76c9667a9fbb74b0",
+      "modernSourceSha256": "01627cc6396c1c399b02716a40781c2850d5a355da0b927e76c9667a9fbb74b0",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "e1a02ea0434e353cbe611bc1087ce0c7fdd60a4f6e726aa01239e9883dff58e7",
+          "traceSha256": "9e4e6f5d2bafcd192281d48df6361f81ca18580418f29e4d8fd8177c75727ffc",
+          "inputsSha256": "7a9e7fca46f04f2220e33a033043b7df913965b6ec59df6d35f6e2a9ec01669d",
+          "countersSha256": "b664077393e4fbcbe7aa62d8ae8a0e55daf41d9aaed0ac33a227a6ef3b218d1b",
+          "semanticsSha256": "16bb1159423209008d8a56e7aefcc580a42b88f1a79c654b87322955926699ee"
+        },
+        "Normal/native": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "e1a02ea0434e353cbe611bc1087ce0c7fdd60a4f6e726aa01239e9883dff58e7",
+          "traceSha256": "824e49aaab230ecb705d1a6bc5ad7ee6e82087b7d9e8f19d8f21acdbf7c9971d",
+          "inputsSha256": "029d8ab83c727f0bee2fa34f9b543fabcfbaffb1408fa312509b323a0e9e0e13",
+          "countersSha256": "b664077393e4fbcbe7aa62d8ae8a0e55daf41d9aaed0ac33a227a6ef3b218d1b",
+          "semanticsSha256": "0419ad8eabadcc019b2eab6a2b517b22db06ae1a3f2386db7b49df058374d676"
+        },
+        "Normal/puma": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "e1a02ea0434e353cbe611bc1087ce0c7fdd60a4f6e726aa01239e9883dff58e7",
+          "traceSha256": "cc07bc4dc55e150d13cb2aad0f49ff53d98c728ff32da48a14c8c0c9425a729a",
+          "inputsSha256": "029d8ab83c727f0bee2fa34f9b543fabcfbaffb1408fa312509b323a0e9e0e13",
+          "countersSha256": "b664077393e4fbcbe7aa62d8ae8a0e55daf41d9aaed0ac33a227a6ef3b218d1b",
+          "semanticsSha256": "0419ad8eabadcc019b2eab6a2b517b22db06ae1a3f2386db7b49df058374d676"
+        },
+        "Full/native": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "e1a02ea0434e353cbe611bc1087ce0c7fdd60a4f6e726aa01239e9883dff58e7",
+          "traceSha256": "b490580535342115bf5fd3f2762e4e2a6cc98eab82ce6c1da933fbeeddfbe145",
+          "inputsSha256": "dd774fd825c2aac0a765e33e4debbc1cbe813f3e6b5e82857e9c804402869d04",
+          "countersSha256": "b664077393e4fbcbe7aa62d8ae8a0e55daf41d9aaed0ac33a227a6ef3b218d1b",
+          "semanticsSha256": "ce94381480e1e152a0ee2a8db671e6e3aeebf0ed17a6bf40b448cabc32f36f13"
+        },
+        "Full/puma": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "e1a02ea0434e353cbe611bc1087ce0c7fdd60a4f6e726aa01239e9883dff58e7",
+          "traceSha256": "216f410dbe16ac2a5f4c4613a4edd2bfae8b58b5b8df72c85fb09cd3d0dc3f0c",
+          "inputsSha256": "dd774fd825c2aac0a765e33e4debbc1cbe813f3e6b5e82857e9c804402869d04",
+          "countersSha256": "b664077393e4fbcbe7aa62d8ae8a0e55daf41d9aaed0ac33a227a6ef3b218d1b",
+          "semanticsSha256": "ce94381480e1e152a0ee2a8db671e6e3aeebf0ed17a6bf40b448cabc32f36f13"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeF.test/original/native/events.jsonl",
+          "sha256": "8c1fb66e5359ee6392ca516403a066f907756aed82aa8bd75c0e479c8b8a6be5"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeF.test/Normal/native/events.jsonl",
+          "sha256": "941a630cb0ff4fba16843e371755f0f60cf499ee25c5230c8b1e9cc0b0fa7021"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeF.test/Normal/puma/events.jsonl",
+          "sha256": "90f542ee518c4d69fd8ab11b215961994ab8282c7d5ae6f190a2e4646c959eef"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeF.test/Full/native/events.jsonl",
+          "sha256": "da137f1a2afcc3d9ad9a925b8eb54e929b4714737f58ccad925340d1b1c661dd"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeF.test/Full/puma/events.jsonl",
+          "sha256": "f769073f747b0ab0197f621be90d138ffedac2edfca94bf6d614797e4f8dfaa4"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeF-4e77e2e3372e02cd.json.gz",
+      "populationSha256": "4e77e2e3372e02cdbc747a3e5ebcc2f13a98ff7c469b15094450c4c201ebd81c"
+    },
+    {
+      "path": "ext/rtree/rtreeG.test",
+      "sourceSha256": "3ff69d6e4a779ccc0b35c17f8b3718035c8f736ce6e261cf224df3846f7c3a53",
+      "modernSourceSha256": "3ff69d6e4a779ccc0b35c17f8b3718035c8f736ce6e261cf224df3846f7c3a53",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 10,
+          "sqlCalls": 7,
+          "assertionsSha256": "9a42d50dc239af157c19b5a4bac93d16249707c9b683ddfd7f9adda1bffd7d07",
+          "traceSha256": "14c620f5f7db1590db6f42b81448329769206b38e1b9a83429667ce524fe4876",
+          "inputsSha256": "89ca3bdc3ebddc1b27992e2a50400959ff74df39b33926f2286165968ea5c0cd",
+          "countersSha256": "0582365bbbe959bd8f57ae9ee6efcc71cf93d73e9da8dc537ad8ec1fa789c437",
+          "semanticsSha256": "7e67b805a0fac8d1e6c39d4fef6cfd25dca75aabace6c809f985323afa067f0e"
+        },
+        "Normal/native": {
+          "assertions": 10,
+          "sqlCalls": 7,
+          "assertionsSha256": "9a42d50dc239af157c19b5a4bac93d16249707c9b683ddfd7f9adda1bffd7d07",
+          "traceSha256": "fa1c36c7bcc29c90e74598345a1897d3fd2ac540ce13ae3fe318ea58ece46836",
+          "inputsSha256": "47ca953544cf4bf0407b6ac64896f3df5812642abf8232dfbf4c36a5eb257ba7",
+          "countersSha256": "0582365bbbe959bd8f57ae9ee6efcc71cf93d73e9da8dc537ad8ec1fa789c437",
+          "semanticsSha256": "af9946f7736f38fb34ade7c04a5b83493ec69dd15aea0788e159e8498ca91446"
+        },
+        "Normal/puma": {
+          "assertions": 10,
+          "sqlCalls": 7,
+          "assertionsSha256": "9a42d50dc239af157c19b5a4bac93d16249707c9b683ddfd7f9adda1bffd7d07",
+          "traceSha256": "cbee2f618fb84bda1a6eba62e7eeb6e597ed003733e283b84f5d63e60e0b11c0",
+          "inputsSha256": "47ca953544cf4bf0407b6ac64896f3df5812642abf8232dfbf4c36a5eb257ba7",
+          "countersSha256": "0582365bbbe959bd8f57ae9ee6efcc71cf93d73e9da8dc537ad8ec1fa789c437",
+          "semanticsSha256": "af9946f7736f38fb34ade7c04a5b83493ec69dd15aea0788e159e8498ca91446"
+        },
+        "Full/native": {
+          "assertions": 10,
+          "sqlCalls": 7,
+          "assertionsSha256": "9a42d50dc239af157c19b5a4bac93d16249707c9b683ddfd7f9adda1bffd7d07",
+          "traceSha256": "f77a81f1d33a67e82f5eeaf83c924ebb666c5d5eec7ba2fd40edc47370e3ad16",
+          "inputsSha256": "dc305e1f085f5ed20d0cb09ae47f633d881e9ac92d60ff8ce91ee19927661ccc",
+          "countersSha256": "0582365bbbe959bd8f57ae9ee6efcc71cf93d73e9da8dc537ad8ec1fa789c437",
+          "semanticsSha256": "e1ade8e35ddc779e436003200c2606331027c50f097feaa562b9be16319d5886"
+        },
+        "Full/puma": {
+          "assertions": 10,
+          "sqlCalls": 7,
+          "assertionsSha256": "9a42d50dc239af157c19b5a4bac93d16249707c9b683ddfd7f9adda1bffd7d07",
+          "traceSha256": "803e7e93ef805c83535bf8aaea0e3c5ffe9be8dea7cbae6fe93bf21ec9401cf8",
+          "inputsSha256": "dc305e1f085f5ed20d0cb09ae47f633d881e9ac92d60ff8ce91ee19927661ccc",
+          "countersSha256": "0582365bbbe959bd8f57ae9ee6efcc71cf93d73e9da8dc537ad8ec1fa789c437",
+          "semanticsSha256": "e1ade8e35ddc779e436003200c2606331027c50f097feaa562b9be16319d5886"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeG.test/original/native/events.jsonl",
+          "sha256": "ca80c9639f7ab0211c2b75a0fa7dc877e9adb3469cd9e2816f564d6e36f1a332"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeG.test/Normal/native/events.jsonl",
+          "sha256": "0a6b77a5d175b5ffdf9ff83143c817606d8189309660c2d2418ae0abb21a98d3"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeG.test/Normal/puma/events.jsonl",
+          "sha256": "2e406fa657f4ae610604a7d21ca6e26cc35e1e5a62042bcbff311e5edcfa1de1"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeG.test/Full/native/events.jsonl",
+          "sha256": "e771a98205590695ecf3dcdcd2f42b5972d111590e18a3113fffcd2f98d85eae"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeG.test/Full/puma/events.jsonl",
+          "sha256": "5932ee7d173a71fa3c657c30a3d6b6fc0fd975e3c6d260bcd0e8d5e3aa7f4d24"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeG-921517b7fd7a1a29.json.gz",
+      "populationSha256": "921517b7fd7a1a295b9cfd82e30daffd6b44a14360ec792f7ea12e663bb42ae7"
+    },
+    {
+      "path": "ext/rtree/rtreeH.test",
+      "sourceSha256": "c807f5754dacadb6b24d04615168fce8170b77dd16aeb93aa5fd45bfd428555c",
+      "modernSourceSha256": "c807f5754dacadb6b24d04615168fce8170b77dd16aeb93aa5fd45bfd428555c",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 21,
+          "sqlCalls": 23,
+          "assertionsSha256": "d05cd419555dd3c13899e1d18d08be1c2768914462d599b0791935a129120251",
+          "traceSha256": "7c38a53ae4e31d8b04641bee1e89ee37ab80b8160ff747703e7a81a0c1f3795d",
+          "inputsSha256": "69db2ce675e836cc827de34f19b19a232fdb1aeaacb93ce3370c69b7ac65be6c",
+          "countersSha256": "f6cdd341b9bcee93dcfee1045c88c350e68a0b9cf24ce59594c3dccf3832cc7d",
+          "semanticsSha256": "9a1fd00cbe32a1a93ed472a45fc2246a2ec4abab718b13bda180a67de15ca991"
+        },
+        "Normal/native": {
+          "assertions": 21,
+          "sqlCalls": 23,
+          "assertionsSha256": "d05cd419555dd3c13899e1d18d08be1c2768914462d599b0791935a129120251",
+          "traceSha256": "78a12eff721e55eeb85b00805c0f02b63cdca8f63e17330909f77e9f13dd9619",
+          "inputsSha256": "c38d863450a08dd89a9fdcbaba9654d8e189753fae3ee0835f58770d86cbde16",
+          "countersSha256": "f6cdd341b9bcee93dcfee1045c88c350e68a0b9cf24ce59594c3dccf3832cc7d",
+          "semanticsSha256": "e26441609318fed53cd58491c6ec07adbe4e3f09a0dd2f4fb59afb9b417ec467"
+        },
+        "Normal/puma": {
+          "assertions": 21,
+          "sqlCalls": 23,
+          "assertionsSha256": "d05cd419555dd3c13899e1d18d08be1c2768914462d599b0791935a129120251",
+          "traceSha256": "9673609852f2154195b6eea0159868babb4bd332cca5aa31abd240369d37312d",
+          "inputsSha256": "c38d863450a08dd89a9fdcbaba9654d8e189753fae3ee0835f58770d86cbde16",
+          "countersSha256": "b035e55ca5c1baf0ff16784bc0d80eb12ce9533ba479fedf3526a52a1a00bf35",
+          "semanticsSha256": "e26441609318fed53cd58491c6ec07adbe4e3f09a0dd2f4fb59afb9b417ec467"
+        },
+        "Full/native": {
+          "assertions": 21,
+          "sqlCalls": 23,
+          "assertionsSha256": "d05cd419555dd3c13899e1d18d08be1c2768914462d599b0791935a129120251",
+          "traceSha256": "2ed496076dec742a6271942764806cd29a2520774d90069011598b36e16c1655",
+          "inputsSha256": "3fa58786090bf7641210235d4cf21f7ce8e7c9382bb849588bf8ef642f15875f",
+          "countersSha256": "f6cdd341b9bcee93dcfee1045c88c350e68a0b9cf24ce59594c3dccf3832cc7d",
+          "semanticsSha256": "f42a4177950c9ccf9062c34b6619a26c03fd8e17599d175be18aa2ee4d935094"
+        },
+        "Full/puma": {
+          "assertions": 21,
+          "sqlCalls": 23,
+          "assertionsSha256": "d05cd419555dd3c13899e1d18d08be1c2768914462d599b0791935a129120251",
+          "traceSha256": "8602e4183169957ee1e1cd42f833e540d16bb7d1f5d680e005f22454ee5fec57",
+          "inputsSha256": "3fa58786090bf7641210235d4cf21f7ce8e7c9382bb849588bf8ef642f15875f",
+          "countersSha256": "b035e55ca5c1baf0ff16784bc0d80eb12ce9533ba479fedf3526a52a1a00bf35",
+          "semanticsSha256": "f42a4177950c9ccf9062c34b6619a26c03fd8e17599d175be18aa2ee4d935094"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeH.test/original/native/events.jsonl",
+          "sha256": "ca386a82559f4db84e3fe3e9b8b574fb6dac93e220ea4cf9ce67f0fe193037a0"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeH.test/Normal/native/events.jsonl",
+          "sha256": "b1069455d7ff520752f746f5a80b146e6eb4cdc9e8d27070ac5086251077d837"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeH.test/Normal/puma/events.jsonl",
+          "sha256": "a62c4cd5f6b35cfff1c7421c2c6b2926d318759f846b78b928681df6dfb991f6"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeH.test/Full/native/events.jsonl",
+          "sha256": "efcb187a1e5462a4ccfdd716728486eceef4ed45f020f45b329418053445a2ad"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeH.test/Full/puma/events.jsonl",
+          "sha256": "edead4a4c0281145051f61a424ca90743e1f79067ad1437e07c8580c815be3f4"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeH-a5452f406c4b5da4.json.gz",
+      "populationSha256": "a5452f406c4b5da4a3988163faa13d3f8facab47b2be3d546310524ec6c32285"
+    },
+    {
+      "path": "ext/rtree/rtreeI.test",
+      "sourceSha256": "8c5f0f4e9a7f4f67287923410034962802479c22666a76256cc5d7c268e81419",
+      "modernSourceSha256": "8c5f0f4e9a7f4f67287923410034962802479c22666a76256cc5d7c268e81419",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 18,
+          "sqlCalls": 20,
+          "assertionsSha256": "b0495d847f3bb414ec6dc185133176b1330e7c43f284c49242c9c082882295d3",
+          "traceSha256": "edd40267c6d9ab0e1d90d68c38669a666de0ba175e799e42ea698f0b5fb94371",
+          "inputsSha256": "ffdd2d9504305dd6287e1c63cc59e18b202d96c0e3fe6d14f1e608f639adece7",
+          "countersSha256": "9cf217fd836211c5c7db87a824c59f4c1bfec8d5e7a419fcefd8b5b4e75a1d84",
+          "semanticsSha256": "d11af9b03616e728161157517c2b37d5f4020921fc4886eee47a90b6fb1e3f48"
+        },
+        "Normal/native": {
+          "assertions": 18,
+          "sqlCalls": 20,
+          "assertionsSha256": "b0495d847f3bb414ec6dc185133176b1330e7c43f284c49242c9c082882295d3",
+          "traceSha256": "aea3aef78fdd160cfc528f988f47fe35af57025198d2bf46476101d5c7d56301",
+          "inputsSha256": "e5b29ee68533aa0dbcdfcd0a0d5c58fbfd139829b363ef293b5ac51af7a95c16",
+          "countersSha256": "9cf217fd836211c5c7db87a824c59f4c1bfec8d5e7a419fcefd8b5b4e75a1d84",
+          "semanticsSha256": "16ae6ee825a629259c89615ce2d821d67326a0479f46ae4a733e78f31ab702fe"
+        },
+        "Normal/puma": {
+          "assertions": 18,
+          "sqlCalls": 20,
+          "assertionsSha256": "b0495d847f3bb414ec6dc185133176b1330e7c43f284c49242c9c082882295d3",
+          "traceSha256": "81ccd871dfd5f3eb1bd4b144ded88380096fa5f77fe8e26fb233af2653a8dc9d",
+          "inputsSha256": "e5b29ee68533aa0dbcdfcd0a0d5c58fbfd139829b363ef293b5ac51af7a95c16",
+          "countersSha256": "916d8ca73319b3feb71f988c2b2303db7e8cfb8edb1171c7cb55f2b8a4c21a23",
+          "semanticsSha256": "16ae6ee825a629259c89615ce2d821d67326a0479f46ae4a733e78f31ab702fe"
+        },
+        "Full/native": {
+          "assertions": 18,
+          "sqlCalls": 20,
+          "assertionsSha256": "b0495d847f3bb414ec6dc185133176b1330e7c43f284c49242c9c082882295d3",
+          "traceSha256": "53401ab36f6cd457af367208ff338d7e23c06d90fe2849ed9db16725e29b74b1",
+          "inputsSha256": "47bfb93cd12c2e71733cd73de1175ba97211fd4f42b6ca16262f3d98552f4f06",
+          "countersSha256": "9cf217fd836211c5c7db87a824c59f4c1bfec8d5e7a419fcefd8b5b4e75a1d84",
+          "semanticsSha256": "306db917d7c0212883582aa0ad477b68c18e9aec1b98a37ea217a4ca31733c7d"
+        },
+        "Full/puma": {
+          "assertions": 18,
+          "sqlCalls": 20,
+          "assertionsSha256": "b0495d847f3bb414ec6dc185133176b1330e7c43f284c49242c9c082882295d3",
+          "traceSha256": "aa1db05e0fed2e4e4ad9559ecf2cbb8c99fdde609df7dfaebfad32410e09202d",
+          "inputsSha256": "47bfb93cd12c2e71733cd73de1175ba97211fd4f42b6ca16262f3d98552f4f06",
+          "countersSha256": "916d8ca73319b3feb71f988c2b2303db7e8cfb8edb1171c7cb55f2b8a4c21a23",
+          "semanticsSha256": "306db917d7c0212883582aa0ad477b68c18e9aec1b98a37ea217a4ca31733c7d"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeI.test/original/native/events.jsonl",
+          "sha256": "197053e6b3aed5f86373ae0b2246c7f72d7065583050fa7705c44040494e394e"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeI.test/Normal/native/events.jsonl",
+          "sha256": "6b03c38ec88818315c64452996d48e40f67f70d75de8bec608de7adc79e39b78"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeI.test/Normal/puma/events.jsonl",
+          "sha256": "b49648f7b4836d976efbe22b76bba53c68c785dc22ffbc9dabf5dd12d1203a02"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeI.test/Full/native/events.jsonl",
+          "sha256": "27eecb1b0af3783afbc1e966df401d263c485942f791934d05483a0665c71adf"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeI.test/Full/puma/events.jsonl",
+          "sha256": "40fd69e60e905fba73e2c0cf481ca174bf4a8a9eec5cafa4552735c775167be6"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeI-d9f9388e58da8cfe.json.gz",
+      "populationSha256": "d9f9388e58da8cfe8adbeb3011788d6c39afdb4d804c149249d050e6cb3408a3"
+    },
+    {
+      "path": "ext/rtree/rtreeJ.test",
+      "sourceSha256": "b791be8836bd155885fc2287f0c75e11d2b04e6d3a09dc6fb3a60a66c5ede412",
+      "modernSourceSha256": "b791be8836bd155885fc2287f0c75e11d2b04e6d3a09dc6fb3a60a66c5ede412",
+      "patches": [],
+      "review": "Unmodified original, including duplicate identities and direct shadow restoration. Three rollback queries (1.2, 1.8 and the first 2.1) require the original ABORT diagnostic and exact restored rows. PumaDB invalidates immediately after the rollback callback; SQLite can return additional stale partial rows first. Exact backend traces retain those partial rows independently; cross-engine semantics compare the first row, SQL, terminal abort and every subsequent successful result.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 22,
+          "sqlCalls": 43,
+          "assertionsSha256": "2b9bac3e092be358e940a9a0c095be3ae481265bf71999f51b0448027e37b558",
+          "traceSha256": "a8cb80a87925775862403ba628a7087c9bd87d02e546bde4b62c4d5fcd892614",
+          "inputsSha256": "87ca5beeb32007612ab19d1a6b7d2085938670afcd7a4f70c87a03b60fe5a5d2",
+          "countersSha256": "f24ed67c639b5b9a1859e2eac8f6705c54a44fd7e6c8824db5e5da7e3432352f",
+          "semanticsSha256": "966a9eeebc529a5f0870d4c3142b580fe3f5cd42e092065c6a1816862b9273fd"
+        },
+        "Normal/native": {
+          "assertions": 22,
+          "sqlCalls": 43,
+          "assertionsSha256": "2b9bac3e092be358e940a9a0c095be3ae481265bf71999f51b0448027e37b558",
+          "traceSha256": "693f90bbd32fa2151ad69c1503a60431c2f830844863055284faac6c9242412c",
+          "inputsSha256": "ac99cec41fc863c62ff1882a7c231d374ae1485b513d3eafaedc0dc6672085fa",
+          "countersSha256": "f24ed67c639b5b9a1859e2eac8f6705c54a44fd7e6c8824db5e5da7e3432352f",
+          "semanticsSha256": "6ef9f47bf1f2d99fe54fb937270569c79b2d3b2795e9bc2c7469be0f02b0fbbf"
+        },
+        "Normal/puma": {
+          "assertions": 22,
+          "sqlCalls": 43,
+          "assertionsSha256": "2b9bac3e092be358e940a9a0c095be3ae481265bf71999f51b0448027e37b558",
+          "traceSha256": "86378f11a6bb17f0819f575d2e4dac7cff114f73269e2ce136af7d64db7dfa51",
+          "inputsSha256": "ac99cec41fc863c62ff1882a7c231d374ae1485b513d3eafaedc0dc6672085fa",
+          "countersSha256": "f24ed67c639b5b9a1859e2eac8f6705c54a44fd7e6c8824db5e5da7e3432352f",
+          "semanticsSha256": "6ef9f47bf1f2d99fe54fb937270569c79b2d3b2795e9bc2c7469be0f02b0fbbf"
+        },
+        "Full/native": {
+          "assertions": 22,
+          "sqlCalls": 43,
+          "assertionsSha256": "2b9bac3e092be358e940a9a0c095be3ae481265bf71999f51b0448027e37b558",
+          "traceSha256": "5ff8b39610d4b121947d409d32c13ca479f177092d92d6cd334cd59b6b5c06de",
+          "inputsSha256": "95097ebe1f895dbb69ea05d9e61fca24a1cab3e56d06f7e4279f7ba4aba5c07f",
+          "countersSha256": "f24ed67c639b5b9a1859e2eac8f6705c54a44fd7e6c8824db5e5da7e3432352f",
+          "semanticsSha256": "47423a39bc79e104017b7f9eb9d2641cff6847bfa01c5f391521be6c64f21bfe"
+        },
+        "Full/puma": {
+          "assertions": 22,
+          "sqlCalls": 43,
+          "assertionsSha256": "2b9bac3e092be358e940a9a0c095be3ae481265bf71999f51b0448027e37b558",
+          "traceSha256": "6683a4b7f643ce938f52ac28923ee3c1139a9c742f3337f662f2cc16a376beb5",
+          "inputsSha256": "95097ebe1f895dbb69ea05d9e61fca24a1cab3e56d06f7e4279f7ba4aba5c07f",
+          "countersSha256": "f24ed67c639b5b9a1859e2eac8f6705c54a44fd7e6c8824db5e5da7e3432352f",
+          "semanticsSha256": "47423a39bc79e104017b7f9eb9d2641cff6847bfa01c5f391521be6c64f21bfe"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeJ.test/original/native/events.jsonl",
+          "sha256": "98c12a8ce6df57c367bdf15f295dcaeaa6410a2b97d1bd57227f5c6ab921dab8"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeJ.test/Normal/native/events.jsonl",
+          "sha256": "4efc9bc859a99eaeb5e6f1d00fa3b6749dfb9c90cb5bd947e493d38995c3aba8"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeJ.test/Normal/puma/events.jsonl",
+          "sha256": "5061f09844c031ea13c0f1d82363dca4702bef8940abcf52ccd811bbf980a1f7"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeJ.test/Full/native/events.jsonl",
+          "sha256": "85cc4134a1d9e347cff3846d161e9094ca2692c08e7ed249a618618c84835028"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeJ.test/Full/puma/events.jsonl",
+          "sha256": "eb45a970c2645e90f9b03ffb50406babaf2dd63092d82f57a2f515de13d60660"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeJ-523ce8c93762b25a.json.gz",
+      "populationSha256": "523ce8c93762b25a7d2d7799163cc774d1e4986d013fc75c910b29bff7d17acc"
+    },
+    {
+      "path": "ext/rtree/rtreecheck.test",
+      "sourceSha256": "80b317332a133c40a4240de4db710d978c89dd6237e0a8a8cba7c4e9714185d7",
+      "modernSourceSha256": "80b317332a133c40a4240de4db710d978c89dd6237e0a8a8cba7c4e9714185d7",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 21,
+          "sqlCalls": 31,
+          "assertionsSha256": "a0779edb845b70a7180124b620ebdc1520b5f7d36b9f0e415bf8ccc72f461a5f",
+          "traceSha256": "7a9dd1c28b1abe5a9704fc615c4aed173e5da6b099ae2a36574ce8100306a697",
+          "inputsSha256": "17f4c37e23be1f55752301aeb135e69756b232ae48ab31471af6939aee25dfe7",
+          "countersSha256": "608f65536c16f1a0fa2f55421ee0912fe310111d091b3c85201384b332eee757",
+          "semanticsSha256": "793e8d736ed8f7f6597600ec3b0fa3157e5d82c890444711db3329f3a2750b5e"
+        },
+        "Normal/native": {
+          "assertions": 21,
+          "sqlCalls": 31,
+          "assertionsSha256": "a0779edb845b70a7180124b620ebdc1520b5f7d36b9f0e415bf8ccc72f461a5f",
+          "traceSha256": "866d8c71e3c0bc981ac12a560944f7cb3fd7e56b3cf31205746d0c47d881d4aa",
+          "inputsSha256": "33f28d5644d545af5f65827d49f60817740489741276aede910973272f7c3849",
+          "countersSha256": "608f65536c16f1a0fa2f55421ee0912fe310111d091b3c85201384b332eee757",
+          "semanticsSha256": "f3cb9ae0f512ace74a2786ab268c4237d34542f8cea93ae916dc69266ee28880"
+        },
+        "Normal/puma": {
+          "assertions": 21,
+          "sqlCalls": 31,
+          "assertionsSha256": "a0779edb845b70a7180124b620ebdc1520b5f7d36b9f0e415bf8ccc72f461a5f",
+          "traceSha256": "d0cd4e9f1a443539656517266ec0ee8ff6613534075186f63255a19b175f0ab0",
+          "inputsSha256": "33f28d5644d545af5f65827d49f60817740489741276aede910973272f7c3849",
+          "countersSha256": "608f65536c16f1a0fa2f55421ee0912fe310111d091b3c85201384b332eee757",
+          "semanticsSha256": "f3cb9ae0f512ace74a2786ab268c4237d34542f8cea93ae916dc69266ee28880"
+        },
+        "Full/native": {
+          "assertions": 21,
+          "sqlCalls": 31,
+          "assertionsSha256": "a0779edb845b70a7180124b620ebdc1520b5f7d36b9f0e415bf8ccc72f461a5f",
+          "traceSha256": "8604f52fe4073cfdf5eed0126acb1b0c0913c64531b022c854f7c4f84772dca3",
+          "inputsSha256": "81cb68600eb2f3703f1e9a978f1eaccfaa78a556286abdc883053192249a1a06",
+          "countersSha256": "608f65536c16f1a0fa2f55421ee0912fe310111d091b3c85201384b332eee757",
+          "semanticsSha256": "c7a707690389e1120c22b2e9dde0ce295632aff48a636043584ab4ba4f11d087"
+        },
+        "Full/puma": {
+          "assertions": 21,
+          "sqlCalls": 31,
+          "assertionsSha256": "a0779edb845b70a7180124b620ebdc1520b5f7d36b9f0e415bf8ccc72f461a5f",
+          "traceSha256": "992a5fe07c11bc7dc9d2aefa029da797831de132cbf7040c6a49ed66ed4325dc",
+          "inputsSha256": "81cb68600eb2f3703f1e9a978f1eaccfaa78a556286abdc883053192249a1a06",
+          "countersSha256": "608f65536c16f1a0fa2f55421ee0912fe310111d091b3c85201384b332eee757",
+          "semanticsSha256": "c7a707690389e1120c22b2e9dde0ce295632aff48a636043584ab4ba4f11d087"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecheck.test/original/native/events.jsonl",
+          "sha256": "9f741604a6ead3af7fe27e977791947f9c823d8a8d50c6fce0d27b206977f6ba"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecheck.test/Normal/native/events.jsonl",
+          "sha256": "6fdb318d6f1738c386d4607be0e4556f0106b91c9e90928de41ce07787e53d2c"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecheck.test/Normal/puma/events.jsonl",
+          "sha256": "12b79fd057201da83699047eac05e93b6ea9f70125ad0ba74ae4fd0ddc864487"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecheck.test/Full/native/events.jsonl",
+          "sha256": "9b8754c0d81ab9920db6170ee3934496f506fc4d1cd962ec17b414f03def6512"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecheck.test/Full/puma/events.jsonl",
+          "sha256": "840f85c1c64d0ccc617fe0bbdb6565105bdb83d78ff09a4858841ffba48c02b4"
+        }
+      },
+      "populationFile": "rtree-populations/rtreecheck-178544f0c31dea1d.json.gz",
+      "populationSha256": "178544f0c31dea1d01e2dfd8f895041fafb5ba9b6beb8ccece1caa0dfa83a6d7"
+    },
+    {
+      "path": "ext/rtree/rtreecirc.test",
+      "sourceSha256": "5b5894dce4cde549e832302c55d30ca2efaac7516e30df8e4c3e85c017b81013",
+      "modernSourceSha256": "5b5894dce4cde549e832302c55d30ca2efaac7516e30df8e4c3e85c017b81013",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "f75e6f6f591eaeab59965c27604913f1d95857fef79663a8f735dd711ac4ed45",
+          "traceSha256": "fbd4963a3d3ff03d61ad69e3e350761260c28d3f82fdffa30af37257a6de6845",
+          "inputsSha256": "46ec2dac2afcab47478e4055bbe2843b1dc53dfa27cc5863d382595d8df2b05e",
+          "countersSha256": "97be4eb2995d1e9390a307b5f2bb9dd5b0fa0e35acbbcefbf0570818deaf2ba6",
+          "semanticsSha256": "64673ce9d3d7e2a51f235876a7db1d9d0b8438bff1ac99e3452d2202760d5a1f"
+        },
+        "Normal/native": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "f75e6f6f591eaeab59965c27604913f1d95857fef79663a8f735dd711ac4ed45",
+          "traceSha256": "19394e95522371da2f5f32a5bee5991c46633bac082791884a9fd36a343551e6",
+          "inputsSha256": "f6b63f6a53120bd10c91b363451ee9a96090e1402118697f23e6093c2b0cc1e0",
+          "countersSha256": "97be4eb2995d1e9390a307b5f2bb9dd5b0fa0e35acbbcefbf0570818deaf2ba6",
+          "semanticsSha256": "06c33fd8f0c30b2fa17ddd0515d54cb437036f1a4ec403f7f5caec72ced13955"
+        },
+        "Normal/puma": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "f75e6f6f591eaeab59965c27604913f1d95857fef79663a8f735dd711ac4ed45",
+          "traceSha256": "80332878e9fb0090af3eef83121b6a3c29bcb2fc513d12133c4de166273bfc8d",
+          "inputsSha256": "f6b63f6a53120bd10c91b363451ee9a96090e1402118697f23e6093c2b0cc1e0",
+          "countersSha256": "97be4eb2995d1e9390a307b5f2bb9dd5b0fa0e35acbbcefbf0570818deaf2ba6",
+          "semanticsSha256": "06c33fd8f0c30b2fa17ddd0515d54cb437036f1a4ec403f7f5caec72ced13955"
+        },
+        "Full/native": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "f75e6f6f591eaeab59965c27604913f1d95857fef79663a8f735dd711ac4ed45",
+          "traceSha256": "7e846eafead068d857a622c6443865015226dc3e847c28f4cc5de5732ca10b20",
+          "inputsSha256": "796b91dc6a9656b82177b2bdef0ae91c9a39861bc16e3e699228380c120d1b7a",
+          "countersSha256": "97be4eb2995d1e9390a307b5f2bb9dd5b0fa0e35acbbcefbf0570818deaf2ba6",
+          "semanticsSha256": "044c7430e2dafcd615078639f47dae7b17466efd6ccec3c2d06d5711ee0dd397"
+        },
+        "Full/puma": {
+          "assertions": 7,
+          "sqlCalls": 8,
+          "assertionsSha256": "f75e6f6f591eaeab59965c27604913f1d95857fef79663a8f735dd711ac4ed45",
+          "traceSha256": "777c72dee51dbf775b87c4409dab542b57a4e26c14ac743a14c3ccc35c4b47d6",
+          "inputsSha256": "796b91dc6a9656b82177b2bdef0ae91c9a39861bc16e3e699228380c120d1b7a",
+          "countersSha256": "97be4eb2995d1e9390a307b5f2bb9dd5b0fa0e35acbbcefbf0570818deaf2ba6",
+          "semanticsSha256": "044c7430e2dafcd615078639f47dae7b17466efd6ccec3c2d06d5711ee0dd397"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecirc.test/original/native/events.jsonl",
+          "sha256": "0fce168bed8f05c9f9cf36e83a6dd785d9a709c333505dd79e5e931b82f58ff8"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecirc.test/Normal/native/events.jsonl",
+          "sha256": "7c2ee20d4f580d7bd85d388bd14e416adcae82773aa3a1247363ed5675cf77a8"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecirc.test/Normal/puma/events.jsonl",
+          "sha256": "0b591535179219b317b70ea2fcd824cf69eaecf271039afcfc195d0ea99ac7c6"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecirc.test/Full/native/events.jsonl",
+          "sha256": "1237149993aa1b1898f4dce91e79184d6c9acc568c53d7c3ef64f5dfc3c17916"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreecirc.test/Full/puma/events.jsonl",
+          "sha256": "7581e5edb60f5dd2efa8e13c6e8c853778ef053b2682cccb4834d3bc7af8aa2a"
+        }
+      },
+      "populationFile": "rtree-populations/rtreecirc-3a712320a84ca653.json.gz",
+      "populationSha256": "3a712320a84ca653035707b96dce20f303161b44c3b99d539e946b5dae1b6396"
+    },
+    {
+      "path": "ext/rtree/rtreeconnect.test",
+      "sourceSha256": "788b741d9f29549a738806f8907f6ae2fc3acfaf76af2aa294b5d27197c8bbff",
+      "modernSourceSha256": "788b741d9f29549a738806f8907f6ae2fc3acfaf76af2aa294b5d27197c8bbff",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 3,
+          "sqlCalls": 5,
+          "assertionsSha256": "f51a46a321f022226da266a7de7c4c073405e340a461fbe20b198d3085fdd16a",
+          "traceSha256": "99d050ec9e0778b8b175af27542214e847d9db5c7b78831f06fd110ad3972274",
+          "inputsSha256": "64426fea674224ad1eeb941a7f8a1ea57b015e7acd0b7890063320ee933e7fc7",
+          "countersSha256": "67a4a9a5f05decd6515efe9d0114b39ecee6c9fe4ccf40ea5fa445e226d85719",
+          "semanticsSha256": "3a53e1f0fea5a040e32e527901040d23139abfbe4471b760f9f27143bddbadc0"
+        },
+        "Normal/native": {
+          "assertions": 3,
+          "sqlCalls": 5,
+          "assertionsSha256": "f51a46a321f022226da266a7de7c4c073405e340a461fbe20b198d3085fdd16a",
+          "traceSha256": "4df26d5e58c5516e2f358298710cb7766534f91a38d441565b7ad2dafb09fe4a",
+          "inputsSha256": "2b4e35e7a2fc8bd2cd02b1a596bd8230b4e4f671f582d5fc0472c96af2bce30a",
+          "countersSha256": "67a4a9a5f05decd6515efe9d0114b39ecee6c9fe4ccf40ea5fa445e226d85719",
+          "semanticsSha256": "866d161bda168d5f8435d57e7badcef5d1a85b13940282bc87a3a2b97df07244"
+        },
+        "Normal/puma": {
+          "assertions": 3,
+          "sqlCalls": 5,
+          "assertionsSha256": "f51a46a321f022226da266a7de7c4c073405e340a461fbe20b198d3085fdd16a",
+          "traceSha256": "4623b56a05d4f1c331f5018c9f54457d3b67f5e56f92153716e717a8eac80875",
+          "inputsSha256": "2b4e35e7a2fc8bd2cd02b1a596bd8230b4e4f671f582d5fc0472c96af2bce30a",
+          "countersSha256": "67a4a9a5f05decd6515efe9d0114b39ecee6c9fe4ccf40ea5fa445e226d85719",
+          "semanticsSha256": "866d161bda168d5f8435d57e7badcef5d1a85b13940282bc87a3a2b97df07244"
+        },
+        "Full/native": {
+          "assertions": 3,
+          "sqlCalls": 5,
+          "assertionsSha256": "f51a46a321f022226da266a7de7c4c073405e340a461fbe20b198d3085fdd16a",
+          "traceSha256": "fba3aa70bf621086f6e21ed9c800869c67e95dbc9028dca6b728badf57a2f352",
+          "inputsSha256": "62a5e2efc2f0f7fb062ddd94fece39185217e3a0e7f1433f5b4dd88085312bfb",
+          "countersSha256": "67a4a9a5f05decd6515efe9d0114b39ecee6c9fe4ccf40ea5fa445e226d85719",
+          "semanticsSha256": "980e3786e9609a2706d6bc4f97dfb2d96e5f5fd81f76216ab944636c1a438730"
+        },
+        "Full/puma": {
+          "assertions": 3,
+          "sqlCalls": 5,
+          "assertionsSha256": "f51a46a321f022226da266a7de7c4c073405e340a461fbe20b198d3085fdd16a",
+          "traceSha256": "d21bb6e62e3a8b15c86a89fdd39e2294adca7a5780820bbd54f8e6623d9ca841",
+          "inputsSha256": "62a5e2efc2f0f7fb062ddd94fece39185217e3a0e7f1433f5b4dd88085312bfb",
+          "countersSha256": "67a4a9a5f05decd6515efe9d0114b39ecee6c9fe4ccf40ea5fa445e226d85719",
+          "semanticsSha256": "980e3786e9609a2706d6bc4f97dfb2d96e5f5fd81f76216ab944636c1a438730"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeconnect.test/original/native/events.jsonl",
+          "sha256": "f842295e93dc3312891331a6411a9cfd3001a3dabdf919f5d3d5f4b0bc5ae810"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeconnect.test/Normal/native/events.jsonl",
+          "sha256": "75b16c5ba77ed74ab3de5fc7c1b862160d28a06682991eac2cba03f7213be5dd"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeconnect.test/Normal/puma/events.jsonl",
+          "sha256": "ab8ba348baa4eee9b49ce45446f7da072686bd2ce682dcaebd6568771adbe7d7"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeconnect.test/Full/native/events.jsonl",
+          "sha256": "9fde3f204d5c104401fd24ba113bdbc560693819193aaa2a72e22ba10159f7d8"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreeconnect.test/Full/puma/events.jsonl",
+          "sha256": "5a3455ab4bf545195e20840fff12910d18fbd35e6fddaa807201cc5231076590"
+        }
+      },
+      "populationFile": "rtree-populations/rtreeconnect-ee7f63e38d2ad1c3.json.gz",
+      "populationSha256": "ee7f63e38d2ad1c32f5b5ff68cda698b936fd20de8633891055e1c458a32f841"
+    },
+    {
+      "path": "ext/rtree/rtreedoc.test",
+      "sourceSha256": "f0da68951533d5b2f3a6c3ebb1722c8f437e31ccfc72dc3b4140f835564bad2f",
+      "modernSourceSha256": "1c0746b7cd36cef3dcb4b2e488d76f9c35916bd8fa3e6b430e2887dce7200c6e",
+      "patches": [
+        {
+          "startLine": 528,
+          "old": [
+            "  do_test $tn.$step \"expr {[subst $expr]}\" 1"
+          ],
+          "replacement": [
+            "  if {$::testprefix eq \"rtreedoc-5\" && $tn eq \"1.2.1\"} {",
+            "    set plan [execsql \"EXPLAIN QUERY PLAN $sql\"]",
+            "    set ok [regexp {VIRTUAL TABLE INDEX (2:|0:)([[:space:]\\}]|$)} $plan]",
+            "    if {[db one {SELECT count(*) FROM demo_index}]!=896} {error {Original RTREE population changed}}",
+            "  } elseif {$::testprefix eq \"rtreedoc-8\" && $tn eq \"1.3\"} {",
+            "    set ok [expr {$::contained_in==896}]",
+            "  } else {",
+            "    set ok [expr [subst $expr]]",
+            "  }",
+            "  do_test $tn.work [list set m19_rtree_work $ok] 1"
+          ]
+        }
+      ],
+      "review": "Current pinned rtreedoc source replaces the stale partial import and retains all 284 assertions and complete populations. Eight private VM-step decorated identities become stable .work identities. Fast queries keep the original <100 real VM-operation bound. The two broad controls instead require the actual unconstrained RTREE plan with all 896 inputs, or exactly 896 application predicate calls. Original native instruction-count thresholds still execute independently.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 284,
+          "sqlCalls": 443,
+          "assertionsSha256": "720db378cd84c79eb4d546c5b1a27ceb51cd9acdb1b227b770f743fd3b80e733",
+          "traceSha256": "07678dec3a82d466150e021c04e623f2add76b71cc254783fdac2c4776d634bd",
+          "inputsSha256": "f5626e867dae8930a89a9367aeab96141b916c03ba5f489873cd6a73a05189e5",
+          "countersSha256": "35b435d40e771e42045e20b514cd19f56b66c244294debf0be015a5070eb0082",
+          "semanticsSha256": "eb81e347117b243c85ed026dc8ef3a2da526b9c288b2501b530ad96c99fe1a00"
+        },
+        "Normal/native": {
+          "assertions": 284,
+          "sqlCalls": 445,
+          "assertionsSha256": "90473ba72d5be0260c3facd465839332a6eed95ba929b455997f8a2f23058f8a",
+          "traceSha256": "7314c069aa1fd8da318af352d427da576c006d4701236f20771a101e3ed47ad7",
+          "inputsSha256": "e68cf2901cc2f25145d322ac9f166eb33e88ede47db0920f7fbea7f65dfd7ead",
+          "countersSha256": "4f44d09d5877c46aa4aaa629f4db2ab57b26ef96baded2ef77c827788f682bae",
+          "semanticsSha256": "73d65cd969cb2ff688a3ec9a211a351136362161ddf5dde01afcf4bc34f08139"
+        },
+        "Normal/puma": {
+          "assertions": 284,
+          "sqlCalls": 445,
+          "assertionsSha256": "90473ba72d5be0260c3facd465839332a6eed95ba929b455997f8a2f23058f8a",
+          "traceSha256": "bc70dcdc6da92c9edc1d3e55991d60e69a3d31d78a0924129baf446a485436f1",
+          "inputsSha256": "e68cf2901cc2f25145d322ac9f166eb33e88ede47db0920f7fbea7f65dfd7ead",
+          "countersSha256": "b45df8cb9ebc820b02d87927f4c650286d6e41e5fdd5a34dd8bb0b6883d8e43c",
+          "semanticsSha256": "73d65cd969cb2ff688a3ec9a211a351136362161ddf5dde01afcf4bc34f08139"
+        },
+        "Full/native": {
+          "assertions": 284,
+          "sqlCalls": 445,
+          "assertionsSha256": "90473ba72d5be0260c3facd465839332a6eed95ba929b455997f8a2f23058f8a",
+          "traceSha256": "f82a5b52d988a637df78f082e1785126857d706ca12eccb0c121afe0b0a18d93",
+          "inputsSha256": "b13c98293d98dadc0a416d509d733c6b1e4d1f6fedd2efb59c23e8b8e39366d3",
+          "countersSha256": "4f44d09d5877c46aa4aaa629f4db2ab57b26ef96baded2ef77c827788f682bae",
+          "semanticsSha256": "34c1561bb1233e44ebb66e851231181b3ee0592a5f5ee26c85656c3a501caadd"
+        },
+        "Full/puma": {
+          "assertions": 284,
+          "sqlCalls": 445,
+          "assertionsSha256": "90473ba72d5be0260c3facd465839332a6eed95ba929b455997f8a2f23058f8a",
+          "traceSha256": "f42210a69734d772b9bcf692b39252419e6edab15db41d9bcd31abdaaa499876",
+          "inputsSha256": "b13c98293d98dadc0a416d509d733c6b1e4d1f6fedd2efb59c23e8b8e39366d3",
+          "countersSha256": "b45df8cb9ebc820b02d87927f4c650286d6e41e5fdd5a34dd8bb0b6883d8e43c",
+          "semanticsSha256": "34c1561bb1233e44ebb66e851231181b3ee0592a5f5ee26c85656c3a501caadd"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc.test/original/native/events.jsonl",
+          "sha256": "d5e57120b7943e83fcf6a4456145ef73cf84c75e16f2f401fb1ceaf4841a16cc"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc.test/Normal/native/events.jsonl",
+          "sha256": "bf4d0d467c98c372c85803668ead4863bffde4fadea468c9bc71abc50af55bcd"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc.test/Normal/puma/events.jsonl",
+          "sha256": "c1273e7a560614f6bc67ad6e2363414b5d781edb47e846c87083e68b893162c7"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc.test/Full/native/events.jsonl",
+          "sha256": "daef667183f6552914230c26d474574c0f37e624eebc1cab143e2ad0b08eadad"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc.test/Full/puma/events.jsonl",
+          "sha256": "3584cb60e5f64e30a8706f974f092c51ea381a16a9338f9f459bfcf2707f10b6"
+        }
+      },
+      "populationFile": "rtree-populations/rtreedoc-ee0af359a345f823.json.gz",
+      "populationSha256": "ee0af359a345f823539ed5352be03847752b1f727b3ee169c14182fdc0d660d5"
+    },
+    {
+      "path": "ext/rtree/rtreedoc2.test",
+      "sourceSha256": "7bd2fd93377a6f38054c9ba5229f769468bb3b40adc90c6e527c22efdc6d4d58",
+      "modernSourceSha256": "7bd2fd93377a6f38054c9ba5229f769468bb3b40adc90c6e527c22efdc6d4d58",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 43,
+          "sqlCalls": 30,
+          "assertionsSha256": "5bbcb47ab0f8b0efd28f5c9a3866feb78ea1de2d6d668ff045d5f95ac830e45f",
+          "traceSha256": "1a9d77dc2ae32ca767d5c3e7eab70754c8b29163a05b2bea0976dd11cb52a814",
+          "inputsSha256": "635922c57c785d820fd98f9f9b58e740264071d6636cb4d946ddd316cedf6620",
+          "countersSha256": "56b80d9621304cc25af85a7e4a1a6db2080e935e22360a4bdc8968b291c9c95f",
+          "semanticsSha256": "3e52b2c8c3afcaf99f2a25b2554f5b9e556a3ff1997807c3f660ff4831847f92"
+        },
+        "Normal/native": {
+          "assertions": 43,
+          "sqlCalls": 30,
+          "assertionsSha256": "5bbcb47ab0f8b0efd28f5c9a3866feb78ea1de2d6d668ff045d5f95ac830e45f",
+          "traceSha256": "48970efb9ee5a512200a164e38f85802ea0e7ba5193a54756e2c9cd6ade8140f",
+          "inputsSha256": "cad018b26653487de1a259bf76e615d76fcda4ed9afe1c11b7ad41737509a7ef",
+          "countersSha256": "56b80d9621304cc25af85a7e4a1a6db2080e935e22360a4bdc8968b291c9c95f",
+          "semanticsSha256": "0ab73521faf29b5f99c2cad650eeabc7667a3269c5087dfde495797d46d2ed35"
+        },
+        "Normal/puma": {
+          "assertions": 43,
+          "sqlCalls": 30,
+          "assertionsSha256": "5bbcb47ab0f8b0efd28f5c9a3866feb78ea1de2d6d668ff045d5f95ac830e45f",
+          "traceSha256": "57f590ed2303c9c13287d27b6d8ff7b6e68f6b93241506c91c2620b6e05c7787",
+          "inputsSha256": "cad018b26653487de1a259bf76e615d76fcda4ed9afe1c11b7ad41737509a7ef",
+          "countersSha256": "21ac88f7a7d2519d3ef82f9682e010b70836c0462da8b8f7559332d7e7afb3ee",
+          "semanticsSha256": "0ab73521faf29b5f99c2cad650eeabc7667a3269c5087dfde495797d46d2ed35"
+        },
+        "Full/native": {
+          "assertions": 43,
+          "sqlCalls": 30,
+          "assertionsSha256": "5bbcb47ab0f8b0efd28f5c9a3866feb78ea1de2d6d668ff045d5f95ac830e45f",
+          "traceSha256": "f51f95745537f1272140129a79d5cf294530d8f627cf9de36014e52730803aa7",
+          "inputsSha256": "078cd7668d841306fe4517cb5140a746914c0cf0dcf32206c986c90d2df59056",
+          "countersSha256": "56b80d9621304cc25af85a7e4a1a6db2080e935e22360a4bdc8968b291c9c95f",
+          "semanticsSha256": "d8a804dec1dab7903617b6d8e8a3b4ab9ceb3ed25d7c095a4db5f28b5c10b384"
+        },
+        "Full/puma": {
+          "assertions": 43,
+          "sqlCalls": 30,
+          "assertionsSha256": "5bbcb47ab0f8b0efd28f5c9a3866feb78ea1de2d6d668ff045d5f95ac830e45f",
+          "traceSha256": "4bc885391991c8a01ed2b9b3f18573bfbc425fcd310730cd1610b0a3afdba76c",
+          "inputsSha256": "078cd7668d841306fe4517cb5140a746914c0cf0dcf32206c986c90d2df59056",
+          "countersSha256": "21ac88f7a7d2519d3ef82f9682e010b70836c0462da8b8f7559332d7e7afb3ee",
+          "semanticsSha256": "d8a804dec1dab7903617b6d8e8a3b4ab9ceb3ed25d7c095a4db5f28b5c10b384"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc2.test/original/native/events.jsonl",
+          "sha256": "d710ee18d609ba6968cb78b24108e2a5a32965f69020e8e340ed7c93849bdac2"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc2.test/Normal/native/events.jsonl",
+          "sha256": "7f825662144c793988d6f56796ce8d956e4c4ea4fa80698d3d935b6dd07defea"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc2.test/Normal/puma/events.jsonl",
+          "sha256": "cc6516ce36ee4db77fb729f20353a33433bac771d7c6d8743a7b9e194b935d13"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc2.test/Full/native/events.jsonl",
+          "sha256": "cac42f6035989cbb91b9441f13d5b349b12deddf768f26fc89c9a7e40c828103"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc2.test/Full/puma/events.jsonl",
+          "sha256": "478cbbe691f3358800315ab43e5bf805a6613ad0ae5edd5e2d125844cc7e962a"
+        }
+      },
+      "populationFile": "rtree-populations/rtreedoc2-f6781a7c721edb10.json.gz",
+      "populationSha256": "f6781a7c721edb10dc6aab4ec228e10cde59ef677170dd6467447091d373a50e"
+    },
+    {
+      "path": "ext/rtree/rtreedoc3.test",
+      "sourceSha256": "9ca83677ce48065da767f741136c42af427be7593b2f8308591e8d6454c081bd",
+      "modernSourceSha256": "9ca83677ce48065da767f741136c42af427be7593b2f8308591e8d6454c081bd",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 1,
+          "sqlCalls": 4405,
+          "assertionsSha256": "5daeb530177d3449064ef53efc94099d7789a07b2197700ff07141efe92f46b4",
+          "traceSha256": "d0ef70d7fabe06cfe73f1a5aa6ce715125db7833dfe12430b337b51237194fa2",
+          "inputsSha256": "de1f0929409640c262567120ec8910be2cd0bab442dc4d790d7612315c972185",
+          "countersSha256": "7a0406752b8d80660614613fed35aabf0f7688e48913f19d6b29bf64c39e64b0",
+          "semanticsSha256": "255204cba3fe56468fd9a1b0b0174d2a1fd02b46588ddf6e85c626b9b4759e36"
+        },
+        "Normal/native": {
+          "assertions": 1,
+          "sqlCalls": 4405,
+          "assertionsSha256": "5daeb530177d3449064ef53efc94099d7789a07b2197700ff07141efe92f46b4",
+          "traceSha256": "c07a331efc866acaefef08a0c2e2a14fc42b6939d244a7563fbd5f621cf15ead",
+          "inputsSha256": "b984096ef1649bedaea410214c1187714826984fd3283460c186c18535d4f054",
+          "countersSha256": "7a0406752b8d80660614613fed35aabf0f7688e48913f19d6b29bf64c39e64b0",
+          "semanticsSha256": "307d622bfa25091c8105f7c7d2161cfa2584482a8d9c19f2dc1b66399a7421b5"
+        },
+        "Normal/puma": {
+          "assertions": 1,
+          "sqlCalls": 4405,
+          "assertionsSha256": "5daeb530177d3449064ef53efc94099d7789a07b2197700ff07141efe92f46b4",
+          "traceSha256": "b6b5635cbcfb4e46570023fd866688ba1e811ce9948e79d2d80ea61d3c8f5469",
+          "inputsSha256": "b984096ef1649bedaea410214c1187714826984fd3283460c186c18535d4f054",
+          "countersSha256": "b02f1dc8a566512de8f0a35abe86d5b078dd19bf031dd9056e7e9ffb8eccb57a",
+          "semanticsSha256": "307d622bfa25091c8105f7c7d2161cfa2584482a8d9c19f2dc1b66399a7421b5"
+        },
+        "Full/native": {
+          "assertions": 1,
+          "sqlCalls": 4405,
+          "assertionsSha256": "5daeb530177d3449064ef53efc94099d7789a07b2197700ff07141efe92f46b4",
+          "traceSha256": "e7f9f53d5a41ebe64a9f79656bf68361456adafcaf9f2f8386b6799f368c27ab",
+          "inputsSha256": "9834bc5a61d6089ca073f5b35a37a486d5fd2e49f2bad1749ad0bcbec09a3cde",
+          "countersSha256": "7a0406752b8d80660614613fed35aabf0f7688e48913f19d6b29bf64c39e64b0",
+          "semanticsSha256": "434393f1f5b96c23ffc7e4703373c4f545715e80760f304f50a3682a848a435f"
+        },
+        "Full/puma": {
+          "assertions": 1,
+          "sqlCalls": 4405,
+          "assertionsSha256": "5daeb530177d3449064ef53efc94099d7789a07b2197700ff07141efe92f46b4",
+          "traceSha256": "bfbc7d88de670661bad4fdb9ebb3a6011dad6a82d4668206c0640b55b7b99513",
+          "inputsSha256": "9834bc5a61d6089ca073f5b35a37a486d5fd2e49f2bad1749ad0bcbec09a3cde",
+          "countersSha256": "b02f1dc8a566512de8f0a35abe86d5b078dd19bf031dd9056e7e9ffb8eccb57a",
+          "semanticsSha256": "434393f1f5b96c23ffc7e4703373c4f545715e80760f304f50a3682a848a435f"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc3.test/original/native/events.jsonl",
+          "sha256": "a6166145ae42fc604be834fbc97f9ad813b11ea2c245eddd72e8728958a246fa"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc3.test/Normal/native/events.jsonl",
+          "sha256": "cdd8008be8372076c51323039047f1eb694a6d812ef08280d08fd26768415105"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc3.test/Normal/puma/events.jsonl",
+          "sha256": "1ea2d12bc3d53d8c9262afe3a7e89470ca95fb55e021d5ee7afc67025ee8c091"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc3.test/Full/native/events.jsonl",
+          "sha256": "f1586df53c19fa68c630f2c438c4c41c95cbe61c2599ceac9685a5c6f4c978a3"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreedoc3.test/Full/puma/events.jsonl",
+          "sha256": "7ed747664847ec0b52c63a55f067fcff3b2e272c83622a432c6399d1dd71221c"
+        }
+      },
+      "populationFile": "rtree-populations/rtreedoc3-81d94794d248380f.json.gz",
+      "populationSha256": "81d94794d248380fe04a73f321e156decf0d0d670c6394c2accf89c185fb65d1"
+    },
+    {
+      "path": "ext/rtree/rtreefuzz001.test",
+      "sourceSha256": "180097ca2ac3e8f87c61eef03837c380edef05849cc4599e1c80f6ccd7b48150",
+      "modernSourceSha256": "2bc1eaf598467558fda1d8f119ba91fb4486bfdd2c2ba4a0cb6bff626e30fc8b",
+      "patches": [
+        {
+          "startLine": 18,
+          "old": [],
+          "replacement": [
+            "",
+            "rename do_test m19_rtree_fuzz_original",
+            "proc do_test {name body expected} {",
+            "  if {$name in {rtreefuzz001-210 rtreefuzz001-300 rtreefuzz001-310 rtreefuzz001-500} && $::m19_backend eq \"puma\"} {",
+            "    set expected {1 {database disk image is malformed}}",
+            "    set body \"set m19_corrupt_result \\[eval [list $body]\\]; if {\\[sqlite3_errcode db\\] ne \\\"SQLITE_CORRUPT\\\"} {error {Expected actual primary CORRUPT}}; set m19_corrupt_result\"",
+            "  }",
+            "  uplevel 1 [list m19_rtree_fuzz_original $name $body $expected]",
+            "}",
+            ""
+          ]
+        }
+      ],
+      "review": "Retain all six embedded native images, all eight original default-profile assertions and all SQL. Four managed schedules reject existing corruption earlier with actual primary CORRUPT and the exact malformed-image diagnostic; native keeps its original corrupt-schema, constraint and recovery goldens. The two guarded geopoly-only SQL cases remain excluded because ENABLE_GEOPOLY is optional and not in the retained profile.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 8,
+          "sqlCalls": 9,
+          "assertionsSha256": "a0feed4ef731a5e9ba0505a622dfa695619298d95b7d6f254b38000961a8ff13",
+          "traceSha256": "640a738d3c73ecd3d9f0a1102f4e84fbf94d5fb255a68844b02dc4d124a5b368",
+          "inputsSha256": "673ae65bf94f77b80f1b36845118fd90953a6852546395d87517cf2827adb90b",
+          "countersSha256": "029004df3f304159b71f306c43e5c510964db760ccf33d9b2d3d9a80d82e5c0f",
+          "semanticsSha256": "80fa41cfb96e89ed43be40d3f5eba518fd685a3ec5e34fcf6b114ec5d9716963"
+        },
+        "Normal/native": {
+          "assertions": 8,
+          "sqlCalls": 9,
+          "assertionsSha256": "a0feed4ef731a5e9ba0505a622dfa695619298d95b7d6f254b38000961a8ff13",
+          "traceSha256": "cbf33565237d0f2d14c1d5976df5b21a752bbac578f364e6627412ba45dcae60",
+          "inputsSha256": "9e32e94aa12e8a27b4607af9ab91cd7c4be16cd47dce8a5e97dfa06a7445389f",
+          "countersSha256": "029004df3f304159b71f306c43e5c510964db760ccf33d9b2d3d9a80d82e5c0f",
+          "semanticsSha256": "8b5dee20eee828eb6820decff739888bce554f1ee4c1abe7c0fb30982ab1e9e9"
+        },
+        "Normal/puma": {
+          "assertions": 8,
+          "sqlCalls": 9,
+          "assertionsSha256": "83e320c127e09eed716cc9c3f4bbf58deaeceec2aa9bb17708160553b562e31d",
+          "traceSha256": "e0d0c12836da4f77b15332284509b4f606a64ad4ba9ef4eec6987f32aff700d0",
+          "inputsSha256": "9e32e94aa12e8a27b4607af9ab91cd7c4be16cd47dce8a5e97dfa06a7445389f",
+          "countersSha256": "b412ab20e93552112646c22709b7e76c3ab445b4563c3f045b5df66848c93b8c",
+          "semanticsSha256": "8b5dee20eee828eb6820decff739888bce554f1ee4c1abe7c0fb30982ab1e9e9"
+        },
+        "Full/native": {
+          "assertions": 8,
+          "sqlCalls": 9,
+          "assertionsSha256": "a0feed4ef731a5e9ba0505a622dfa695619298d95b7d6f254b38000961a8ff13",
+          "traceSha256": "ab364a801cb23ebb8316d316f871ef79003240bd2c483f82c04658bd10d4c7f3",
+          "inputsSha256": "7a5b04037aed25298004a51504529e0ce08c082c3b1ab6b10c26738103973a0a",
+          "countersSha256": "029004df3f304159b71f306c43e5c510964db760ccf33d9b2d3d9a80d82e5c0f",
+          "semanticsSha256": "0de5c165654036dd10a2bb8a69c57d2938266f82d85c95af9f2c949dad7ded9e"
+        },
+        "Full/puma": {
+          "assertions": 8,
+          "sqlCalls": 9,
+          "assertionsSha256": "83e320c127e09eed716cc9c3f4bbf58deaeceec2aa9bb17708160553b562e31d",
+          "traceSha256": "c3fbb3f3de2114d7ae02f31d25424cee8bb32ca665695d1b0142b75e163ca64d",
+          "inputsSha256": "7a5b04037aed25298004a51504529e0ce08c082c3b1ab6b10c26738103973a0a",
+          "countersSha256": "b412ab20e93552112646c22709b7e76c3ab445b4563c3f045b5df66848c93b8c",
+          "semanticsSha256": "0de5c165654036dd10a2bb8a69c57d2938266f82d85c95af9f2c949dad7ded9e"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreefuzz001.test/original/native/events.jsonl",
+          "sha256": "3ef230ee7819b017982462c479459f0cb28c33d1a9ef978d72e0716571816d9d"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreefuzz001.test/Normal/native/events.jsonl",
+          "sha256": "cf7dcb12af5b190631f14d049600939bdb5eab2fa92f1d5ba01428787aad3fb7"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreefuzz001.test/Normal/puma/events.jsonl",
+          "sha256": "46951962ea86afbead1f7d40136672ce3d74a377f62fe9b40ba71b5dbae427b7"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreefuzz001.test/Full/native/events.jsonl",
+          "sha256": "6a84cca1ad021860c1e4e85dfc333544144ba6ef3a582caa58bb3b8dffc12c8d"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/rtreefuzz001.test/Full/puma/events.jsonl",
+          "sha256": "72264a370e09fffbf852d06c752d74faf11cce384836c3a13a0b56eb93e7bf29"
+        }
+      },
+      "populationFile": "rtree-populations/rtreefuzz001-8b294cbc11aaed0b.json.gz",
+      "populationSha256": "8b294cbc11aaed0bc3c1d434d14e2991c48913c440e5eade361932426a2d2697"
+    },
+    {
+      "path": "ext/rtree/tkt3363.test",
+      "sourceSha256": "ba80ed0a4083779b57af431eb571bfe175f4c96be7853d2ffd7543453cbee2bf",
+      "modernSourceSha256": "ba80ed0a4083779b57af431eb571bfe175f4c96be7853d2ffd7543453cbee2bf",
+      "patches": [],
+      "review": "Complete unmodified source, including all generated populations and original goldens.",
+      "owner": "tests/PumaDB.SqliteParityTests/Cases/M19RtreeScheduleTests.cs",
+      "profiles": {
+        "original/native": {
+          "assertions": 4,
+          "sqlCalls": 53,
+          "assertionsSha256": "d0e014f02da42536798e4812c1339d9c4e8f1d89343052ce27ee4d4c7fe8d5b2",
+          "traceSha256": "28bffcbe597715a9c9586934f72924623b77cd4a9d438bafcf925251bd69b1ad",
+          "inputsSha256": "889d2854e1e05649337750cfc43fd3a6285a99c5439c11edc0fd4397d0b8eb08",
+          "countersSha256": "0804da0f30da7bdeaedf3ba9a91a5b95f3a6632c919e30a7483ab4d54e2b41e7",
+          "semanticsSha256": "7b5587bfd169183fe75b84a01656dfa1df6e8c5f54a4c0bef397588e9af2a4f4"
+        },
+        "Normal/native": {
+          "assertions": 4,
+          "sqlCalls": 53,
+          "assertionsSha256": "d0e014f02da42536798e4812c1339d9c4e8f1d89343052ce27ee4d4c7fe8d5b2",
+          "traceSha256": "c7881521484e68e142b73779aa34459d50d3ab69bbdc76691262345f7d982148",
+          "inputsSha256": "7debbe506cedbf0080a567c8b85752a2615cdf5d0dce598d116c1dfcb117e4fd",
+          "countersSha256": "0804da0f30da7bdeaedf3ba9a91a5b95f3a6632c919e30a7483ab4d54e2b41e7",
+          "semanticsSha256": "c0642d76487b46a29001e62b42070abf08d857c8271bd5bf22083602052abb76"
+        },
+        "Normal/puma": {
+          "assertions": 4,
+          "sqlCalls": 53,
+          "assertionsSha256": "d0e014f02da42536798e4812c1339d9c4e8f1d89343052ce27ee4d4c7fe8d5b2",
+          "traceSha256": "53285081dfa8acbde77daddf62ffd70f1a0dd01cc92bf52c419ee6052cd212dd",
+          "inputsSha256": "7debbe506cedbf0080a567c8b85752a2615cdf5d0dce598d116c1dfcb117e4fd",
+          "countersSha256": "0804da0f30da7bdeaedf3ba9a91a5b95f3a6632c919e30a7483ab4d54e2b41e7",
+          "semanticsSha256": "c0642d76487b46a29001e62b42070abf08d857c8271bd5bf22083602052abb76"
+        },
+        "Full/native": {
+          "assertions": 4,
+          "sqlCalls": 53,
+          "assertionsSha256": "d0e014f02da42536798e4812c1339d9c4e8f1d89343052ce27ee4d4c7fe8d5b2",
+          "traceSha256": "a6b1b54c4d81abdbac73ed2b8c0cb3ed4df1493433fb8a552591357701cf064e",
+          "inputsSha256": "d7aa1e972d9388b2a69fd0fff3e4dd198375454cd27ff9098514b07c673709b9",
+          "countersSha256": "0804da0f30da7bdeaedf3ba9a91a5b95f3a6632c919e30a7483ab4d54e2b41e7",
+          "semanticsSha256": "af318824731c2003640cf88b7883fcfb7f2929fa164ac9b4e0d80c6fc153411a"
+        },
+        "Full/puma": {
+          "assertions": 4,
+          "sqlCalls": 53,
+          "assertionsSha256": "d0e014f02da42536798e4812c1339d9c4e8f1d89343052ce27ee4d4c7fe8d5b2",
+          "traceSha256": "a7931dd5b0455dbc7ce46044ecbf2fd775c85d7aa8e54d776ba46b9e86bfb778",
+          "inputsSha256": "d7aa1e972d9388b2a69fd0fff3e4dd198375454cd27ff9098514b07c673709b9",
+          "countersSha256": "0804da0f30da7bdeaedf3ba9a91a5b95f3a6632c919e30a7483ab4d54e2b41e7",
+          "semanticsSha256": "af318824731c2003640cf88b7883fcfb7f2929fa164ac9b4e0d80c6fc153411a"
+        }
+      },
+      "receipts": {
+        "original/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/tkt3363.test/original/native/events.jsonl",
+          "sha256": "d13c02fea95313ecee57de2cfcb1d156a8fa0223fed97d006cf394c9821fc905"
+        },
+        "Normal/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/tkt3363.test/Normal/native/events.jsonl",
+          "sha256": "cbbfe5666d9ce8494e4dca4d3dbfbef399357aabcada70be1df1419877fa75cc"
+        },
+        "Normal/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/tkt3363.test/Normal/puma/events.jsonl",
+          "sha256": "8b2deb846e163a5933f2f1608fc9115bdf564a03320079025cb6381d15d64977"
+        },
+        "Full/native": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/tkt3363.test/Full/native/events.jsonl",
+          "sha256": "9666b54ae002ad3c07eacd59e62af1b3f33d78152939ba451a395b576949a9f8"
+        },
+        "Full/puma": {
+          "events": "artifacts/m19-rtree/schedules-063/ext/rtree/tkt3363.test/Full/puma/events.jsonl",
+          "sha256": "62ebfafe1340daf5f75c712dbfa563a658a9df4412c7e978ff6a64dde5101e1d"
+        }
+      },
+      "populationFile": "rtree-populations/tkt3363-e5c8c43a68c81587.json.gz",
+      "populationSha256": "e5c8c43a68c815873e39809bf7771db9302aa9b07a385d07fd896a79ca62592f"
+    }
+  ]
+}

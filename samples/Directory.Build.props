@@ -1,0 +1,16 @@
+<Project>
+  <Import Project="../Directory.Build.props" />
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../src/PumaDB/PumaDB.csproj" />
+    <Compile Include="$(MSBuildThisFileDirectory)Shared/*.cs" Link="Shared/%(Filename)%(Extension)" />
+    <Using Include="PumaDB.Api" />
+    <Using Include="PumaDB.Core" />
+    <Using Include="PumaDB.Storage" />
+    <Using Include="PumaDB.Values" />
+    <Using Include="PumaDB.Samples" />
+  </ItemGroup>
+</Project>

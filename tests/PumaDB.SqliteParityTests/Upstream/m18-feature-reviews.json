@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "stage": "M18.19",
+  "scope": "Feature-specific re-review; existing global inventory and historical receipts preserved. Only cases.json plus executed receipts admit upstream coverage.",
+  "reviews": [
+    {
+      "path": "test/memdb.test",
+      "sha256": "497ed07bac30ca13b973e82a842652bcabd262ddf30c15956feb48b0f27a2fe7",
+      "decision": "partial-port",
+      "reason": "Admit the complete memdb-4 conflict matrix (8 assertions). Other groups retain randomized Tcl randstr/signature prerequisites and the wholenumber module; they are not claimed as ported."
+    },
+    {
+      "path": "test/memdb1.test",
+      "sha256": "814e17227c819345531dc372cb1feb81443501461cf69c7240628093c56d65e1",
+      "decision": "exclude-api",
+      "reason": "sqlite3_serialize/deserialize and the memdb VFS are new APIs outside M18 RAM storage; do not substitute BackupDatabase for their contracts."
+    },
+    {
+      "path": "test/mmap1.test",
+      "sha256": "94a74b40985a9d78c2a7fbae528a097bcf205adbb8a4c484ce2a114ad9464c35",
+      "decision": "defer-specialist",
+      "reason": "Native xFetch pager counters, exact page/checkpoint layouts, custom rblob registration and callback schedules. Managed/native mapped WAL process schedules are covered independently in M18CombinedTests."
+    },
+    {
+      "path": "test/mmap2.test",
+      "sha256": "5af65cb39fbf9c226c2d2529210fecf6cc1f8522b0d7b972feb7fbb218994d9c",
+      "decision": "exclude-harness",
+      "reason": "Native syscall replacement and log callback ABI. Managed map/acquisition failure seams test fallback separately; do not claim the C syscall assertions."
+    },
+    {
+      "path": "test/mmapwarm.test",
+      "sha256": "c7bfb79eb137edcd98706f7748bdc4a6e975b5769dff27f7eab317ba68cf4dfd",
+      "decision": "exclude-performance",
+      "reason": "Cache warming and timing/performance work remain outside bounded parity admission."
+    },
+    {
+      "path": "test/mmapfault.test",
+      "sha256": "5f9327cf102c48fd564ebc98519d81fb0343113669de2ae1477b6b7b2cba06f0",
+      "decision": "exclude-harness",
+      "reason": "Native allocator/VFS fault injection loop is not the managed fault seam."
+    },
+    {
+      "path": "test/sort3.test",
+      "sha256": "b8db914a35d76ae4f4c5a6f96d9c4f5a0c8415c05bac60bc3f6875a6ddafa2fe",
+      "decision": "hold-resource",
+      "reason": "Native sorter-specific mmap test controls, checksums and 20MB/2GB sorts; database-page mmap does not implement native sorter VFS controls."
+    },
+    {
+      "path": "test/sort5.test",
+      "sha256": "df06fe916766935f7acbba2c02a33de47c053d3c21aac2498f678c54bf2e927f",
+      "decision": "exclude-harness",
+      "reason": "Native VFS method version and exact PMA cache thresholds; managed workers have separate budget and participation assertions."
+    },
+    {
+      "path": "test/thread1.test",
+      "sha256": "b8b46a2ddc906b311610b276ef1c2abadb62fce58937321f7eb0f0e81d90b56b",
+      "decision": "exclude-harness",
+      "reason": "Tcl/native thread and statement-handle helpers; serialized managed calls are validated through deterministic C# schedules and FULLMUTEX native calls."
+    },
+    {
+      "path": "test/thread2.test",
+      "sha256": "98b0773dae4cb4c32431fd317d96845e21a4667a6aabf1896c77ff3d0888d67f",
+      "decision": "exclude-harness",
+      "reason": "Native thread helper ABI and statement-transfer semantics are not provider object ownership."
+    },
+    {
+      "path": "test/thread3.test",
+      "sha256": "ebf519a5733459a8955e7f6d67c0b2b24bf15da6d28df1e5a8837cbacc1956a3",
+      "decision": "defer-specialist",
+      "reason": "Native threaded stress schedules are not bounded complete provider groups; M18 does not reopen broad threaded test execution."
+    },
+    {
+      "path": "ext/fts5/test/fts5bigpl.test",
+      "sha256": "890051596aa2adaf80d9bee25e47a4b7ca4a075c40f8c49d7aa10a3a8da04162",
+      "decision": "hold-resource",
+      "reason": "The complete groups create 1.2-million-token documents and a 635 MiB database. Preserve the measured parity ceilings; M18FtsTests separately exchanges 60001-position payloads without claiming these upstream groups."
+    },
+    {
+      "path": "ext/fts5/test/fts5bigtok.test",
+      "sha256": "e9797781413f82f5e6182201a1d928b2a21a99106fd9be409164016883a6adf6",
+      "decision": "defer-fixture",
+      "reason": "Random Tcl rnddoc/rndterm and foreach_detail_mode generate expectations from the live index. A faithful complete port needs frozen independent fixtures; M18 adds native byte-limit/file-exchange regressions separately."
+    },
+    {
+      "path": "ext/fts5/test/fts5merge2.test",
+      "sha256": "b9636b45983bbbd9667a4d6c7970cfb28701a0508b48f9db9755fcffa70c78fd",
+      "decision": "defer-fixture",
+      "reason": "The complete group requires fts5_rnddoc plus three detail-mode schedules. Meaningful managed merge controls are independently tested, but this Tcl fixture is not admitted by substituting a smaller generated corpus."
+    },
+    {
+      "path": "test/jsonb01.test",
+      "sha256": "45c8d3aed766428a0f413ba7a7ce81663d59d1e5e2c9bd2a7ba140a980b5d85a",
+      "decision": "existing-coverage",
+      "reason": "Existing admitted JSONB SQL groups remain owned by M16/M17; this file contains no binary json_error_position expectations. New M18 binary offsets are independent native differential regressions and do not duplicate upstream coverage."
+    },
+    {
+      "path": "test/json502.test",
+      "sha256": "7ddf819b1212619742cf8316b56efa879719622e05d26582ba6fed8754d0be5c",
+      "decision": "existing-coverage",
+      "reason": "Text/JSON5 error positions and JSON path groups retain their existing source owners. M18 preserves their behavior; binary malformed-location coverage is in M18JsonTests."
+    }
+  ]
+}

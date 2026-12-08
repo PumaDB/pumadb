@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/PumaDB.Async/PumaDB.Async.csproj" />
+  </ItemGroup>
+</Project>

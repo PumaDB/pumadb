@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "sqlite": {
+    "version": "3.53.4",
+    "sourceId": "2026-07-24 19:02:57 bf7c7f30031888f4e796e429ab3978879485813aaca6f641c7b33e4e09459bcc",
+    "url": "https://www.sqlite.org/2026/sqlite-src-3530400.zip",
+    "archive": "artifacts/downloads/sqlite-src-3530400.zip",
+    "archiveBytes": 14557315,
+    "archiveSha256": "d18fa15aec74d8c17e1463f861095adc01b5ad190256acb4f91d22f0368d232b",
+    "root": "artifacts/upstream/sqlite-3.53.4",
+    "license": "SQLite public-domain dedication; retain source blessing in ports.",
+    "provenance": "Official HTTPS release archive; observed SHA-256 pinned here, VERSION and manifest.uuid verified against the existing engine baseline. Not a detached-signature verification."
+  },
+  "sqllogictest": {
+    "revision": "db57eba95d7c412bb413da5480c8be24109a8faf",
+    "date": "2026-04-15T10:30:19.217",
+    "selection": "Latest revision as of the SQLite baseline date 2026-07-24; independent corpus revision, not an engine upgrade.",
+    "manifestUrl": "https://www.sqlite.org/sqllogictest/raw/db57eba95d7c412bb413da5480c8be24109a8faf",
+    "manifestSha256": "46e3f99a85764aee38dd16bfae139ba7ab6382dfefd0d4eee2f3c889267b2999",
+    "root": "artifacts/upstream/sqllogictest-db57eba95d7c412bb413da5480c8be24109a8faf",
+    "files": [
+      {
+        "path": "COPYRIGHT.md",
+        "url": "https://www.sqlite.org/sqllogictest/raw/COPYRIGHT.md?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 551,
+        "sha1": "79bb6b849847312ad251b188771ff97b6ce07dd0",
+        "sha256": "ff72613ed2ee289ae0d8a9d6ba02f8df624ff8dabea04a4d1fa7bb26828ca5c9"
+      },
+      {
+        "path": "about.wiki",
+        "url": "https://www.sqlite.org/sqllogictest/raw/about.wiki?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 16519,
+        "sha1": "493f659185833e5312224e70ab9a45a27009a765",
+        "sha256": "4193260a5c343173712c5702ace88c275d1a18f804fefdceff62eaaaf8210baf"
+      },
+      {
+        "path": "test/evidence/in1.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/in1.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 14926,
+        "sha1": "684df9c9533cb518589b63458b77302edb2eafcd",
+        "sha256": "83d8958a4f86de196a0756e548f24c71db6edf2679d70393d546d542c84fc2fd"
+      },
+      {
+        "path": "test/evidence/in2.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/in2.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 5231,
+        "sha1": "956253099257611846482063a5c18993af9831e9",
+        "sha256": "2002fcdee665882916dea3de6172ba0ae9b5aae704d661d8f7daa810e1222383"
+      },
+      {
+        "path": "test/evidence/slt_lang_aggfunc.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_aggfunc.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 8368,
+        "sha1": "b780ff50e73310787e21d7348db78b350f9e3c2c",
+        "sha256": "2a9d602e33c76766cba21d2f9a0e6ffda286f76445950ab187b544276c37abc9"
+      },
+      {
+        "path": "test/evidence/slt_lang_createtrigger.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_createtrigger.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 8085,
+        "sha1": "54ade273973c77484dca2f8dcebaaffc51d34856",
+        "sha256": "9ec9d0b25990c213ba79cc75d21f7ecf8fd24978de72a747292fbeaa0463d18a"
+      },
+      {
+        "path": "test/evidence/slt_lang_createview.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_createview.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 2945,
+        "sha1": "01b1aee3b45e8f2d9f8747c9f0d9788a4a494347",
+        "sha256": "027aa3ca2c07667f457e454a1a919e797eb4c9430b706cdac58e00795efdb42e"
+      },
+      {
+        "path": "test/evidence/slt_lang_dropindex.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_dropindex.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 621,
+        "sha1": "78b86ef3371e0d4c025cb274366cf79e24c7cdb0",
+        "sha256": "a593521aabf323073d3c82d073ab4d0b3927f1d5eb3d6557831278737b6be44a"
+      },
+      {
+        "path": "test/evidence/slt_lang_droptable.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_droptable.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1102,
+        "sha1": "651c06bad9dbdde098adf6cb67ab73b9502aeea6",
+        "sha256": "4f4ecbc72c6a6d82b5cf54b2905431256ca8a901ff861c82d8d8b6a58ffef04b"
+      },
+      {
+        "path": "test/evidence/slt_lang_droptrigger.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_droptrigger.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1020,
+        "sha1": "45e1e9abcfdb25159b78ef7e027d93ba42487817",
+        "sha256": "e0c3a8b2a796649ea4d4961345793338b3f593e117f10056104f17289f84f6c2"
+      },
+      {
+        "path": "test/evidence/slt_lang_dropview.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_dropview.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1149,
+        "sha1": "1e5261d56da27999eb759df6b098e9ea41dcd57b",
+        "sha256": "b57fde4c9d87bda2aa71c52c0fc45c0484e6fea68aae112dafc213feaecdf087"
+      },
+      {
+        "path": "test/evidence/slt_lang_reindex.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_reindex.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1475,
+        "sha1": "91f08b61776b2bd7e637cd9d683930dea587abec",
+        "sha256": "675a78909e606c372e5a5e33d4ae098fac2e9d1e87fde6d181fdf16e4a0e706b"
+      },
+      {
+        "path": "test/evidence/slt_lang_replace.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_replace.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1237,
+        "sha1": "d6ddb921faa3036314b71731a8603997875bde8b",
+        "sha256": "4c385d89f22e3e168a3f2e173d2fcd69faf13ca51942e9687e0d0207d0052ed9"
+      },
+      {
+        "path": "test/evidence/slt_lang_update.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/evidence/slt_lang_update.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 5642,
+        "sha1": "2b6aae95eb703e3ecf3b9f35e2f25799907cad84",
+        "sha256": "75c0dd5cc3ea56d33f584b7a8fdaa1fc362bb004deca9b0a519422decf5e2de2"
+      },
+      {
+        "path": "test/select1.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/select1.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 257999,
+        "sha1": "8bf320a7c5bd74569cd228ccbc4ada475bc0b51e",
+        "sha256": "e93b83d64d06f78aee0e690455b6c604e86ad9a339f77d927a782cefb6b0e1d5"
+      },
+      {
+        "path": "test/select2.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/select2.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 238643,
+        "sha1": "87c6754de4cfdeca5cacfe81dad480b5ac35b7b4",
+        "sha256": "a8ecc3d206c4d4b2cd6a154c18999e558ec97168cd7e327a4369e23aaf31be64"
+      },
+      {
+        "path": "test/select3.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/select3.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 855728,
+        "sha1": "f9499fdbafa34e1e1556ccbee7c45f2819f4a19a",
+        "sha256": "d5c321683bfe903c9be95ebe80a8d23da4d8f4a39193b2087dbc34cb4e137623"
+      },
+      {
+        "path": "test/select4.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/select4.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1194685,
+        "sha1": "f39f2070cf5ce365f00395ca9b72ffc45ebdd3f6",
+        "sha256": "155ff6bb9bbf7c2dcf1e5659bb1688dec5dab58126f8dc66d23dcae6df43f59e"
+      },
+      {
+        "path": "test/select5.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/select5.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 702577,
+        "sha1": "5063a1dec5159873c5a8f75d666b71f3e2538d77",
+        "sha256": "049a5d0bf90999c56db2d5880ef28febdc88906526f87069cc96af9f84c99869"
+      },
+      {
+        "path": "src/slt_sqlite.c",
+        "url": "https://www.sqlite.org/sqllogictest/raw/src/slt_sqlite.c?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 12076,
+        "sha1": "cf85c701bc25da1a0ee4d8d39bcbe1357d05bb3d",
+        "sha256": "306b3797805eaf456960896b8bec69e735d5e7253216d43229975f1261bedcbf"
+      },
+      {
+        "path": "src/sqllogictest.c",
+        "url": "https://www.sqlite.org/sqllogictest/raw/src/sqllogictest.c?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 25168,
+        "sha1": "e2d7d8712e4522297c2bc36ba8cb83facf9c7b7d",
+        "sha256": "108af4d025795a1cf116ec83bd4593234a06728e6efd1d8a1bfa7d290d34a4e2"
+      },
+      {
+        "path": "src/md5.c",
+        "url": "https://www.sqlite.org/sqllogictest/raw/src/md5.c?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 10551,
+        "sha1": "b9f49fc3f28d76df5184d6db117d9fb760aedb2d",
+        "sha256": "256e9d70b502b5877ce8eded05fe703207d851c9786d52d5efc87145e9018082"
+      },
+      {
+        "path": "test/index/between/1/slt_good_0.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/index/between/1/slt_good_0.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 3921940,
+        "sha1": "3c4cace4210eb651d35452b17d353531689eae6b",
+        "sha256": "1303814093ce3643286131731bb8d88877959ef5d61832bec329273476809256"
+      },
+      {
+        "path": "test/random/aggregates/slt_good_0.test",
+        "url": "https://www.sqlite.org/sqllogictest/raw/test/random/aggregates/slt_good_0.test?ci=db57eba95d7c412bb413da5480c8be24109a8faf",
+        "bytes": 1828751,
+        "sha1": "694a9156f9af753efd9f0db024f3e72c63915568",
+        "sha256": "892136396d7de8e769775cacfef3c93a57f0bc961f0d7433ff5f1ba9050470f2"
+      }
+    ],
+    "omittedDownloads": "M17.19 acquired the lexicographically first test file in each pinned index/random tree. The other 603 generated files remain unacquired/unreviewed. No whole-tree coverage claim; individual samples use original Fossil hashes and observed SHA-256 pins.",
+    "license": "COPYRIGHT.md offers GPL, BSD, MIT or CC0. Use the offered CC0 option for future ports and retain the notice."
+  },
+  "unavailable": [
+    {
+      "name": "TH3",
+      "reason": "Proprietary, no public corpus assumed available."
+    },
+    {
+      "name": "dbsqlfuzz engine",
+      "reason": "Proprietary. Public retained fuzzdata databases in the source archive are inventoried separately, not treated as access to the fuzzer."
+    }
+  ],
+  "execution": "Static acquisition/review only. No upstream Tcl, native stress harness, fuzz campaign or generated SLT tree executed."
+}

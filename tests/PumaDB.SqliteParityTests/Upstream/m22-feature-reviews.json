@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "stage": "M22.23",
+  "admittedAssertions": 145,
+  "oracle": "artifacts/m22/oracle/build.json",
+  "scope": "95-file inventory/triage; assertion-level review and 145 ports from three files. Other files retain historical exclusions and need separate complete-group review.",
+  "reviews": [
+    {
+      "path": "test/fts3.test",
+      "sha256": "c5c74ab02b85d9afab9b574f04397b166d892547b8c05f48c38f1f336a75a79a",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3aa.test",
+      "sha256": "a5c1c49c5b440df3297c4f5da135497445516d1e8597a934bc03f373f864d6b3",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3ab.test",
+      "sha256": "6d0fcba0537d52578526191d923da34d31aa5e9cf320491461c7afc4408a901d",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ac.test",
+      "sha256": "465868db57f1efedb78334d143217bac4bd017cd10800f2840b5224005668d58",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ad.test",
+      "sha256": "bb9e0832b4ab7a10554ade2f1c40f0f908aca2c966879fcfe875f6a7c9b652df",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ae.test",
+      "sha256": "532baf0ebaacd4e4fba7c8ab19a0ace819c41538ee9b3e2c718f71706f38db00",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3af.test",
+      "sha256": "20a0d56d78c8d9f10c0bb1734fb2cd0fcb9476ec933cb9974d2ee9711bafc49b",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ag.test",
+      "sha256": "ac0d275610e2c2fa56a11db2e52d64c76522caa06db74d45293c85dfbdeca416",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ah.test",
+      "sha256": "07137c54ac9250729661bb90cafc25f2852baa9048e985f837a28e9baa39ccb8",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ai.test",
+      "sha256": "c0be4a3d81992968f651a890341b6056165286977feeb2ee0b661e4ae458b8f0",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3aj.test",
+      "sha256": "80d23c2f81133e61e0c4ddd767bcaf69735b6c3d72a8115e946b5673bcb4bf94",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ak.test",
+      "sha256": "9b909d08b3c1956453c39def9493e48079a6105306ad308a922584143e5c41db",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3al.test",
+      "sha256": "8d605510fc6bc5174cf9fc168bd66ee1bfa8c2fb2e49b0f8b62655d6b513fedd",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3am.test",
+      "sha256": "4a1216ee6c461f662bd9c1210e2ffb9d4ba39e5d055e0fd080135911593cc9d6",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3an.test",
+      "sha256": "d5b1ad583150d848a92b91a8cc01b3cf99378e0bccfa152c03fc4737a1726c90",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3ao.test",
+      "sha256": "b6961cec8412b0aaf19a9a659a4fdff8bbfa09ac6aed21cb006711021e6863bd",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3atoken.test",
+      "sha256": "88717f5f67829e954c7822effc07551e9f235ed236b72396be51eb868661103a",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3atoken2.test",
+      "sha256": "1efef07683fc67614dc7324c7cebb16665e5c2d52e0e206a5ce85ed8517f802b",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3auto.test",
+      "sha256": "39c3cba07b2405747090a5a9479a396793eaefd491a98e542417b947bcbed840",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3aux1.test",
+      "sha256": "de96df9d6c516fd51e6887a7aade0498ec42c00d517aa9f65951c206bffd1a4e",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3aux2.test",
+      "sha256": "e5a962602d97e57fa39d026662144c427d17fbd858d303fc7af0c94286f71f56",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3b.test",
+      "sha256": "72c175bf8690e41b94826fd92c563a3c29d56ed12a1200b4143dee1d7bd0ccf5",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3c.test",
+      "sha256": "76f7b4ea1da1267b63aacc110754b95deefad51fd21a4e075e392bfba6b459ff",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3comp1.test",
+      "sha256": "773e0def664e92d1a24fd9b8795bdf072c6856b8cd028a7cb366e410fc695682",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3conf.test",
+      "sha256": "8b56af5dfd39be0766ea8174fdba84a8c2a8d6324dd9fc29d81c5900ef29436f",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3corrupt.test",
+      "sha256": "5cbf4d66841fb81ee94437153bc9ad4cd3891d1b4b628cedfb6b7b51161c2578",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3corrupt2.test",
+      "sha256": "63e21796b3345d2a5c48f9776b06e9ad1faace60a19ee5ecf82508e460f78af5",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3corrupt3.test",
+      "sha256": "cf660c974986815cd3f099ebd424ea6f21330744fced0d466389286582c81122",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3corrupt4.test",
+      "sha256": "e7076f6db3b0ac724d73dfe10a8689e7ae7265bc63a1c97dd31293dde123d48a",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3corrupt5.test",
+      "sha256": "fab4518c2f05a1920efc3e5636fea41697f8885d15a9d5eb08560bba57dafea3",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3corrupt6.test",
+      "sha256": "0564272bfd31fda466eb2e47299d4eea0d21fe7fdbbecf32d7b0eef03da3f0e2",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3corrupt7.test",
+      "sha256": "1bea3897b4a21eb099fa4b6e3c62f563496369257a069e93777292db8c214fac",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3cov.test",
+      "sha256": "6b558a7479dbb20bc51edf2b55f6a5f02076a793796e3de56da9701faf9aea05",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3d.test",
+      "sha256": "3d3f2c70809d2fbf6a619f00ed63154f1f6a12ddb67aaaa37a222e6a605c8692",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3defer.test",
+      "sha256": "f731b390ed996b3bca233c403f147fd130e309e520423a0d558848c2613f0e67",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3defer2.test",
+      "sha256": "932d4e4145623448a240e3e18400020c8a000f97f8a742094ff988b9949072c0",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3defer3.test",
+      "sha256": "34cdb6173f77494f792582943ffb7e9950749822b451821e3debd48d25fb849e",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3drop.test",
+      "sha256": "4f7f329637f942cc762bb8a6f118aea6c4384896be9baf37559d842d977ea534",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3dropmod.test",
+      "sha256": "1ccafd2a88ead404c31f036704e17807d95a467bb2842f1000659a4d3dd8b4c9",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3e.test",
+      "sha256": "2ec634c0ba10c9eecf5d46d941dea2eec7496018d7a3fde06ef1cd65a5d08b9f",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3expr.test",
+      "sha256": "7e1f74a37eb9e2d6910d0340a3a48db5279fc00a42626f4de6e858b641217846",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3expr2.test",
+      "sha256": "734651a7d97214969b6be6fc8993f853a19a06442d1abe85435ebddbfcd27a7b",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3expr3.test",
+      "sha256": "4dcb6a7a6969ba10c18d534000a544b92e2148f518611f34ad90be15d9ff11f3",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3expr4.test",
+      "sha256": "f80615065414c7e141b15eaab85d6427f2c5492f483690d293e891de010ad432",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3expr5.test",
+      "sha256": "1ac8d04c579ba01b105fc03f825632b49a95d365eb9b5b3e260ef76da69e9746",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3f.test",
+      "sha256": "6552e75fb1925510aa3184dc17f1fa1fdfd6d891b88614e92a3073983be660cc",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3fault.test",
+      "sha256": "83bca76803563b4aa321941f39899bdca0748ca820bd94eb788efb75249c1558",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3fault2.test",
+      "sha256": "624cdae4385ccf15d2c1799f3b36c1db2540b83fd87d96cdaa005049e3129c75",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3fault3.test",
+      "sha256": "153361522f09cb9d39c5e27476dd63f2ef992fe71ec950bdaf00ef04e6b7a49f",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3first.test",
+      "sha256": "cfb857b01e190bd4b2f67c8083781e194c6cbf89d6a38e3a302ee1dbe2591c69",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3fuzz001.test",
+      "sha256": "89330d117317df76d4e860fc8ac93bf413e8c64c58a098f295e7c58e76257195",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3integrity.test",
+      "sha256": "5d6cc9cfefe24953313f0627398441b69d7db106710a44111ea8d916481afcab",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3join.test",
+      "sha256": "f7d48ff500280247c09551a8253630330541fba9944b5889cee9e6247a5e4541",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3malloc.test",
+      "sha256": "601899db10a9b0f4c150bee7f1beed86788149112ddb0815906310a03c315f7e",
+      "decision": "not-admitted-exclude-native-harness",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Native allocator/VFS/C-corruption hooks or exact native physical mutations require specialist translation. Managed fault seams and native-produced corruption are separately tested."
+    },
+    {
+      "path": "test/fts3matchinfo.test",
+      "sha256": "41653d33bb53023056b38ef30e22b3e8c9340ea690c9eede97bf4372638c7acd",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3matchinfo2.test",
+      "sha256": "13cb4b2bb3af8b182b1bdc2abbd109ed17958202e623022cf527ccaed288bbf4",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3misc.test",
+      "sha256": "10183e7806728eb8a0c2c3e86f6ba0d9d541375d1c813a706afada0bfba4e63a",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3near.test",
+      "sha256": "f5cabfde63b2c46519e462b6eaefcab258494227e3eb8f54d55be8ea56bb14b7",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3offsets.test",
+      "sha256": "19438cd19e06f44cc7e35405baeac723049ab04bdaea1292bf772451af5e43df",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3prefix.test",
+      "sha256": "f5ad97550bf5be22c50fe7af298b8b631a67d1067951edf776865a31f5993165",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3prefix2.test",
+      "sha256": "b046a3ac7d471712931046509c08c5d3fa1e0b92f368b1ceb44573cbdbc8aac8",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3query.test",
+      "sha256": "fdb54d2119915f5885e3d7d03ed7b85739214531103106feaf7a2f4fcde9de98",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3rank.test",
+      "sha256": "8a986a2a227c3e4e8f50d8841979be1bea839714f1ae0c23882a592057347791",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3rnd.test",
+      "sha256": "06e38179c70b378383c5471dfb313c3c6c62ba621bf8772c855280b9a7445dd0",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3shared.test",
+      "sha256": "1f1e4165af1e25a80185afa7377f7859c76ad6b5957b144d1c4f778f9dded63b",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3snippet.test",
+      "sha256": "c9d06194117925c0811229fe2cd08db8d0362b247401429b499c363d345e7e16",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3snippet2.test",
+      "sha256": "12537e131c43cfbd2d84bed3368f4e4d43a31b48454cb38127ed5c5744ca3a14",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3sort.test",
+      "sha256": "3ca9ca4c7c0ca90c1e490a2e805bf1725e9753cdceeeb3f39fb0190ad3080bd3",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3tok1.test",
+      "sha256": "dd79b63bdc6cf8355921245991e8f2dd8e79eda6af024bf1fe4a34a4f839de2e",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts3tok_err.test",
+      "sha256": "8da5e01dcefcbfb19fe702480f964de88234d251131200f792e757865995ca2b",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts3varint.test",
+      "sha256": "49164471e3e77b29789783fcb5c781d8ce82dd103c43c30bb44500bdc6410405",
+      "decision": "not-admitted-exclude-fts3-or-native-helper",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. The original groups target the separate FTS3 module or native parser/tokenizer test commands. FTS4 support does not silently admit FTS3 source ownership."
+    },
+    {
+      "path": "test/fts4aa.test",
+      "sha256": "ee957fd3ee6fd5dece5b8816a22bddf9dbbb34a9878e8eaa96a9e7327291debd",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4check.test",
+      "sha256": "a1cd4fcb11903d4f3d2f9bad22da8368cb5283906eda506a64b1e5323393a060",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4content.test",
+      "sha256": "9feaf84954f1655b05699b05fe8c84a790e008b51c95ef8d0fee9075eb6aaffa",
+      "decision": "partial-port",
+      "reason": "Admitted complete warm-body group 1.1/1.2 including inferred columns. Later inconsistency/snippet, trigger, schema-change, virtual-source and internal-hook groups are not claimed; focused native exchange tests supplement but do not replace their admission."
+    },
+    {
+      "path": "test/fts4docid.test",
+      "sha256": "838c9dd698e22f997dbf554c4a2640f2783e993eeb3d25444332d9d420aa10b0",
+      "decision": "ported-complete-sql-groups",
+      "reason": "All original data-bearing SQL assertions are expanded, retaining independent expectations, corpus, and parameter combinations. Setup-only statements are dependencies."
+    },
+    {
+      "path": "test/fts4growth.test",
+      "sha256": "3622d45de9eac4f6ea5385ce0acb8568394accc6fccaf7751d2095f48a1b282c",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4growth2.test",
+      "sha256": "a40afab02c17fe9c97fa80a67684719b964f3046c467c3f0fe3fd0d1f23984c6",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4incr.test",
+      "sha256": "932939667e71c11976392dcaad84dc559aeaef7b6c422b71e2eded10682f332b",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4intck1.test",
+      "sha256": "5d1bf2c3ba7f20f16f9b4276da159d17ea2c3f4c080041ece2675a62492fe541",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4langid.test",
+      "sha256": "a80bffd954e5d56aea0ec7b45db596c98d53fe826ab655db702398ec56f0fb5b",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4lastrowid.test",
+      "sha256": "8e32ef7faa57aa2196f131417190ec732e8bd3de8e57cec6cdae5eb676ef744c",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4merge.test",
+      "sha256": "72aea7371c8f125bac16bf8db6c4dd35ce4927d70f97304dac2c7624ae296e2e",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4merge2.test",
+      "sha256": "80798354e16ea31c4327ce644099624c392e1999205488e93e178449970ca80b",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4merge3.test",
+      "sha256": "7291a1229d7f1612d32dbd098d7967ef2d22ce4ab5a35890c770a43ef17a35c5",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4merge4.test",
+      "sha256": "0d3e8e36c79d51ba53ad1fac07a428b214e69e9144fecae7a1aa56188c303f3d",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4merge5.test",
+      "sha256": "8573e646d3df6645d2eb654c2f05c5f218a39e6cdc754f6a730001823d776903",
+      "decision": "not-admitted-defer-resource-fixture",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Large/generated or physical-segment/merge-state schedules require independently frozen expectations and measured admission; bounded native multilevel/partial-merge cases are separate engine tests."
+    },
+    {
+      "path": "test/fts4min.test",
+      "sha256": "4443a74bf403ea97b678efc95ba6e892b8840b222fab74978a39ee85af709a19",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4noti.test",
+      "sha256": "1072c443289be72c1607dbff39cb9314cd1b90a89362c1a42d0648fe1ae713f0",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4onepass.test",
+      "sha256": "97613061b31aec19e52eab10174ec6d080e8d19d5f80912294eb4a3616ebd6a8",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4opt.test",
+      "sha256": "110b3579611cfe23c544f9099b989be7d866da998b3dd00b380c2597ed5f67da",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4record.test",
+      "sha256": "a55cd1431f3fe4c9f7a84b6edade711489c8b296cb64da9d36789f293f6f3f51",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4rename.test",
+      "sha256": "60f74ebe3f5ed943488ee4e70892ef2f81bb62d8b0717c258dd4ee559c9ad6af",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4umlaut.test",
+      "sha256": "92d7f95566f9192055c9c92764439bdf09fcebb7f97f09e2c2a7c2da5d8381e2",
+      "decision": "ported-complete-sql-groups",
+      "reason": "All original data-bearing SQL assertions are expanded, retaining independent expectations, corpus, and parameter combinations. Setup-only statements are dependencies."
+    },
+    {
+      "path": "test/fts4unicode.test",
+      "sha256": "088e054fbe8a86e9ae60724dd1c03cac4a1d61b072c6bcde9304b7926cbd42c6",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    },
+    {
+      "path": "test/fts4upfrom.test",
+      "sha256": "e23ba7ec70502c542e618b5ad9d44f36ddd2f2bbe1eee5fb34483c41e973abda",
+      "decision": "not-admitted-defer-next-fts4-batch",
+      "reason": "Not admitted or reviewed assertion-by-assertion in this batch. Relevant SQL remains a candidate for subsequent complete group ports; Tcl fixture generation, callbacks, language/prefix/content combinations and independent expected data require explicit translation. No upstream-completion claim."
+    }
+  ]
+}

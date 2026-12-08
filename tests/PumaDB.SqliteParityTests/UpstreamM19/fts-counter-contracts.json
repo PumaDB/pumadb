@@ -1,0 +1,2246 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact reviewed FTS physical shadow counters only. No changes() or SQL result/error/parameter normalization; original Tcl assertions remain independent.",
+  "sources": {
+    "test/fts3matchinfo.test": {
+      "sourceSha256": "41653d33bb53023056b38ef30e22b3e8c9340ea690c9eede97bf4372638c7acd",
+      "reason": "FtsTable.Sync batches FTS4 stat updates once per pending flush instead of fts3UpdateDocTotals on every row. The four-row INSERT SELECT in 1.2 saves three stat writes; the three-row VALUES in 10.1 saves two. All other transitions match. Every original matchinfo/offset/snippet/mutation/corruption golden and logical changes() value stays strict. Only the exact cumulative TotalChanges vectors differ; LastInsertRowId remains strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/adapter-controls/25c4556b27864e7dbd8492e02b3bbb4a/events.jsonl",
+          "sha256": "f2480be5a153a655405ea34152f41d15d5ae9d0b0a402f6b9ae21baf3a1cf52d"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/adapter-controls/e94e1ab4278646a5bdd9493a40a3b1fb/events.jsonl",
+          "sha256": "bf09472ef3fc2cb0f215789cd28e095982b17c402d07f384853b1bfdb2966779"
+        }
+      },
+      "callsFile": "fts-counter-contracts/fts3matchinfo-a75588cfa9e6a723.jsonl",
+      "callsSha256": "a75588cfa9e6a723939684839a147f362a8fd85bf2d06c783dabf0d68d1e9360",
+      "callCount": 314
+    },
+    "ext/fts5/test/fts5version.test": {
+      "sourceSha256": "b26fcb7651b0d7912cf3440ce9ab42706ceda597b6180850f638b46e96a3e81d",
+      "reason": "The complete original format-version and secure-delete schedule passes. The managed pure-erasure path batches statistics and omits unchanged structure publication. The first updated insertion/deletion counter is now managed 18 versus native 19, replacing managed 22. Keep these exact physical TotalChanges observations while application Changes, rowids, content and original format goldens remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/7548335f623a4aa0a4760fcbc5b07322/ext/fts5/test/fts5version.test/native/events.jsonl",
+          "sha256": "156e36d96e8788ab03a4c5a43e16e1622f42581267486e4cf21df93309618d99"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/7548335f623a4aa0a4760fcbc5b07322/ext/fts5/test/fts5version.test/puma/events.jsonl",
+          "sha256": "f1792a0220c54c8eb1c50ff9e1c7d3567fb1b5ec2b590e0f4efa5c187eae9107"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1129/fts5version-counters.json",
+      "reviewSha256": "19a128dfa8c479382ebfb7d2f004fc704b181c57d4a059d8ac96b360b11bd00c",
+      "callsFile": "fts-counter-contracts/fts5version-1115ead8dd4e1656.jsonl",
+      "callsSha256": "1115ead8dd4e16564cbfdded199b8626f4518d53b342e35e94e89169bf22aa8d",
+      "callCount": 4
+    },
+    "ext/fts5/test/fts5corrupt8.test": {
+      "sourceSha256": "171a6716f5efca8c30d4d86821dda0ab6a3fdc0e787ab0faf2b43da9311eed41",
+      "reason": "Native contentless deletion flushes origin/tombstone structure metadata inside xUpdate; PumaDB batches tombstone changes until Sync5 and writes each dirty tombstone page once. This changes one physical write and the shadow rowid visible after DELETE. All actual structure bytes (including the native hex golden), allocation-limit errors, DEFENSIVE state, original SQL results and logical changes() remain strict; both exact counter vectors are checked.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/rowid-probe-098/ext/fts5/test/fts5corrupt8.test/native/events.jsonl",
+          "sha256": "c7bcaa4411ddca95e1d87228312d50535cebe5e0d5bea0a786ef1fc0c4032163"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/rowid-probe-098/ext/fts5/test/fts5corrupt8.test/puma/events.jsonl",
+          "sha256": "a0a78e5911d7e2413e531010aaed51a3f4f46695bfed4c0380bfb055c8648f59"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-118.json",
+      "reviewSha256": "630ca9f5b9bea7baf5ad5a1bb6f45a6f740bd737f6ba774fcb5f379d47efc181",
+      "callsFile": "fts-counter-contracts/fts5corrupt8-6e444b3d574b469a.jsonl",
+      "callsSha256": "6e444b3d574b469abfdccba95331b00c02629feda347d32e30a8dae82c7b31c2",
+      "callCount": 8
+    },
+    "test/fts4langid.test": {
+      "sourceSha256": "a80bffd954e5d56aea0ec7b45db596c98d53fe826ab655db702398ec56f0fb5b",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1108/test/fts4langid.test/Normal/native/events.jsonl",
+          "sha256": "ebe1002be948e11745242513b71296a75c24b061ad9e56373f3841a55b3fce29"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1108/test/fts4langid.test/Normal/puma/events.jsonl",
+          "sha256": "3bf49ec74e9037fec770aa253d9b413973d4a712c8dd819c53d8865d0fcd0e82"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts4langid-counters.json",
+      "reviewSha256": "e56d95444909f3fca2cb69c4cdfcee7ddddda8af32718a5855eccb5b0035e9a7",
+      "callsFile": "fts-counter-contracts/fts4langid-0003d318c335e1ff.jsonl",
+      "callsSha256": "0003d318c335e1ffb7c183c5c3923877a90629d3ac7fe8f0b3db62e26c566617",
+      "callCount": 3152
+    },
+    "test/fts4check.test": {
+      "sourceSha256": "a1cd4fcb11903d4f3d2f9bad22da8368cb5283906eda506a64b1e5323393a060",
+      "reason": "Corrected FTS4 crisis allocation, segment retirement, renumbering and promotion change exact shadow-write totals. The complete original SQL schedule passes independently on both engines; every input, typed result, diagnostic, Changes and application rowid stays strict. Revise TotalChanges only.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/9ac4271dd14246329827e01d095bf616/test/fts4check.test/native/events.jsonl",
+          "sha256": "646baaf4504092e15874fdabe2d49ae4153cf8d7724dd28cb840a5c354639329"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/9ac4271dd14246329827e01d095bf616/test/fts4check.test/puma/events.jsonl",
+          "sha256": "2d21e0d7f7550ac6e85db045986dd4420fe8ea1caf0e191b52f84d2f53ce39d8"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1129/fts4check-counters.json",
+      "reviewSha256": "01ea898a02ddd533b51a1d883cd0568606b689aaf9bfc20a7f79a1375251b432",
+      "callsFile": "fts-counter-contracts/fts4check-9a8e5da4ffc62d1a.jsonl",
+      "callsSha256": "9a8e5da4ffc62d1a27503601ac194f02a4d58aa76196ec5c18a3838be873e846",
+      "callCount": 35008
+    },
+    "test/fts4aa.test": {
+      "sourceSha256": "ee957fd3ee6fd5dece5b8816a22bddf9dbbb34a9878e8eaa96a9e7327291debd",
+      "reason": "All 256 original lines reviewed: full 1533-row Genesis, all ten reference queries, pcxnal matchinfo/deferred terms, delete 1532 rows, authorizer, 65536-page setup, malformed docsize/stat and oversized varints. The FTS3 reference module is retained FTS4. Retire obsolete lastInsertRowId exception; only exact physical total_changes remains. Actual page-size validation is a separate open boundary obligation.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts4aa.test/Normal/native/events.jsonl",
+          "sha256": "a6464da5f43db3631f4c9616d289e93249cee1c82bf4f169d80805d793ecfc92"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts4aa.test/Normal/puma/events.jsonl",
+          "sha256": "2b9fceec2628909a8003304e0873b824b2dba74f3a52ee224dfe987845c41873"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-717-fts4aa.json",
+      "reviewSha256": "3d3ef82e445097f5ae510428dc3c341b00f24c53dc0da384978868c5e6ec6661",
+      "callsFile": "fts-counter-contracts/fts4aa-52d0c436f40f87a0.jsonl",
+      "callsSha256": "52d0c436f40f87a0a69dcdd2782a60add8a50a9b07f9622a66f86c4368d9e0fa",
+      "callCount": 55
+    },
+    "ext/fts5/test/fts5ab.test": {
+      "sourceSha256": "1df9494be684b3745971e6600e3927ac7bacb8d29ba1205ac5245edbc0ea15d7",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ab.test/native/events.jsonl",
+          "sha256": "b6309e873aa5ee3b04d46e9ab4eba1dda981f48eef2a653a98d64e306e70fa40"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ab.test/puma/events.jsonl",
+          "sha256": "4ad94c7a13faa9c7b7774ac400c41052570af941fd8d7f09617179ac213bee08"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/ab.json",
+      "reviewSha256": "42e2eee01c658e2565831558255954d37146bd6155c1b068c3f882294cdff4ae",
+      "callsFile": "fts-counter-contracts/fts5ab-a1403f0dc74098a6.jsonl",
+      "callsSha256": "a1403f0dc74098a6c3bc0aee4aea6baf2fed10f906b06f9359f66b3c159c9509",
+      "callCount": 18
+    },
+    "ext/fts5/test/fts5ac.test": {
+      "sourceSha256": "b54206d401c4b699b59c6d223300b14e974746c4788f5dd75a76460696cd6822",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ac.test/native/events.jsonl",
+          "sha256": "eb43474d1a9b7a81fa0aae6837ab8b18b83f5c0ee8dc7ff329c6ebb9b7e22796"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ac.test/puma/events.jsonl",
+          "sha256": "74e31f5a4d11d904880443e2c3fade6911e53f9a20961d18192fbf3eaa820ae7"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/ac.json",
+      "reviewSha256": "bbc0727db7e2c7a17bc4662d4a9095faed9a715a31daa8e7f8d80602c27332d2",
+      "callsFile": "fts-counter-contracts/fts5ac-fe7e9d27a58f40d8.jsonl",
+      "callsSha256": "fe7e9d27a58f40d868f1430b4675b4f5e15457a7233aff5739614098cdf42b97",
+      "callCount": 2469
+    },
+    "ext/fts5/test/fts5ad.test": {
+      "sourceSha256": "f3a3813e4d93558b57237b440177c4ab7a54ca577da2c5b0957f762faf6b3738",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ad.test/native/events.jsonl",
+          "sha256": "6677de3b0471f3721687a5b160a95fd7c16c21c02fa8941038a1deb353e745cc"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ad.test/puma/events.jsonl",
+          "sha256": "fd1cd2f8362bb02402a8c7f5db2404db0032b8fd2bde337db3021ed735c9b217"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/ad.json",
+      "reviewSha256": "dd5c0df2cecb1cb5a7470175e8f9179ce9d815b403bd02ce84b2959016cd5c72",
+      "callsFile": "fts-counter-contracts/fts5ad-f79b6e54edb0fdd5.jsonl",
+      "callsSha256": "f79b6e54edb0fdd597c1501541f6eb742b88b09359f4f81bc06e538e57e5caf3",
+      "callCount": 1922
+    },
+    "ext/fts5/test/fts5aj.test": {
+      "sourceSha256": "f02f59516840fd9ec73f42f5cbfc566b67e9fb8bf1e315f1b5a41e5004f32a70",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5aj.test/native/events.jsonl",
+          "sha256": "4acf4061cc7b5abecce66741a38ca0169888d1389f5e64b469121139f45751a5"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5aj.test/puma/events.jsonl",
+          "sha256": "4acd1d42d3a4189f3e8fbdbb3dfabd76fd6fe399a89fe0dbcdc38515a5aaa283"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/aj.json",
+      "reviewSha256": "66ed23c02071a89b8db681321a23bfdff2d0d6cd3812f906501180f180ec7ef0",
+      "callsFile": "fts-counter-contracts/fts5aj-755ff4e48d6da58b.jsonl",
+      "callsSha256": "755ff4e48d6da58bb6337ab04dcd0b2913b5c70fdbd88b0b1c2d483facf2bfa3",
+      "callCount": 98920
+    },
+    "ext/fts5/test/fts5bigtok.test": {
+      "sourceSha256": "e9797781413f82f5e6182201a1d928b2a21a99106fd9be409164016883a6adf6",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5bigtok.test/native/events.jsonl",
+          "sha256": "3a22d002540c84986f427ec8f1606bff03044addbf06de2f42737bc59391e240"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5bigtok.test/puma/events.jsonl",
+          "sha256": "ae69cc90c9e716e7524e8878f1746e6453b53e2d775918d4e167c27a60d7cede"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/bigtok.json",
+      "reviewSha256": "2833b6fedb35cc013c686ec40b534c0d641bc28aa9da0479ea3a4cc98f9bf51f",
+      "callsFile": "fts-counter-contracts/fts5bigtok-463cb69610dc0b40.jsonl",
+      "callsSha256": "463cb69610dc0b4020f6191772b9e0a1941f290ef04078266bf10e120c05f95f",
+      "callCount": 212
+    },
+    "ext/fts5/test/fts5content.test": {
+      "sourceSha256": "d748292f425e6fbbc69a4291b3d7e5ecfcc067ac1e4600a4cefe0b6f36f626df",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5content.test/native/events.jsonl",
+          "sha256": "c8fcd68653225c54e37cbfd94d785c7b011767b9249c4faff8c30ed7c7c31203"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5content.test/puma/events.jsonl",
+          "sha256": "81dee1fd8a1116ca8658db35f1f228f8954841d79b0c886634921d7737f86a38"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/content.json",
+      "reviewSha256": "5a50719a405713e7c85ec870fa896b6633b2408f626fc65aff61e4793893491c",
+      "callsFile": "fts-counter-contracts/fts5content-79c13537aca7e6f8.jsonl",
+      "callsSha256": "79c13537aca7e6f8f59d792c542fe83c787e3837d5f939710e35338529d15a43",
+      "callCount": 24
+    },
+    "ext/fts5/test/fts5contentless.test": {
+      "sourceSha256": "75301e5ca6f3f6266d707215a66fbae303acb66fd609fa9c23f51f632ccb25c6",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless.test/native/events.jsonl",
+          "sha256": "ae472ed6984af8947fd75a5487ae7b8b940b258c0b1a8c2da0f537eff8da54bf"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless.test/puma/events.jsonl",
+          "sha256": "dff10504123cc8e869a1127dda7c1ed93b1a863652fc778915318ab7b90f0c24"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/contentless.json",
+      "reviewSha256": "7fcebe8adc1013bad792e5fbfcda2fae92976259de33739bd1cd3b7fb066b306",
+      "callsFile": "fts-counter-contracts/fts5contentless-881ff5fbe06a2d90.jsonl",
+      "callsSha256": "881ff5fbe06a2d90365c3a4069aedb74bb909623c797a582bcacbe7058fc933b",
+      "callCount": 622
+    },
+    "ext/fts5/test/fts5contentless2.test": {
+      "sourceSha256": "26d71d46ab30adef9dd13dfa8fe541a5f1673e96cf9153b825e10a91592b87dc",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless2.test/native/events.jsonl",
+          "sha256": "19db529387ab654f04de8ef11a9425488c967c14943faa3f19e195eddc311add"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless2.test/puma/events.jsonl",
+          "sha256": "2a3ba8cd38a40856589a0b2aa61a4edde070d6b29239f886e29cb45af27a11fa"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/contentless2.json",
+      "reviewSha256": "e6bc596f266f75cfab5b5d7c25a9099f34ad5897ff3545d3171a81dc1063e219",
+      "callsFile": "fts-counter-contracts/fts5contentless2-4f1d40b795be7395.jsonl",
+      "callsSha256": "4f1d40b795be739580433fec041ab89be33074c30db4865af69e7f7770026bc1",
+      "callCount": 26239
+    },
+    "ext/fts5/test/fts5contentless3.test": {
+      "sourceSha256": "f675be1369dd65c9c503da975aae20e1386cd3ff30647baa34f59141464e5835",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless3.test/native/events.jsonl",
+          "sha256": "388ea3b22e4e9a532bf6eae97e51d9aa7ec96c0fb28b5d8f6d074841adee517c"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless3.test/puma/events.jsonl",
+          "sha256": "cc5509b7c9270890e7873ec6f2a70bbb3c88845c0812c097d3af376bb5aec307"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/contentless3.json",
+      "reviewSha256": "6eac3017cf43504e9e62d9f6f91abcb05de98ab791a38f3de42d1f4b73cca086",
+      "callsFile": "fts-counter-contracts/fts5contentless3-bcdeaf82b168584e.jsonl",
+      "callsSha256": "bcdeaf82b168584eea8a9f49bea0635c47b3154a996192107971d53f06605e2b",
+      "callCount": 56
+    },
+    "ext/fts5/test/fts5contentless4.test": {
+      "sourceSha256": "95ad8e57c4e8ac611fdb02e827cb85f442b9d1889e630c02bb6abd13672042b4",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless4.test/native/events.jsonl",
+          "sha256": "3f14b34ca228dd513abd2175298b1c44d166a47cd6f1a603c8f3fbb3817162fa"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless4.test/puma/events.jsonl",
+          "sha256": "9dabfc1c77867c4dc0384e60bc07e5ee13a692f5a2502114c5973c6879801c39"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/contentless4.json",
+      "reviewSha256": "95d6609e776a4152fb5e57b290995d428dc66fccc58721e90ebe3358e9973f61",
+      "callsFile": "fts-counter-contracts/fts5contentless4-904a7732ef303213.jsonl",
+      "callsSha256": "904a7732ef30321342007d0fe1b4ecdd4a7513d02370be207606c49b0f3eacca",
+      "callCount": 6119
+    },
+    "ext/fts5/test/fts5contentless5.test": {
+      "sourceSha256": "b73b5ac08b7afcaa39dda726e0cca99280199bc37a187bb5bb6a9b90e6e6832d",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless5.test/native/events.jsonl",
+          "sha256": "469f771a0b20dd9f70f9b44b10912aeb1cadf9418058908bdbb924cd03536664"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5contentless5.test/puma/events.jsonl",
+          "sha256": "4bfe89b0b2d00ba9c181ebc7e997816978c2c63e109de417638c8fbfa30aac3c"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/contentless5.json",
+      "reviewSha256": "75d2bec6ce98fbac6d3cb1bd417387ce50dda4aead2e41b186df4a892ecc82e8",
+      "callsFile": "fts-counter-contracts/fts5contentless5-36b91479a4f6f9bd.jsonl",
+      "callsSha256": "36b91479a4f6f9bd8c18e4c46c567b14964fe14b018a18d18dcf7480d9410d04",
+      "callCount": 222
+    },
+    "ext/fts5/test/fts5delete.test": {
+      "sourceSha256": "6c478b40e9a87df15ed164383978ceaa721bf25d6822214b0195b35bca3be17d",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5delete.test/native/events.jsonl",
+          "sha256": "f420206712eeb30df6939cd1982857ad89921a0319b77d3864f270a43f2bd1fa"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5delete.test/puma/events.jsonl",
+          "sha256": "b7adf2e9a306ddde34523720a8e228535599918f9239b34a408d9682a2f5d38e"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/delete.json",
+      "reviewSha256": "6341db9d848380e537cb1bc1e44e001eb398656a4fc2424408c1ceefc142108f",
+      "callsFile": "fts-counter-contracts/fts5delete-49b4327ff474b08c.jsonl",
+      "callsSha256": "49b4327ff474b08cc58c7e0737e8c462080cd79ae6a119f24f9eec4022433bed",
+      "callCount": 5018
+    },
+    "ext/fts5/test/fts5doclist.test": {
+      "sourceSha256": "d9f8d740fb38688f3c4b268a4d2b1ae7be64f74ecbb8b5ff4e3bc1e65052ba64",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5doclist.test/native/events.jsonl",
+          "sha256": "2dad6ac2ab7a0794f9d235ac8e4a432b1c7996e749bc43d06f6aabdb5482c7df"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5doclist.test/puma/events.jsonl",
+          "sha256": "b980a23e88df08d17919ea7b95ebad382156f748fddca562151e25ba4373f3ce"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/doclist.json",
+      "reviewSha256": "c41d7959b3c7a4785ee8dfdf4c320756995dec854f004d5154b4f28496fe6209",
+      "callsFile": "fts-counter-contracts/fts5doclist-6e4cc29e751cada5.jsonl",
+      "callsSha256": "6e4cc29e751cada5a72bb3a22e01d77b8950c30e12fd55e29db38feafc12ecc1",
+      "callCount": 2
+    },
+    "ext/fts5/test/fts5integrity2.test": {
+      "sourceSha256": "b367183c3ddc6331a79a63b558fed6d56f2e6198709424f33e7ba4f27c82b6b5",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5integrity2.test/native/events.jsonl",
+          "sha256": "122809bab5ed47dd370a3eb03919efe286f4910eccfb6e755e8e427ba912cb45"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5integrity2.test/puma/events.jsonl",
+          "sha256": "908347441177b3851b5c6711e58d7f833c7f8ee22664a4239f886a976b6b7e2d"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/integrity2.json",
+      "reviewSha256": "ba736116feca31e39faefeddc2ef94f17128883428511cf0fafdd4a4f5e064d7",
+      "callsFile": "fts-counter-contracts/fts5integrity2-cf9271d7a3bd87a2.jsonl",
+      "callsSha256": "cf9271d7a3bd87a241789b4db6e87ec1137514358c7ef562f6efa363328847b5",
+      "callCount": 4
+    },
+    "ext/fts5/test/fts5locale.test": {
+      "sourceSha256": "98ac0a41fadcbab7f7ed13188b60460698aece91fd76417ca7eb6df850385c62",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5locale.test/native/events.jsonl",
+          "sha256": "26b47e215ea2fcb5f60a1f7fe949731e561348d41b30263c41fd5c221e0613e5"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5locale.test/puma/events.jsonl",
+          "sha256": "e02350053ad34004c40cb08a84e39512a0090039af93e7ebc4ad9d4847938eb1"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/locale.json",
+      "reviewSha256": "86fde387e4ad5f6e419bbcb9f69bf75b240a8bc1d45b962291fdf210aa21c9b4",
+      "callsFile": "fts-counter-contracts/fts5locale-5d0ca22ad2b8313b.jsonl",
+      "callsSha256": "5d0ca22ad2b8313b7edaaada8f64d1344e372197c45c26d7c0a0895943a9254e",
+      "callCount": 193
+    },
+    "ext/fts5/test/fts5merge.test": {
+      "sourceSha256": "9ef7ae3ebf31470d080bdbf4c395666aa9a1f291c952d2c2caecab016b84900b",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5merge.test/native/events.jsonl",
+          "sha256": "10ced72d272e6293daa01aaa235b3e5c26d11ceae64e4830b892315d81a32fd1"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5merge.test/puma/events.jsonl",
+          "sha256": "a2d52fd3403459383d7cae29fd670720e4a1e0b97ddcd0cd62991c00649418ca"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/merge.json",
+      "reviewSha256": "520eba2c3b051076bd31052a5477a40657de885cdc77352b1c7ba278616db1e1",
+      "callsFile": "fts-counter-contracts/fts5merge-666511ab64f5e496.jsonl",
+      "callsSha256": "666511ab64f5e4965e99faf0203f1f5c314bfc4ebb7969bec02fc175a5b2b348",
+      "callCount": 725
+    },
+    "ext/fts5/test/fts5merge2.test": {
+      "sourceSha256": "b9636b45983bbbd9667a4d6c7970cfb28701a0508b48f9db9755fcffa70c78fd",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5merge2.test/native/events.jsonl",
+          "sha256": "3731c490c69024e317e514b8b3584ff1c08bf65bfd023b2ada422cbac0c4b78a"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5merge2.test/puma/events.jsonl",
+          "sha256": "72b3b6018f1276a55b4b76cc64e8554e4215bfc9c959073a8a95ba089231037e"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/merge2.json",
+      "reviewSha256": "a007c4e52e1b8abe80d87051824e23a86ca222924bd8f1b65d353c9bd00ae352",
+      "callsFile": "fts-counter-contracts/fts5merge2-e8d291003f8a3265.jsonl",
+      "callsSha256": "e8d291003f8a32659d390634276f8b2e62b70bd610291c61242dd7d6dc42ee46",
+      "callCount": 101
+    },
+    "ext/fts5/test/fts5optimize2.test": {
+      "sourceSha256": "1ae3cc8b4490ccae31c998b252bc9c1ea35b3723ce74a03aecca3c8cf7b5b585",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5optimize2.test/native/events.jsonl",
+          "sha256": "bacd9a4aa7f8d0b6cceafb866a9794da250a7dadc50e46d77950042c9a554b63"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5optimize2.test/puma/events.jsonl",
+          "sha256": "e1865bd16d59a49f62542840152d556475eb57b56951ba53c98718b156e96ae9"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/optimize2.json",
+      "reviewSha256": "c173d8d4524dbf91ee59258dcfc76b5816ef95cc0a17569ecec3069ffe2fbecb",
+      "callsFile": "fts-counter-contracts/fts5optimize2-ebf409f2ff67fb78.jsonl",
+      "callsSha256": "ebf409f2ff67fb78747a6b7122e0cd7ce190bf180aa9ab66aac1f09a1cc315b3",
+      "callCount": 698
+    },
+    "ext/fts5/test/fts5optimize3.test": {
+      "sourceSha256": "b34f0f3a81ac841dda8875c23b8e945d4bd26c3d44014c98d59e07c662995472",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5optimize3.test/native/events.jsonl",
+          "sha256": "2438a8a71f5052a3de86a1d448edccd49621b975c041cb9d53042875619b37f1"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5optimize3.test/puma/events.jsonl",
+          "sha256": "18ce990e97718c3d5d9331391941b965227fc3858fd0213a716728972c49df13"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/optimize3.json",
+      "reviewSha256": "f08265ea94cb3737075c155031d4a1f560c2273e1def19dca436fe34b7f84bb3",
+      "callsFile": "fts-counter-contracts/fts5optimize3-67f12c672aa8cde9.jsonl",
+      "callsSha256": "67f12c672aa8cde93a68dc77052c05ef22712997bad56633768b138821b41810",
+      "callCount": 2500
+    },
+    "ext/fts5/test/fts5origintext.test": {
+      "sourceSha256": "07efc5ccbce9e7bf6df216090c530e52c8ce8eb1465a12563e117efab09655f9",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5origintext.test/native/events.jsonl",
+          "sha256": "06baa57378321e7623539caba650bc0fee23ad72e8a3fd62fd500ef2dbef953b"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5origintext.test/puma/events.jsonl",
+          "sha256": "b19f0de21dbcec6a0c65f78c887969ee6a737b6ee092004b665c22cd0285346b"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/origintext.json",
+      "reviewSha256": "75d808630be5145d536f795662032b2b5aa50827e1c01c88b71b26a8d41bb838",
+      "callsFile": "fts-counter-contracts/fts5origintext-ff52e94b5370159a.jsonl",
+      "callsSha256": "ff52e94b5370159a8ee0e6a856c45e4a1df5a3dfca7684fbbad754f91d918b41",
+      "callCount": 18
+    },
+    "ext/fts5/test/fts5origintext2.test": {
+      "sourceSha256": "18c2e6d8c990f720f3dd8c05c36eb164b024effd08889c677d2913308031ef5b",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5origintext2.test/native/events.jsonl",
+          "sha256": "ffe03433a6bb58af2faef66f418fc0988940367868312088f78f86f9c284a061"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5origintext2.test/puma/events.jsonl",
+          "sha256": "df926964a59d4af25fa19a543580828ff2ae46f8c186a9ed5854dd50627ca63a"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/origintext2.json",
+      "reviewSha256": "28bf0c0c776cf2887a1f70fa5ab9444d5ab7a2d4b51dedaacdf18452835f28f4",
+      "callsFile": "fts-counter-contracts/fts5origintext2-b6e01a358b1ba904.jsonl",
+      "callsSha256": "b6e01a358b1ba904b32c94ea89a120b2f215189fc4c82716716581a1fa173971",
+      "callCount": 4
+    },
+    "ext/fts5/test/fts5prefix2.test": {
+      "sourceSha256": "17f44604f2305103f5d587c4b5adf580ad0c288598f8be77ca628597816e750d",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5prefix2.test/native/events.jsonl",
+          "sha256": "053396b4b66ed916355e9f39a94538f8cea06bb91b6648f7e571f8a3d5bcc6b0"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5prefix2.test/puma/events.jsonl",
+          "sha256": "939731e093b2ed7673619e76c6c557dc46599f0256d04845201dd3a34a9e91d1"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/prefix2.json",
+      "reviewSha256": "83188528a4982f5c103c5165ac026645b34cc4024b7badff065d7b8c9b40fb41",
+      "callsFile": "fts-counter-contracts/fts5prefix2-f5934af88bd67c2a.jsonl",
+      "callsSha256": "f5934af88bd67c2a15cbe5ae2a6bfda57b39814e8ae49a1e00077ff6c9fa235b",
+      "callCount": 6
+    },
+    "ext/fts5/test/fts5rebuild.test": {
+      "sourceSha256": "2db37cd1f1697218f79258224416b08f9ba96e5b3df44dbc7c4f3b1bf780683c",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5rebuild.test/native/events.jsonl",
+          "sha256": "9ed70ca7abd524c3ca65d6efbfd8270ef7e8cac7dd5325d0ab0751b4e088bc6f"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5rebuild.test/puma/events.jsonl",
+          "sha256": "409690e5ea57a3a60ff532757856307212bce19431bb92f78fb6f499de0c12fe"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/rebuild.json",
+      "reviewSha256": "115faf9fe56e6fa9c35a48b25a3d1780f182316a50637e4a54f72a82cfcfb6a8",
+      "callsFile": "fts-counter-contracts/fts5rebuild-f8158fe11f83a434.jsonl",
+      "callsSha256": "f8158fe11f83a4347cfc631f6dc91917d57888fb9c60edd67b7f0f89e4f6f47f",
+      "callCount": 7
+    },
+    "ext/fts5/test/fts5savepoint.test": {
+      "sourceSha256": "992fca54dc7b35eaa68ecb05891984c3f7607e2b86d73866dae2f10ac1703d44",
+      "reason": "All original assertions, SQL inputs, callback values, returned rows and errors remain exact. The first differences occur at actual small-page crisis/incremental merges or forced integrity/vocabulary flushes: Fts5Index.Flush/Merge may write a different count of shadow rows and metadata than fts5IndexFlush/fts5Merge. Keep exact source/call/parameter-bound totalChanges, without waiving application changes or rowids.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5savepoint.test/native/events.jsonl",
+          "sha256": "d5d3ec551098b450457d4924f15a3372a890d847a303c00b69f9c4fadd4f495a"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5savepoint.test/puma/events.jsonl",
+          "sha256": "0dd872d458e41b506afa5bd9e292ef486a92a3e97e5b989ad42216cfbd5fa14d"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-512/fts5savepoint.json",
+      "reviewSha256": "c4d95ba7d3408be76f8b7409e03ee85bfbc8076fc8429be891639400db5aadbc",
+      "callsFile": "fts-counter-contracts/fts5savepoint-37143db8203dfd9a.jsonl",
+      "callsSha256": "37143db8203dfd9a7d553c52e973ba9c4821b78bb54b58aff7068bb15495a298",
+      "callCount": 3
+    },
+    "ext/fts5/test/fts5secure.test": {
+      "sourceSha256": "3edc4051ab9af6b0ae3dba9fed728974193f3afde593be873ae50b844b370d8f",
+      "reason": "The corrected schema/batch statement-savepoint order flushes existing FTS5 pending terms before the physical undo image, matching sqlite3VtabSavepoint. In the first INSERT SELECT/optimize batch at call 3332, totalChanges is now 49 versus native 50 (previous managed 38); the additional segment flush and merge are physical work. Pure secure erasure still omits an unchanged structure write and batches statistics. All 3508 original assertions, application Changes, rowids, typed results, integrity and errors remain strict in both WAL policies. This revision corrects the FTS4-only explanation mistakenly attached in review 1114.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1112/ext/fts5/test/fts5secure.test/Normal/native/events.jsonl",
+          "sha256": "bd40adc7a6f27213a0d30da2fc78177dc34af85309e437c6327910444f45c856"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1112/ext/fts5/test/fts5secure.test/Normal/puma/events.jsonl",
+          "sha256": "3b0c478078b5e256a12d836235bd8e2432108fd28c976d6f000dae7921091dec"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-1120.json",
+      "reviewSha256": "99e949b7b3d00e486c91f6d998110e7b26343fb9676b38c33c443f67e07637e4",
+      "callsFile": "fts-counter-contracts/fts5secure-ab59723e4bdb3bb2.jsonl",
+      "callsSha256": "ab59723e4bdb3bb21c434783b51b1f316b39ed54973a0dd6961b5fbd7f985bff",
+      "callCount": 5099
+    },
+    "ext/fts5/test/fts5secure4.test": {
+      "sourceSha256": "d9ac92669d90a93f87aff04197090da84137e7082be2567a567483cf23a6494f",
+      "reason": "Reviewed fts5FlushSecureDelete/fts5DoSecureDelete against Fts5SecureDelete and Sync5. Both engines erase visible stored postings and preserve overflow, rowid deltas and term suppression; PumaDB batches statistics, uses its own leaf packing, and omits a redundant unchanged structure write after a pure secure delete. The write-through leaf cache changes reads, not writes. Preserve only exact source-and-call-bound physical totalChanges values; every SQL input, typed result, callback, error, application changes and lastInsertRowId remains strict. These receipts supersede the obsolete whole-index-rewrite contracts.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure4.test/native/events.jsonl",
+          "sha256": "1981131e53d4a7bdc445e662f012a9ee566222068b161a266e55f3481710e602"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure4.test/puma/events.jsonl",
+          "sha256": "d7c600f1f44b416f94bd8f9b434044a5858954131c5db42508168a476d38be7c"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-427/fts5secure4.json",
+      "reviewSha256": "d05da36156702145aa18bf4eaa3eefea406a53b3c36d2dd7f2cef9062d6baee0",
+      "callsFile": "fts-counter-contracts/fts5secure4-b09918fb764a7937.jsonl",
+      "callsSha256": "b09918fb764a79376d64669b98966c30675c073577992de54b972c65427e43d1",
+      "callCount": 1218
+    },
+    "ext/fts5/test/fts5secure5.test": {
+      "sourceSha256": "22def306a866357ee8bc04d40899dd1b1559342e4bc7310799f16127d7ba6747",
+      "reason": "Reviewed fts5FlushSecureDelete/fts5DoSecureDelete against Fts5SecureDelete and Sync5. Both engines erase visible stored postings and preserve overflow, rowid deltas and term suppression; PumaDB batches statistics, uses its own leaf packing, and omits a redundant unchanged structure write after a pure secure delete. The write-through leaf cache changes reads, not writes. Preserve only exact source-and-call-bound physical totalChanges values; every SQL input, typed result, callback, error, application changes and lastInsertRowId remains strict. These receipts supersede the obsolete whole-index-rewrite contracts.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure5.test/native/events.jsonl",
+          "sha256": "0b76780c92f469a96887c67080d881488ea58d267b0a99f044166bf23b0d3c6a"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure5.test/puma/events.jsonl",
+          "sha256": "e0c15918219d1805a0325e535263c69a4aceb643ebb18ca7f6f40b8f04a5643d"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-427/fts5secure5.json",
+      "reviewSha256": "644b739e715ee1a36bc9ada314da5a560757703eb044a954f2dd85530045f573",
+      "callsFile": "fts-counter-contracts/fts5secure5-3ed5da4ca0d93fcf.jsonl",
+      "callsSha256": "3ed5da4ca0d93fcfa22c2fd24f189d9f1b45cd20687371c2415a43c6e81090e4",
+      "callCount": 1013
+    },
+    "ext/fts5/test/fts5secure7.test": {
+      "sourceSha256": "27ff6f8fcdc8c08fcdebcce0890feee4a093d34d2232111ecdc1de8f3e897c79",
+      "reason": "All original 1104 assertions, 500-word vocabulary, 1000 12-token documents, 100 five-delete/five-insert rounds and the entire second 1000-row deletion permutation pass. Native fts5DoSecureDelete and managed in-place erasure replace leaf blobs; physical packing and skipped unchanged structure writes differ. Record exact per-call shadow totalChanges only; generators, typed rows, callbacks, original goldens and all application counters remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5secure7.test/native/events.jsonl",
+          "sha256": "ca4d93924e69ca6185947d8f4aac8ae71378c712e29b91a2d2d8580a64577eea"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5secure7.test/puma/events.jsonl",
+          "sha256": "a814801fc0986b35a3cedd058c2b4b519af91270f10b4e4c3aa0f281fbdd1fe8"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-459/fts5secure7.json",
+      "reviewSha256": "55ac9e61ed93b85ba3268ab6e8b0f1a123611b0a9b700b37349173b67c0645e6",
+      "callsFile": "fts-counter-contracts/fts5secure7-b83aa3b2c25efb1c.jsonl",
+      "callsSha256": "b83aa3b2c25efb1cbfaae4ef3de1b217a4015f5370d3c691ad3d62b214eb7dd8",
+      "callCount": 3797
+    },
+    "ext/fts5/test/fts5secure8.test": {
+      "sourceSha256": "78b11afbb2a1746242a9cd80c6d862329c2ed3c0a922f607b86e7945393103c9",
+      "reason": "All 14 original overflow/update, contentless-delete, option-error and same-row delete/reinsert controls pass. The new in-place writer replaces affected leaves and retains needed older-segment markers; native additionally rewrites unchanged structures. Record exact shadow totalChanges, preserving every typed result, input, callback, error, logical change and rowid.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5secure8.test/native/events.jsonl",
+          "sha256": "c6781f09d79be1c9b67cac16c166082a215c497a0263c8da9bb243c8a4b2bb66"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5secure8.test/puma/events.jsonl",
+          "sha256": "c37408d2420ed0d3fac5a073bac4914e678bcb53fb110855cfd80a4d2a58e361"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-459/fts5secure8.json",
+      "reviewSha256": "fb3936c71e54f00738af4d07da3cdddfe2658d7460544b8176044add14e9f608",
+      "callsFile": "fts-counter-contracts/fts5secure8-9dc9c6b0ac6fe639.jsonl",
+      "callsSha256": "9dc9c6b0ac6fe639fed61e25b2d3ce051f0b1e88e2cfd60d9a387a820fd56287",
+      "callCount": 5
+    },
+    "ext/fts5/test/fts5ubsan.test": {
+      "sourceSha256": "58dea883bc382918a13513c277aa87fdea8c42e02adc9e001f3f21b134105200",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ubsan.test/native/events.jsonl",
+          "sha256": "d69a99a64849b295394cf810a945a9c421474e92356d60eb557a7c1995c5ccca"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5ubsan.test/puma/events.jsonl",
+          "sha256": "30dfb996b7fb30dc5b046f7ee6390e6f08fe9da4560138db251876ca63d9ddce"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/ubsan.json",
+      "reviewSha256": "cb13036856480a9279cbccdd87b608846632143feb55821b190718a8f20c4b05",
+      "callsFile": "fts-counter-contracts/fts5ubsan-4fd8f43f801b3c53.jsonl",
+      "callsSha256": "4fd8f43f801b3c53fb1220e39491a14652d0681fac206f42acf298cc2356b091",
+      "callCount": 3
+    },
+    "ext/fts5/test/fts5unicode2.test": {
+      "sourceSha256": "edcc7baa30e16ba2112c1ddfcee7880c552abc0bcb83ec62bec53a1c1ef081e5",
+      "reason": "The complete original 65536-document Unicode schedule passes. Statement-savepoint publication before repeated INSERT SELECT and current segment packing change physical shadow writes; the full large batch records managed 198759 versus native 198216. Retain the complete generator, every input and Unicode/MATCH result, Changes, rowids and errors; revise only exact physical TotalChanges.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/8ed989d6469c4edabb1240f906422381/ext/fts5/test/fts5unicode2.test/native/events.jsonl",
+          "sha256": "1efd18087c94f078173f89a978860c3437cc8eb3a15b5b6b718199f5fc1cf3bd"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/8ed989d6469c4edabb1240f906422381/ext/fts5/test/fts5unicode2.test/puma/events.jsonl",
+          "sha256": "90c643ee36955a118dc536f1ba3b4ea4880827300650055ff7c0ce35198c2ae5"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-1135.json",
+      "reviewSha256": "36ff5c7f7150f868964f3e55f7f0d3e3b9a12103b002331f539eba07f909abe0",
+      "callsFile": "fts-counter-contracts/fts5unicode2-cf71b8e419f17c7f.jsonl",
+      "callsSha256": "cf71b8e419f17c7fd1a789f7e6b44c0309966ea0d1d4ffc1c2ad70c9cd8a15f2",
+      "callCount": 2
+    },
+    "ext/fts5/test/fts5unindexed.test": {
+      "sourceSha256": "c06513c3f368c06c718551d8a79ddac7c606878f50f7b28ef5bb2edb2eadf913",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5unindexed.test/native/events.jsonl",
+          "sha256": "9b979d1065a0f2cf0c1d7335e567ed055facd693911ba6520d8faac116ac21b4"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5unindexed.test/puma/events.jsonl",
+          "sha256": "a6b46c124ac87b710ae7023b4728b79245a523e77a50e75155bf804704e44458"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/unindexed.json",
+      "reviewSha256": "a1dd971457a198efa036b40670b17c36c06a11569e034a2b7fcb07f0cf8add00",
+      "callsFile": "fts-counter-contracts/fts5unindexed-00ff243bfbd8a60b.jsonl",
+      "callsSha256": "00ff243bfbd8a60b4e4b8fd7b16a54ef8d52fc7fcde12ec15378366f1fa3a390",
+      "callCount": 14
+    },
+    "ext/fts5/test/fts5unindexed2.test": {
+      "sourceSha256": "1b97ff6d90174bf383c50afa0eb0ca214f273c1b66374c569fc54489b1ed2a39",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted. Native delete/flush and mixed FTS4 savepoint paths expose internal data/docsize rowids (not a logical INSERT result); managed Sync preserves the preceding user rowid. Both exact values are retained at every listed observation; explicit last_insert_rowid() SQL assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5unindexed2.test/native/events.jsonl",
+          "sha256": "f5c4d15210ebeb4f527a5218cef8d6621305c9bb767f16baad339a41f54f67de"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5unindexed2.test/puma/events.jsonl",
+          "sha256": "e386ff910f40ef407061f1b9d0dcfab2417ba769e8b2bfe1981d48d5fe089ca1"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/unindexed2.json",
+      "reviewSha256": "65c4d65ac3d47ddaa3b3df53429b775fff8488a410bca9ff6421a2007b9ec395",
+      "callsFile": "fts-counter-contracts/fts5unindexed2-b245c070e0fdec81.jsonl",
+      "callsSha256": "b245c070e0fdec8151878db74bf0fd629b5e7d8c68303d3dce53478d07e6c97b",
+      "callCount": 9
+    },
+    "ext/fts5/test/fts5update.test": {
+      "sourceSha256": "2ccf684158c03bfcc2d6d205f0b367de72a72eb7e799111f1114f73d55a16537",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5update.test/native/events.jsonl",
+          "sha256": "ab316cb9704e7f39705b525ee6afc785927780016951d1b4f2f1be3fbb0019e6"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5update.test/puma/events.jsonl",
+          "sha256": "d6fdb26e12a05b1202bfdc5963ec92b05e55948c0e5beb9891939ff8854b76bc"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/update.json",
+      "reviewSha256": "77d839ef7c518d17da6c4870122fb390e9cef8c8267c16e286e08581ad945fb0",
+      "callsFile": "fts-counter-contracts/fts5update-9b29dfbcc21454ce.jsonl",
+      "callsSha256": "9b29dfbcc21454ce0e4e964bbba301b25cd50825c9eb9efaeca31b750c7ca548",
+      "callCount": 22356
+    },
+    "ext/fts5/test/fts5update2.test": {
+      "sourceSha256": "1e5a329159c2a8dfee9821a84fb580e08eca0d5495930f80465e4d813bc405a9",
+      "reason": "Compared sqlite3Fts5StorageSync/Delete/Rebuild and fts5StructureWrite/DataDelete with Fts5Storage.Sync5/Command5, Fts5Index.Reset/Flush, Fts5Merge and Fts5Tombstones: the managed writer batches statistics, skips redundant structure writes, packs leaf boundaries differently and rewrites secure-delete segments. The complete original schedule retains exact logical changes, original goldens, typed rows, errors, callback observations and input bindings. Each differing physical totalChanges value is pinned to its exact SQL call; no wildcard or SQL-visible counter assertion is exempted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5update2.test/native/events.jsonl",
+          "sha256": "8af3a41ed5fe0923820fbbb2979d6d37079a26ea1bf1f49084067211a1bd6b9e"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/ext/fts5/test/fts5update2.test/puma/events.jsonl",
+          "sha256": "5e494d9a6d139fbc0fe188c4a846456f9d8b38eca894b8a9aaede2a0745a2624"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-198/update2.json",
+      "reviewSha256": "89c655f71f7676b04f366cd5cc15e630543d1d62d1bc6d40143c460d185861b7",
+      "callsFile": "fts-counter-contracts/fts5update2-ad2ba7c4ff289cc7.jsonl",
+      "callsSha256": "ad2ba7c4ff289cc76b802993e2b7a511913b558e06dec15bbd32396b07fd6ef8",
+      "callCount": 90
+    },
+    "test/fts3defer3.test": {
+      "sourceSha256": "34cdb6173f77494f792582943ffb7e9950749822b451821e3debd48d25fb849e",
+      "reason": "Reviewed ext/fts3/fts3_write.c pending-terms flush, docsize/stat writes and rowid restoration against FtsModule.Sync/Add/Remove, Fts4Compaction and ShadowStore. FTS4 batches statistics and uses different segment geometry; complete original SQL goldens and SQL-visible matchinfo/rowid assertions remain exact.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/test/fts3defer3.test/native/events.jsonl",
+          "sha256": "438da7a17dee8de39827b56dc99adcfaca30914ee0263eb4e37d067ea787bb7c"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/test/fts3defer3.test/puma/events.jsonl",
+          "sha256": "ac7f86ba506f2a8f4bbc2584ae37e796a8938948b55b4c0243cd4dbc7d207752"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-229/fts3defer3.json",
+      "reviewSha256": "5e40c68c8cc194488b334626e3f10f2277ee51325e06901efec8beb394cadce0",
+      "callsFile": "fts-counter-contracts/fts3defer3-765d66f48ea31cff.jsonl",
+      "callsSha256": "765d66f48ea31cffb792207fb9b5c924f8729082601db4d0dd59cddc785e21f7",
+      "callCount": 806
+    },
+    "test/fts3prefix2.test": {
+      "sourceSha256": "b046a3ac7d471712931046509c08c5d3fa1e0b92f368b1ceb44573cbdbc8aac8",
+      "reason": "Corrected FTS4 crisis allocation, segment retirement, renumbering and promotion change exact shadow-write totals. The complete original SQL schedule passes independently on both engines; every input, typed result, diagnostic, Changes and application rowid stays strict. Revise TotalChanges only.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/d6b33c43a87a44b397c9c96304a96baa/test/fts3prefix2.test/native/events.jsonl",
+          "sha256": "f5e9f902a65aed3fa6ac5846bc6136654aed0c3191becfafff22b53b0a19c844"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/d6b33c43a87a44b397c9c96304a96baa/test/fts3prefix2.test/puma/events.jsonl",
+          "sha256": "8b19f4de7c73008cf2906e511689abeb5da51bf4a06e3bd48d792d22f9f58408"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1129/fts3prefix2-counters.json",
+      "reviewSha256": "2273eba741963e0ecc759729952ed065aa4a350aaf64b414487a459ecafedc5a",
+      "callsFile": "fts-counter-contracts/fts3prefix2-96ff9451746db77e.jsonl",
+      "callsSha256": "96ff9451746db77e7ef771ba786660773d166a76ff67be4cfedb39a93a0181c4",
+      "callCount": 3
+    },
+    "test/fts4docid.test": {
+      "sourceSha256": "838c9dd698e22f997dbf554c4a2640f2783e993eeb3d25444332d9d420aa10b0",
+      "reason": "Corrected FTS4 crisis allocation, segment retirement, renumbering and promotion change exact shadow-write totals. The complete original SQL schedule passes independently on both engines; every input, typed result, diagnostic, Changes and application rowid stays strict. Revise TotalChanges only.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/4660dce10be741da9a105aaf2bb26930/test/fts4docid.test/native/events.jsonl",
+          "sha256": "a9540885ab41dc120f6e8805f4330fd4ffbf4e34131783f88c9870acc5b82e1a"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/4660dce10be741da9a105aaf2bb26930/test/fts4docid.test/puma/events.jsonl",
+          "sha256": "1aa056f41a31d9eb663d22acc1297822ca4e458330672b93574b9acc26990126"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1129/fts4docid-counters.json",
+      "reviewSha256": "0690c398d901c9c8fa67177e05d87ea9a749db57d59b2b3b9dc7fe367034ed41",
+      "callsFile": "fts-counter-contracts/fts4docid-0c8179963002da1d.jsonl",
+      "callsSha256": "0c8179963002da1da374fd7e4d1c4ed54d919ebadc6fd0c6179428f0a8b2cb56",
+      "callCount": 122
+    },
+    "test/fts4lastrowid.test": {
+      "sourceSha256": "8e32ef7faa57aa2196f131417190ec732e8bd3de8e57cec6cdae5eb676ef744c",
+      "reason": "Reviewed ext/fts3/fts3_write.c pending-terms flush, docsize/stat writes and rowid restoration against FtsModule.Sync/Add/Remove, Fts4Compaction and ShadowStore. FTS4 batches statistics and uses different segment geometry; complete original SQL goldens and SQL-visible matchinfo/rowid assertions remain exact.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/test/fts4lastrowid.test/native/events.jsonl",
+          "sha256": "fbad749f002c58dbb9156ad1bd3b328d2933d416b121f435c270d1009af8bab0"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/test/fts4lastrowid.test/puma/events.jsonl",
+          "sha256": "f876452053a1b37d59e26e5c280e3019a7c3bdca940d7442bb1d29e7c5b1ee42"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-229/fts4lastrowid.json",
+      "reviewSha256": "4ae4d2bcd508116371fb2b9c4634e2b426de7606f043c4a2e7cf637b5b507dd1",
+      "callsFile": "fts-counter-contracts/fts4lastrowid-fc13999680ff4599.jsonl",
+      "callsSha256": "fc13999680ff4599b9ef5b9a529b69550789217fb534c2076d325523e96f572c",
+      "callCount": 5
+    },
+    "test/fts4noti.test": {
+      "sourceSha256": "1072c443289be72c1607dbff39cb9314cd1b90a89362c1a42d0648fe1ae713f0",
+      "reason": "Reviewed ext/fts3/fts3_write.c pending-terms flush, docsize/stat writes and rowid restoration against FtsModule.Sync/Add/Remove, Fts4Compaction and ShadowStore. FTS4 batches statistics and uses different segment geometry; complete original SQL goldens and SQL-visible matchinfo/rowid assertions remain exact.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/test/fts4noti.test/native/events.jsonl",
+          "sha256": "f8e33ceb9445712bc12f3f5ad66c3799bd0778e1878d3475323595ac1cccca65"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/passing-revalidation-175/test/fts4noti.test/puma/events.jsonl",
+          "sha256": "3f2bacd90fe16dc5a2ad4cf3831775da1c0e98530599151615c926344934871a"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-229/fts4noti.json",
+      "reviewSha256": "f2da04c70102662a36c859c580a72bbe9faa84a2587045671f57a778b63aedb4",
+      "callsFile": "fts-counter-contracts/fts4noti-7232e4578a9930e8.jsonl",
+      "callsSha256": "7232e4578a9930e8c061566be2256552130d52e204db99e720b006bce003fe39",
+      "callCount": 63
+    },
+    "ext/fts5/test/fts5bigid.test": {
+      "sourceSha256": "407ee00aee7721b33d316a485112b2994f726b1c93b9fedfee07ebbce69a2f7b",
+      "reason": "Reviewed ext/fts5/fts5_storage.c and fts5_index.c flush/totals/merge writes against Fts5Storage.Sync5 and Fts5Index writer. Deterministic original fixture inputs now agree; managed batching/segment geometry changes physical shadow counts. All generated rows, auxiliary callbacks, SQL-visible counters and error assertions remain exact.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/strict-fixtures-193/ext/fts5/test/fts5bigid.test/native/events.jsonl",
+          "sha256": "d3bca15995f60f62159b28c89f6b10661cf9c26a6f06900595eb6de4d6f52f03"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/strict-fixtures-193/ext/fts5/test/fts5bigid.test/puma/events.jsonl",
+          "sha256": "5545a7bab23b86d0da9a4945560ba987643052b55ddad34c88ae236f2ab508d7"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-229/fts5bigid.json",
+      "reviewSha256": "932c0f195183608a85ed61c781261ca2f0886fe0c5739f790a888ff10fa655d4",
+      "callsFile": "fts-counter-contracts/fts5bigid-17e0ce8a64e8e167.jsonl",
+      "callsSha256": "17e0ce8a64e8e167ac637a4640bbd95068a2fa29f7623dd94e89a5332029abbf",
+      "callCount": 20003
+    },
+    "ext/fts5/test/fts5origintext5.test": {
+      "sourceSha256": "4af1c560fc5d8c127f1f10133f99577e603cf2c654d905de3971fab5d4ae56d8",
+      "reason": "Reviewed ext/fts5/fts5_storage.c and fts5_index.c flush/totals/merge writes against Fts5Storage.Sync5 and Fts5Index writer. Deterministic original fixture inputs now agree; managed batching/segment geometry changes physical shadow counts. All generated rows, auxiliary callbacks, SQL-visible counters and error assertions remain exact.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/strict-fixtures-193/ext/fts5/test/fts5origintext5.test/native/events.jsonl",
+          "sha256": "6c17b80d736a8a3c54b8231bb3913d604a9ce7a4d3d66478e507f6a0a9688048"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/strict-fixtures-193/ext/fts5/test/fts5origintext5.test/puma/events.jsonl",
+          "sha256": "11f5ba1fffe0f415a376658e0498b375b9454571c3138fa25064ac1c13fa0caf"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-229/fts5origintext5.json",
+      "reviewSha256": "38d010170318088e0b55a37a8f7878b13213cd52e026ff8cb558f70fb51e8136",
+      "callsFile": "fts-counter-contracts/fts5origintext5-cca7820743d41aed.jsonl",
+      "callsSha256": "cca7820743d41aed9292034cf652b4af3b6d8cfe841004cb75fee4cd6e92daa8",
+      "callCount": 43501
+    },
+    "ext/fts5/test/fts5secure3.test": {
+      "sourceSha256": "ef79f97bcb41af239e826fbadf1b4b8a6474342039942ee6f8f2a8dcdb15b943",
+      "reason": "Reviewed fts5FlushSecureDelete/fts5DoSecureDelete against Fts5SecureDelete and Sync5. Both engines erase visible stored postings and preserve overflow, rowid deltas and term suppression; PumaDB batches statistics, uses its own leaf packing, and omits a redundant unchanged structure write after a pure secure delete. The write-through leaf cache changes reads, not writes. Preserve only exact source-and-call-bound physical totalChanges values; every SQL input, typed result, callback, error, application changes and lastInsertRowId remains strict. These receipts supersede the obsolete whole-index-rewrite contracts.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure3.test/native/events.jsonl",
+          "sha256": "83a3320e4367bc3abc5525a5286e13e9d66e64f7fcd94fdc7f813f3bbd215bff"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure3.test/puma/events.jsonl",
+          "sha256": "233541b6150093ee379f9bfbfb233e85f3a849beb81493a3a7020c524ba80e99"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-427/fts5secure3.json",
+      "reviewSha256": "ed424bf07be68a00c0e729cab9dc113e47f67b8338179092da4421fe7d6a783f",
+      "callsFile": "fts-counter-contracts/fts5secure3-4abd5492bd1b55e0.jsonl",
+      "callsSha256": "4abd5492bd1b55e09c767b80e39d75df8c8907e5e3c87f7479c853d0c9bbdc5e",
+      "callCount": 6311
+    },
+    "test/fts4incr.test": {
+      "sourceSha256": "932939667e71c11976392dcaad84dc559aeaef7b6c422b71e2eded10682f332b",
+      "reason": "fts3UpdateDocTotals writes per document while PumaDB accumulates totals until Sync; Fts4Index.Save uses 2-KiB leaves and managed full-index fallback, so shadow total_changes differs for the complete Genesis and 10000-document fixtures. Only exact totalChanges observations are owned; public changes, rowid, SQL, callbacks, full optimized/fallback results and all 100 timing repetitions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-338/test/fts4incr.test/native/events.jsonl",
+          "sha256": "ecb4c04bd5c4c31adf3830e376cdbfaa1b1b12c45a07276312827e4dc3133383"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-338/test/fts4incr.test/puma/events.jsonl",
+          "sha256": "bec6af7fcd4c4326d27dd4e60a5f039dc0710a6af4bb3bde2dce8b8d01288b98"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-342.json",
+      "reviewSha256": "ad9449d192feb8fa22456aeac8032486789622b2053dd82918625b9e082dcea9",
+      "callsFile": "fts-counter-contracts/fts4incr-ef11ec1f7776d079.jsonl",
+      "callsSha256": "ef11ec1f7776d0794b0b0b9cce8bf39f07b5c4cf95f6e7ad72c7407aab5a8157",
+      "callCount": 10824
+    },
+    "test/fts4merge5.test": {
+      "sourceSha256": "8573e646d3df6645d2eb654c2f05c5f218a39e6cdc754f6a730001823d776903",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1110/test/fts4merge5.test/Normal/native/events.jsonl",
+          "sha256": "b173b985e3b725cf4f7a4d4f3525071a494669b14d8cd5d43ba7f382bad0f5c0"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1110/test/fts4merge5.test/Normal/puma/events.jsonl",
+          "sha256": "4d6bc5c51522243df2d3acf8c86e0631af4471e175a4a38c095b0830709519f8"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1114/fts4merge5-counters.json",
+      "reviewSha256": "5dfb3ae423bfe4e90fb571ebb4acc4b69aa6b122c813600a83d2b8e8a0147204",
+      "callsFile": "fts-counter-contracts/fts4merge5-1ed8f1b86073ff14.jsonl",
+      "callsSha256": "1ed8f1b86073ff14e9ca5263a75fa6b6411bc85de90b094cf08be6fb3fa3c8de",
+      "callCount": 3139
+    },
+    "test/fts3sort.test": {
+      "sourceSha256": "3ca9ca4c7c0ca90c1e490a2e805bf1725e9753cdceeeb3f39fb0190ad3080bd3",
+      "reason": "Corrected FTS4 crisis allocation, segment retirement, renumbering and promotion change exact shadow-write totals. The complete original SQL schedule passes independently on both engines; every input, typed result, diagnostic, Changes and application rowid stays strict. Revise TotalChanges only.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/189ee045c0274187acd7835a84b843c1/test/fts3sort.test/native/events.jsonl",
+          "sha256": "d28ae93a65b2090752fef29f2d9ddede83b9dfa11e135a1aa1e9425e9298788c"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/189ee045c0274187acd7835a84b843c1/test/fts3sort.test/puma/events.jsonl",
+          "sha256": "a1409d34b06894384b38a4c326350f0c7d2c88f714156946bdfd89d07cfc6e9b"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1129/fts3sort-counters.json",
+      "reviewSha256": "66d96810f39b7ad9d819f1318595a410192978195b66abd12a5a1ccd4eb80fc2",
+      "callsFile": "fts-counter-contracts/fts3sort-64cbebe922eb128f.jsonl",
+      "callsSha256": "64cbebe922eb128fff4caace089fca0add13a90763bbfe5046b581385632aa30",
+      "callCount": 3184
+    },
+    "test/fts3prefix.test": {
+      "sourceSha256": "f5ad97550bf5be22c50fe7af298b8b631a67d1067951edf776865a31f5993165",
+      "reason": "Retain the previously reviewed scalar optimize physical directory-rowid side effect as well as exact TotalChanges. The corrected FTS4 crisis allocation and promotion affect the directory rowid: source assertion fts3prefix-3.3 now publishes native 96 versus managed 95. Both full original schedules and all application insertion rowids, typed rows, input bindings, Changes and errors remain strict. Review 1129 accidentally dropped the existing physical-rowid field and qualification correctly rejected it; this receipt restores that source-owned field with current exact values.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/68eb93096e7d47d1b979b67e00911e2b/test/fts3prefix.test/native/events.jsonl",
+          "sha256": "bd22e02ab3caba45f2b65ab5925cf0c4006edd2cd7c0792921ccee2321db99fa"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/68eb93096e7d47d1b979b67e00911e2b/test/fts3prefix.test/puma/events.jsonl",
+          "sha256": "d84da9ab96c0706d0a92743836fadb4f67035ba153de8e0953953515aa06be5d"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-1133.json",
+      "reviewSha256": "bff0ceaec921137508381227fabf028a5de1f864bccbd0e365942daf58092080",
+      "callsFile": "fts-counter-contracts/fts3prefix-b7c4ef8d935a6b1f.jsonl",
+      "callsSha256": "b7c4ef8d935a6b1f900477c4792b0b641366c8c7163857ecf693a896db0ec04f",
+      "callCount": 1846
+    },
+    "test/fts4growth2.test": {
+      "sourceSha256": "a40afab02c17fe9c97fa80a67684719b964f3046c467c3f0fe3fd0d1f23984c6",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1112/test/fts4growth2.test/Normal/native/events.jsonl",
+          "sha256": "6f1a4379612e40c55e7262c3f15d8b1646634ee74133439e79d08cfd706ccebe"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1112/test/fts4growth2.test/Normal/puma/events.jsonl",
+          "sha256": "c7eb2fb5eb3887648d0f227f213ea2bf3907e4634cb6a5f3f32f3f97eccfe1fa"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1114/fts4growth2-counters.json",
+      "reviewSha256": "cb4fb16ae27f32ff1d3c502ed908d92f9481aea4a5089d18f82cbb8df6b3c705",
+      "callsFile": "fts-counter-contracts/fts4growth2-c93d570167fa09d1.jsonl",
+      "callsSha256": "c93d570167fa09d188c7ad7b3b236fc2ba2e6aa942ace33383634b81ed5ce86a",
+      "callCount": 32682
+    },
+    "ext/fts5/test/fts5secure2.test": {
+      "sourceSha256": "ff8daf6b238ce84af987575c504e807dd646fe74547d0a1802809f2bf8fa948a",
+      "reason": "Reviewed fts5FlushSecureDelete/fts5DoSecureDelete against Fts5SecureDelete and Sync5. Both engines erase visible stored postings and preserve overflow, rowid deltas and term suppression; PumaDB batches statistics, uses its own leaf packing, and omits a redundant unchanged structure write after a pure secure delete. The write-through leaf cache changes reads, not writes. Preserve only exact source-and-call-bound physical totalChanges values; every SQL input, typed result, callback, error, application changes and lastInsertRowId remains strict. These receipts supersede the obsolete whole-index-rewrite contracts.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure2.test/native/events.jsonl",
+          "sha256": "6d20a9683d103b7beaf429a39ad70858db66e469761c6ae430baebc80929a07c"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/secure-423/ext/fts5/test/fts5secure2.test/puma/events.jsonl",
+          "sha256": "43d5308f244857ad088579e2dcbb49645016d8c6bd4a2973ed89dac139c5086f"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-427/fts5secure2.json",
+      "reviewSha256": "e54e8cdf34d0d0c638ee63dd776022eabe13087265630daef4755683423df2f0",
+      "callsFile": "fts-counter-contracts/fts5secure2-a190dbd1c74b09b8.jsonl",
+      "callsSha256": "a190dbd1c74b09b8f2ff82c3628d13da6857f899a98353d13d7bbf391e5b48f0",
+      "callCount": 4
+    },
+    "ext/fts5/test/fts5secure6.test": {
+      "sourceSha256": "e9ddfe8250c2a6fef96994ae4b406fb80b5c1330c7fddafe26c98105e8a8d06c",
+      "reason": "Both complete 19-assertion WAL ports verify actual secure erasure and all original logical observations. Native fts5FlushOneHash rewrites the structure after pure erasure; managed Sync5 skips that unchanged write and batches statistics. Record only exact totalChanges at the same calls; application changes, rowids, errors, inputs, and nonzero progress plus empty-leaf proof stay strict. Native original retains its fivefold VM instruction-count assertion independently.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/secure-validation-430/ext/fts5/test/fts5secure6.test/Normal/native/events.jsonl",
+          "sha256": "a153a92b39d91c877a7e285dd37f591eb074ec71767388ab230ca2d33e768fa6"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/secure-validation-430/ext/fts5/test/fts5secure6.test/Normal/puma/events.jsonl",
+          "sha256": "3c2da5aba9b1319bcbd577b51f586aee7f91e69756c8b35f85b92f3576dca8bb"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-437.json",
+      "reviewSha256": "933f1f78a4dd369f9f362e9844c89868f4116e844edd18a8042497ce281b7ae9",
+      "callsFile": "fts-counter-contracts/fts5secure6-00b829feb5d2e924.jsonl",
+      "callsSha256": "00b829feb5d2e9249907aefcbfc77a9d845ffa3035a36af49eed33848eece45a",
+      "callCount": 8
+    },
+    "ext/fts5/test/fts5corrupt9.test": {
+      "sourceSha256": "b10b770970edb87897b51e58e49ec90017b94d24a4a4391ae2753529248ddc0a",
+      "reason": "Complete originals retain both successful damaged-page deletions and both exact FTS5 corruption diagnostics, with every original leaf byte and all 50 repeated-position and 8000 detail=none documents. Compared fts5FlushOneHash, fts5FlushSecureDelete and bounded native padded-page handling: managed leaf packing and omitted unchanged structure writes affect shadow totalChanges. Pin only exact physical totalChanges; no row, error, input, application change or rowid exception is authorized.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5corrupt9.test/native/events.jsonl",
+          "sha256": "e1ad4b2488cb1377bdb7cadd04ecf7f2c618a4cf70c70987555f45dc6cf8ad08"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5corrupt9.test/puma/events.jsonl",
+          "sha256": "96366129516e87a73a141ebfe0c11811ac7513bfdaa4c011bbba01785aca31a2"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-reviews-459/fts5corrupt9.json",
+      "reviewSha256": "0b03422826066377652d415968c2a8f896e1cbc1f04bb22fd06f10968d139e65",
+      "callsFile": "fts-counter-contracts/fts5corrupt9-0aef2c837625e471.jsonl",
+      "callsSha256": "0aef2c837625e471705b1c621bc70efc197749a5a74f2b8939158eb01a1c71c9",
+      "callCount": 57
+    },
+    "ext/fts5/test/fts5corruptB.test": {
+      "sourceSha256": "4b2a6b7131a74be5796b582206ca646752b47ace5369d0632fc1ba1fc17061b8",
+      "reason": "All 14 original image, error and reopen assertions pass with identical embedded image bytes and actual reserved-page fixture location. Compared fts5StorageDelete/Sync, fts5FlushSecureDelete and managed RemoveOwned/Sync5: failed secure deletes count already attempted content/docsize/config/stat writes even after statement rollback, while batching and write order differ. Preserve exact physical totalChanges at each failed or following call only. Original blob-specific and structure diagnostics, extended codes, logical changes, lastInsertRowId, typed rows, all bytes and SQL remain strict; no corruption branch is excluded.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5corruptB.test/native/events.jsonl",
+          "sha256": "10f850875ae9c02cb71d1cd66d70b98b634d91a64ba14defac7085e92be7bf82"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-452/ext/fts5/test/fts5corruptB.test/puma/events.jsonl",
+          "sha256": "841b6319f4d394dd145db103955e642fe79e45b75cccf88c18107dd3d6dcf1b6"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-463.json",
+      "reviewSha256": "00ede3b68578aa8ded064e7c2bad58a1e891422b2664ac05131119fee714d3bf",
+      "callsFile": "fts-counter-contracts/fts5corruptB-f84a23573068bad2.jsonl",
+      "callsSha256": "f84a23573068bad20e29c03b425e05e14365dae1db953d46892ea522124224f2",
+      "callCount": 3
+    },
+    "ext/fts5/test/fts5aa.test": {
+      "sourceSha256": "8afafde34748b90f9a244e838ac44cf72f541fbae971c95c9603d65a8c140f7e",
+      "reason": "Rebind the existing exact physical total_changes contract to the reviewed port of the unasserted t12_data dump into an ordered document dump. Native fts5IndexFlush and managed pending segment coalescing write different backing-row counts. SQL, bindings and every application change count/error/result remain strict; independent random rowid checks are separately source-bound.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-533/ext/fts5/test/fts5aa.test/Normal/native/events.jsonl",
+          "sha256": "aa003a7fcf06e7a41b5523afd0be83c4f44b69155231fa23debc4d6ce89c8a09"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-533/ext/fts5/test/fts5aa.test/Normal/puma/events.jsonl",
+          "sha256": "c04df6cddaea6fd5501dd428a9ec222cd5ade285b006e3bf1a8429b00f5954b7"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-554.json",
+      "reviewSha256": "d21b43844de8c8cd4ae39ca7a7983064e00d43517c3df7af65086719fa71043e",
+      "callsFile": "fts-counter-contracts/fts5aa-1dfb76945786bcc3.jsonl",
+      "callsSha256": "1dfb76945786bcc3b88873f90a091e574a161c7764e0b002fdb16e90e1068c20",
+      "callCount": 7166
+    },
+    "ext/fts5/test/fts5corrupt.test": {
+      "sourceSha256": "25415f1e3579a5250504eb127d336b28c118321ee327c26d6cf0a6dd8f2543aa",
+      "reason": "All original assertions, SQL inputs, callback values, returned rows and errors remain exact. The first differences occur at actual small-page crisis/incremental merges or forced integrity/vocabulary flushes: Fts5Index.Flush/Merge may write a different count of shadow rows and metadata than fts5IndexFlush/fts5Merge. Keep exact source/call/parameter-bound totalChanges, without waiving application changes or rowids.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5corrupt.test/native/events.jsonl",
+          "sha256": "d575180c48331eb18701bb868c97599ec8e530fd7928f387a5ae0bd4ca99010f"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5corrupt.test/puma/events.jsonl",
+          "sha256": "ebadbde32bfb59b0037e45d157165af4389533c53a18cecc704c9bfe7cb68635"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-512/fts5corrupt.json",
+      "reviewSha256": "7c41bfc95f8c09cab5190970677a364c61d8a38d3c9adfee7fa1d9a492794c30",
+      "callsFile": "fts-counter-contracts/fts5corrupt-affad9136469a9dc.jsonl",
+      "callsSha256": "affad9136469a9dcfcc316716dfe0e25784f95c2e6ba68ca9fd606ec17d63628",
+      "callCount": 473
+    },
+    "ext/fts5/test/fts5hash.test": {
+      "sourceSha256": "9f96b67f664a30c768716012db981cf58ea7a6c371c0ffe6b68d7ee7f79af899",
+      "reason": "All original assertions, SQL inputs, callback values, returned rows and errors remain exact. The first differences occur at actual small-page crisis/incremental merges or forced integrity/vocabulary flushes: Fts5Index.Flush/Merge may write a different count of shadow rows and metadata than fts5IndexFlush/fts5Merge. Keep exact source/call/parameter-bound totalChanges, without waiving application changes or rowids.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5hash.test/native/events.jsonl",
+          "sha256": "711be421b648540bfa0934eb2b91ec0e0ceadc5ff78c62517ae3eff6a8639fe0"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5hash.test/puma/events.jsonl",
+          "sha256": "f30e64b7ccc61f4cc352f63d6f8eae20b12e7fdb02419d460663aa481f76cdc9"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-512/fts5hash.json",
+      "reviewSha256": "2f10fc58f169503bb783fcfc5518b537951ef48bc476f1aa4f6dd0c55790e447",
+      "callsFile": "fts-counter-contracts/fts5hash-0a0f511f3c27ceea.jsonl",
+      "callsSha256": "0a0f511f3c27ceea863010837dae3beb33cf3052d3a4f7b362f7a5d3a9fc0a89",
+      "callCount": 128
+    },
+    "ext/fts5/test/fts5simple.test": {
+      "sourceSha256": "528bf8cdcebd12380751e366ef51ed6ec5add5b829e78e3999f061cc4476b3e1",
+      "reason": "All original assertions, SQL inputs, callback values, returned rows and errors remain exact. The first differences occur at actual small-page crisis/incremental merges or forced integrity/vocabulary flushes: Fts5Index.Flush/Merge may write a different count of shadow rows and metadata than fts5IndexFlush/fts5Merge. Keep exact source/call/parameter-bound totalChanges, without waiving application changes or rowids.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5simple.test/native/events.jsonl",
+          "sha256": "4b0d8f91e78e6b0e41ce9f5003d285a989dc2f1364d07f49666395bbe9471b77"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/original-504/ext/fts5/test/fts5simple.test/puma/events.jsonl",
+          "sha256": "68690418545c71362155df2eb29583778f2a1aea65a2616be70065f81531cc29"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-512/fts5simple.json",
+      "reviewSha256": "9d89005394524beb86226946031c9e96befb98d1d587eed427ba999411064a5a",
+      "callsFile": "fts-counter-contracts/fts5simple-46f708dd8a99121f.jsonl",
+      "callsSha256": "46f708dd8a99121faa9fcb8e03e7b7ea21727eaece6c5b26848f948968dc7874",
+      "callCount": 3
+    },
+    "test/fts3conf.test": {
+      "sourceSha256": "8b56af5dfd39be0766ea8174fdba84a8c2a8d6324dd9fc29d81c5900ef29436f",
+      "reason": "All twenty conflict permutations retain exact application changes, lastInsertRowId, errors, contents and posting-integrity results after correcting virtual statement savepoint ordering. Fts4 Sync defers doc-total metadata and may coalesce/merge segments differently from fts3UpdateDocTotals/PendingTermsFlush. Only exact physical totalChanges per source/call/SQL/bindings are adapted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/conflict-509/test/fts3conf.test/Normal/native/events.jsonl",
+          "sha256": "abf170499e6ebdfaa242a5a588cd806136c705e302148cd3cfc731da056f14b3"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/conflict-509/test/fts3conf.test/Normal/puma/events.jsonl",
+          "sha256": "ef27fe04b0924d1d8d9acc439ad8fdf14d7ffd4846915418b9b8181688b6cd51"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-512/fts3conf.json",
+      "reviewSha256": "8793c48bcbe9856c04e8d45fe7a2e3694f48818b70ea5a020419ed3543993d33",
+      "callsFile": "fts-counter-contracts/fts3conf-07509be88ec9f68b.jsonl",
+      "callsSha256": "07509be88ec9f68bc4adf36fcf9c0420ca1d7e4a5340d8daf897efe8a3fba2b5",
+      "callCount": 215
+    },
+    "test/fts4onepass.test": {
+      "sourceSha256": "97613061b31aec19e52eab10174ec6d080e8d19d5f80912294eb4a3616ebd6a8",
+      "reason": "Reviewed the complete point-conflict schedules and native fts3PendingTermsDocid/fts5IndexBeginWrite versus FtsWriteView/Sync. Moving rowid 4 to -1 causes native pending-order flushes with one (FTS4) or three (FTS5) additional shadow writes. Further deferred leaf/stat writes coalesce differently. Exact source/call/SQL-bound totalChanges values are owned; application changes, rowids, conflict errors, table contents and each integrity check remain strictly compared. Both explicit and implicit transaction schedules remain complete.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/point-deletion-511/test/fts4onepass.test/Normal/native/events.jsonl",
+          "sha256": "c5706e86151b0ba7ac6ced31d642cd3eb2a9e97c34c8b61e4430a40890504c11"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/point-deletion-511/test/fts4onepass.test/Normal/puma/events.jsonl",
+          "sha256": "9fcffc71226ff49fe38dfe2001c4c8d606e61be5dfc6ff991f2a0c026a5e491c"
+        }
+      },
+      "review": "artifacts/m19-fts/fts4onepass-counters-524.json",
+      "reviewSha256": "ee3fc755d3298c546ce730380da327a2859bae7a0cb46cef8185c85091d00196",
+      "callsFile": "fts-counter-contracts/fts4onepass-0ac2ea4338cee4a9.jsonl",
+      "callsSha256": "0ac2ea4338cee4a9996221851476d76efe15827168c7138d0fc2059cf86c1f0d",
+      "callCount": 25
+    },
+    "ext/fts5/test/fts5onepass.test": {
+      "sourceSha256": "76468ab41f7cd867e5ac11e567a07a97476651b554a37aa06e54d92bb649fb79",
+      "reason": "Reviewed full source and sqlite3Fts5IndexBeginWrite versus pending FtsIndex/Sync5. Native flushes on decreasing rowids or switching from insert to delete; PumaDB retains sorted pending postings and coalesces them until sync. This deliberately avoids redundant segment writes. The explicit-transaction delete of rowid -1 publishes the native structure shadow rowid 10; the managed deferred path preserves the previous command rowid 0. Exact affected calls own this physical-flush difference and totalChanges only; all application insertion rowids, changes, conflicts, rollback content and integrity remain strict. This does not excuse an arbitrary application rowid mismatch.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/point-deletion-511/ext/fts5/test/fts5onepass.test/Normal/native/events.jsonl",
+          "sha256": "857d59336d2a766887e473641b05c6ca8bf26c2aef856244fe54baea21ada250"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/point-deletion-511/ext/fts5/test/fts5onepass.test/Normal/puma/events.jsonl",
+          "sha256": "edf2678620f2595700b15e4b7a4e49e5b9787988481babca569b3c7d833c3b9d"
+        }
+      },
+      "review": "artifacts/m19-fts/fts5onepass-counters-527.json",
+      "reviewSha256": "c5c1929e35f3d2eb1e95314fc47258de40a5ae156987c6f30a4856d9f6c81b2f",
+      "callsFile": "fts-counter-contracts/fts5onepass-d926c8aad7e498ea.jsonl",
+      "callsSha256": "d926c8aad7e498eaac1fd13122e2ef5aa6c9234b5fb7c1623aacca1a6007689f",
+      "callCount": 24
+    },
+    "test/fts3offsets.test": {
+      "sourceSha256": "19438cd19e06f44cc7e35405baeac723049ab04bdaea1292bf772451af5e43df",
+      "reason": "Native fts3DeleteByRowid flushes pending insert/delete transitions and writes FTS4 stat/segment rows before clearing the last document; managed ClearEmptyContent4 coalesces pending postings and clears empty backing tables. Record only exact source/SQL-bound total_changes values for the complete 3/7-document delete/reinsert schedules. Application changes, rowids, callback offsets/extracted strings and errors stay strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/grammar-validation-558/test/fts3offsets.test/Normal/native/events.jsonl",
+          "sha256": "d942f23071fc291b3a06810628310113d708b6c5ede3b1032e63518f2acbd85c"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/grammar-validation-558/test/fts3offsets.test/Normal/puma/events.jsonl",
+          "sha256": "871652dfe7671be9f2fd0888c7564a9d1d24f54ff58ce30350749f2e02879682"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-568.json",
+      "reviewSha256": "67928889bc1856590c01bc557d696b1cd395e604d0e61fcd35e39e9cb78b35d5",
+      "callsFile": "fts-counter-contracts/fts3offsets-597223bd21855b14.jsonl",
+      "callsSha256": "597223bd21855b146e2d00623d37b1c5361c35c11c3c3128d1e32b3fb7e2d6b1",
+      "callCount": 7
+    },
+    "test/fts3auto.test": {
+      "sourceSha256": "39c3cba07b2405747090a5a9479a396793eaefd491a98e542417b947bcbed840",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1112/test/fts3auto.test/Normal/native/events.jsonl",
+          "sha256": "cf945ce03c3880ea3c781d60468ee2e1206ce2c155838ee52827ba93ce9e1afa"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1112/test/fts3auto.test/Normal/puma/events.jsonl",
+          "sha256": "50604bb0ada39c9f1b010abd8eeddc582fa04bb4c947913b49eaf70348ba74dd"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1114/fts3auto-counters.json",
+      "reviewSha256": "86c149f29ada2b3ac8b34798e60e151054b686935850f53fe9e2289f43031d11",
+      "callsFile": "fts-counter-contracts/fts3auto-7348d4d808d14fa2.jsonl",
+      "callsSha256": "7348d4d808d14fa2c8d8403d501f190c6dd5053cdc88ff46a1fdcc917fe0e6a2",
+      "callCount": 2208
+    },
+    "ext/fts5/test/fts5corrupt7.test": {
+      "sourceSha256": "bb33c48306c1e9ab883d331d7148d4fe66799d6c595fc1e1756107acb9c8952c",
+      "reason": "The original saved-page corruption schedule performs secure erasure and failed shadow writes. Native fts5FlushSecureDelete and managed bounded leaf rewrites issue different physical writes before rollback; total_changes includes those attempted backing-table writes. Pin every differing exact call in both complete WAL schedules. User changes, returned rows, error phases/codes/messages and database restore boundaries remain strict; no error or failed prefix is admitted.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-616/ext/fts5/test/fts5corrupt7.test/Normal/native/events.jsonl",
+          "sha256": "7baddb50ccb6a3185d6745504687c16c571b8ed6e557ab78c1720d791a2d8a21"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-616/ext/fts5/test/fts5corrupt7.test/Normal/puma/events.jsonl",
+          "sha256": "85605194431d61dbe1add6d7307d59f2ff29fd9bde7ad1c83ec8f30d9f3afb57"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-621.json",
+      "reviewSha256": "564848a67837abb875b6ba85c00713c548eadc64d5c7469456232ef7b6e03553",
+      "callsFile": "fts-counter-contracts/fts5corrupt7-ba10780c5ae5045d.jsonl",
+      "callsSha256": "ba10780c5ae5045d36609a9a8fa76fdaef22e353ef0fd6ee7893bc8e679bc428",
+      "callCount": 28
+    },
+    "ext/fts5/test/fts5integrity.test": {
+      "sourceSha256": "9a8aed045a94bd7cbfb40cb1e6b770723728e9ba3a1717f953d10d676d8e8c94",
+      "reason": "The original 2048-document prefix=1,2,3 generator and five 2000-document small-page fixtures exercise pending flush, segment promotion and optimize. Native and managed writers create different physical leaf/segment row populations and therefore different total_changes; semantic changes, all 10000 term/100 prefix/5000 bidirectional checks, error phases, rollback and integrity remain exact. Pin only the exact observed physical total_changes per SQL/binding/case; relative connection-local data_version assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-616/ext/fts5/test/fts5integrity.test/Normal/native/events.jsonl",
+          "sha256": "e7d75030f5e404ebb9cd948c78ce28fc747698de29bc6d542681da1324f956b0"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-616/ext/fts5/test/fts5integrity.test/Normal/puma/events.jsonl",
+          "sha256": "e7c8e2de567b56c6224850e13a66fdb8eff210cd6c943cdff30e7deb2f5bf05e"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-622.json",
+      "reviewSha256": "8508a16e95c95a79a9f92a74520a1d505630f969cd44079c5f7cb042c22d078e",
+      "callsFile": "fts-counter-contracts/fts5integrity-0ab5984d15a913b0.jsonl",
+      "callsSha256": "0ab5984d15a913b0cb0105578160ea8a0755b668f7a7a02aceab9d6dc823fcdc",
+      "callCount": 30217
+    },
+    "ext/fts5/test/fts5prefix.test": {
+      "sourceSha256": "af238c21be4cb31a3cec3a01ff7dfaa7b06993c047c51e4cefff8dcd50d67709",
+      "reason": "Reviewed full 343-line prefix schedule and Fts5Storage/Fts5Merge versus native fts5_index.c: original prefix/document populations and SQL remain exact, while pending flush and optimized segment packing write different numbers of physical data/index rows. Require exact per-call backing-write counts on both engines; rows, changes, rowids, errors, callback and within-engine index hash assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-603/ext/fts5/test/fts5prefix.test/native/events.jsonl",
+          "sha256": "85d745ed7ac16288a6ddb39f8dbce2fab1f57432b43b1166923841ddae39a48a"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-603/ext/fts5/test/fts5prefix.test/puma/events.jsonl",
+          "sha256": "61c968b2f924858d88dfd33ee548d209ba857e056541118c8d39edfb720735c9"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-631.json",
+      "reviewSha256": "8eee7c7d1d7c00cbdcb8d4c4147484cd11733a54babfd6a04c6933ffb0bae77b",
+      "callsFile": "fts-counter-contracts/fts5prefix-411b4117e04b9806.jsonl",
+      "callsSha256": "411b4117e04b9806979dafc8f8cde7add73fbe11a68d70c807f4b18cd4d594da",
+      "callCount": 1638
+    },
+    "test/fts3ab.test": {
+      "sourceSha256": "6d0fcba0537d52578526191d923da34d31aa5e9cf320491461c7afc4408a901d",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3ab.test/Normal/native/events.jsonl",
+          "sha256": "21d7c47f657558308e92bb8ca7bbd3afc15aeb42a87258bcf1423ba74182f2b1"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3ab.test/Normal/puma/events.jsonl",
+          "sha256": "7814e99a9e6e6e6f1e251ff416f3c15db2eaa4f08cc24248353a5ee440bdb653"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3ab-counters.json",
+      "reviewSha256": "53241a75190632742e04cad4811d4006b16b4b302d86c6816899e097846fee6b",
+      "callsFile": "fts-counter-contracts/fts3ab-1c4dffd084eae7fd.jsonl",
+      "callsSha256": "1c4dffd084eae7fda552fa4795f6ba54ee83080277966d9b0726c1171ea19bb9",
+      "callCount": 48
+    },
+    "test/fts3ak.test": {
+      "sourceSha256": "9b909d08b3c1956453c39def9493e48079a6105306ad308a922584143e5c41db",
+      "reason": "Reviewed full original source and managed Fts4 pending/merge/stat paths against native fts3_write.c. All seven transaction/read-before-commit/rollback/schema-change assertions remain. Managed FTS4 batches pending-stat updates until flush. Exact per-call totalChanges values are retained on both engines; all rowids, logical Changes, errors, SQL and callbacks remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3ak.test/Normal/native/events.jsonl",
+          "sha256": "9597a1c43a321be3579d009836ffc107576fac92b28f1162cfb9398ba4020ee5"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3ak.test/Normal/puma/events.jsonl",
+          "sha256": "3959c476d82c2fc46db7e0b8c399d2748c09ac6f8cc6f271d848d0e514e9d22f"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-648-fts3ak.json",
+      "reviewSha256": "c3a3920a18ed43045d700994a5f5a2af98e34c9ddbd53400bf8c4aaa2737d79d",
+      "callsFile": "fts-counter-contracts/fts3ak-96d1e4aa062b27bf.jsonl",
+      "callsSha256": "96d1e4aa062b27bf7288f919808cc29597f7f9287d4d05f698d77d4e66150e99",
+      "callCount": 7
+    },
+    "test/fts3an.test": {
+      "sourceSha256": "d5b1ad583150d848a92b91a8cc01b3cf99378e0bccfa152c03fc4737a1726c90",
+      "reason": "Reviewed full original source and managed Fts4 pending/merge/stat paths against native fts3_write.c. Retains the complete 131072-term boundary and all 68 copies of the multi-level prefix fixture. Physical segment packing and batched stats differ; prefix rows and every offset count stay exact. Exact per-call totalChanges values are retained on both engines; all rowids, logical Changes, errors, SQL and callbacks remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3an.test/Normal/native/events.jsonl",
+          "sha256": "47a279c2e47e23dfde4743f561fbebf2ee69fe7901068177a13cbd2b0b2d6afe"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3an.test/Normal/puma/events.jsonl",
+          "sha256": "49ff2a584ca824d6e3295bf74b5f1271d2681e08e1f8f5bd309ec86a4753768e"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-648-fts3an.json",
+      "reviewSha256": "2d6428eefc2fa3de2da2e4539785b44741124782e910aa9367063c637209a4c7",
+      "callsFile": "fts-counter-contracts/fts3an-f0f26aad1ababa5c.jsonl",
+      "callsSha256": "f0f26aad1ababa5cf02a914df23111b09bda1b8a269dea987eb10ab4e77aba69",
+      "callCount": 94
+    },
+    "test/fts3drop.test": {
+      "sourceSha256": "4f7f329637f942cc762bb8a6f118aea6c4384896be9baf37559d842d977ea534",
+      "reason": "Reviewed full original source and managed Fts4 pending/merge/stat paths against native fts3_write.c. Both DROP-inside-savepoint schedules, rollback/release ordering and complete recovered content remain. Pending stats flushed before schema/savepoint transitions produce different physical counts. Exact per-call totalChanges values are retained on both engines; all rowids, logical Changes, errors, SQL and callbacks remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3drop.test/Normal/native/events.jsonl",
+          "sha256": "73ca0abd069d8610340cfd54ad28328e745b82a531587b695972f8634d95f745"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3drop.test/Normal/puma/events.jsonl",
+          "sha256": "dd6981b3da81803f17f5fcd950a0839a908fba7f5900c7087e21443c3b6285d3"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-648-fts3drop.json",
+      "reviewSha256": "acc0ca5b733ffd25c511157e5f498460b34b1ebc595e014dbd826da44effb0b0",
+      "callsFile": "fts-counter-contracts/fts3drop-c224d0fef86a4ed7.jsonl",
+      "callsSha256": "c224d0fef86a4ed7b5db9ee61d00ccfa8173f198510c59bb8685e3369612edd7",
+      "callCount": 4
+    },
+    "test/fts3f.test": {
+      "sourceSha256": "6552e75fb1925510aa3184dc17f1fa1fdfd6d891b88614e92a3073983be660cc",
+      "reason": "Reviewed full original source and managed Fts4 pending/merge/stat paths against native fts3_write.c. Commit during the live six-row MATCH scan and optimize during each row remain unchanged. Pending FTS4 statistics are batched, so physical writes differ. Exact per-call totalChanges values are retained on both engines; all rowids, logical Changes, errors, SQL and callbacks remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3f.test/Normal/native/events.jsonl",
+          "sha256": "37a8763582aa998d4d2ec7d6ce0af2ae8a29456158d0a0a9699c7c8fa1283b04"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3f.test/Normal/puma/events.jsonl",
+          "sha256": "f21f91fbf4290cd5365fb27338d5b55251ebe4349ebdcea24ee01c76663cf1e3"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-648-fts3f.json",
+      "reviewSha256": "22b2ca0dc3e91d42a54d4ce88de79eaee86d15ebd6c6bf9d47a54a1732ab86cc",
+      "callsFile": "fts-counter-contracts/fts3f-4d7e728281b55028.jsonl",
+      "callsSha256": "4d7e728281b550280d7d8b8311e26f7aeea14abd9284db28bea8306028b85f22",
+      "callCount": 5
+    },
+    "test/fts3near.test": {
+      "sourceSha256": "f5cabfde63b2c46519e462b6eaefcab258494227e3eb8f54d55be8ea56bb14b7",
+      "reason": "Reviewed full original source and managed Fts4 pending/merge/stat paths against native fts3_write.c. All 45 original phrase/NEAR/offset/snippet/column assertions and the entire long word-list fixture remain. Empty-table deletion and pending statistic writes differ physically. Exact per-call totalChanges values are retained on both engines; all rowids, logical Changes, errors, SQL and callbacks remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3near.test/Normal/native/events.jsonl",
+          "sha256": "132146d625229b55ab736743a8f2653656e7d4e16dc5d1f870b9b288164dcc4b"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3near.test/Normal/puma/events.jsonl",
+          "sha256": "c4b502f9a1f8dbfdca06a4deb37ff95ddfe520a62f96ab5b247529718f3d419b"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-648-fts3near.json",
+      "reviewSha256": "84503988331e292b55309709b63ddc44628e9239732e3caf3d5dbaa3ab79f0c0",
+      "callsFile": "fts-counter-contracts/fts3near-2d76e5b0688c3a63.jsonl",
+      "callsSha256": "2d76e5b0688c3a630fd51be2fadf218c8993c2de8a384fb4894e9ae8dd3d56d9",
+      "callCount": 25
+    },
+    "test/fts3aa.test": {
+      "sourceSha256": "a5c1c49c5b440df3297c4f5da135497445516d1e8597a934bc03f373f864d6b3",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3aa.test/Normal/native/events.jsonl",
+          "sha256": "eab35ff7db7acb9395e85c339ed095030a6f51222b540e6bb57d220b885d3fa9"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3aa.test/Normal/puma/events.jsonl",
+          "sha256": "eff3132639a82af90bacab1df7b4c33e62c2695226ee20cdc7e217fc389b14ce"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3aa-counters.json",
+      "reviewSha256": "b8a9d5d77c9afda98519820ecfee6acb73476722309d9cb49a3d59143d6edb21",
+      "callsFile": "fts-counter-contracts/fts3aa-62c1335f9b00daed.jsonl",
+      "callsSha256": "62c1335f9b00daed514900c549cf323d3f4fc3d17100df08102e0888a146de2e",
+      "callCount": 55
+    },
+    "test/fts3ao.test": {
+      "sourceSha256": "b6961cec8412b0aaf19a9a659a4fdff8bbfa09ac6aed21cb006711021e6863bd",
+      "reason": "Reviewed all original lines and native fts3_write.c against managed Fts4 pending/stat/merge paths. All rename, attached-schema, savepoint/transaction rollback, shadow lists and stale-schema prepare/finalize checks remain, including duplicate original identities. Pending-stat writes before rename and transaction boundaries differ. Exact per-call physical totalChanges is bound to both engines; errors, Changes, insert rowids, SQL, callbacks and all retained goldens remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3ao.test/Normal/native/events.jsonl",
+          "sha256": "103bac53b0b4d5022f6a7d7bf64d62b1fc07997ad0fb66e7a95a8e74a6195f60"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3ao.test/Normal/puma/events.jsonl",
+          "sha256": "35e1ffd147ecfbabe70986eb1aeec3317050e2300ad46f1e7f6ae7fc34e30c58"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-653-fts3ao.json",
+      "reviewSha256": "9841962b0597bda2e01b641ff18ae9fb2e9ec723dde31f300c4a0fc56fbdcc24",
+      "callsFile": "fts-counter-contracts/fts3ao-ad59f68ada959dcd.jsonl",
+      "callsSha256": "ad59f68ada959dcd4cf485779d5b91a9f9d684efa3fe357b6de1f186f4ca9b5f",
+      "callCount": 16
+    },
+    "ext/fts5/test/fts5dlidx.test": {
+      "sourceSha256": "8e0272eee27880507a3f7411dc723ef7ae2b5c9956a97d0d21a4092ef5adac44",
+      "reason": "Full 197-line original reviewed: all full/column/none and 32/200-byte leaves, original rowid strides and 10000-row generators, ascending/descending and bound probes. Native fts5HashFlush and managed Fts5Index.Save have different leaf packing and shadow page insertion counts; the exact per-call physical totalChanges differences are owned here, while SQL, binds, rows, logical changes, rowid and diagnostics remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/revalidation-657/ext/fts5/test/fts5dlidx.test/native/events.jsonl",
+          "sha256": "3563a9bc87c655f66469a44aa1f9bbccb4660b8d375c46f33e3b8913790eaf47"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/revalidation-657/ext/fts5/test/fts5dlidx.test/puma/events.jsonl",
+          "sha256": "c481eea4d116277d0e9eb0689c099bdf6d8a390c3e04cfafa4f1528bb62a761d"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-672.json",
+      "reviewSha256": "6ad949aa9b429660165c9575b54548491bf0e0924a07bbe7c563c53dd8757f99",
+      "callsFile": "fts-counter-contracts/fts5dlidx-dd2f6a84f49bf3c1.jsonl",
+      "callsSha256": "dd2f6a84f49bf3c1092055d5587771a5a9c19f97f7baa13e426a65ff6fcd2e30",
+      "callCount": 71302
+    },
+    "ext/fts5/test/fts5origintext4.test": {
+      "sourceSha256": "bf59c897f5efd508f2f0be4a251bb79c480617adc0e17a406545a223c90aa3e3",
+      "reason": "Reviewed all 80 original lines and native fts5SegIterNextInit/fts5SetupTokendataIter. All 90002 documents and exact 4096-byte pager setting are retained. Cold broad, rare and phrase reads use actual DatabaseStatus.CacheBytes and pass the original >250000/<50000 bounds. Native and managed index packing produces distinct physical shadow changes during setup/optimize; all four exact totalChanges differences are recorded without changing logical rows, changes or lastInsertRowId.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/origin-revalidation-670/ext/fts5/test/fts5origintext4.test/native/events.jsonl",
+          "sha256": "9fa592a4f995056de8cd3a1e3e8c5237a97ba344075a836d3b11c287bebe00a1"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/origin-revalidation-670/ext/fts5/test/fts5origintext4.test/puma/events.jsonl",
+          "sha256": "08fee4ff8e2d3e3963eb65dbec8d22ab81fc03bad83e71135f2dd355bf1efb09"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-676.json",
+      "reviewSha256": "1098490a2b8f83e28b62ddcc98467f763055ee3098291dd342ba6ca41f1db672",
+      "callsFile": "fts-counter-contracts/fts5origintext4-3495234ade1592ab.jsonl",
+      "callsSha256": "3495234ade1592abea9bc5fa9d4ca078ff9a39896604636ddd7f37fe14797b1f",
+      "callCount": 1
+    },
+    "ext/fts5/test/fts5bigpl.test": {
+      "sourceSha256": "890051596aa2adaf80d9bee25e47a4b7ca4a075c40f8c49d7aa10a3a8da04162",
+      "reason": "All 63 lines and the complete 64-bit generator reviewed: ten 1.2-million-position documents, four alternating two-term 1.2-million-position documents, and the original 150-million-position document with a five-byte position-length varint. All three exact integrity checks remain; the 300000000-byte input has the same validated hash on both backends. Managed Fts5Index.Save and native fts5HashFlush pack leaf and doclist-index boundaries differently, giving exact per-call physical totalChanges differences. Other counters, input bytes, assertions and errors remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/large-683/ext/fts5/test/fts5bigpl.test/native/events.jsonl",
+          "sha256": "7fb86b713cb155217f53db2515aaa33eeb61610f28b96894f9238d2a652b34f7"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/large-683/ext/fts5/test/fts5bigpl.test/puma/events.jsonl",
+          "sha256": "ac22b1a5ade0ea5ad8bf7e9c6a5f984f088af808e23cddcb13938fd9c26b9f25"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-687.json",
+      "reviewSha256": "996e06c3d5c85578986b62cd27f1acedc4e6dd17414aac840b44eb0a1ca24736",
+      "callsFile": "fts-counter-contracts/fts5bigpl-5e05e2631957485e.jsonl",
+      "callsSha256": "5e05e2631957485eeea50a6c4fbb1d027545bcb3731a1561fefbf912f127ea0c",
+      "callCount": 17
+    },
+    "test/fts3b.test": {
+      "sourceSha256": "72c175bf8690e41b94826fd92c563a3c29d56ed12a1200b4143dee1d7bd0ccf5",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3b.test/Normal/native/events.jsonl",
+          "sha256": "dc26aa977ea693fdd3a8b2b31ea9e99d9b1106bf2bee1ca59f6c82e90c42e526"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3b.test/Normal/puma/events.jsonl",
+          "sha256": "b7aa6c309d280e0358bd8825b7835983160f6b812aa085ac9d8242eaec59fb73"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3b-counters.json",
+      "reviewSha256": "3a557aaf92e0570fdbf59f8a6c0df850e5424116f6832cacb384fe6f3b7cd097",
+      "callsFile": "fts-counter-contracts/fts3b-4d64218e531eb327.jsonl",
+      "callsSha256": "4d64218e531eb327cbd61270a3f6d1c001b11d9af1a685a640e01dc069754c9b",
+      "callCount": 10042
+    },
+    "test/fts3c.test": {
+      "sourceSha256": "76f7b4ea1da1267b63aacc110754b95deefad51fd21a4e075e392bfba6b459ff",
+      "reason": "Reviewed all 255 lines: original three-row insert/delete/two-delete and rename-copy-rebuild schedules, every exact segment level/index pair, term and decoded position/tombstone string, offsets and surviving row. All 94 segment and logical assertions remain through FTS4. Compared native fts3_write/fts5HashFlush and managed pending/stat/leaf/merge paths. Exact per-call physical totalChanges differences are recorded; typed rows, SQL/binds, logical changes, rowid and errors remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3c.test/Normal/native/events.jsonl",
+          "sha256": "c556aea9f816a3c071641ef02feb9f921f94925dab712e64c9ed26813fe3cebb"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3c.test/Normal/puma/events.jsonl",
+          "sha256": "e6dfdd11e124e99c4fc2dd78622be8e9cb378903f3cfc14c726448ec49417330"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-695-fts3c.json",
+      "reviewSha256": "99ee1f3c77def237a2c2b82f8bc48b58d2730a2584b7b87bf705cfea58b2ae79",
+      "callsFile": "fts-counter-contracts/fts3c-a65e6cb0a4f28848.jsonl",
+      "callsSha256": "a65e6cb0a4f28848fdc3fee22f6fc48ab844510cf02103925ae7faa6487aec8e",
+      "callCount": 43
+    },
+    "test/fts3first.test": {
+      "sourceSha256": "cfb857b01e190bd4b2f67c8083781e194c6cbf89d6a38e3a302ee1dbe2591c69",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3first.test/Normal/native/events.jsonl",
+          "sha256": "5c8885193b9f66351431c5c3333cd4a8768414fc95d5f939891beb400020078b"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3first.test/Normal/puma/events.jsonl",
+          "sha256": "53e0245ee9e648111c2398f378a9b4a6046777296e6999b40ae809ba0b495af7"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3first-counters.json",
+      "reviewSha256": "7be66b6873a082711b514eb45835a40ea68e019666eadb9f3dafb622d35ebe4b",
+      "callsFile": "fts-counter-contracts/fts3first-59df4db84b56ef64.jsonl",
+      "callsSha256": "59df4db84b56ef64b0a536e1b827357208fd0391a5bfffa05563bc8a6a672e14",
+      "callCount": 69
+    },
+    "test/fts3aux2.test": {
+      "sourceSha256": "1f5855b8a9d3f4f0f1e897b28cde864dbfce2035b1a4bb256c31efc0a44b27d4",
+      "reason": "Reviewed all 205 lines: all language IDs and empty/NULL/negative/64-bit invalid constraints, exact per-column and total term counts, bound text/integer affinities, BLOB and embedded-NUL bounds, and NOCASE joins. All 29 original assertions remain; shared FTS3 storage is retained via FTS4. Compared native fts3_write/fts5HashFlush and managed pending/stat/leaf/merge paths. Exact per-call physical totalChanges differences are recorded; typed rows, SQL/binds, logical changes, rowid and errors remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3aux2.test/Normal/native/events.jsonl",
+          "sha256": "a4c8a32542fe9211c910986c198882df4027868d81b461895af2a60860c4dce1"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3aux2.test/Normal/puma/events.jsonl",
+          "sha256": "24100b02ccde8d59ad5fe49caa0326139f80dada7af4215b6f43fcd89fb61716"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-695-fts3aux2.json",
+      "reviewSha256": "ff7d99b9f8b5c8db46ba46b294fa0629bee3c326483f5e1ad11793c19ab7c3bb",
+      "callsFile": "fts-counter-contracts/fts3aux2-14264ba5d2564828.jsonl",
+      "callsSha256": "14264ba5d2564828a8758e1831ef23b1090dfe57aea4e045c6863bae82242653",
+      "callCount": 26
+    },
+    "ext/fts5/test/fts5optimize.test": {
+      "sourceSha256": "e61911031d164615d0f4bb01fcc56be57ec924104d7f47f9d9a98f5879d5a812",
+      "reason": "Reviewed all 108 lines: complete random 2/10/50/500-document generators, both optimize and incremental merge through the terminating total_changes delta, both integrity checks and one-segment goldens. The helper counts actual decoded structure segments; every original callback and merge iteration remains. Compared native fts3_write/fts5HashFlush and managed pending/stat/leaf/merge paths. Exact per-call physical totalChanges differences are recorded; typed rows, SQL/binds, logical changes, rowid and errors remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/ext/fts5/test/fts5optimize.test/Normal/native/events.jsonl",
+          "sha256": "85f126d7851bd0917ca2c5ef5f5c58cbc928d37557abcc171a7499ef133e794c"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/ext/fts5/test/fts5optimize.test/Normal/puma/events.jsonl",
+          "sha256": "21054c02c74227bfa5332a85747fda1f9f7fcc86f8070b2d1e93579965dd10e4"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-695-fts5optimize.json",
+      "reviewSha256": "6419718d22321ee008db7a9d8bb126aa603d82750dc121b322043ddcae4cf1f5",
+      "callsFile": "fts-counter-contracts/fts5optimize-f81eab048d6e9d6b.jsonl",
+      "callsSha256": "f81eab048d6e9d6bf4be6031bc69dfd94632af8355953b31ec751220650aad19",
+      "callCount": 6
+    },
+    "test/fts4upfrom.test": {
+      "sourceSha256": "e23ba7ec70502c542e618b5ad9d44f36ddd2f2bbe1eee5fb34483c41e973abda",
+      "reason": "Reviewed all 139 lines: every FTS5/shared FTS4/ordinary table/triggered view variant, NULL and fruit rows, UPDATE FROM self-join and compound view, missing-view errors and CTE-driven rowid/docid moves. All forty original assertions remain with the same input and row order. Compared native fts3_write/fts5HashFlush and managed pending/stat/leaf/merge paths. Exact per-call physical totalChanges differences are recorded; typed rows, SQL/binds, logical changes, rowid and errors remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts4upfrom.test/Normal/native/events.jsonl",
+          "sha256": "e6c0fa06383b5fcdf4e4311c25c301fa2be954d7db1c07c241ab438addbbefd6"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts4upfrom.test/Normal/puma/events.jsonl",
+          "sha256": "de8b68fa06251a2bc427f5b976a2584f2b6b3c56a81afb24ba641c860bd72f7c"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-695-fts4upfrom.json",
+      "reviewSha256": "fbf3c401941c2ef335a7931452380bdefb9db33582b67022c24f3c66c3576277",
+      "callsFile": "fts-counter-contracts/fts4upfrom-4a1be4d02e514bbd.jsonl",
+      "callsSha256": "4a1be4d02e514bbd258d399bdce8fd0f8d3df3be1b46c9557d14ae46163d2818",
+      "callCount": 43
+    },
+    "ext/fts5/test/fts5rowid.test": {
+      "sourceSha256": "ebcc37333dc5a1510b6998c1383d1ef2aebc37ca5ba58b7b534fac572ace89e6",
+      "reason": "All 29 original decoder schedules execute with full 10000-row input and real 32-byte FTS pages. The 2.4 corruption UPDATE touches the full engine-specific physical x1_data population; its new changes()=count(*) assertion proves every backing row was changed. Exact Changes values on this one SQL batch and exact physical TotalChanges on every listed call are retained; all decoded-page completeness, rebuild, errors and long-token/position assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-834/ext/fts5/test/fts5rowid.test/Normal/native/events.jsonl",
+          "sha256": "610e6031d616dc0d433d3a8bb4fbc4833431fa9ce8164d8cd2ddf378c42d2832"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-834/ext/fts5/test/fts5rowid.test/Normal/puma/events.jsonl",
+          "sha256": "b1e505366f15296c46904056e0738b34966851aa96f14205f7ac5a73e746a172"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-837.json",
+      "reviewSha256": "145bf256326cfb4be381c9ad692309701a792a2863223f99b5728ceac929e622",
+      "callsFile": "fts-counter-contracts/fts5rowid-49dd89f2beb2011b.jsonl",
+      "callsSha256": "49dd89f2beb2011b756be921e522008ff44bf5ebdd1c07a26cc9d41375197e3c",
+      "callCount": 39
+    },
+    "ext/fts5/test/fts5vocab.test": {
+      "sourceSha256": "e1ae3bfe37f6b830976047ebbc5f3525c0587327ac17546806c49c05936a6b47",
+      "reason": "Reviewed all 623 lines: all three detail modes, row/column schemas and counts, quoted declarations, main/temp/attached vocabularies, every single-term and twelve range forms over all six bounds, join cardinalities, schema corruption and reopen, ordered scans and real sort counters, nested active cursors, NULL/unbound/type affinities, recursive vocabulary and trigram NOCASE joins. Retain duplicate identities. Only unspecified cross-join order receives an explicit order; no logical golden is removed. Reviewed total_changes differences are exact physical shadow-write counts; logical changes, inserted rowid, inputs, callbacks, typed results and errors remain strictly compared.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/ext/fts5/test/fts5vocab.test/Normal/native/events.jsonl",
+          "sha256": "1d83ef31c79fdf0e2620863c390ad97b2f4495837e858ce4143820f6d3b7c0d8"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/ext/fts5/test/fts5vocab.test/Normal/puma/events.jsonl",
+          "sha256": "ce59e79493f394918d4f2c3cd7cf0205fc948cd5c91567b326409fc233aee9ff"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-706-fts5vocab.json",
+      "reviewSha256": "fff74ffc2f72493006e6c4a335ba1c422d74f7f7d8661929459f5fcfbea29174",
+      "callsFile": "fts-counter-contracts/fts5vocab-870c0b84d7e64520.jsonl",
+      "callsSha256": "870c0b84d7e64520d9ae656b748d2280ad6345de85a929ac5febc28b235d6323",
+      "callCount": 9
+    },
+    "ext/fts5/test/fts5vocab2.test": {
+      "sourceSha256": "ff92667d54ef41b869f09a512e485970f6e8fc7fdf86aabb2a9c320babd14f5b",
+      "reason": "All 38 assertions pass in both WAL modes. Both complete self-inserts must abort and their immediate integrity/count/min/max checks prove exact rollback to 10000 and 100 original rows. Packed native and managed pending memory trigger a real flush and vocab invalidation at different attempted inserts; own the exact abort-time and inherited shadow totals/last attempted rowid without treating them as committed user rows. Randomblob keeps the full original 3000-byte input generator with a native-matched zero-seed fixture.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-974/ext/fts5/test/fts5vocab2.test/Normal/native/events.jsonl",
+          "sha256": "06ec415b71a92093a2520f6e99d54238300d0d6e5435c247ef5147322000c7fe"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-974/ext/fts5/test/fts5vocab2.test/Normal/puma/events.jsonl",
+          "sha256": "0f241b42e74533c7b49b06f4ad061794528cee29560e1a5c1f022cd89f3358aa"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-978.json",
+      "reviewSha256": "07078f15430728774c887a96f5ab52111f5e63b8799dd02bc4865c39214b7db8",
+      "callsFile": "fts-counter-contracts/fts5vocab2-04e1c4a1eb1a7990.jsonl",
+      "callsSha256": "04e1c4a1eb1a79907e793f56c0c1274a3c4b1448307b061beeb18669ee2c9a56",
+      "callCount": 22
+    },
+    "ext/fts5/test/fts5matchinfo.test": {
+      "sourceSha256": "98674b0c013ed149d322ccc6378d3acc68265575bfec568af5284bbc09dee5a5",
+      "reason": "Reviewed all 547 lines: three detail modes, complete combined/repeated matchinfo formats and independent assembly of expected words, phrases/OR/NOT/NEAR, 50000-token row, all optimization repeats, 200 empty documents, 50-column masks, non-MATCH and missing content, auxiliary callbacks and invalid flags. Preserve duplicate IDs and host byte-order expectations. Literal if-0 deferral example is inactive. Only C-pointer bootstrap 13.1 is excluded. Section 16 retains EXCLUSIVE writer/reader/rollback with WAL snapshot success; unchanged native rollback-journal original remains independently checked. Reviewed total_changes differences are exact physical shadow-write counts; logical changes, inserted rowid, inputs, callbacks, typed results and errors remain strictly compared.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/ext/fts5/test/fts5matchinfo.test/Normal/native/events.jsonl",
+          "sha256": "5f7b557d700834503595e26f744fab71a4fa9b9a4c8780eb808b0bda75d0ed34"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/ext/fts5/test/fts5matchinfo.test/Normal/puma/events.jsonl",
+          "sha256": "b398416e62f37c657646b2d00fe36693199ab47143442fd8f2cc710b74ac7361"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-706-fts5matchinfo.json",
+      "reviewSha256": "5e32b6c655e19d210c83bdcb59deb2bc44bfd92a1c861a7454f2710cc647d08d",
+      "callsFile": "fts-counter-contracts/fts5matchinfo-fd4e5c43df0f5f0e.jsonl",
+      "callsSha256": "fd4e5c43df0f5f0e2fc2008588a3299d935732c379761f19d431ad601d96c1c6",
+      "callCount": 204
+    },
+    "ext/fts5/test/fts5misc.test": {
+      "sourceSha256": "93fcf97ef69c90d7f5210555982f33ed8e7a0cb4632aed3d269b848b7d69ea7b",
+      "reason": "All 121 retained assertions pass in both WAL modes. Native trace 827 identifies contentless-delete xSync REPLACE into t1_data leaving its physical structure rowid 10 visible, inherited by the following SELECT and failed deletion; PumaDB restores the user rowid 3 across shadow writes. Keep exact source-bound observations on both engines and every original deletion, malformed docsize error, column total and subsequent row. Total changes still count engine-specific physical segment writes.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-828/ext/fts5/test/fts5misc.test/Normal/native/events.jsonl",
+          "sha256": "5d681e1fad960262022b0def31a0378005f0c38a672503ff970c4a55543180c5"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-828/ext/fts5/test/fts5misc.test/Normal/puma/events.jsonl",
+          "sha256": "facc50118c8fc5a0ff51a45b0cee6a406f74cd1cf1f7bf0d324a418735be1e2e"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-829.json",
+      "reviewSha256": "27370b91dc56903e8a47985f726c7eea75317b77e00d59b01d5f841460c5f85d",
+      "callsFile": "fts-counter-contracts/fts5misc-c5e7195b8ce4aeb4.jsonl",
+      "callsSha256": "c5e7195b8ce4aeb4cc4731be43da48a367ab0b7cc0098d3f12b23b7f8b8a38ae",
+      "callCount": 13
+    },
+    "test/fts4content.test": {
+      "sourceSha256": "53e08209fe173a5f05b9dd3e0c28587ef7e39d12b727a8e1965d4a5f51d6836e",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts4content.test/Normal/native/events.jsonl",
+          "sha256": "fa39e00786165b3e642d1487399de4c8e736b86f697a84eee2a3974029a06953"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts4content.test/Normal/puma/events.jsonl",
+          "sha256": "cefdbe5c0534d2dac0528b7400a49c7928b91f8932d8759db31342003cd2222f"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts4content-counters.json",
+      "reviewSha256": "cb5476e3f798ef38ed7df557237469161f6ed3dcd6a27e21780816b383c07fb3",
+      "callsFile": "fts-counter-contracts/fts4content-9bc67b8e81f8c11d.jsonl",
+      "callsSha256": "9bc67b8e81f8c11de33b5888d33016cd435a762b8310fc528f04482d52fb7596",
+      "callCount": 70
+    },
+    "test/fts3d.test": {
+      "sourceSha256": "3d3f2c70809d2fbf6a619f00ed63154f1f6a12ddb67aaaa37a222e6a605c8692",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3d.test/Normal/native/events.jsonl",
+          "sha256": "34d6f8d1f815f40d5577a013c37e7a5136a4c03a9f43245a67729ee0b954105b"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3d.test/Normal/puma/events.jsonl",
+          "sha256": "ceab245e0b1ea2cf8be2702763f5e5309824b52cb17fd3a5108bfa2b4485d3b3"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3d-counters.json",
+      "reviewSha256": "3ab6e048227f10007c1c30a3fc4312d9bcf233583330e81a8e1b9163431999cd",
+      "callsFile": "fts-counter-contracts/fts3d-d55cadb76b6cc760.jsonl",
+      "callsSha256": "d55cadb76b6cc760fe4a8e3b3bf1f96ce573726588c9a4ef06d05061d9c0c298",
+      "callCount": 89
+    },
+    "test/fts3aux1.test": {
+      "sourceSha256": "bd84835b0c69cb0b6ce799f054fd575f89ad236f4c83fddb7eb9e56265c51212",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1113/test/fts3aux1.test/Normal/native/events.jsonl",
+          "sha256": "6dbb2e9944e7fccbfa2e92be6373f0e38b2ab62f85c56eb5932417bf039f883f"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1113/test/fts3aux1.test/Normal/puma/events.jsonl",
+          "sha256": "713c8729c6b2c938d3d20330b7b3bdcc701579592360cbe31b680df41e200541"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1114/fts3aux1-counters.json",
+      "reviewSha256": "4bf8b82eca7284ee83875be5e1d5a34180b9c9824258dd93df57d32695a3d0f3",
+      "callsFile": "fts-counter-contracts/fts3aux1-2cc9257ddac7c26e.jsonl",
+      "callsSha256": "2cc9257ddac7c26e466d08716025f869bfe082a39e43439a75a4c15b1330e4a1",
+      "callCount": 69
+    },
+    "test/fts4unicode.test": {
+      "sourceSha256": "088e054fbe8a86e9ae60724dd1c03cac4a1d61b072c6bcde9304b7926cbd42c6",
+      "reason": "The corrected FTS4 crisis allocation and segment promotion change physical shadow-write totals in the full original 65536-row Unicode fixture. All 103 original assertions pass on both engines; every SQL input, typed row, diagnostic, last rowid and the two separately source-bound COMMIT Changes observations remains checked. Revise exact TotalChanges only; preserve the full generator and original boundary population.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-implementation/nunit/905185b9448542e995e7c0ce503e2599/test/fts4unicode.test/native/events.jsonl",
+          "sha256": "770b75b9200817e6ab996c3067ea1c2f00b67efe4336162f01ffda367e614e2f"
+        },
+        "puma": {
+          "events": "artifacts/m19-implementation/nunit/905185b9448542e995e7c0ce503e2599/test/fts4unicode.test/puma/events.jsonl",
+          "sha256": "e1c579a7bbe65017f35ac34d2309198a7d475c951baed0df0be2fbc9004e6f58"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-1123.json",
+      "reviewSha256": "7e33203de964b4b8896f90753026ac4019f4ed7b58497ee5f18bb50665539399",
+      "callsFile": "fts-counter-contracts/fts4unicode-01b14d33a25bb9b7.jsonl",
+      "callsSha256": "01b14d33a25bb9b7ca84f410704631be2cbb79f7900f4c42c115db43377b8cfc",
+      "callCount": 80
+    },
+    "test/fts3ac.test": {
+      "sourceSha256": "465868db57f1efedb78334d143217bac4bd017cd10800f2840b5224005668d58",
+      "reason": "Reviewed full source control flow and unchanged literal email corpus: 28 assertions over basic implicit AND, minus-NOT, OR, phrases, five column-qualified offset schedules, phrase-only offsets, eight exact multi-fragment snippet layouts, custom markers, OR precedence and empty-column/delete regressions. Every original INSERT and literal byte is retained through a source-bound module-only FTS3-to-FTS4 patch. Only exact physical total_changes differs.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3ac.test/Normal/native/events.jsonl",
+          "sha256": "ed5db5055051a31464593608e21982cf654bc45b8be5bda149474a3d427b5c01"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-revalidation-630/test/fts3ac.test/Normal/puma/events.jsonl",
+          "sha256": "c061f32ab47517c18fa9cf9619b7cad119212e5e487e7b855bce15a6e6a74344"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-743-fts3ac.json",
+      "reviewSha256": "317f1e551944f4b76a52f57c1468b03b8ebc992198037d7e20f2784cfa531fa5",
+      "callsFile": "fts-counter-contracts/fts3ac-236e84ee4ae3f089.jsonl",
+      "callsSha256": "236e84ee4ae3f089c342696f2205f83e109f8775b5dabb34b3d0a77b1d64476b",
+      "callCount": 28
+    },
+    "test/fts3defer2.test": {
+      "sourceSha256": "932d4e4145623448a240e3e18400020c8a000f97f8a742094ff988b9949072c0",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1112/test/fts3defer2.test/Normal/native/events.jsonl",
+          "sha256": "49c87e364b18c52231837210d34702cbdb327561d748fc5b1f1908b9538771a2"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1112/test/fts3defer2.test/Normal/puma/events.jsonl",
+          "sha256": "c906c3ea221ed2a02e661f3592537f088c2d28ae3741a76f24bdec134390a5de"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1114/fts3defer2-counters.json",
+      "reviewSha256": "31422132d5b210e01b46db6accecdab330bdbb8a92a1732901f0604565c95e41",
+      "callsFile": "fts-counter-contracts/fts3defer2-7212aaafd5e8c5cb.jsonl",
+      "callsSha256": "7212aaafd5e8c5cb662b15d7385c111af1da0be9194d776c4f5bbf03aed179be",
+      "callCount": 30
+    },
+    "test/fts3query.test": {
+      "sourceSha256": "fdb54d2119915f5885e3d7d03ed7b85739214531103106feaf7a2f4fcde9de98",
+      "reason": "Reviewed complete 293-line source: all shared MATCH and auxiliary argument errors, full 300-row near-Int64-boundary fixture and 1200 generated rowid range assertions retain exact results. Only physical shadow-write total_changes varies.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/755/test/fts3query.test/Normal/native/events.jsonl",
+          "sha256": "f473db1a1a6c12400fd7fd23aa40ea066291a29a5c8e02b8e1f2eeaed889d9a9"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/755/test/fts3query.test/Normal/puma/events.jsonl",
+          "sha256": "d166c3af62910566f3f720493ab209ab0521e6df2a24192f84d61d5cef3203bd"
+        }
+      },
+      "review": "artifacts/m19-fts/counter-review-759.json",
+      "reviewSha256": "8fe1081d2736b527bc2ddc526c522b78be89dd2ce3b190f9ba20815437a399ed",
+      "callsFile": "fts-counter-contracts/fts3query-f438f598132b909e.jsonl",
+      "callsSha256": "f438f598132b909eeb3e55688f3bd3551f98b31ea2a3f29da97294116d79bec1",
+      "callCount": 2737
+    },
+    "test/fts3misc.test": {
+      "sourceSha256": "10183e7806728eb8a0c2c3e86f6ba0d9d541375d1c813a706afada0bfba4e63a",
+      "reason": "All 50 retained originals now verify the actual 512-byte pager at the full 8000-document deferred-token boundary; all 100004 long-posting documents, 200 columns, signed rowids, NEAR and corruption remain. Physical TotalChanges differ with segment packing and cached statistics; no user affected-row count or result is normalized.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-834/test/fts3misc.test/Normal/native/events.jsonl",
+          "sha256": "3041d64c6cee19787f99c6c00c116ca5ee4e20084198e56c8f955447cdcc08c1"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-834/test/fts3misc.test/Normal/puma/events.jsonl",
+          "sha256": "9793cbf2b18832075b18fe691dcfcd5485b90d9b3ad81beb3e212d3c30c43edb"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-841.json",
+      "reviewSha256": "dd51a1e9cb5946b59a2793e352598fdb438d4e358532b877c65e4d5f3467ea04",
+      "callsFile": "fts-counter-contracts/fts3misc-140e665b83583e43.jsonl",
+      "callsSha256": "140e665b83583e4353c485cd501a24f31462a850a5ed5866be3df6ab34250fb1",
+      "callCount": 32
+    },
+    "test/fts3corrupt2.test": {
+      "sourceSha256": "63e21796b3345d2a5c48f9776b06e9ad1faace60a19ee5ecf82508e460f78af5",
+      "reason": "Full 163-node fixture and every byte mutation/restore plus all five root-byte sweeps execute on both engines. FTS4 extra docsize/stat and actual node writes have exact physical TotalChanges; all mutation inputs and original crash-only assertion bodies remain.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-834/test/fts3corrupt2.test/Normal/native/events.jsonl",
+          "sha256": "8bb9d7c4a38164a1c50cf7b541ad82abb6edbcd61d0b35ddaf7171887942e19e"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-834/test/fts3corrupt2.test/Normal/puma/events.jsonl",
+          "sha256": "271559a20a2a72c7a0ab1dcf0103b960fe233cfe06d84d6d17df0b847254b37f"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-843.json",
+      "reviewSha256": "2bd0971a615c7116ade4058f0d098b9f0012e06c1ebfe5e58597900c16764895",
+      "callsFile": "fts-counter-contracts/fts3corrupt2-b9ecb50fc870e919.jsonl",
+      "callsSha256": "b9ecb50fc870e91965e76da40711fd6cee4fcf50d93a8084583ce755f499b2ef",
+      "callCount": 8052
+    },
+    "test/fts3corrupt.test": {
+      "sourceSha256": "5cbf4d66841fb81ee94437153bc9ad4cd3891d1b4b628cedfb6b7b51161c2578",
+      "reason": "All 31 original corruption assertions now pass, including the old-sixteen-sibling crisis merge and empty output-root incremental resume. Exact physical TotalChanges account for FTS4 document statistics and node writes; all malformed bytes, error codes and rollback behavior remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-848/test/fts3corrupt.test/Normal/native/events.jsonl",
+          "sha256": "bf0c90fcdffeedd500c04da6092d7c7c9fe29ebc38f998cef5083bd80f8a3b86"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-848/test/fts3corrupt.test/Normal/puma/events.jsonl",
+          "sha256": "0ac142d5b38094848fc4a8011600d7c230aea6045de56635ae82527feb76cc33"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-849.json",
+      "reviewSha256": "f5cb622afecde8f2d841ab383daaf0938d10e070217927ce4bd31f50c8ea6d96",
+      "callsFile": "fts-counter-contracts/fts3corrupt-35f6a6970bcbeddf.jsonl",
+      "callsSha256": "35f6a6970bcbeddf0c4d5131f64429b2c4e7fe01ca724be3ffc76a0a79098706",
+      "callCount": 30
+    },
+    "test/fts3corrupt3.test": {
+      "sourceSha256": "cf660c974986815cd3f099ebd424ea6f21330744fced0d466389286582c81122",
+      "reason": "All six original assertions pass with actual 512-byte pager verification and explicit 477-byte segment leaf bound. Ten-byte FTS3 varint truncation matches sqlite3Fts3GetVarintU while enforcing the managed input bound. Only exact physical TotalChanges differ for document statistics.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/schedules-848/test/fts3corrupt3.test/Normal/native/events.jsonl",
+          "sha256": "0abe0581547b7aeb218f542b566b5cae346e790ff94357336430161e47f4cc89"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/schedules-848/test/fts3corrupt3.test/Normal/puma/events.jsonl",
+          "sha256": "ae9615081c67780a3bf896f6cb812be45b43aabe50f5f44fb14d91e7df7a15f0"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-851.json",
+      "reviewSha256": "256bca99e19d0b9e7f66ba8a458a9f3ee8ba4b554ae5ee9eee8ecd1b869f7976",
+      "callsFile": "fts-counter-contracts/fts3corrupt3-8703bd8b9e9c52aa.jsonl",
+      "callsSha256": "8703bd8b9e9c52aae1bfb6a1c7f9915874463567c4eb2f6a6a62f2360f3a3f46",
+      "callCount": 6
+    },
+    "ext/fts5/test/fts5corrupt2.test": {
+      "sourceSha256": "7af411c042a8c85631bba874ee8da528a40b30a17dba35a2e513bb8a8d5e9205",
+      "reason": "The original 5736 assertions use identical native reader images and all original byte mutations. Native and managed initial writers pack seven x3_data pages differently, so replacing the full shadow image deletes 1266 versus 1273 rows. At the first section-5 header mutation, native integrity succeeds while managed rejects the malformed header; the original explicitly discards this result. Its Changes value and the next ROLLBACK/BEGIN inherit 1 versus 0. All four Changes observations are exact source/call/SQL-bound owners; every other Changes value remains strict. TotalChanges retains the previously reviewed packed-page and batched shadow-metadata writes.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-871/ext/fts5/test/fts5corrupt2.test/Normal/native/events.jsonl",
+          "sha256": "ea650084c9df05ab0fbdfeac7edbd75dfa3e016ee14557ab3892dff7aa1dd5db"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-871/ext/fts5/test/fts5corrupt2.test/Normal/puma/events.jsonl",
+          "sha256": "18b2b8565b1514c85e1a883d11d254784258872139ac73dec6631758967a482a"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-885.json",
+      "reviewSha256": "30035ea7aadd908b454cb0e129207bad4814f4361b903b5e787e4dd15af6c350",
+      "callsFile": "fts-counter-contracts/fts5corrupt2-70b3777c25572e1b.jsonl",
+      "callsSha256": "70b3777c25572e1bc5111dc1091a031e5db69d498e5da27b8af586262f59cb80",
+      "callCount": 18891
+    },
+    "test/fts3fuzz001.test": {
+      "sourceSha256": "89330d117317df76d4e860fc8ac93bf413e8c64c58a098f295e7c58e76257195",
+      "reason": "The full four-batch 24-byte-node merge consumes the same postings and passes the unchanged native merge golden. Managed incremental merge omits the unchanged empty merge-hint stat write that SQLite performs, leaving one fewer TotalChanges at the final merge call. All input, rows, error codes, Changes and rowid observations stay strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-897/test/fts3fuzz001.test/Normal/native/events.jsonl",
+          "sha256": "7aacf84526298b6082a16c6697e6578b4df8717db2e205124341536784f3a70f"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-897/test/fts3fuzz001.test/Normal/puma/events.jsonl",
+          "sha256": "8588b7ba97d6bfd50ef1ba5ffcaa957df14c43ee57d2bccf0fe3103793f6321a"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-900.json",
+      "reviewSha256": "11e297868b957ccec271cfd15c649235fad9db532e5463275cf0a9687357d571",
+      "callsFile": "fts-counter-contracts/fts3fuzz001-bc66064ae1d19928.jsonl",
+      "callsSha256": "bc66064ae1d199288ee175b975190fcd3b2275bae0a2380a0039a5cc3ee0fa34",
+      "callCount": 2
+    },
+    "test/fts3corrupt6.test": {
+      "sourceSha256": "0564272bfd31fda466eb2e47299d4eea0d21fe7fdbbecf32d7b0eef03da3f0e2",
+      "reason": "All eight retained assertions preserve the actual original damaged nodes, multi-megabyte documents and exact 64-bit merge block ids. The failed section-3 corruption merge leaves an engine-specific shadow last-insert id (native 16, managed 12) after differently packed physical writes; neither is a committed user row. Own that exact observation plus cumulative physical TotalChanges.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-920/test/fts3corrupt6.test/Normal/native/events.jsonl",
+          "sha256": "a6a13a4cc0d50638237ef5ce2d5605ec4e65f67634992badfbbbcdbdcc9bd412"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-920/test/fts3corrupt6.test/Normal/puma/events.jsonl",
+          "sha256": "21c2206fb991301b45f40b43de9ce3330239f943caf85a72c1e771efe0f9f50d"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-927.json",
+      "reviewSha256": "0b5a47d6f09044ff90e121ad1633e1c50672e1cb3b24863e55cbecab4a6e4606",
+      "callsFile": "fts-counter-contracts/fts3corrupt6-ecd262def567ec68.jsonl",
+      "callsSha256": "ecd262def567ec68a14f81caab019c2e674ad9a47fecd1860d1fcd2c9d38c253",
+      "callCount": 1
+    },
+    "test/fts4opt.test": {
+      "sourceSha256": "110b3579611cfe23c544f9099b989be7d866da998b3dd00b380c2597ed5f67da",
+      "reason": "Full Genesis and four prefix populations remain. Exact cumulative physical shadow writes differ because leaf packing changes the number of real merge steps; both original stop conditions are proved within the shared 256-batch budget and every trailing batch must be a one-change no-op. All queries, input rows, integrity, promotion eligibility and optimize effect assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-925/test/fts4opt.test/Normal/native/events.jsonl",
+          "sha256": "57e1eb3cd1582eb125eb3bd06dc8712bd4f215deb8ac3d3092ea26fc26029012"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-925/test/fts4opt.test/Normal/puma/events.jsonl",
+          "sha256": "87d24bb25087962ef635d6ff8cc20861d3d2428514058ad18a4d26540c9b26a7"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-930.json",
+      "reviewSha256": "b6ad74a4dfea7894120533b1cf0f0ecf3e9544a90586c0f3203c238348cee431",
+      "callsFile": "fts-counter-contracts/fts4opt-3de693c288533078.jsonl",
+      "callsSha256": "3de693c28853307829f64ec0fa4ce8337f1291ef493f704b796ec3bbdfa4fa19",
+      "callCount": 5380
+    },
+    "test/fts4merge4.test": {
+      "sourceSha256": "0d3e8e36c79d51ba53ad1fac07a428b214e69e9144fecae7a1aa56188c303f3d",
+      "reason": "Corrected original testfixture leaf bound 989, all eight full 500-document automerge/reopen populations, MATCH counts and integrity. Physical TotalChanges differs with incremental work packing. Only call 4005 permits COMMIT exposing native 21 internal changes versus the managed outer-command count 1.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-939/test/fts4merge4.test/Normal/native/events.jsonl",
+          "sha256": "08d1464d11bb8d0e8fed2fe205d572ecc8c396241bda0bd85c453517b0d8c1b7"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-939/test/fts4merge4.test/Normal/puma/events.jsonl",
+          "sha256": "8d674ff565db8eed277f13632698a6671a462ebe7b74753d36cebebae93c7e8b"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-950.json",
+      "reviewSha256": "eb95a4817799df79fe0d812f718d65b62cf813d1df09b3546e1fe3495195d70a",
+      "callsFile": "fts-counter-contracts/fts4merge4-4f27d70743c1ee4d.jsonl",
+      "callsSha256": "4f27d70743c1ee4d3df1cb49eda5dec71fdc13ad565b8d7e9a65b9aa42905235",
+      "callCount": 6813
+    },
+    "test/fts4growth.test": {
+      "sourceSha256": "3622d45de9eac4f6ea5385ce0acb8568394accc6fccaf7751d2095f48a1b282c",
+      "reason": "All 47 original goldens, generated documents, exact segment sizes/block ids and merge metadata remain. The explicit native descending-rowid flush boundaries and managed-only 8-MiB object-budget fixture produce the same original segments. Cumulative physical TotalChanges differs because FTS4 adds real stat/docsize shadows to the shared FTS3 portion and the managed writer omits unchanged hint writes.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-947/test/fts4growth.test/Normal/native/events.jsonl",
+          "sha256": "230e10c6da6227bb49f9d8d31265e2310a1e1bd47a47697968140ac5e7316d11"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-947/test/fts4growth.test/Normal/puma/events.jsonl",
+          "sha256": "e7592acf8fce13f3cf8f64f0929b2a8091a78f9dfdc719ca763bf656e31ce4a0"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-949.json",
+      "reviewSha256": "69590aa58cdec309806948045f30db98c69ebc7dfcc039ac1d0d6e2aa0e9b6cc",
+      "callsFile": "fts-counter-contracts/fts4growth-6f3138f679e78720.jsonl",
+      "callsSha256": "6f3138f679e78720795080ce23c1f0dccacd372b81882b42352355bc79ef11b0",
+      "callCount": 4729
+    },
+    "test/fts4merge.test": {
+      "sourceSha256": "72aea7371c8f125bac16bf8db6c4dd35ce4927d70f97304dac2c7624ae296e2e",
+      "reason": "All 820 original named assertions and both full generators are retained, with actual 1024/512-byte pagers and native leaf bounds. Physical TotalChanges differences come from omitted unchanged merge-hint writes and internal shadow updates; all exact levels, hints, rowsets, integrity checks and original total-change work/no-op assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-953/test/fts4merge.test/Normal/native/events.jsonl",
+          "sha256": "0d3ca8a9c488d919435550ef34a031f77e0eeb66c70d3b7af9baa642b2bdc1be"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-953/test/fts4merge.test/Normal/puma/events.jsonl",
+          "sha256": "95fd608064ee1ff30a8dbe3f082f514b8fb6b65525385dae99ab8a7eff494369"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-955.json",
+      "reviewSha256": "ffcd0c51f146f80c7ecffe043c8ead0353361ea4e4cf6855d2ad3eeaf7576a3b",
+      "callsFile": "fts-counter-contracts/fts4merge-a6222ae5d3787b93.jsonl",
+      "callsSha256": "a6222ae5d3787b93bdcaa432eb37d25c0bf0bec398c8fc6497a17483024042fd",
+      "callCount": 72452
+    },
+    "ext/fts5/test/fts5ah.test": {
+      "sourceSha256": "da9c33fe2af3867b0472b2894091e37e0ab175566a71e1e9eaf6941aca05b437",
+      "reason": "All 128 original thresholds and complete rowsets pass independently in both WAL modes. Review only exact cumulative shadow-write totals from all three 10002-document autocommit populations; segment packing and unchanged metadata elision differ. All per-statement changes, rowids, SQL inputs, errors and read-work assertions remain strict.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-964/ext/fts5/test/fts5ah.test/Normal/native/events.jsonl",
+          "sha256": "3b3e5063c48fa65d27de163962e8b5ee5428a4a11adbf936965e99f5c23e0ebb"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-964/ext/fts5/test/fts5ah.test/Normal/puma/events.jsonl",
+          "sha256": "1464ba0795b744541fd71d27d47cbab82fc1b40e01aed81ab7a2315de1b61560"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-966.json",
+      "reviewSha256": "b1fbbf239c1a9db5cc464f9aabb29bebba10bc80787234f17fcb265eaa7ca3b2",
+      "callsFile": "fts-counter-contracts/fts5ah-120ccd2dd97e3321.jsonl",
+      "callsSha256": "120ccd2dd97e3321f5679928467b0ce2bfd1cd489b754a1ae4fb6e36cafcb3d6",
+      "callCount": 5911
+    },
+    "test/fts4merge3.test": {
+      "sourceSha256": "7291a1229d7f1612d32dbd098d7967ef2d22ce4ab5a35890c770a43ef17a35c5",
+      "reason": "Complete 20000-row interconnection workload retains every typed SQL operation and exact semantic golden; managed FTS4 batches doctotal/shadow writes, so only individually recorded physical TotalChanges differ. Both real native sql2 connections retain ordinary strict counters.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1001/test/fts4merge3.test/Normal/native/events.jsonl",
+          "sha256": "c41dd50404fc24e9e93870c9e87419a99d5296661be4d2dc5710ab2deb0aa12a"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1001/test/fts4merge3.test/Normal/puma/events.jsonl",
+          "sha256": "b690abc0ebcc4c586646b91367e8bef5cb9eef74e26cb97b1dd9908dd9c7596d"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-1003.json",
+      "reviewSha256": "904a0992ff584df7d46b49abf6dc3e99eae7c22c8d6de9092f115222aa4507c0",
+      "callsFile": "fts-counter-contracts/fts4merge3-c08772610132ee51.jsonl",
+      "callsSha256": "c08772610132ee51319471e000f9fedce137b9ce505f4c14b5f0394ed96ca900",
+      "callCount": 19996
+    },
+    "ext/fts5/test/fts5corruptA.test": {
+      "sourceSha256": "b865611075f972d8d8b40b47024b0a0c3f9eef7785110b603422108a52da2ab5",
+      "reason": "Full original corruption schedule: physical shadow writes and post-delete hidden rowid differ; native image replacement deletes 580 versus 581 existing data records at exact call 24 before installing identical unmodified native bytes. All other SQL inputs, outputs, user rows and errors remain independently qualified.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1016/ext/fts5/test/fts5corruptA.test/Normal/native/events.jsonl",
+          "sha256": "70cc287759bf1e5eb834d78f1f966f937678f95f0d55ec839e4ab40f1806b159"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1016/ext/fts5/test/fts5corruptA.test/Normal/puma/events.jsonl",
+          "sha256": "e63199d3cf2dc6c6f6192328c3da5d368650526fb48ad6896dbfa3400023722e"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-1022.json",
+      "reviewSha256": "c4db8ebe23d6c77a7131a165c714521c794d6fac20bca005edca6c4e8312f534",
+      "callsFile": "fts-counter-contracts/fts5corruptA-a8c53ec928635d40.jsonl",
+      "callsSha256": "a8c53ec928635d4004e2b8d6ae0e2b0271a42eac04da99e017ac87a429d7ca6d",
+      "callCount": 5660
+    },
+    "ext/fts5/test/fts5corrupt3.test": {
+      "sourceSha256": "02b570106c16012c542609d160019cf2fcf4683e8464c927918439ac048ab2c7",
+      "reason": "Retire the shadow-write exception for fts5corrupt3-56.1: current schema validation rejects the malformed t1_docsize object before executing either INSERT, so totalChanges and lastInsertRowId remain zero as in native SQLite. All other exact physical counter owners retain their original complete SQL inputs and observed values.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-final/fts-contracts-v18/sources/ext/fts5/test/fts5corrupt3.test/Normal/native/events.jsonl",
+          "sha256": "78e46b59ab4199a9b24f8ac69a216563c17f171cfb2eb9de48dedfce9cdd5d4d"
+        },
+        "puma": {
+          "events": "artifacts/m19-final/fts-contracts-v18/sources/ext/fts5/test/fts5corrupt3.test/Normal/puma/events.jsonl",
+          "sha256": "9ebc3a344dbb62adab483815198f6c8b11d1452be71f6ddbdafbb2516d33df2b"
+        }
+      },
+      "review": "artifacts/m19-final/fts-contracts-v22-counter-review.json",
+      "reviewSha256": "395de499315e759e5689b56e315f11c75eda3bff5b116ceac23b572fb9d685f9",
+      "callsFile": "fts-counter-contracts/fts5corrupt3-47e34918dee1ca7e.jsonl",
+      "callsSha256": "47e34918dee1ca7e3f5592994cfe4384e11423521b959499691b308c8a8fd6f6",
+      "callCount": 6689
+    },
+    "test/fts3corrupt4.test": {
+      "sourceSha256": "e7076f6db3b0ac724d73dfe10a8689e7ae7265bc63a1c97dd31293dde123d48a",
+      "reason": "FTS4 physical shadow writes and bounded corruption rollback differ from native; the exact reviewed damaged-image writes, following reads, and transaction controls retain per-engine Changes and last-rowid. Every original image byte, SQL operation, native golden and managed rejection remains independently checked. The complete shadow TotalChanges history is recorded per call, never ignored.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1077/test/fts3corrupt4.test/Normal/native/events.jsonl",
+          "sha256": "ed8a3531e197bb98790d985eed008b6ebda4f37a11cb8f2babc60e6c73057796"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1077/test/fts3corrupt4.test/Normal/puma/events.jsonl",
+          "sha256": "e966a9b0986175449df5287b2821b75d60bf6f3a2664a43d3af5efd96534dc5f"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-1079.json",
+      "reviewSha256": "176e636559ffb648cb516e14ac8cb6f85db953a1624a56ee2b3413955df673b9",
+      "callsFile": "fts-counter-contracts/fts3corrupt4-afdc9f9a22bda2ca.jsonl",
+      "callsSha256": "afdc9f9a22bda2cab6774791452bbea7c2ab1913fa23423586ad314b0a368908",
+      "callCount": 99
+    },
+    "ext/fts5/test/fts5corrupt5.test": {
+      "sourceSha256": "2fe58965abd1b881553a4b0c17f41ef033572ddf1114257858e2cee37cfcda5c",
+      "reason": "Bounded damaged-image write rejection occurs before native mutation/commit, so exact Changes, TotalChanges and last-rowid observations differ on the reviewed failed writes and their following operations. Split batches submit every original tail, including secure-delete, and the successful managed COMMIT requires both prior rejection owners. No healthy write or unrelated error receives an exception.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1077/ext/fts5/test/fts5corrupt5.test/Normal/native/events.jsonl",
+          "sha256": "ca8ff47ca90a5a3e8d36aeefd34e86fb402e104885479444b46d6ff3efb25b77"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1077/ext/fts5/test/fts5corrupt5.test/Normal/puma/events.jsonl",
+          "sha256": "a68c39c87c86a692338746bc0f46abfdeaee5b630bb369e205783b68a930a524"
+        }
+      },
+      "review": "artifacts/m19-fts/counters-1080.json",
+      "reviewSha256": "601163ea93c34d722b46a0b914d64f83d966903a663ab47667f45552e421e3be",
+      "callsFile": "fts-counter-contracts/fts5corrupt5-c5041e5c46e10f49.jsonl",
+      "callsSha256": "c5041e5c46e10f493a1a16cfcab08b62745f41009c8d6a3058e3e15f7dfa9882",
+      "callCount": 17
+    },
+    "test/fts3ae.test": {
+      "sourceSha256": "532baf0ebaacd4e4fba7c8ab19a0ace819c41538ee9b3e2c718f71706f38db00",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3ae.test/Normal/native/events.jsonl",
+          "sha256": "64d8f900165bafefb0124bddd94148a7dd7abc0a46071440adcbd63569341771"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3ae.test/Normal/puma/events.jsonl",
+          "sha256": "7799447fa391f97145b5b0840cda0047cd9b7e8de35c78e294be695b1190b619"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3ae-counters.json",
+      "reviewSha256": "a135a637c99e353b6c336204a2d1565669af9390da7c2190a652bac84012e66f",
+      "callsFile": "fts-counter-contracts/fts3ae-dda9a9aa39eb736c.jsonl",
+      "callsSha256": "dda9a9aa39eb736c674476b1c3cc093fbb784faa48163a4875f64617d2848df3",
+      "callCount": 7
+    },
+    "test/fts3af.test": {
+      "sourceSha256": "20a0d56d78c8d9f10c0bb1734fb2cd0fcb9476ec933cb9974d2ee9711bafc49b",
+      "reason": "The corrected FTS4 crisis threshold follows fts3AllocateSegdirIdx: merge allocation occurs after the highest occupied index reaches the fanout, retaining the newest pending sibling separately. Retiring inputs before output allocation and the corrected renumber/promotion order change physical shadow-write totals. Every full original SQL assertion, binding, typed row, error, Changes and lastInsertRowId remains strict. Both complete WAL modes pass their original goldens; only exact TotalChanges differences are revised.",
+      "evidence": {
+        "native": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3af.test/Normal/native/events.jsonl",
+          "sha256": "f96608ab07ba5efba3622670352d43449b8a4d843a2a46b78b79573c2612029f"
+        },
+        "puma": {
+          "events": "artifacts/m19-fts/manual-1109/test/fts3af.test/Normal/puma/events.jsonl",
+          "sha256": "5f8942e7d21457a9d3583671cf275db2b690f8f9a647fbb8e5489a468a1a1fd9"
+        }
+      },
+      "review": "artifacts/m19-fts/requalification-1111/fts3af-counters.json",
+      "reviewSha256": "2db77e0759941165c80fa8c78736abafd8a6b3d36e67ecd367b1f488e94b8552",
+      "callsFile": "fts-counter-contracts/fts3af-a27984c4a5d70d3d.jsonl",
+      "callsSha256": "a27984c4a5d70d3d15c094d85d6cb907a313e6a9735a5668da8b13f2195264ec",
+      "callCount": 8
+    }
+  }
+}

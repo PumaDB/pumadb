@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "upstreamSourceId": "2026-10-09 15:46:58 be8d059e9a49089ab2dce5ed26dd87aaf598fdc5fbe0b107c0dd758464bcd5e3",
+  "publicSourceDirectory": "vendor/sqlite/source/test",
+  "imports": [
+    {
+      "upstreamPath": "test/wal.test",
+      "id": "wal-2.1",
+      "startLine": 109,
+      "endLine": 112,
+      "upstreamFileSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "sourceSpanSha256": "946074744de16dae20ff635faa53f9de93a1684a5c268d9b3ed1a8ec4afef595",
+      "managedFile": "tests/PumaDB.Tests/M12UpstreamWalTests.cs",
+      "managedTest": "WalTwoConnectionMvccRetainsUpstreamRowExpectations",
+      "status": "ported",
+      "adaptation": "Run original two-connection schedule and exact integer row expectations on real host files under both WAL/NORMAL and WAL/FULL; initialize the five committed rows directly instead of preceding Tcl cases."
+    },
+    {
+      "upstreamPath": "test/wal.test",
+      "id": "wal-2.2",
+      "startLine": 114,
+      "endLine": 117,
+      "upstreamFileSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "sourceSpanSha256": "f310dd614f4fe326d8683c02ce2d68f85a791c53f2abbc06541737519785c985",
+      "managedFile": "tests/PumaDB.Tests/M12UpstreamWalTests.cs",
+      "managedTest": "WalTwoConnectionMvccRetainsUpstreamRowExpectations",
+      "status": "ported",
+      "adaptation": "Run original two-connection schedule and exact integer row expectations on real host files under both WAL/NORMAL and WAL/FULL; initialize the five committed rows directly instead of preceding Tcl cases."
+    },
+    {
+      "upstreamPath": "test/wal.test",
+      "id": "wal-2.3",
+      "startLine": 119,
+      "endLine": 121,
+      "upstreamFileSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "sourceSpanSha256": "3ff9d4fe83c13642b9af94825052438a04e4ddcbadafc9995b8d28c35a90a88a",
+      "managedFile": "tests/PumaDB.Tests/M12UpstreamWalTests.cs",
+      "managedTest": "WalTwoConnectionMvccRetainsUpstreamRowExpectations",
+      "status": "ported",
+      "adaptation": "Run original two-connection schedule and exact integer row expectations on real host files under both WAL/NORMAL and WAL/FULL; initialize the five committed rows directly instead of preceding Tcl cases."
+    },
+    {
+      "upstreamPath": "test/wal.test",
+      "id": "wal-2.4",
+      "startLine": 123,
+      "endLine": 126,
+      "upstreamFileSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "sourceSpanSha256": "a48e1d5b7e2bce2d759c5004e4518c0559bd2fc5735e3c4a4eb5108c0b9bd385",
+      "managedFile": "tests/PumaDB.Tests/M12UpstreamWalTests.cs",
+      "managedTest": "WalTwoConnectionMvccRetainsUpstreamRowExpectations",
+      "status": "ported",
+      "adaptation": "Run original two-connection schedule and exact integer row expectations on real host files under both WAL/NORMAL and WAL/FULL; initialize the five committed rows directly instead of preceding Tcl cases."
+    },
+    {
+      "upstreamPath": "test/wal.test",
+      "id": "wal-2.5",
+      "startLine": 128,
+      "endLine": 130,
+      "upstreamFileSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "sourceSpanSha256": "9ca284c9a18704c19f66dcb1ad11f5008df9574a46f86315aef04ef64f20b875",
+      "managedFile": "tests/PumaDB.Tests/M12UpstreamWalTests.cs",
+      "managedTest": "WalTwoConnectionMvccRetainsUpstreamRowExpectations",
+      "status": "ported",
+      "adaptation": "Run original two-connection schedule and exact integer row expectations on real host files under both WAL/NORMAL and WAL/FULL; initialize the five committed rows directly instead of preceding Tcl cases."
+    },
+    {
+      "upstreamPath": "test/wal.test",
+      "id": "wal-2.6",
+      "startLine": 132,
+      "endLine": 134,
+      "upstreamFileSha256": "4236885cbfeb44b7e9378977a470dd1816098cb822bd209445f00765d6e7c070",
+      "sourceSpanSha256": "047869709857ca61712a54d6b564d24514b23ffea2951264397aede3eb96c272",
+      "managedFile": "tests/PumaDB.Tests/M12UpstreamWalTests.cs",
+      "managedTest": "WalTwoConnectionMvccRetainsUpstreamRowExpectations",
+      "status": "ported",
+      "adaptation": "Run original two-connection schedule and exact integer row expectations on real host files under both WAL/NORMAL and WAL/FULL; initialize the five committed rows directly instead of preceding Tcl cases."
+    }
+  ],
+  "unavailableSuites": [
+    "TH3"
+  ],
+  "notes": "Six cases directly adapted from the pinned 3.54.0 wal.test; the separate parity ledger records 13,743 previously adapted identities originating at SQLite 3.53.4 and tested against the pinned 3.54.0 oracle. Unimported Tcl cases are unqualified, not implicitly passed or excluded. See docs/testing/m12-qualification.md.",
+  "additionalImports": "PumaDB.SqliteParityTests/Upstream/cases.json"
+}

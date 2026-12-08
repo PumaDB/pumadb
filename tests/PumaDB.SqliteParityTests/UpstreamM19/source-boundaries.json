@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {
+      "name": "default",
+      "binarySha256": "c86932dd749746a9c0155b43bc8bb9145a42a96cc56d739c572f7b710fb3851a",
+      "sourceId": "2026-10-09 15:46:58 be8d059e9a49089ab2dce5ed26dd87aaf598fdc5fbe0b107c0dd758464bcd5e3",
+      "compileOptions": [
+        [
+          "ATOMIC_INTRINSICS=1"
+        ],
+        [
+          "COMPILER=clang-21.0.0"
+        ],
+        [
+          "DEFAULT_AUTOVACUUM"
+        ],
+        [
+          "DEFAULT_CACHE_SIZE=-2000"
+        ],
+        [
+          "DEFAULT_FILE_FORMAT=4"
+        ],
+        [
+          "DEFAULT_JOURNAL_SIZE_LIMIT=-1"
+        ],
+        [
+          "DEFAULT_MMAP_SIZE=0"
+        ],
+        [
+          "DEFAULT_PAGE_SIZE=4096"
+        ],
+        [
+          "DEFAULT_PCACHE_INITSZ=20"
+        ],
+        [
+          "DEFAULT_RECURSIVE_TRIGGERS"
+        ],
+        [
+          "DEFAULT_SECTOR_SIZE=4096"
+        ],
+        [
+          "DEFAULT_SYNCHRONOUS=2"
+        ],
+        [
+          "DEFAULT_WAL_AUTOCHECKPOINT=1000"
+        ],
+        [
+          "DEFAULT_WAL_SYNCHRONOUS=2"
+        ],
+        [
+          "DEFAULT_WORKER_THREADS=0"
+        ],
+        [
+          "DIRECT_OVERFLOW_READ"
+        ],
+        [
+          "MALLOC_SOFT_LIMIT=1024"
+        ],
+        [
+          "MAX_ATTACHED=10"
+        ],
+        [
+          "MAX_COLUMN=2000"
+        ],
+        [
+          "MAX_COMPOUND_SELECT=500"
+        ],
+        [
+          "MAX_DEFAULT_PAGE_SIZE=8192"
+        ],
+        [
+          "MAX_EXPR_DEPTH=1000"
+        ],
+        [
+          "MAX_FUNCTION_ARG=1000"
+        ],
+        [
+          "MAX_LENGTH=1000000000"
+        ],
+        [
+          "MAX_LIKE_PATTERN_LENGTH=50000"
+        ],
+        [
+          "MAX_MMAP_SIZE=0x7fff0000"
+        ],
+        [
+          "MAX_PAGE_COUNT=0xfffffffe"
+        ],
+        [
+          "MAX_PAGE_SIZE=65536"
+        ],
+        [
+          "MAX_SCHEMA=10000000"
+        ],
+        [
+          "MAX_SQL_LENGTH=1000000000"
+        ],
+        [
+          "MAX_TRIGGER_DEPTH=1000"
+        ],
+        [
+          "MAX_VARIABLE_NUMBER=32766"
+        ],
+        [
+          "MAX_VDBE_OP=250000000"
+        ],
+        [
+          "MAX_WORKER_THREADS=8"
+        ],
+        [
+          "MUTEX_PTHREADS"
+        ],
+        [
+          "SYSTEM_MALLOC"
+        ],
+        [
+          "TEMP_STORE=1"
+        ],
+        [
+          "THREADSAFE=1"
+        ]
+      ]
+    },
+    {
+      "name": "enabled",
+      "binarySha256": "c972993c7bd98b9c0c7aa8020bd4e3c93766945dbdee59a406e793b31569bdba",
+      "sourceId": "2026-10-09 15:46:58 be8d059e9a49089ab2dce5ed26dd87aaf598fdc5fbe0b107c0dd758464bcd5e3",
+      "compileOptions": [
+        [
+          "ATOMIC_INTRINSICS=1"
+        ],
+        [
+          "COMPILER=clang-21.0.0"
+        ],
+        [
+          "DEFAULT_AUTOVACUUM"
+        ],
+        [
+          "DEFAULT_CACHE_SIZE=-2000"
+        ],
+        [
+          "DEFAULT_FILE_FORMAT=4"
+        ],
+        [
+          "DEFAULT_JOURNAL_SIZE_LIMIT=-1"
+        ],
+        [
+          "DEFAULT_MMAP_SIZE=0"
+        ],
+        [
+          "DEFAULT_PAGE_SIZE=4096"
+        ],
+        [
+          "DEFAULT_PCACHE_INITSZ=20"
+        ],
+        [
+          "DEFAULT_RECURSIVE_TRIGGERS"
+        ],
+        [
+          "DEFAULT_SECTOR_SIZE=4096"
+        ],
+        [
+          "DEFAULT_SYNCHRONOUS=2"
+        ],
+        [
+          "DEFAULT_WAL_AUTOCHECKPOINT=1000"
+        ],
+        [
+          "DEFAULT_WAL_SYNCHRONOUS=2"
+        ],
+        [
+          "DEFAULT_WORKER_THREADS=0"
+        ],
+        [
+          "DIRECT_OVERFLOW_READ"
+        ],
+        [
+          "ENABLE_FTS3"
+        ],
+        [
+          "ENABLE_FTS4"
+        ],
+        [
+          "ENABLE_FTS5"
+        ],
+        [
+          "ENABLE_MATH_FUNCTIONS"
+        ],
+        [
+          "ENABLE_PERCENTILE"
+        ],
+        [
+          "ENABLE_RTREE"
+        ],
+        [
+          "MALLOC_SOFT_LIMIT=1024"
+        ],
+        [
+          "MAX_ATTACHED=10"
+        ],
+        [
+          "MAX_COLUMN=2000"
+        ],
+        [
+          "MAX_COMPOUND_SELECT=500"
+        ],
+        [
+          "MAX_DEFAULT_PAGE_SIZE=8192"
+        ],
+        [
+          "MAX_EXPR_DEPTH=1000"
+        ],
+        [
+          "MAX_FUNCTION_ARG=1000"
+        ],
+        [
+          "MAX_LENGTH=1000000000"
+        ],
+        [
+          "MAX_LIKE_PATTERN_LENGTH=50000"
+        ],
+        [
+          "MAX_MMAP_SIZE=0x7fff0000"
+        ],
+        [
+          "MAX_PAGE_COUNT=0xfffffffe"
+        ],
+        [
+          "MAX_PAGE_SIZE=65536"
+        ],
+        [
+          "MAX_SCHEMA=10000000"
+        ],
+        [
+          "MAX_SQL_LENGTH=1000000000"
+        ],
+        [
+          "MAX_TRIGGER_DEPTH=1000"
+        ],
+        [
+          "MAX_VARIABLE_NUMBER=32766"
+        ],
+        [
+          "MAX_VDBE_OP=250000000"
+        ],
+        [
+          "MAX_WORKER_THREADS=8"
+        ],
+        [
+          "MUTEX_PTHREADS"
+        ],
+        [
+          "SYSTEM_MALLOC"
+        ],
+        [
+          "TEMP_STORE=1"
+        ],
+        [
+          "THREADSAFE=1"
+        ]
+      ]
+    },
+    {
+      "name": "m19-testfixture",
+      "binarySha256": "9c62559f1c268a172531fb23bd53cd71b1d44dce8922749baa105c06151c2e32",
+      "sourceId": "2026-10-09 15:46:58 be8d059e9a49089ab2dce5ed26dd87aaf598fdc5fbe0b107c0dd758464bcd5e3",
+      "compileOptions": [
+        "ATOMIC_INTRINSICS=1",
+        "COMPILER=clang-21.0.0",
+        "DEFAULT_AUTOVACUUM",
+        "DEFAULT_CACHE_SIZE=-2000",
+        "DEFAULT_FILE_FORMAT=4",
+        "DEFAULT_JOURNAL_SIZE_LIMIT=-1",
+        "DEFAULT_MMAP_SIZE=0",
+        "DEFAULT_PAGE_SIZE=1024",
+        "DEFAULT_PCACHE_INITSZ=20",
+        "DEFAULT_RECURSIVE_TRIGGERS",
+        "DEFAULT_SECTOR_SIZE=4096",
+        "DEFAULT_SYNCHRONOUS=2",
+        "DEFAULT_WAL_AUTOCHECKPOINT=1000",
+        "DEFAULT_WAL_SYNCHRONOUS=2",
+        "DEFAULT_WORKER_THREADS=0",
+        "DIRECT_OVERFLOW_READ",
+        "ENABLE_BYTECODE_VTAB",
+        "ENABLE_CARRAY",
+        "ENABLE_DBPAGE_VTAB",
+        "ENABLE_FTS3",
+        "ENABLE_FTS4",
+        "ENABLE_FTS5",
+        "ENABLE_MATH_FUNCTIONS",
+        "ENABLE_PERCENTILE",
+        "ENABLE_RTREE",
+        "ENABLE_STMTVTAB",
+        "HAVE_ISNAN",
+        "MALLOC_SOFT_LIMIT=1024",
+        "MAX_ATTACHED=10",
+        "MAX_COLUMN=2000",
+        "MAX_COMPOUND_SELECT=500",
+        "MAX_DEFAULT_PAGE_SIZE=8192",
+        "MAX_EXPR_DEPTH=1000",
+        "MAX_FUNCTION_ARG=1000",
+        "MAX_LENGTH=1000000000",
+        "MAX_LIKE_PATTERN_LENGTH=50000",
+        "MAX_MMAP_SIZE=0x7fff0000",
+        "MAX_PAGE_COUNT=0xfffffffe",
+        "MAX_PAGE_SIZE=65536",
+        "MAX_SCHEMA=10000000",
+        "MAX_SQL_LENGTH=1000000000",
+        "MAX_TRIGGER_DEPTH=1000",
+        "MAX_VARIABLE_NUMBER=32766",
+        "MAX_VDBE_OP=250000000",
+        "MAX_WORKER_THREADS=8",
+        "MUTEX_PTHREADS",
+        "NEED_ERR_NAME",
+        "NO_SYNC",
+        "STRICT_SUBTYPE",
+        "SYSTEM_MALLOC",
+        "TEMP_STORE=1",
+        "TEST",
+        "THREADSAFE=1"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "ext/misc/mmapwarm.c",
+      "sourceSha256": "74e187f06fba74270e7ead4233291c7df40b57ff45ad7ab705af0ad21dba82a2",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 108,
+        "sha256": "74e187f06fba74270e7ead4233291c7df40b57ff45ad7ab705af0ad21dba82a2"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "Optional mmapwarm extension, absent from the default amalgamation.",
+      "reason": "All 108 lines implement sqlite3_mmap_warm: an auxiliary prefetch API using native FILE_POINTER/xFetch/xUnfetch. It is not a library engine entry point, and contains no independent tests.",
+      "assertionScope": "Complete optional extension implementation; ordinary mapping behavior remains within mmap source owners.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/analyzer1.test",
+      "sourceSha256": "937a2676e84958f8071d2a148c6b6235585c3e6f5ef96dd64b4472115dfc132a",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 55,
+        "sha256": "937a2676e84958f8071d2a148c6b6235585c3e6f5ef96dd64b4472115dfc132a"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "standalone sqlite3_analyzer tool",
+      "reason": "Both assertions check the external analyzer exit status and its generated disk-space report. The 250-row rowid/WITHOUT ROWID database is tool input; no result assertion separately targets the engine SQL used to populate it.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/basexx1.test",
+      "sourceSha256": "ab3d5e49ca4bc5700d9b6ecffd52bf0dc2e427ec65c2a675132c743dc864b3a3",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 168,
+        "sha256": "ab3d5e49ca4bc5700d9b6ecffd52bf0dc2e427ec65c2a675132c743dc864b3a3"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "base64/base85 extension",
+      "reason": "Every 100-119 assertion calls base64, base85 or is_base85, including STRICT and recursive/randomblob input fixtures; there is no independently asserted ordinary SQL branch.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/bitvec.test",
+      "sourceSha256": "be5bd1b1fd3a2b571a8c5e409d8ec2d96b4b6d6275c0dd0de6fe8fd5b710aac9",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 195,
+        "sha256": "be5bd1b1fd3a2b571a8c5e409d8ec2d96b4b6d6275c0dd0de6fe8fd5b710aac9"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Private C Bitvec representation and builtin test bytecode",
+      "reason": "Reviewed all size/stride/hash-collision/random/17000000-bit sequences and three malloc-failure enumerations. All assertions call sqlite3BitvecBuiltinTest, including its deliberate reference-bitmap corruption opcodes. PumaDB has no Bitvec type or API: private page ownership uses CLR collections. Native bitvector representation/allocation tests are not managed engine SQL contracts; managed pager undo/resource owners are tested separately without claiming these native private tests as passes.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/c/changeblob1.c",
+      "sourceSha256": "c2d35b623973f81cd2ed2259ddf2f1f2a25dbc7e2387a953870c3e0a87f4bd61",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 35,
+        "sha256": "c2d35b623973f81cd2ed2259ddf2f1f2a25dbc7e2387a953870c3e0a87f4bd61"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions in the complete reviewed source.",
+      "dependency": "Optional SQLITE_ENABLE_SESSION changeset/changegroup extension",
+      "reason": "The entire assertion body (lines 8-31) is inside SQLITE_ENABLE_SESSION, absent from every frozen product profile. It allocates a changeset group and tests a 2147483647-byte blob claim over a 64-byte C buffer. The CREATE TABLE only supplies that optional group schema. The unconditional disabled branch returns zero and cannot earn a passing test.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/c/malloc1.c",
+      "sourceSha256": "662f0662a0901a23bb22fb838b11cab699b332a5dbbb5e7a015cdb4cd85564d4",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 14,
+        "sha256": "662f0662a0901a23bb22fb838b11cab699b332a5dbbb5e7a015cdb4cd85564d4"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions in the complete reviewed source.",
+      "dependency": "Native sqlite3_malloc/sqlite3_free and optional manual initialization ABI",
+      "reason": "The complete 14-line program only initializes the native C runtime when OMIT_AUTOINIT is configured, allocates 32 bytes through sqlite3_malloc, checks its pointer and frees it. It contains no SQL or independently retained managed library assertion; CLR allocation does not expose this C allocator ABI.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/carray01.test",
+      "sourceSha256": "ac33fa0d3cb36f7becbdebff5b66a482adf2de01777569ee3f31a7dd1c90987f",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 181,
+        "sha256": "ac33fa0d3cb36f7becbdebff5b66a482adf2de01777569ee3f31a7dd1c90987f"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "SQLITE_ENABLE_CARRAY and native pointer binding",
+      "reason": "All 100-300 results require a bound native CARRAY. The 400 NATURAL FULL JOIN dependency error also requires the carray table-function fixture; generic retained virtual-table joins have separate owners.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/carray02.test",
+      "sourceSha256": "9e0910586d0bb62120c5f17c39161fb6e5de0a316df6f7a5d445e5d378f84dcd",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 162,
+        "sha256": "9e0910586d0bb62120c5f17c39161fb6e5de0a316df6f7a5d445e5d378f84dcd"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "SQLITE_ENABLE_CARRAY and native pointer binding",
+      "reason": "Every parameterized input and all 2.x join cases consume carray-bound native arrays. The four 2.4 iterations repeat a module-dependent join; the list of SQL strings is not four independently executed engine statements.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/carrayfault.test",
+      "sourceSha256": "1a2563f6951003611791336de9d9b76b3db6ca8eb70cad99ce4a10bc885be66f",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 87,
+        "sha256": "1a2563f6951003611791336de9d9b76b3db6ca8eb70cad99ce4a10bc885be66f"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "SQLITE_ENABLE_CARRAY and sqlite3_carray_bind native arrays",
+      "reason": "The early !carray||!vtab guard precedes the whole fixture. Blocks 2.1-2.3, 3, 4 and 5 exercise array binding, execution and preparation through the optional CARRAY module. The empty t1 creation in 2.0 is unused guarded fixture setup, not a CARRAY-free regression. CARRAY is absent from both product profiles; its presence in the test fixture does not enable it in the product.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/cksumvfs.test",
+      "sourceSha256": "c29211a8d8b0876788fb035f8890de908958984e43e7188df601cf461b346574",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 100,
+        "sha256": "c29211a8d8b0876788fb035f8890de908958984e43e7188df601cf461b346574"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Optional checksum VFS extension",
+      "reason": "Reviewed registration (including duplicate registration), reserved checksum bytes, all 8500 large-payload rows, WAL transition/checkpoint and 100-row reopen. Every database owner is wrapped by sqlite3_register_cksumvfs; the SQL is input to the optional checksum VFS. The extension is not part of the default amalgamation/product VFS set.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/crash9.test",
+      "sourceSha256": "0a40d967495798d50d36111f9cfbe855923d09dd9815908e850f4ca37d2f295e",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 71,
+        "sha256": "0a40d967495798d50d36111f9cfbe855923d09dd9815908e850f4ca37d2f295e"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "rollback super-journal records and cross-database atomic recovery",
+      "reason": "Reviewed the full 200-seed exhaustive crash-delay search. Every crash targets test.db-journal while an attached transaction appends a super-journal name/checksum. The ten 900-byte indexed rows and aux table are exclusively its setup; the sole recovery oracle checks the unsupported super-journal rollback. WAL does not provide cross-attached-file atomicity or this journal format.",
+      "assertionScope": "Complete original source; all setup and result assertions depend on the explicitly excluded rollback-journal contract.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/crashtest1.c",
+      "sourceSha256": "4a806c669bbb0a855821b30838cc1375164cebd2aef3710e275f301d80d7193a",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 96,
+        "sha256": "4a806c669bbb0a855821b30838cc1375164cebd2aef3710e275f301d80d7193a"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions in the complete reviewed source.",
+      "dependency": "Legacy SQLite 2 sqlite.h database format and API",
+      "reason": "Reviewed all 96 lines including all 10000 Unix fork/SIGKILL iterations. The driver links sqlite.h, sqlite_open and sqlite_exec_printf from SQLite 2 and recovers its rollback journal. It cannot execute against the pinned SQLite 3 source and is outside the explicitly excluded legacy engine/journal contract. Current SQLite 3 WAL process-kill and power-loss schedules have separate original-source owners; they are not presented as execution of this obsolete C driver.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/csv01.test",
+      "sourceSha256": "cd61abc37ffb591e8ffda6bfff9eb5e43b10c09af336f372530b050722714ba5",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 289,
+        "sha256": "cd61abc37ffb591e8ffda6bfff9eb5e43b10c09af336f372530b050722714ba5"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "CSV/CSV_WR loadable modules",
+      "reason": "All 1.x-8.1 assertions depend on CSV parsing, CSV schema declarations or CSV_WR file updates. table_info, affinity, OR and WITHOUT ROWID failures inspect those modules; the 200-row and 20-file randomized loops have no independent ordinary-table assertion.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/dbpagefault.test",
+      "sourceSha256": "85ef3aae177c6aebf6122b3c576abf30bbbb1d9a4c0787bfbeaf79ded3b0a0e8",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 112,
+        "sha256": "85ef3aae177c6aebf6122b3c576abf30bbbb1d9a4c0787bfbeaf79ded3b0a0e8"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Optional SQLITE_ENABLE_DBPAGE_VTAB extension",
+      "reason": "Reviewed all four executable sections and the commented third fault loop. Every fault body requires sqlite_dbpage, including attached raw-page writes and trigger safety. Ordinary CREATE/ATTACH/trusted_schema statements are prerequisites for those optional-module assertions, not independent database behavior checks. No raw-page extension is present in the product profile.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/decimal.test",
+      "sourceSha256": "d36e43919e1401b1e9634844d8b927ae03de51772d23ad11b01fdbdb31f6fd01",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 259,
+        "sha256": "d36e43919e1401b1e9634844d8b927ae03de51772d23ad11b01fdbdb31f6fd01"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "decimal and ieee754 loadable extensions",
+      "reason": "All 1000-8100 assertions use decimal arithmetic, decimal_exp, decimal_cmp, decimal collation or ieee754 conversions. The 5000-row 2KB sort fixture sorts with the optional decimal collation and is not a default BINARY sorter assertion.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/ieee754.test",
+      "sourceSha256": "a845c8a772f335cd6d51b81c73e1bf38b1427b172dbac3600fa66d00fcf01c54",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 72,
+        "sha256": "a845c8a772f335cd6d51b81c73e1bf38b1427b172dbac3600fa66d00fcf01c54"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "ieee754 loadable extension",
+      "reason": "Every assertion tests mantissa/exponent/blob conversion through ieee754 functions, including signed zero, subnormal and infinity inputs. Ordinary REAL arithmetic is not independently asserted here.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/init.test",
+      "sourceSha256": "1d4e7243217e0ce2e0acd664ecbbfa05b56cb3eb6c234369135fa71b21d47622",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 82,
+        "sha256": "1d4e7243217e0ce2e0acd664ecbbfa05b56cb3eb6c234369135fa71b21d47622"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Native process-global allocator, mutex and PCACHE initialization callbacks",
+      "reason": "All 32 init-1 assertions and the init-2 allocator loop install the test_init.c wrappers and verify native mutex/mem/pcache startup/cleanup order. PumaDB uses CLR synchronization/allocation and has no sqlite3_config allocator replacement interface. This review excludes those native callback/failure positions, not public EngineInfo lifecycle semantics; no ordinary SQL statement or database-open schedule is present.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/journal2.test",
+      "sourceSha256": "bf5430b138fd083c11f595a8d0d9683cebb387e4fd016d309a7e62da5d0855c6",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 233,
+        "sha256": "bf5430b138fd083c11f595a8d0d9683cebb387e4fd016d309a7e62da5d0855c6"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "rollback-journal close/delete ordering and hot-journal recovery",
+      "reason": "All file-operation goldens observe *journal filenames under SAFE_DELETE/UNDELETABLE_WHEN_OPEN. The complete 64/128-row fixture deliberately writes uncommitted pages into the main file, fails rollback-journal cleanup and then proves recovery by comparing the still-corrupt unjournaled copy. The final WAL selector only asserts the preceding PERSIST journal close/delete transition. No standalone WAL transaction or independent ordinary SQL oracle is omitted.",
+      "assertionScope": "Complete original source; all setup and result assertions depend on the explicitly excluded rollback-journal contract.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/jrnlmode2.test",
+      "sourceSha256": "30b16bc336cb7b9049a8b0c4004543daedc2abb2d3691b475169fbe68970ea7a",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 128,
+        "sha256": "30b16bc336cb7b9049a8b0c4004543daedc2abb2d3691b475169fbe68970ea7a"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "PERSIST/TRUNCATE rollback-journal recovery",
+      "reason": "All thirteen assertions test the presence or zero length of retained rollback journals, avoidance of false hot-journal recovery, and readonly O_RDONLY lock handling in that state. The row and lock-status results are observations of those journal-specific fixtures. No WAL-mode branch exists; WAL readonly/recovery contracts have separate complete source owners.",
+      "assertionScope": "Complete original source; all setup and result assertions depend on the explicitly excluded rollback-journal contract.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/jrnlmode3.test",
+      "sourceSha256": "2af53e30fbfdb7c7a928c4a4a302559ab397ccb4d2eb7dd192472e0f319056e6",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 149,
+        "sha256": "2af53e30fbfdb7c7a928c4a4a302559ab397ccb4d2eb7dd192472e0f319056e6"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "OFF journaling and rollback-journal mode transitions",
+      "reason": "Both initial fixtures require journal_mode=OFF with exclusive locking. Every later assertion belongs to the complete DELETE/PERSIST/TRUNCATE/MEMORY/OFF transition matrix, including its active-transaction rollback checks. WAL is absent from the mode list. The original source has no independent supported WAL mode or ordinary-query branch.",
+      "assertionScope": "Complete original source; all setup and result assertions depend on the explicitly excluded rollback-journal contract.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/memsubsys2.test",
+      "sourceSha256": "ff8d56478f8bb0d66ac1592ad7780e82378b602ad93d6a0a7b7dae7441404e57",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 181,
+        "sha256": "ff8d56478f8bb0d66ac1592ad7780e82378b602ad93d6a0a7b7dae7441404e57"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Native sqlite3_malloc/free and process-global allocator counters",
+      "reason": "Reviewed every executable allocation/free/memstatus/high-water assertion. The 8192-row build_test_db procedure is only defined and is never invoked anywhere in this source. All actual assertions exercise C pointers or allocator-specific accounting; there is no independently invoked SQL population to retain in a CLR API port.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/mjournal.test",
+      "sourceSha256": "9b13d56d3b5b7972c37b60d9c29f8a919f56369abe036c69a164d131652d1a6e",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 298,
+        "sha256": "9b13d56d3b5b7972c37b60d9c29f8a919f56369abe036c69a164d131652d1a6e"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "Rollback super-journal creation, naming, recovery and deletion",
+      "assertionScope": "All four sections, including every 13-name by 2-content super-journal permutation and the three attached-database super-journal-presence checks.",
+      "reason": "Reviewed all 298 lines. Sections 1/3/4 construct malformed rollback/super-journal files and check their recovery, naming or deletion. Section 2 checks only whether a super-journal is opened for real/temp/memory attachment combinations; its CREATE/INSERT statements are that fixture and have no independent row-result assertions. WAL does not use super-journals and the product explicitly excludes rollback-journal recovery. No whole-family exclusion or execution credit is inferred.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/mmapwarm.test",
+      "sourceSha256": "c7bfb79eb137edcd98706f7748bdc4a6e975b5769dff27f7eab317ba68cf4dfd",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 81,
+        "sha256": "c7bfb79eb137edcd98706f7748bdc4a6e975b5769dff27f7eab317ba68cf4dfd"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "Optional ext/misc/mmapwarm.c API.",
+      "reason": "The entire source tests sqlite3_mmap_warm, including implicit/explicit schema, mmap disabled, transaction misuse and OOM. The 500-row/400+500-byte setup and exact 507-page assertion create the extension workload; no separate query/transaction behavior is asserted outside that dependency. The extension is absent from the default amalgamation.",
+      "assertionScope": "Lines 28-38 are the dependent extension fixture; 41-78 exclusively exercise the extension API and its allocator fault loop. The disabled logging block is fixture-only.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/multiplex4.test",
+      "sourceSha256": "febfd3b48fbf009c1c0200c8aa984987405ec81662f459365c16f9001e8ba5c6",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 132,
+        "sha256": "febfd3b48fbf009c1c0200c8aa984987405ec81662f459365c16f9001e8ba5c6"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All fourteen assertions in the complete 132-line source.",
+      "dependency": "Optional multiplex VFS chunk-file naming, truncate control and SQLITE_FCNTL_PRAGMA hook",
+      "reason": "Both complete 250000-byte BLOB populations, DELETE/VACUUM and final DROP populate optional chunk-file fixtures. Every verdict checks mx4test.001 presence, multiplex_truncate on/off output or its native String8 opcode; no independent row, integrity or failure-cleanup assertion is executed. The wrapper definitions only list/delete chunk names. These extension contracts are outside the default amalgamation profile; ordinary full-population shrink/grow remains independently retained in multiplex2, chunksize and fallocate. No setup SQL is claimed as a passing assertion.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/mutex2.test",
+      "sourceSha256": "73a38479ffa90d54f639bab12935cf5a56ed265d4e45c09bb5bcd86c97825974",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 105,
+        "sha256": "73a38479ffa90d54f639bab12935cf5a56ed265d4e45c09bb5bcd86c97825974"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions in the complete reviewed source.",
+      "dependency": "Native process-global sqlite3_mutex_methods initialization and allocation ABI",
+      "reason": "Reviewed all 105 lines, including both repeated mutex2-1.1 identities and every 2.1-2.10/3.1 API. Every assertion requires deliberately failing native mutex initialization or observing raw mutex/malloc pointers. The UTF-16 completeness, formatter and extension calls are only probes of that same global initialization failure, not independent successful API tests. PumaDB uses CLR synchronization and has no replacement native mutex-methods or global sqlite3_initialize lifecycle contract.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/normalize.test",
+      "sourceSha256": "3ad5886dff04e4fab29dcafe339bec90018be932ad92719972dd8b1b6e9a18fc",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 394,
+        "sha256": "3ad5886dff04e4fab29dcafe339bec90018be932ad92719972dd8b1b6e9a18fc"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "SQLITE_ENABLE_NORMALIZE and test-only sqlite3_normalize",
+      "reason": "100-180 use the test-only sqlite3_normalize command unconditionally. 200-930 are under the normalize capability. SQL strings, parameter numbering and parser-error text are inputs/outputs of the optional normalizer, not independent SQL executions.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/pagerfault3.test",
+      "sourceSha256": "9e2790a84ac7079e34b18fca0f607adacb4cd368f6c0c82fbc61fd8ece874431",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 63,
+        "sha256": "9e2790a84ac7079e34b18fca0f607adacb4cd368f6c0c82fbc61fd8ece874431"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "Rollback-journal in-place page-size-changing VACUUM and hot-journal restoration.",
+      "reason": "Both preconditions exist solely to establish a 4096-byte/2048-byte-page input and its 3072-byte/1024-byte-page output. The only fault block then injects final commit sync failure during that in-place geometry change, forcing hot-journal re-extension. WAL fixes page size for the database lifetime and has no hot-journal restore path. VACUUM INTO geometry changes are retained separately, not claimed as this in-place operation.",
+      "assertionScope": "All two precondition assertions and the sole I/O block form one unsupported in-place rollback geometry-change scenario; no separable same-geometry WAL assertion exists.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/pendingrace.test",
+      "sourceSha256": "9e94dbb1562fc97732d828b18c30b2ede6a45fd3bdce7a3927392226def274c6",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 123,
+        "sha256": "9e94dbb1562fc97732d828b18c30b2ede6a45fd3bdce7a3927392226def274c6"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "Hot rollback-journal recovery and transient PENDING database-lock upgrade.",
+      "reason": "The full source constructs a deliberately corrupt main file requiring a saved hot rollback journal. It then fails xUnlock during SHARED-to-EXCLUSIVE hot-journal recovery and schedules a second reader from xAccess. All assertions depend on hot-journal recognition, PENDING lock retention and rollback recovery, which are excluded from the WAL-only engine. Native shared-memory WAL recovery locks have separate real owners.",
+      "assertionScope": "Lines 35-50 create/check the 20/21-page hot-journal fixture; 53-82 persist it, 84-116 arrange the two VFS callbacks and assert BUSY. There is no independent WAL branch.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/quota-glob.test",
+      "sourceSha256": "1ddf773450aae69a158dfb01719bc8303469915027c4d7995a27281a45e6f895",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 87,
+        "sha256": "1ddf773450aae69a158dfb01719bc8303469915027c4d7995a27281a45e6f895"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "quota VFS private filename matcher",
+      "reason": "Both complete parameter loops call sqlite3_quota_glob, including platform path separators. This is the quota filename matcher, not the SQL GLOB function; there is no SQL assertion.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/quota2.test",
+      "sourceSha256": "3ebfe91b14abab477bebaa6b654dbde2ffeda755e017a2223cd8d59627d8c1c7",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 302,
+        "sha256": "3ebfe91b14abab477bebaa6b654dbde2ffeda755e017a2223cd8d59627d8c1c7"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "quota VFS private FILE API",
+      "reason": "All assertions test quota fopen/fread/fwrite/fseek/ftruncate/dump/remove ownership. The file contains no SQL queries; these are optional VFS stdio contracts, not the retained database I/O API.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/shared7.test",
+      "sourceSha256": "658a22dc475498da77ab7cbc5a703842742b3ee2799e7b0a96acaa211ef6a1ff",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 58,
+        "sha256": "658a22dc475498da77ab7cbc5a703842742b3ee2799e7b0a96acaa211ef6a1ff"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "dependency": "Native shared-cache attachment identity restriction.",
+      "reason": "Every assertion checks sqlite3_enable_shared_cache or duplicate-file ATTACH rejection specifically imposed by a shared native pager. The product uses independent caches and permits multiple aliases as native private-cache connections do. Ordinary ATTACH identity, cleanup and WAL peers remain retained; substituting those semantics would not test the original shared-cache restriction.",
+      "assertionScope": "The full four-assertion sequence enables global shared cache, creates its two dependent files and checks only duplicate-attachment errors; the final call restores the global switch.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/spellfix.test",
+      "sourceSha256": "b4727b8d19847b034daf7ad68120a57e49a16ff26bbe7672fe3e0e5c098ebfa0",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 462,
+        "sha256": "b4727b8d19847b034daf7ad68120a57e49a16ff26bbe7672fe3e0e5c098ebfa0"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "spellfix1, next_char and editdist3 extensions",
+      "reason": "All search, edit-cost, script-code, next_char and spelling assertions require these optional modules. Rowid conflicts in 7.x target spellfix1, internal trace SQL concerns its shadow tables, and 9.x trusted_schema concerns next_char.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/spellfix2.test",
+      "sourceSha256": "81fc16b57369a35db521ce860d89dd59182beddd63f4dd0b7505b521a86dc656",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 118,
+        "sha256": "81fc16b57369a35db521ce860d89dd59182beddd63f4dd0b7505b521a86dc656"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "spellfix1, next_char and editdist3 extensions",
+      "reason": "All assertion groups query the optional spelling/edit-distance functions and their vocabulary/cost fixtures; there is no separately asserted core SQL branch.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/spellfix3.test",
+      "sourceSha256": "2b3342735536fe023f1fa4a42d8926dcb3328d47de960d3e2278b61f40a3a135",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 52,
+        "sha256": "2b3342735536fe023f1fa4a42d8926dcb3328d47de960d3e2278b61f40a3a135"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "spellfix1 extension",
+      "reason": "Every assertion depends on spellfix1 and its module-specific vocabulary/schema behavior after load_static_extension.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/spellfix4.test",
+      "sourceSha256": "ea50a2fa4ec05104ea8a84ecf6dba90fd418b2ed68a41b5e93363a60af003a27",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 363,
+        "sha256": "ea50a2fa4ec05104ea8a84ecf6dba90fd418b2ed68a41b5e93363a60af003a27"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "spellfix1 and editdist3 extensions",
+      "reason": "The full vocabulary, edit-cost, language and spelling fixtures feed optional spellfix1/editdist3 contracts. No ordinary table query is asserted independently of module results.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/statfault.test",
+      "sourceSha256": "9d19059778a6aef1c2123e4eb63a99825d45e146e0ef4f7c95305a8d9dbfbd68",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 54,
+        "sha256": "9d19059778a6aef1c2123e4eb63a99825d45e146e0ef4f7c95305a8d9dbfbd68"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Optional DBSTAT virtual-table module",
+      "reason": "The combined statfault-1 fixture creates sss USING dbstat. Both complete fault blocks query that module, including its reentrant randomblob callback. Ordinary t1 rows provide B-tree pages for the module inspection; no independent retained result is asserted.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/stmtvtab1.test",
+      "sourceSha256": "d795ec413bec5b3936c92dcc576230beaa1198204ec3bd42ba51f0d7cc8564d5",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 82,
+        "sha256": "d795ec413bec5b3936c92dcc576230beaa1198204ec3bd42ba51f0d7cc8564d5"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "SQLITE_ENABLE_STMTVTAB",
+      "reason": "All seven assertions read sqlite_stmt metadata, cache reuse, run/reprepare or memory fields after the early stmtvtab guard. ENABLE_STMTVTAB is present in m19-testfixture but absent from both product profiles; testfixture-only extensions do not expand product scope.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/swarmvtab.test",
+      "sourceSha256": "6b0837f0197e3674422b65de760fd9a9843cf152c178ff91c0061486ecd1e69c",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 246,
+        "sha256": "6b0837f0197e3674422b65de760fd9a9843cf152c178ff91c0061486ecd1e69c"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "swarmvtab/unionvtab loadable extension",
+      "reason": "All assertions query or create swarmvtab, including 40-database setup, fetch failures, source ranges and opening/closing sources. Ordinary source-table creation is only module input, with no independent retained assertion.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/swarmvtab2.test",
+      "sourceSha256": "c883d5a7c67b7d8aff66700a2a2bbe543882716419fb73441f2f064bab234ded",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 75,
+        "sha256": "c883d5a7c67b7d8aff66700a2a2bbe543882716419fb73441f2f064bab234ded"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "swarmvtab/unionvtab loadable extension",
+      "reason": "The complete 100-database fixture and all assertions test swarmvtab source selection and fetch behavior. None executes an independent ordinary-engine oracle outside the module.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/swarmvtab3.test",
+      "sourceSha256": "c8a63d9e4f3eeae1d670ee7e1eeafc8350ff82096acb820a8ceb45173dfd16c8",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 235,
+        "sha256": "c8a63d9e4f3eeae1d670ee7e1eeafc8350ff82096acb820a8ceb45173dfd16c8"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "swarmvtab/unionvtab loadable extension",
+      "reason": "All maxopen, source-range, missing-source and open/close/fetch callback observations depend on swarmvtab ownership. Generic managed callback lifetime contracts remain in M19.6; this review does not count them as executed.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/swarmvtabfault.test",
+      "sourceSha256": "afc8c379a69bc91483aa4e818c5aff86eefb9a148441373d52329b7c36b85d25",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 65,
+        "sha256": "afc8c379a69bc91483aa4e818c5aff86eefb9a148441373d52329b7c36b85d25"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Optional swarmvtab/unionvtab extension",
+      "reason": "The only ordinary SQL assertion 1.0 constructs the attached source-table fixture for swarmvtab. The fetch_db helper and complete 1.1 fault block exercise opening/fetching the two optional module sources. No independent ordinary-query regression remains after removing that module.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/tkt3457.test",
+      "sourceSha256": "8746c0600b5d7d2a7ec43c32d949191469ace21480b133893189b0c26d279422",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 105,
+        "sha256": "8746c0600b5d7d2a7ec43c32d949191469ace21480b133893189b0c26d279422"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Rollback hot-journal recovery and journal-file permissions",
+      "reason": "The complete five-case fixture copies an uncommitted rollback journal, installs its eight-byte magic header, and tests journal read/write permissions with fchmod faulting. The setup and final rows exist solely to test hot-journal recovery. This storage mode is explicitly outside the WAL-only product scope; ordinary WAL file permissions have separate retained owners.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/unionvtab.test",
+      "sourceSha256": "2d17d4270405c10d70074909c4738b5bd762cb8747e5272949f81210605f7033",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 468,
+        "sha256": "2d17d4270405c10d70074909c4738b5bd762cb8747e5272949f81210605f7033"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "unionvtab loadable extension",
+      "reason": "Every result/error depends on unionvtab source metadata and rowid-range routing, including 64-bit endpoints, deliberately overlapping ranges, connection schemas and alternate database lists. Ordinary tables and ATTACH are setup only.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/unionvtabfault.test",
+      "sourceSha256": "272b2c61b093d64f02ad138601196acdf5801e54884206d82f7614d59d399e26",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 83,
+        "sha256": "272b2c61b093d64f02ad138601196acdf5801e54884206d82f7614d59d399e26"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Optional unionvtab extension",
+      "reason": "The 1.0 ATTACH/table rows are exclusively input to the unionvtab fixture. Blocks 1.1, 1.2 and 2.0 test constructor failures, routed reads and registration failures of the optional module; all failure and row-result oracles depend on it.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/zipfile.test",
+      "sourceSha256": "e05b518cc8aa40c4aa7084543da1b83ffac5724bed604c2694f7576c00ae514f",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 1025,
+        "sha256": "e05b518cc8aa40c4aa7084543da1b83ffac5724bed604c2694f7576c00ae514f"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "zipfile/fileio extensions and archive CLI interoperation",
+      "reason": "Reviewed all 1-26 groups and generated do_zip_tests/do_unzip_test assertions. Every schema, join, transaction, constraint, JSON/date, mutation and corruption result depends on zipfile or fsdir/fileio. Native filesystem timestamps, modes, unzip output, archive bytes and optional >2GB aggregate limits are module contracts. The vtab duplicate-name partial-write behavior is not an ordinary-table rollback golden.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/zipfile2.test",
+      "sourceSha256": "f19e6cbf0c0033ef8f146645d5566198486dcc6fc81e1a4ab151d6d8f5094439",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 320,
+        "sha256": "f19e6cbf0c0033ef8f146645d5566198486dcc6fc81e1a4ab151d6d8f5094439"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated parameter iterations in the complete reviewed source.",
+      "dependency": "zipfile/fileio extensions",
+      "reason": "All constructor quoting, archive header/timestamp mutation loops, decompression, duplicate-name update and crafted 60000-byte filename tests consume zipfile. 3.1 is explicitly inactive upstream because compression bytes depend on zlib; it is not a pass. The final fileio branch still tests zipfile corruption.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    },
+    {
+      "path": "test/zipfilefault.test",
+      "sourceSha256": "1f1ea6bfb02e65b9d3f91a70da8f81c633e5ca5fdb2b85bcc9db9fba5974f1a8",
+      "reviewedSpan": {
+        "startLine": 1,
+        "endLine": 166,
+        "sha256": "1f1ea6bfb02e65b9d3f91a70da8f81c633e5ca5fdb2b85bcc9db9fba5974f1a8"
+      },
+      "disposition": "reviewed-scope-exclusion",
+      "assertionScope": "All executable assertions and generated fault iterations in the complete reviewed source.",
+      "dependency": "Optional ZIPFILE archive extension",
+      "reason": "Reviewed all blocks 1-7, including JSON metadata extraction, 10000-byte aggregate input, compression, archive directories and registration failures. Every asserted query or mutation depends on zipfile or zipfile_cds. Ordinary CTEs and rows supply archive input only.",
+      "independentRetainedAssertions": [],
+      "passingAssertionsAdded": 0,
+      "excludedAssertionsAdded": 0
+    }
+  ],
+  "summary": {
+    "reviewedSources": 47,
+    "passingAssertionsAdded": 0,
+    "excludedAssertionsAdded": 0
+  },
+  "boundary": "Complete source-level scope reviews, separate from executed assertion admissions and skip totals. Product scope uses default and enabled profiles, not extra native testfixture modules. Source/profile drift reopens review. No retained branch may be closed by this ledger; mixed files require assertion-level owners or explicit future milestone routing."
+}

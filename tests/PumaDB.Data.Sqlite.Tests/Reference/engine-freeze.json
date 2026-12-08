@@ -1,0 +1,1526 @@
+{
+  "gitCommit": "24cc59f9e249001fec2e6b262b56c10bf46502b0",
+  "providerBaseline": "unavailable before implementation",
+  "files": [
+    {
+      "path": "src/PumaDB/Api/Database.AdvancedQuery.cs",
+      "sha256": "8fdf3b1033a97b084fb20e006b4e7298280bd25c48a2498d5f6c5a723aa0ce0f"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.AggregateDistinct.cs",
+      "sha256": "5594e5d68bae81dd07b42cecf54c4dc731a64b68b2790355d01b27504c841cf0"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.AggregateExpressions.cs",
+      "sha256": "d9e0df779d4e0b0856fea2b2bb1138093903cdfb0317d78545328dd228624092"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.AggregateScan.cs",
+      "sha256": "292f45f6d6fe11bf89147e47e704f320237615c1dcc5fa11d042e2a6409b5fa3"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.AggregateShortcuts.cs",
+      "sha256": "7b48b2aefdd322a0e0d0292c0b1556f2a504fc04e6177bb56feff60d30918ef0"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Aggregates.cs",
+      "sha256": "2dbf600ea82a8d2be2972f814079e533af953f4c1706b3d7722e4ea4f0b44ebc"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.AsyncOwnership.cs",
+      "sha256": "a0e29858dd445dbee73ef95228316335cbca83f73219e079d0fd8e24794632da"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.AutomaticAccess.cs",
+      "sha256": "eaa563c232f55515d8fd4d7e183b25e9ed7ece71d7be4b078e7ca56ba7b7e0ae"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.BlockSorting.cs",
+      "sha256": "0e9c0d1c426f2f6261ee9041d5ca64c1ffbbaca65ef4262401c15841a6ba5639"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Callbacks.cs",
+      "sha256": "cdefeee092c7dbada13052f751f18b0e4dfc1e26752de13a96b7b20500ff5d02"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.CheckDependencies.cs",
+      "sha256": "5029945cd9fd55d0ad3094ea86e9d2a139d2c9409f45c0376689f550c5fbb2b5"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.CollationValidation.cs",
+      "sha256": "51c569e7fec3a6fac6119fe6f9a0079d376bef937d014c43a3767e6eec9e51bd"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Collations.cs",
+      "sha256": "b5e80d0c85d3edeeec9d206576c8097cab2371b52ec2c0f7a1044e1e1709b14f"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Compounds.cs",
+      "sha256": "b541708c0dc0311b8a4b880da8e0b3ff7e695fdc04961f35e868eb886d7e1b48"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Configuration.cs",
+      "sha256": "1d4d1a4a827225873cda6acb4f5a355b9536e2aec049318edf7e47b8d687af91"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Controls.cs",
+      "sha256": "eef81b2d8e3a21b69ae53fe97f3b999ee0ac06a57d65531566e4c807ca61a49a"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.CoveringAccess.cs",
+      "sha256": "02743a7624c9303a1733b4c254999ecf6960926483e4d0e4a0e3ef2386657174"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Dml.cs",
+      "sha256": "968f6f7eb2df41a87264afa8fc51cc6cb69b005e48548aed3f932df77d1230cb"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.ExistsPlanning.cs",
+      "sha256": "bbe3d72840fcb41ee079d4e5d999582ac124906ff9251e1e28e812498327dc1f"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.ForeignAuthorization.cs",
+      "sha256": "1cb41eb623deecdcdd651ecd9aef223ce6d04c6112d8dde969dbea5b1d806f15"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.ForeignChildren.cs",
+      "sha256": "4be98cd8c69aab75a479f67c4a6f59e79b66c41ccf7f28781f4e94fde1f27cdb"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.ForeignKeys.cs",
+      "sha256": "c17686f16157e6edf836758d57ef19f9772d0aa11ebf1d511dc48bdd016f010a"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.FtsLocale.cs",
+      "sha256": "02c3b3e354c65e4ddfd0dfbcc75f84d52614b7a5aa43028755935892eaf85f53"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Functions.cs",
+      "sha256": "e23b9784f15c1c01d089c32eec303c7eec8954ef11e6a95bd7297958d676dffb"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.GeneratedTransfer.cs",
+      "sha256": "5328ca59fd65376c3d8af740b27decc77486139a15674c21a4b669cf0c716dcf"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.HashAggregation.cs",
+      "sha256": "aa3e19452adc793abe0e67cfeafe52bed90e5d92b6f0e0fab4517bc8e307e1e8"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.HavingPushdown.cs",
+      "sha256": "7d226639a2dc045e6ab6b2fefd746dfef7a7aa6f9f780e736f0fc6378be2c8ae"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.InEarlyOut.cs",
+      "sha256": "24d1689e3753418a513b37fb976815b6ae4793d349ee1e27d18d7c50a949c45f"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.InIndex.cs",
+      "sha256": "8eb8b37a3459207d83d68b605fedfbdcd29038b2080d403e0567aaa19f92be91"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.IndexDependencies.cs",
+      "sha256": "371fc1cadc6bf48037a8bd312beea79e4cd12aaf011096142dc985cc95250d18"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.IndexExpressions.cs",
+      "sha256": "c86b4380afb972bc2c748d1bc793105538cc8151d25f8443ddc29c5e54ad738c"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.InsertInput.cs",
+      "sha256": "403281984d4d50140904a83a483beb48a5d6dee5ada996e298a638d653e7b509"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Introspection.cs",
+      "sha256": "2b11a6ce8a1ce3078c1f201a5c735c67898d548d4b687582c9294017c0918d5b"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.JoinAccessDependencies.cs",
+      "sha256": "3da54cf3aa7c407eba579deb25a067948ae71ecafa7a8437c3b002eba9b1a5d9"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.LiveReads.cs",
+      "sha256": "069ff11db164bbddd50bb8c2221d6e3a58a432e5cd4ff9f764999e605e049835"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Maintenance.cs",
+      "sha256": "0c6557c57a4d9b1811321b10da6d2f86fe5534e050eb96c54f190de7baadfaac"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.MaintenanceResults.cs",
+      "sha256": "baab538a8854669996f7111ff156657a225bf9c8c3553e986bf266620840ece2"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.NullConstraints.cs",
+      "sha256": "2a31d12ef2e023ea5788e9e6fca5ac6273b1efe58ea14a853067f0b6f1141862"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.NullIndexOrder.cs",
+      "sha256": "51c5ba9268385468994c5e58a23cd8ac41ee74fa97c4996e5fa70307091159fc"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.OptimizerTesting.cs",
+      "sha256": "0e0d87bf44ea52ee6e636c2fa8dff6387e81af5855c498fe01c337c496c44e95"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Percentiles.cs",
+      "sha256": "8afe198e2ec7edae6065109bab86be0036c3afaa598670f524742f74194ad98f"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Planner.cs",
+      "sha256": "b8712f62490e2fedfca0e838cb54fc24f2977bd60bb1d1a7969d513dde930b5e"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.PointAccess.cs",
+      "sha256": "2656c4ae3652565eb6ad419fb29fd1c82a13c2173c594ea87f144db3e36bb6a8"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Pragma.cs",
+      "sha256": "2bfde1916de5ba62544c3726a2e32041b62531b3773360f2d41de87f79057d28"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.PragmaRuntime.cs",
+      "sha256": "61dee0c4c3e2951455d717a6f1e395dcbb28377e255c57715e03e927e9457354"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.PredicateOrder.cs",
+      "sha256": "09033ad89db5b68c6f31bef8a1a54261059d3bbd47041e732d5de0b3ff278088"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.PreparedUpdate.cs",
+      "sha256": "ce47540d2d068847aa9981a00a2c947df202488abacf27280dcf14006219d25c"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Query.cs",
+      "sha256": "b8d9b5eb68f127b1f9dec7f4cdc96e22159bc83dd90010bcd107883826e9fd62"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryAccessFrame.cs",
+      "sha256": "f04e41448ff15f595a1a550fc54bafcf8ead0a5fc1d67c5fd04f0de49295f414"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryChildren.cs",
+      "sha256": "f38c7bd5331f8929cacc27bb60799e2ef9ed2ca2afb477edab57b8847336420a"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryColumns.cs",
+      "sha256": "126565f306db20883c6809878159031306436b80b3c3ce56ae8c6e10c08f4d5d"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryOrder.cs",
+      "sha256": "5ed86a36e34a30211bed837fb8e979a22ad220d6389945cee53185aaf6c3a769"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryPipeline.cs",
+      "sha256": "6d17e7f61cbb42e022ff34c1e30c042dbba7f23b5b4d7cbe570c53f1b9b8f6c1"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryPreparation.cs",
+      "sha256": "de669fef51035a28a01606e403edf6fb2db44204f1d70eafb8e611fea76f259d"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryProperties.cs",
+      "sha256": "58ffcc3f532e1ed1a090fe3dad8cf3811541e473bd66757d9e81f95eb5d8333a"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryResiduals.cs",
+      "sha256": "9b33177bf5f605576bae895218b7e92603c8e7a15a409c88904a23497ce29465"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QueryRewrites.cs",
+      "sha256": "b625090ec63c8f21808bf2fd07c93cd3a19948f07e5a2cb5b4fc1ba037164aa8"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.QuerySelectivity.cs",
+      "sha256": "d6c1acfd6fb4bdcd5a98efa50213b722315f4983d90f8792e72ad652ddda1c2c"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Schema.cs",
+      "sha256": "3c541c22bc562d6fc4f4e4b582e6961f3843bef8f7bea89dc3992ef277a5aee6"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.SchemaAuthorization.cs",
+      "sha256": "295fd3c30dbbd64addc4b87de990994f0bb518e667c4a4c94183adad91877d24"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.SchemaRename.cs",
+      "sha256": "8d22dc0f541f19ba0b3df0c62e7659eb9b3a303dd38266603a2ac20840c8aa0c"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.SortedSetAccess.cs",
+      "sha256": "eb4a2d587aac8f24f99356be17ad7b64b96ef57ffb072fb4e022b799cac1be50"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.SqlSourceCache.cs",
+      "sha256": "f464cac2d4da52200fd9d99330690e121722dcd749a6e06c1fb38a2f2d0a23d8"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.StaleIndexes.cs",
+      "sha256": "360fd80f5c242d7ee8ab87060397779d48bf3545d16d6f1d459ed57df65bf423"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.StarQueries.cs",
+      "sha256": "26293e501744c3ea502a64d2f2b273a358d1a49d8ddf6fd01a526adbfdad7295"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Statistics.cs",
+      "sha256": "7c34fa6afc8577f2d82819fe5ed44a90db312e14222aef48ebd3066efeb78679"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Storage.cs",
+      "sha256": "dfa36b6ee9f3083aa9e67d35bae1f968b2b87a79760a6d8f662e8416fe1727c7"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.TemporaryTriggers.cs",
+      "sha256": "f4726ac1049526a75e979c2feee41dbd7e1f7972fbbe00982a362a668a233319"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Transactions.cs",
+      "sha256": "c89c33f29fae87cadfca1e099d1a94bca35cd41ce9fd87d762fb9a7df60a65b4"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.UnionPushdown.cs",
+      "sha256": "04847675da32ababda78ea6e2ad375b064ed2f5a9d6018e698b2b2c5d7e62d34"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.UnusedJoins.cs",
+      "sha256": "f13a387ff39c184e09f4757dc25cf1b1f4d5ecd9806015ab20b4d8fc218babaf"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.VectorAccess.cs",
+      "sha256": "fb3307a7d9e081c0823bfe8a37c08aea776c0955c805ec03b2d8ed677b08a825"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.VectorRanges.cs",
+      "sha256": "6eaa5994379a5529d8cb3c6a025f6a09d155fea552fd064c200445e03c657371"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.ViewExpansion.cs",
+      "sha256": "d9bbfb4e2b1e5750fe6f746fbb84f7c976a9de29266cffbbf6376cb854e56e53"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.VirtualCursorFrame.cs",
+      "sha256": "47ed8ccbbfa10b5b00a5bde097e981e8c74b782e23dedd4b277888e19f59655c"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.VirtualPlanner.cs",
+      "sha256": "1cc58f825f9a5746715397238a9557d78753d2c90b2f912a87d7b4e5e6e06bee"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.VirtualRowValues.cs",
+      "sha256": "77623de3e4e460a376957ec2a6343cd9e8405585c8b44429b67bffbc91d5fd10"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.VirtualTables.cs",
+      "sha256": "a9b4b3473cd88558f95b5e5ed6721e097b11a727a4907a7021050bba801a06c9"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.Window.cs",
+      "sha256": "cd153e266176643830cb454a01cade88e8ef1ad99b736f90c3f1253245d80449"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.WindowAggregateValidation.cs",
+      "sha256": "d1241592ce744ba1d0190686461b9ac7858487c7d4c53c0a01c55aa0dd66c1db"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.WindowOrdering.cs",
+      "sha256": "af3a6ea7a131aa5a038d2da60ad4140c81bcaf8cc6170f2d9072a9a4ce79b21e"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.WindowPushdown.cs",
+      "sha256": "d63bd4b37e2343152e15b48b8e15db5315b05d14a7c2e2a36e7d6d88ea25c61a"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.WindowStorage.cs",
+      "sha256": "c4c167a61ec06e2c714ccebced95410d5f0ca5136ba618519b5110abdca93f99"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.WindowStreaming.cs",
+      "sha256": "af486682d436a1ab47d31877f2d027c7663eb8c108263b3764345765147a22ac"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.WindowUpdate.cs",
+      "sha256": "3e0c1585e64bccdc3b0220e5b886875bf565bb83545e656f661aff5d3d1c66c4"
+    },
+    {
+      "path": "src/PumaDB/Api/Database.cs",
+      "sha256": "4e1bbb783ca2f3335b5b5f29e79e3104b882f5f92ba14bd9b564744397bb4dc8"
+    },
+    {
+      "path": "src/PumaDB/Api/DatabaseOptions.cs",
+      "sha256": "1060dab4e96910ca948cf2373c627a9ec808e066253a20b69a88a43fbeed630f"
+    },
+    {
+      "path": "src/PumaDB/Api/EngineInfo.cs",
+      "sha256": "cf887d08159b8e9f391c90f97b44df6fb6e51cc968d958af19cefd0009de02ba"
+    },
+    {
+      "path": "src/PumaDB/Api/FtsFunctions.cs",
+      "sha256": "ed94632f4d0dcb08d7921b0370c6275663db3a1b3245bf394ecb8f7cd6d435ce"
+    },
+    {
+      "path": "src/PumaDB/Api/FtsTokenizers.cs",
+      "sha256": "a4692ddb5ca206d899eafe3a8f37085bf92ef71f6ad36a14f15a4795a605d0e8"
+    },
+    {
+      "path": "src/PumaDB/Api/Functions.cs",
+      "sha256": "87943df6fed18999377c82a919513b1fa07f78e83043bd1d169a82e73b157869"
+    },
+    {
+      "path": "src/PumaDB/Api/ManagedAggregate.cs",
+      "sha256": "9201c53ce089e08155b3b6170469640152911db6e4f3fdc0a8c8424c31d52edf"
+    },
+    {
+      "path": "src/PumaDB/Api/RtreeCallbacks.cs",
+      "sha256": "cb2e6477dce4a7923df3cb4087b41104163b89ede4bee1039ca3b9df8b84221e"
+    },
+    {
+      "path": "src/PumaDB/Api/SqliteFilename.cs",
+      "sha256": "8a023df6dfaa7fd0ceaf6b5029911956c100a9abae499ca31ba223ad45955656"
+    },
+    {
+      "path": "src/PumaDB/Api/SqliteUtilities.cs",
+      "sha256": "4623547ead0f30a3eb63ef046511cc5fe2a8366114b0ca8ce67bf56a53954f81"
+    },
+    {
+      "path": "src/PumaDB/Api/Statement.Shadow.cs",
+      "sha256": "f1ff7ba6b84f6e71208a3c511f2f925c9f2131bed17fc273cafe6a11b1165d40"
+    },
+    {
+      "path": "src/PumaDB/Api/Statement.cs",
+      "sha256": "27adf6a4ec6534a7f5437228e00895a733bf35c1bd5e1d5dbe172359dcfc08c8"
+    },
+    {
+      "path": "src/PumaDB/Api/StatementDiagnostics.cs",
+      "sha256": "2b9c0d4487c13b19beadc68684af95b899659c5e1c4c11fb29b8f1a794f7d268"
+    },
+    {
+      "path": "src/PumaDB/Api/VirtualTables.cs",
+      "sha256": "8e44b0751e59f0b407af48c2f54667c9a1f8817bb90eb4dca9485c88bf3f3632"
+    },
+    {
+      "path": "src/PumaDB/Configuration/ScopePolicy.cs",
+      "sha256": "484ca5ab3c36c2fbb89f91f714f3186687104297c157f6a7d3578c1bfd253fe1"
+    },
+    {
+      "path": "src/PumaDB/Core/BinaryCodec.cs",
+      "sha256": "ee6445fe00d6b7320cfe0f182429912ae71a26d913b5adaeb55f68a4155638e9"
+    },
+    {
+      "path": "src/PumaDB/Core/EngineException.cs",
+      "sha256": "fcd3e4cc44b44201fd23175b7b784f7fb897b545edf0e283a8f703f82509848c"
+    },
+    {
+      "path": "src/PumaDB/Core/EngineLimits.cs",
+      "sha256": "880cd81aaac648421f257e38393e7a37fa7bed50a692fc43771141dc14a32613"
+    },
+    {
+      "path": "src/PumaDB/Core/PreparationDiagnostics.cs",
+      "sha256": "3efa3200a0f2f4d6d5b26227b3fd15e69677834bd4d9725be1dfd0d9b7146d88"
+    },
+    {
+      "path": "src/PumaDB/Core/RecordCodec.Index.cs",
+      "sha256": "1ce8ec1a91e15257dffc858f2ef3ebf6a371cfe09abc7d707a676e58debc6d83"
+    },
+    {
+      "path": "src/PumaDB/Core/RecordCodec.cs",
+      "sha256": "67da78e7b26d2da2bd7e444d74c8eb76b0caecf3475f82eec1eda7e185b100b6"
+    },
+    {
+      "path": "src/PumaDB/Core/ResultCode.cs",
+      "sha256": "a8688f736c479992e1061a27abbacec8f4038ee6ca0e62d27ca5e753c5f190bd"
+    },
+    {
+      "path": "src/PumaDB/Core/SmallReferenceSet.cs",
+      "sha256": "f57cb43a998b2b440a6c4f11625f822ee1e2be4e5ba264fc28ed168d033cc461"
+    },
+    {
+      "path": "src/PumaDB/Core/SqliteVarint.cs",
+      "sha256": "db689ff01898dc6127a388303de25363721856dc8c74690e3bf5c8e04d1a2d92"
+    },
+    {
+      "path": "src/PumaDB/Core/WorkDiagnostics.cs",
+      "sha256": "3039386de13b773f0d3a4b4775bde1bbc1ea6c6fae3cc1732f93b445e7275d62"
+    },
+    {
+      "path": "src/PumaDB/Extensions/BuiltinFtsTokenizer.cs",
+      "sha256": "459ec2550e6776c54fe275d29292ccce63ec3618622c5a353e0143c2f66673fa"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts4Compaction.cs",
+      "sha256": "0d689e46313a050e718555199062086ea61af34ba8528cd2fa63c5cecdd5df85"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts4Deferred.cs",
+      "sha256": "7dd053a3e97356bde05752471ec4102caf32f5990852e924a7f711d889959efa"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts4IncrementalMerge.cs",
+      "sha256": "c2db5b5465cd191cb5e7f85af8c6fff5c86769297c90a9069a33129fa55f355a"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts4InteriorWriter.cs",
+      "sha256": "c40bc21e19b06b0cea75b1443d4bc65e29236ab92df6266da65082550129a632"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts4QueryCache.cs",
+      "sha256": "94c388316cace539cde3583b1fd9ee80f0a4d20f9308e40b304d9ad0099eaf90"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts4StreamingMerge.cs",
+      "sha256": "580b64bcbc49ccbc6a7352d3df3c6380094353bb601802f6c25e3a399fbed1ed"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Auxiliary.cs",
+      "sha256": "936ca3f1fbc5482f147cd9595f6584cb5b7ec1d66afbb3247b744809dc8eba34"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5DoclistWriter.cs",
+      "sha256": "c5d2c9f13b3985edf27c35ec6d6eb0af0ead88c20754d32ad080d60766ab6417"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5ExternalDelete.cs",
+      "sha256": "869e3482697bf699a8163e5e6ecc816bc2badaaa4ee3d2849bb66877ff99971c"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Index.cs",
+      "sha256": "326bc366870b428af4ec396cd019efd3d4f78ed641d4ce8fb942689e086c545d"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5IndexIntegrity.cs",
+      "sha256": "308a3409f2a754f53a26a9bb9b722ad8c34284e1bc38b6067eb2c86eb81a8b72"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Merge.cs",
+      "sha256": "45345105b42410639f99b2c99cc8fc770f43ea4528cb197832f4e023bd6a973a"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5PackedPosting.cs",
+      "sha256": "bce9f9d2c7279b00d97c6f1671088c511d4aeb871dcb5ecbd43a2ec10452444a"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Positions.cs",
+      "sha256": "31c1316e278891c8e2f9051a9182fa27df6074bd2462ae3124c99933ef41bba3"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5PostingStream.cs",
+      "sha256": "71f027aba40ee7bdf756b35200121bf9e684f51ea9beb8d240ade78ccc34de4c"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5QueryCache.cs",
+      "sha256": "e8680db3931c1040a62e5362854da40a4f7ce2118d09e77edc0708e9bfdf6cf2"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5ReadSource.cs",
+      "sha256": "690afdf69dc13194f39263a621840b08a8b3d5e79e2576605d65f7e2ad1a876d"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Reader.cs",
+      "sha256": "dd8980c60ad70fda2472fabef96e5fff2deb0a669112b6849336856fc4b006f1"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5SecureDelete.cs",
+      "sha256": "b6bc52304af940433d78a1f1ba088bafeabac9d18c896394f267e8dbaf3a514a"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5SegmentCursor.cs",
+      "sha256": "e93cc07c394bf21552b240cab7edb23d37f066f7d237b1ab7c18e31870bbf617"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5SegmentSeek.cs",
+      "sha256": "029f69130b36da61967e4515ea1294c0a4f9eede3bb578b968bbfb3ee0f4d37e"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Storage.cs",
+      "sha256": "db2716b9b53c111d787b4968653d64b88279917fbfadd494b4f78a2708280e26"
+    },
+    {
+      "path": "src/PumaDB/Extensions/Fts5Tombstones.cs",
+      "sha256": "33a24ac9f7fd6f545a2107fc53bc4e9dff29795903c111e7d89c435f16f97ee9"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsAuxiliary.cs",
+      "sha256": "da8fb8c335bf7c51ababc9f3b5f9d9f5d41e730173407413ed35dbe8b1ade060"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsConfig.cs",
+      "sha256": "e0a5e68e795bddc53968ae29a433e6e82fcbce1e2536459d8c7a636255722639"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsIndex.cs",
+      "sha256": "bcf05e92ec643f014c5088d55f80f36a6cc77bacc5dfc4c216b7702fc164d1a7"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsIntegrity.cs",
+      "sha256": "68ab6bf25513864648f1301a8b196a4d01916b7f74f5814ee8c9426e81459292"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsModule.cs",
+      "sha256": "989bec3e05aa6ccd3396a7dc59ce2ff098b3ade287a9956f299f6e43444523ea"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsPattern.cs",
+      "sha256": "ef1ec8fff7a3644a707aafbe4703db5c75f41ab7e4da14d0a7ed5b0168ba6613"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsPendingUndo.cs",
+      "sha256": "571a5aa13433fe4d4d3f9874ee352485ae317316dd80085d4d72f73d5956dc83"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsQuery.BasicLex.cs",
+      "sha256": "6ea29f7281b54c8f0c071391e79c5b7e1046330299f1a59328af4984a990e366"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsQuery.Streaming.cs",
+      "sha256": "519de99992974ca7f8162efd518d5087ca23bce0eba952f3c60e1fb5ebf3965e"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsQuery.Testing.cs",
+      "sha256": "e2e0516802774215e3824f48c38b014fe14a3c25f54fb6ddf397a95321ec35e9"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsQuery.cs",
+      "sha256": "10877bb2c1dd81164c460053c45277f7eca58988d2020a301c95e3c7189aef91"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsShadowSql.cs",
+      "sha256": "7fc512f6c274c5f21fcf08e3953041dc7b6e1d74586f76aa136e8a823c1714f4"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsUnicode.Generated.cs",
+      "sha256": "bfa4d14fa62faf352ddc8174d1cd46b0b6b28174682948e7e52cfc6bc85c723c"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsUnicode.cs",
+      "sha256": "b355188c31a9acc7bfa2d61fe2ea86d722fcdcf6fec049c7031356d5ba3c6012"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsUtilityModules.cs",
+      "sha256": "4df882f8b984e1221a004fb9295779bb8f58bedf4f3c2948a341a38cc61ac0d0"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsVocabModule.cs",
+      "sha256": "ef51959873920309a3e32997431cba5b099dccd6d1145953f35ab4f72980b416"
+    },
+    {
+      "path": "src/PumaDB/Extensions/FtsWriteView.cs",
+      "sha256": "cd98d2b023097da1bdb713efecbb7731f7a78d320e1e0ef6952ddbf3209b0db9"
+    },
+    {
+      "path": "src/PumaDB/Extensions/PorterStemmer.cs",
+      "sha256": "03e37cf6b474dc8aa9ff678889535f61116554dfb57cf9b35e470f838694df06"
+    },
+    {
+      "path": "src/PumaDB/Extensions/RtreeCursor.cs",
+      "sha256": "8a8fac628eb0efef305a67856ec28129723bc89f28516b4eea0d7ec731a087dd"
+    },
+    {
+      "path": "src/PumaDB/Extensions/RtreeFunctions.cs",
+      "sha256": "753818df0af42a855a9efe2cb99b100f997e7337406433e338236dc127ba8bb6"
+    },
+    {
+      "path": "src/PumaDB/Extensions/RtreeIntegrity.cs",
+      "sha256": "b4c16c7bcdfac02764f885793ae82be43fece65dbd541131efc2274bfb52ccd8"
+    },
+    {
+      "path": "src/PumaDB/Extensions/RtreeModule.cs",
+      "sha256": "42597c1561a8aeeebac8edf2fa54a9bff3660da007542df03c1944031854eb32"
+    },
+    {
+      "path": "src/PumaDB/Extensions/RtreeReadNodes.cs",
+      "sha256": "f67ac55fa5762dcd787e58576d6668fed66c2e003f1b955ed9aeade4240ca817"
+    },
+    {
+      "path": "src/PumaDB/Extensions/RtreeShadowSql.cs",
+      "sha256": "db8693c0de9567adefb6af59ff5845d33e1799884d060df6b407c611c15809c9"
+    },
+    {
+      "path": "src/PumaDB/Extensions/ShadowStore.cs",
+      "sha256": "d680ca5e7777e6304add28df274b253f0d0b555c8ccf8ba68d6228a78e98185f"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonAggregate.cs",
+      "sha256": "84c0da932b5d478e49882218615b15eaefb0c5f26796ed5ff35b22050cd426f9"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonBinary.Editor.cs",
+      "sha256": "4a83f99ddc684715cfbe8fe3389ed967c3d98971fbf302b8df44aa6ee001f199"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonBinary.Paths.cs",
+      "sha256": "726c843fee3e9fd50837f328ff9ee31dac7d45dac0850af70f9cbdf5d9823049"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonBinary.Values.cs",
+      "sha256": "cce672cbdcf023fc84e90a5beac6d06ba9d62c27f49fa3adf3c4c851c7379232"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonBinary.cs",
+      "sha256": "7e35af7e80290194e98608074d29948df345de5f6d7bb3a5f7c7d19c35885a75"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonFunctions.cs",
+      "sha256": "82f6907fe935d933d5afcec99134ec4f55d501e824ac930fc3943ee1a88779bb"
+    },
+    {
+      "path": "src/PumaDB/Json/JsonTableModule.cs",
+      "sha256": "25cd775e4a6999864c596087214e0dcdc7e470bc480d0e6e0eaaa8775cdd3ae2"
+    },
+    {
+      "path": "src/PumaDB/Maintenance/DatabaseImage.cs",
+      "sha256": "9be3d5c0f680dbf3bf16dd6691c58117ec74de48703545de0440dde6e6e9acae"
+    },
+    {
+      "path": "src/PumaDB/Memory/BufferLease.cs",
+      "sha256": "6c5823f04d1f01ba7dbd5d7b68de1f4d23dc8a077f76963cb325cc2682dd8a88"
+    },
+    {
+      "path": "src/PumaDB/Memory/ManagedBufferLimits.cs",
+      "sha256": "6b04b435d4d965083954bb9514ff7f7c2d05dd6f51d5ac74cc450e95bb3b7c00"
+    },
+    {
+      "path": "src/PumaDB/Memory/ResourceBudget.cs",
+      "sha256": "dc6afc30974f20b1a913db8157ee25a37b9b7ce766c8c5596aeb8983f560b2c6"
+    },
+    {
+      "path": "src/PumaDB/Memory/ScratchArena.cs",
+      "sha256": "b392c656dd9b62fee6b4150a878a1f78c5b33dd136d8737533dd49cd8ba508f0"
+    },
+    {
+      "path": "src/PumaDB/Platform/IVfs.cs",
+      "sha256": "ed6aa43a329fc00f80e9eda22867dd33ffce7cd4c7eae86316e07dfbb6b10668"
+    },
+    {
+      "path": "src/PumaDB/Platform/LinuxNative.cs",
+      "sha256": "f1e0b668295e41ddb639afc58bee2350c0eece0b911c673016138b675a9e146d"
+    },
+    {
+      "path": "src/PumaDB/Platform/LinuxVfs.cs",
+      "sha256": "0e7300becdd3105880cf82c47578415ffa24db0315546ddf07dd79c8d687b0e2"
+    },
+    {
+      "path": "src/PumaDB/Platform/MacOsNative.cs",
+      "sha256": "98769619199c0d4b42dd1dcf0b64a229cd7296164723ed7653848ac7c029d843"
+    },
+    {
+      "path": "src/PumaDB/Platform/MacOsVfs.cs",
+      "sha256": "f3cd2d2cbbb92c34fafd956a1f70c68008a971b7991dc8780a2b1080b45304fe"
+    },
+    {
+      "path": "src/PumaDB/Platform/MemoryVfs.cs",
+      "sha256": "8fd786e4a5754e65dd9a1cb5a13d5bde16c17913e0b6128655fbb3c6f27e1e0b"
+    },
+    {
+      "path": "src/PumaDB/Platform/Native/pumadb_vfs.c",
+      "sha256": "107889bfdae530cea43f9bbf9379e49f8d04ac1e716583275aadada0650abe63"
+    },
+    {
+      "path": "src/PumaDB/Platform/Native/pumadb_vfs_linux.c",
+      "sha256": "a0b0219f466fe3298e370727601f72d3c9928e68906c0c43cfc3afd7d8f2f12b"
+    },
+    {
+      "path": "src/PumaDB/Platform/PlatformVfs.cs",
+      "sha256": "aa98cf05e716318696dc4ceb3dcf66108db262ce2b4f7bd33cfc7c8f5a12fcd8"
+    },
+    {
+      "path": "src/PumaDB/Platform/UnixNoFollow.cs",
+      "sha256": "1e63fb5e3334784c4e93b72ad46516d727573837aadbaef784d021be215acc64"
+    },
+    {
+      "path": "src/PumaDB/Platform/WindowsNative.cs",
+      "sha256": "387872331f0e63646fdf7ecdf291a67290a878cf5c02c7429147972989073ace"
+    },
+    {
+      "path": "src/PumaDB/Platform/WindowsVfs.cs",
+      "sha256": "47c67af3504165e225a9b808bbe8fd7258b06fb4f9021b58200fab72a42698dd"
+    },
+    {
+      "path": "src/PumaDB/PumaDB.csproj",
+      "sha256": "ba6b79dd0f2f67a10edff146b6bca0f540071bfead143d455f39a1f8558547b2"
+    },
+    {
+      "path": "src/PumaDB/Schema/RowConstraints.cs",
+      "sha256": "cef8a82feb5de548752feb4e2b8ab401c59c3b7ca08f1aa6983ec73acffad45f"
+    },
+    {
+      "path": "src/PumaDB/Schema/SchemaCatalog.cs",
+      "sha256": "37c3eb6334947e2b9ac49cd7ec29dced1c656dee616d2a099aecce27591f240a"
+    },
+    {
+      "path": "src/PumaDB/Schema/SchemaModels.cs",
+      "sha256": "dd7d16e0c8a5fe87886f7af9ac5f11b23f0fa56b881141b18041365ad992e032"
+    },
+    {
+      "path": "src/PumaDB/Schema/SchemaParser.cs",
+      "sha256": "cd1d4533b21ea090d778f38d142c92949e110b48d87d77648f648350ed973d1d"
+    },
+    {
+      "path": "src/PumaDB/Schema/VirtualTableDefinition.cs",
+      "sha256": "c59e76b86752ab1289f2e8770396178dd23e049eaa91808f1f2acd437f7bf1a8"
+    },
+    {
+      "path": "src/PumaDB/Sql/ExpressionParser.cs",
+      "sha256": "e37815937cc209f95c7d75d3fe9a58027dd7afe0b66a3a43558b638d5ad29d92"
+    },
+    {
+      "path": "src/PumaDB/Sql/PragmaTableModule.cs",
+      "sha256": "6868ee926fed871be206698f872096c2f305bce164858647bae849cd1a3a701a"
+    },
+    {
+      "path": "src/PumaDB/Sql/RuntimeCatalog.Generated.cs",
+      "sha256": "03cc309b9929ed718c335396c6871f12142b17e696127c807d06a541564bead0"
+    },
+    {
+      "path": "src/PumaDB/Sql/RuntimeCatalog.cs",
+      "sha256": "a2111be7d01d2ce35f39c6ca905e8a8efc87c4d01ab683152b09c5b130fc8fcd"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlCompleteness.cs",
+      "sha256": "46107eb8e11f00a706e73d8b5053b79f797a2cdfc32e43130547231c829de709"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlExpression.cs",
+      "sha256": "c12b654a8fa98cf8e6eff939050f4a6b8823504d799639efe696f44c45bcefd8"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlFunctionCatalog.Generated.cs",
+      "sha256": "3ee12324595daa2c36b4db0be916e8dc5b21e0359169233a195b532cc3f6332b"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlGrammar.Generated.cs",
+      "sha256": "ea1044addc9d304d90177cf8f38e2dd0ad24866a7ce547e7dfc1ac505dab7807"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlNameScope.cs",
+      "sha256": "8a18f73d9ed1635de54f7c228cdfc9c2e16b3a1188b99e8df5324d4ab28d0f6e"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlParameterMap.cs",
+      "sha256": "399464af5ad526e49a5bb5f1edfe537cf0a5835e8add5fd4880e423e3aeff6ec"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlParser.cs",
+      "sha256": "1a05957f7ada0b94ce77d8f00dc3129059ad85192e5679d45d1fbf4b174c1666"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlSyntax.cs",
+      "sha256": "2e3f7cf03e03ecd4cde165aa36a96ee7cbeff56902725d19880c24ea1a211ce8"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlTokenizer.cs",
+      "sha256": "6c240e480170cbc8ff8ea2ff30f1342b3108b1dc6783aedf9bf01830ff725d87"
+    },
+    {
+      "path": "src/PumaDB/Sql/SqlUtf8.cs",
+      "sha256": "f05cd804879bb2160f73dd79b30c0be8382b4ca55635b67ac9678cb4673a0ac5"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeBalance.cs",
+      "sha256": "709c638e0df606f36d6392f136e5cb0f4bc1b93e8085c60ad188c01c2ddd1456"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeBulkTransfer.cs",
+      "sha256": "2dbf372cd238dbf0469842ee02e0c72caf6a2e80b5d7db6f03984f8902f7483d"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeCount.cs",
+      "sha256": "12a051eba51f30c038c542885752ae78f9e58ddb3397219735c16b4872a46cda"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeCursor.cs",
+      "sha256": "d5db3c25eb8acec54f0867b9a2fd13c4fa5111d5f066c6601ae5ce737b3fd8d0"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeDatabase.cs",
+      "sha256": "896664d66e59c01749969f72de90865d6cd3cf281cd189a8052c3f7f68224ee3"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexAppend.cs",
+      "sha256": "47ee6f0842f96013f5306677187d7be43a056dab710b70d5493053c56901f8c1"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexBalance.cs",
+      "sha256": "e105fd4b537509c1bcdf528da760143f6ccc584bb5b8e99c0a94c7f50477d95d"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexDelete.cs",
+      "sha256": "2d6787aefb769cc7ad5221f39a1d4940628b0dde5ca43e17e66cf5289fd0c112"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexDeletePosition.cs",
+      "sha256": "384a824b391663d72882338555a2e1d49b16ea02ef46be1e8d3e2d9e0006dfe8"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexInteriorDelete.cs",
+      "sha256": "2ea05395283339615a0e07a5cabfa0250fcc8feaad3be8d0c4ed549404b01a1e"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexLeafBalance.cs",
+      "sha256": "d3ec3bc94ae40ed35376bf5d62d3c41ace569940a0cb1d8e32e546060f5b3f42"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexLeafMerge.cs",
+      "sha256": "42b035cf804b093d37d4c7a88d580509e7f0181346d1b9d2c63dfceaa986e7dc"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexLocalInsert.cs",
+      "sha256": "a64afea08efd930f941da6df1bd605973fd6dfc4d57b49a63a20eac6267ccac8"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexPosition.cs",
+      "sha256": "8a03ede6583e1c4197a97198a8d747f27cfe2c8830d7b8b3ef3373bdb66ca030"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexReadCursor.cs",
+      "sha256": "ec140caa4a2e88b0ee5f9fa84e87d3c2551396a61348afc1ded747a84d7b0a6b"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexReplace.cs",
+      "sha256": "1cea1f60ae5844e238fe6c7cb940500645e54787bd70a576ed5fc2c15ba4b722"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeIndexTransfer.cs",
+      "sha256": "3f97914fad150fc0a4eade02166b14f4976c165d0c9da0fc86562f23ea2d9e79"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeLocalInsert.cs",
+      "sha256": "814ae04e7a971df75c0ca080d7e0d3e7e02dcb5b3b7744d41772e2ec1b74dadf"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeLocalMutation.cs",
+      "sha256": "894ec0705c4730102b97a123f2cec722b36acb5dfc78ebf94ba071017a8e9c5d"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeLocalResize.cs",
+      "sha256": "51c708d92cb4cf6d1c39d2c77b0c690d49dc69f0e0f15070ffeed6584a1c7e57"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeMutation.cs",
+      "sha256": "21941511477f96ec67051560e7babf05f34c23086fe7a98c157b086b9c453291"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreePayload.cs",
+      "sha256": "2fc602d4e31ad4dbc70cf9198af87d52bc7224a4ac20c3b0900b5001fad80d86"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeQuickAppend.cs",
+      "sha256": "c90be1225f31a7175c2f2a596c3f312f81d90a4742e169421fbf35426ad756c3"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeReadCursor.cs",
+      "sha256": "58ff17c4b68879a6f8b7c75c0d6886ac8c6eb1d0373f7a916653736f7e862088"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeReadValidation.cs",
+      "sha256": "6049230766ba6d8f7ee049b27c2f88f1a687e7f94b692e148249ef4f1ed63a04"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeRecordComparer.cs",
+      "sha256": "4a26f788ee6e8e451e71c0d1f07e76918be5547aa0fa01d75805dd71fba390cb"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTableAppend.cs",
+      "sha256": "38c0e642fd055071581cce8910840de30d24c8b20246a2696df4ffc727194f9a"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTableDelete.cs",
+      "sha256": "ab2eaee9ba3942f73c334a0521ddb29fdc8a09161d2b77d94adffe3056b41046"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTableOverwrite.cs",
+      "sha256": "c7d00d3781196c5e00a75320f5cda8039b1ef9dac81e6f087df18bd8c034009a"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTablePosition.cs",
+      "sha256": "2d64117ed40e5880414565d956f5fbd0083a66928c8a370c5d97819915da6608"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTableReplace.cs",
+      "sha256": "ee238b6fa2ca82a19e3538edef10ae9ca299d8ca1939413a6307a50a7bcb60d4"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTableResizePatch.cs",
+      "sha256": "cc34df34e0a0b1def4dc44d9d6fb381927071bb507c68b5a5a42de13aea2ef1f"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTableSetCursor.cs",
+      "sha256": "37a68ece737acb80c772b27c4d9108b7db9e30b8ef658e1f19f45b1598302898"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeTransfer.cs",
+      "sha256": "24512e99c134d17e879cfde7bb017126a43637f7d1746c075c6b6fc8712abef3"
+    },
+    {
+      "path": "src/PumaDB/Storage/BtreeVacuum.cs",
+      "sha256": "37339510ba8cb9db3d52d51828a1a27bc8f75f60debf492e8a3dd007e31c0c38"
+    },
+    {
+      "path": "src/PumaDB/Storage/EphemeralKeySet.cs",
+      "sha256": "ec5d5ecb9bb73e513599aecb849df2398a514044a93a0056064b27bd9347c916"
+    },
+    {
+      "path": "src/PumaDB/Storage/EphemeralLookup.cs",
+      "sha256": "2e4be59d86aed25e6473f63058238d66601db8e41bd9d6040af5051a60c35791"
+    },
+    {
+      "path": "src/PumaDB/Storage/EphemeralQueue.cs",
+      "sha256": "21d2c9e157ea3d69cf2308c7bc9c0f3745076fb158f96a51b17e1aa9c9a05f9b"
+    },
+    {
+      "path": "src/PumaDB/Storage/EphemeralRowStore.cs",
+      "sha256": "8920de4afd91613d69b82611aace0f7e211925cfeb659454593c7ff4baaab6b8"
+    },
+    {
+      "path": "src/PumaDB/Storage/EphemeralRowidSet.cs",
+      "sha256": "d639e820d7a3c2a37dbae5c8a4dad6dbc200031d70f57bb7e46393bc510ff186"
+    },
+    {
+      "path": "src/PumaDB/Storage/PageCache.cs",
+      "sha256": "386ad8a6faa9d0c4d5409bf0626ca8e80a1015789b123ab70cc60e861fbc192a"
+    },
+    {
+      "path": "src/PumaDB/Storage/PagePager.cs",
+      "sha256": "520b83180829d6017ddee011ace5066e14c3acc13df98ca306a9dc81efad069b"
+    },
+    {
+      "path": "src/PumaDB/Storage/PagePatch.cs",
+      "sha256": "f78e2292be6188f8567eec433353dafcd723a5eabc76968f9c24682ac4b3f96b"
+    },
+    {
+      "path": "src/PumaDB/Storage/PagerOptions.cs",
+      "sha256": "2df836fbdb4e4ff0c4ec0d49b2cae606ad5f36cfb8fd5ed673515ef448de4a66"
+    },
+    {
+      "path": "src/PumaDB/Storage/QueryMemory.cs",
+      "sha256": "36776359e8c9b78b7d527ac46f95c81f84ad263751d605ccef56f92018621e72"
+    },
+    {
+      "path": "src/PumaDB/Storage/RecordSorter.cs",
+      "sha256": "81d6492dd28c652f0828692fe57905accc13266a086639045993c5c8709e3300"
+    },
+    {
+      "path": "src/PumaDB/Storage/SpillableList.cs",
+      "sha256": "de8f6288fc8b713cd41593ed7b2d6926b7bf4e2dbc13cd121db758209fb7a9a0"
+    },
+    {
+      "path": "src/PumaDB/Storage/UndoStore.Spill.cs",
+      "sha256": "457a527dfb123fae88b5165d164b6ec765153c26a5177e825181f361dbf85efe"
+    },
+    {
+      "path": "src/PumaDB/Storage/UndoStore.cs",
+      "sha256": "6bcd3cf6c8837023c577681426ea0c461107481936f33aa0f2bc8370e226f2f2"
+    },
+    {
+      "path": "src/PumaDB/Storage/WalFormat.cs",
+      "sha256": "d6ba2d36a76b77dbeef83eb9bb8b29e9236006ea8a28aa1923b4e2f89a392b67"
+    },
+    {
+      "path": "src/PumaDB/Storage/WalIndex.cs",
+      "sha256": "66e3e90298c78fef3225773abf01e42e9c36497d01326a2e69a10728babb2fcb"
+    },
+    {
+      "path": "src/PumaDB/Storage/WalLog.cs",
+      "sha256": "8acc6cd04d855ab0103031ab7d96e8d32108993c890b7af6e55884fd9405053d"
+    },
+    {
+      "path": "src/PumaDB/Values/SqlValue.cs",
+      "sha256": "41aa33223930ece5120d9fce8e604f6184e3100daa8825b21b0ab9858d57f3a4"
+    },
+    {
+      "path": "src/PumaDB/Values/SqliteAffinity.cs",
+      "sha256": "b3f21aa2a0d94ccbbd31e181999cc3eff5c7b91cf8d7da55df966c2ad127704d"
+    },
+    {
+      "path": "src/PumaDB/Values/SqliteDateTime.cs",
+      "sha256": "d5d233aac01b0fe7d49170d68ebc29ad8054347b9ab169734c988c49588c745a"
+    },
+    {
+      "path": "src/PumaDB/Values/SqliteNumeric.Printf.cs",
+      "sha256": "ae4839927ed5211b6f770fe0a97a4ba518be4a57e80cca4b5f7c96fb6e33c8fc"
+    },
+    {
+      "path": "src/PumaDB/Values/SqliteNumeric.Tables.cs",
+      "sha256": "1af6f7f7d73c9f9f3884f5b0ac5b7f2b524c815f7f45f38b1fe3257c35effe84"
+    },
+    {
+      "path": "src/PumaDB/Values/SqliteNumeric.cs",
+      "sha256": "c1a502a8b7ceb9980f4fa0f4941aea9efc157fef8e1d174f837303048f1a2c03"
+    },
+    {
+      "path": "src/PumaDB/Values/SqlitePrintf.cs",
+      "sha256": "7fcfd94b394b746eeeb11e066cae485797affcf9dd414dedeb2494896a595b97"
+    },
+    {
+      "path": "src/PumaDB/Values/SqliteText.cs",
+      "sha256": "29346464cbcaeb56cec2e57adb6f46d99f2bab6d87198f546406dbad00f7ed9f"
+    },
+    {
+      "path": "src/PumaDB/Vm/AggregateAccumulator.cs",
+      "sha256": "2c93009909fe82e830e95d845ada963ae6e0636edd6133f369c20c0c3ea3289b"
+    },
+    {
+      "path": "src/PumaDB/Vm/BoundExpression.cs",
+      "sha256": "0e362fa0900dc19e0f480fee539717a6447f48599fee5a5c7f3be996ea1b95b8"
+    },
+    {
+      "path": "src/PumaDB/Vm/BoundKeyComparison.cs",
+      "sha256": "db8c9f7934ca36b155ab78527bf91783d7f6203086ebae4917b4da853bce454c"
+    },
+    {
+      "path": "src/PumaDB/Vm/DeferredRecordProjection.cs",
+      "sha256": "c410225b2d4c711bd07de3a30ca78da0e5a7797bb5188f1224d1e85cb7a7612b"
+    },
+    {
+      "path": "src/PumaDB/Vm/ExpressionRuntime.Builtins.cs",
+      "sha256": "c2284581b7bc36b33e90d974fcb7c5ab14bfeff95d33b0721eb5275575042978"
+    },
+    {
+      "path": "src/PumaDB/Vm/ExpressionRuntime.Subqueries.cs",
+      "sha256": "bb849fe8301b2bffc87b8f2c6e5f5f0b860f6dc0ae1933ec3f5c6b09424ef0b1"
+    },
+    {
+      "path": "src/PumaDB/Vm/ExpressionRuntime.cs",
+      "sha256": "d69d4c5ec0a5daec287430ad9732b0869e9e58232615a635851db0d7e9c5c300"
+    },
+    {
+      "path": "src/PumaDB/Vm/InsertRegisters.cs",
+      "sha256": "c86d9bce79b957d96b61cc2cd7cef7565736021c2342b68135313a60a0b97b41"
+    },
+    {
+      "path": "src/PumaDB/Vm/PercentileAccumulator.cs",
+      "sha256": "69b6564fdc7c48233fc449055f59a1c222b782ce51115250db2d0b87abba1052"
+    },
+    {
+      "path": "src/PumaDB/Vm/ProjectionProgram.Integers.cs",
+      "sha256": "5a750b11b49c07d3173d6d9bda9aa6f15e8b48eb7c46598f5b71b19d1e776eab"
+    },
+    {
+      "path": "src/PumaDB/Vm/ProjectionProgram.Schema.cs",
+      "sha256": "a3a16c11ad2f4cc077a5651bfd1841662dbaf4364c6913909d571673e85643a3"
+    },
+    {
+      "path": "src/PumaDB/Vm/ProjectionProgram.cs",
+      "sha256": "774c10276bd97677829ac1a7cb6bac64d55adb10d862ad319b245729e3a87ec3"
+    },
+    {
+      "path": "src/PumaDB/Vm/QueryKeyComparer.cs",
+      "sha256": "7bb8fb5837579a874ce3dca209f06ebbac474a76f2b840626aecd9ee9b9fa5ae"
+    },
+    {
+      "path": "src/PumaDB/Vm/QueryOrderComparer.cs",
+      "sha256": "9765dc1fff19bac678e00c11edda9450e446a3209a233b2a3775ef02b4059940"
+    },
+    {
+      "path": "src/PumaDB/Vm/QueryRowLayout.cs",
+      "sha256": "b8b756f24d37a58303685266ad1eec8a0aadd9b6d87ff0bb9e95ba15cc5178cc"
+    },
+    {
+      "path": "src/PumaDB/Vm/RowValidationProgram.cs",
+      "sha256": "4949aa632ddd585613855d56ba58d2c79b3df2cdc090cf2d8e189b6a47b9fc56"
+    },
+    {
+      "path": "src/PumaDB/Vm/RowWriteExpressions.cs",
+      "sha256": "0bdefefd184042f991f32b17c573d3a71e29216843c6aa1f474ea21cde57ee2e"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlCompiler.Queries.cs",
+      "sha256": "ff0eeefb57f19dee44847acf88f584fed01bfa6464c7896d22c69068ef898835"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlProgram.cs",
+      "sha256": "6c8922ac6e8083b0a4a9ef2646575cd5c6f8dfe53427398334d0dfd22342e21a"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlRow.cs",
+      "sha256": "af8fcbe5e3f78d63e6e9af3dccbdd42d507f6695802f3669f49d93b50ff195a7"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.Aggregates.cs",
+      "sha256": "61a2bcd81998fbc5e353316a36308bd825c40bad6eaf18e95b69a5bd0960834b"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.Children.cs",
+      "sha256": "d7f786f6fe945057fcf7bec1e7b64106476d30f248f0c5ed04993b17a0846dd1"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.CompoundOrder.cs",
+      "sha256": "5f80fd1f20555d67a5ae28a64b56e9b3587e67c6b97b8633bfb5f8cf9f43b868"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.Defaults.cs",
+      "sha256": "015aac1ed01d3ecf0df779a749de02cf1beb2bfc9a3ed13ecee3ffc9532b5e43"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.ForeignKeys.cs",
+      "sha256": "97a1c4d3ac7c25a19c0e8fbbfa0214ad184fac51aa4ea1f4d27199abead9c134"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.Joins.cs",
+      "sha256": "a0da4f68c928187a2318f0be12465b294589958be7e99f53dbda3f81138c5d8a"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.NestedFrom.cs",
+      "sha256": "31ccb3a48938f16806a126304281eb3cd55a11e050cbe6b0c9eb9a31631b53d3"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.Queries.cs",
+      "sha256": "4a6e4a0ebd92e41394f2b12862171168e4afb5cd5b74afc104a6b9586af47107"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.RowValues.cs",
+      "sha256": "cf2c69d9149aac3f9779e2d0a8f32e388e4368acd18fe8b90e295c6c2c5a78c4"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.Schema.cs",
+      "sha256": "d95952bbac07e0e5fd00e24b04d205c0193c02100894b3c8018ffe941e286174"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqlSemanticValidator.cs",
+      "sha256": "d84b46dc29325cc69da4785fa32b5671b4ca511e71f39420d56c1a1355639d30"
+    },
+    {
+      "path": "src/PumaDB/Vm/SqliteMath.cs",
+      "sha256": "850168757547da733aff7092a9bcde93fd83c82d69ed1fa877af305a2cf6afff"
+    },
+    {
+      "path": "src/PumaDB/Vm/SumAccumulator.cs",
+      "sha256": "354131bbab7844922c0dc90b06dff17f71d55e34e62691b7e81bbf51457d6713"
+    },
+    {
+      "path": "src/PumaDB/Vm/TableSelect.cs",
+      "sha256": "19c6cc633a0f7efa17eaca0c80240b156c0e557e55dcb5446ae5e220afc1c570"
+    },
+    {
+      "path": "src/PumaDB/Vm/TriggerInputRegisters.cs",
+      "sha256": "ada7ae13428db97c72a68947adc7a538bc49228d816084a06bb2bc8fc333360f"
+    },
+    {
+      "path": "src/PumaDB/Vm/UpdateRegisters.cs",
+      "sha256": "76a47dc1dfaae4afb9f112ad32b32c6467be86d9764ea9594d6a9c5705505e1d"
+    },
+    {
+      "path": "src/PumaDB/Vm/VmMachine.cs",
+      "sha256": "f6929aa14d04e62757339bb64c63a7587c72e027322424eea13552462ee1fe15"
+    },
+    {
+      "path": "src/PumaDB/Vm/WindowSpec.cs",
+      "sha256": "d4eda5b78ce77ff8c17d9c6df29f26269157c461c36b96759d54dd752fe1d8bb"
+    },
+    {
+      "path": "src/PumaDB/Vm/WindowValues.cs",
+      "sha256": "0795319850c72e631b4245d91b408054aca38cde6876108e86a39781f8a91e9f"
+    },
+    {
+      "path": "src/PumaDB/Vm/WriteIndexRegisters.cs",
+      "sha256": "fd156d1f21a6d97bfdbc4c101c6885b9fd4d46d8c655477e06702d6481adddaf"
+    },
+    {
+      "path": "benchmarks/Fixtures/M16ExecutionFixtures.cs",
+      "sha256": "fb974f839f337a105f9cd175f77a663efafe2202ddf10526aac73e80da23638a"
+    },
+    {
+      "path": "benchmarks/Fixtures/M16Fixtures.cs",
+      "sha256": "32a620510fa810334f6978d318ccc9a28857a54a03cfc94a2f74dfe3edd8158f"
+    },
+    {
+      "path": "benchmarks/PumaDB.AsyncBench/Program.cs",
+      "sha256": "86c55158494d959c3a2dced51a872a36c80275f90d609821e5736f325adba39f"
+    },
+    {
+      "path": "benchmarks/PumaDB.AsyncBench/PumaDB.AsyncBench.csproj",
+      "sha256": "9e2bb995022ba281c4c9a15edb4dcd6db85a0041824028b77a316b0edab35f30"
+    },
+    {
+      "path": "benchmarks/PumaDB.BtreeBench/IndexBench.cs",
+      "sha256": "2a217b42bbd560e6f827a86acb748f875b684643254933bf6b5302cb81e3c94e"
+    },
+    {
+      "path": "benchmarks/PumaDB.BtreeBench/Program.cs",
+      "sha256": "f4aed80f0ead3c2db4da9e58d931cf8fffc4992d7391beb7f7b9002e143a1a7e"
+    },
+    {
+      "path": "benchmarks/PumaDB.BtreeBench/PumaDB.BtreeBench.csproj",
+      "sha256": "9e60ca6ee6ac5d94650b6562ae122da9b3997772371c19f11ba229db0234a4d6"
+    },
+    {
+      "path": "benchmarks/PumaDB.CacheInvestigation/BaselineCache.cs",
+      "sha256": "f7a34974949f2356f52166aec67efea635a2a53a631423f1ee7a4461135f9912"
+    },
+    {
+      "path": "benchmarks/PumaDB.CacheInvestigation/CandidateCache.cs",
+      "sha256": "47d871ca1738858b05720b0931b85e730ee3c630fb6fa41527606a8840802043"
+    },
+    {
+      "path": "benchmarks/PumaDB.CacheInvestigation/Program.cs",
+      "sha256": "b6224e35604261e598f24729901d36c0fe601445720e12023af3115ccd99b7e0"
+    },
+    {
+      "path": "benchmarks/PumaDB.CacheInvestigation/PumaDB.CacheInvestigation.csproj",
+      "sha256": "fb39d075f509f82813ac4e516fda1c5b7c97221e1e330987675c6f0fffa24c8c"
+    },
+    {
+      "path": "benchmarks/PumaDB.CacheInvestigation/README.md",
+      "sha256": "23d9f6270435751430db1bbc947667b7062d7fb990440215fcd1292a4112ba2d"
+    },
+    {
+      "path": "benchmarks/PumaDB.CodecInvestigation/Candidates.cs",
+      "sha256": "48ce05f2009eb6091dc0696e6c5583cccb1bce26e49123abf6b0b381e01481e0"
+    },
+    {
+      "path": "benchmarks/PumaDB.CodecInvestigation/Program.cs",
+      "sha256": "fc3ce1a68ef75cef6daed05b400bb56dd77709e635c0f8cf1698717789ac58d0"
+    },
+    {
+      "path": "benchmarks/PumaDB.CodecInvestigation/PumaDB.CodecInvestigation.csproj",
+      "sha256": "fb39d075f509f82813ac4e516fda1c5b7c97221e1e330987675c6f0fffa24c8c"
+    },
+    {
+      "path": "benchmarks/PumaDB.CodecInvestigation/README.md",
+      "sha256": "4ea2b5a2a50695164aa838e9edb81bb01c7d7adf4a078ce8948a6d9884236fa9"
+    },
+    {
+      "path": "benchmarks/PumaDB.CodecInvestigation/native.c",
+      "sha256": "f0c6a1fb0248688e1421886ee4b0b57cef0b68b750a19239d686327ddc908cd8"
+    },
+    {
+      "path": "benchmarks/PumaDB.CodecInvestigation/run.py",
+      "sha256": "b543ed7e8a8295738155349df3f3dd57159ada83f6089b84fdb88b1324cd8bcb"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerBench/Program.cs",
+      "sha256": "b5bd4ae00bda15e9fd23b09bb81bb2e57069b4f0f70b088242febe4bdb5c2276"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerBench/PumaDB.PagerBench.csproj",
+      "sha256": "fb39d075f509f82813ac4e516fda1c5b7c97221e1e330987675c6f0fffa24c8c"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerBench/UnchangedSavepointBench.cs",
+      "sha256": "71f868457d5da6d87da5daea18c0f3d19290898ddc46014f3a5fa2be352b8bbc"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerWorkloads/PagerIoDiagnostics.cs",
+      "sha256": "2e60ff574337c10b18c8607395e577d9cd02d8e32af1df0986c186651b07b27d"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerWorkloads/Program.cs",
+      "sha256": "7ac5c55de32d958c7798d4ce453e9f2068b6ec966232959195a987dab054b866"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerWorkloads/PumaDB.PagerWorkloads.csproj",
+      "sha256": "fb39d075f509f82813ac4e516fda1c5b7c97221e1e330987675c6f0fffa24c8c"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerWorkloads/README.md",
+      "sha256": "c87bc4485b2741c5446e6fd76d203c43a365d0268fb44dae16008719d56657a4"
+    },
+    {
+      "path": "benchmarks/PumaDB.PagerWorkloads/build-native.py",
+      "sha256": "e818e157c01c93cf0b0ae01b347ff3cbc2ca22fd1b5bcf090592216b126eb034"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/ChecksumBench.cs",
+      "sha256": "b6033967cabf6acddc508b7b0a3bfd3bbc7fe8ccc272fcb51a3e7d05a42129db"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/ComparisonBench.cs",
+      "sha256": "89e9ac093940b5e9b08037e9349b0f316b57b72f857f23d6bd36cec31dedf0f0"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/Program.cs",
+      "sha256": "1fa0849bc53e750eb450177235e65bd5c71f023d59f9fb82a91980206fec7ff8"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/PumaDB.PrimitiveBench.csproj",
+      "sha256": "dcc119e732d003eea9667a37df5ce20e22d19103d779c249e0f47eb0efab6fbc"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/RecordBench.cs",
+      "sha256": "6bddbe5b8f67ea88e3af1d132fef306e4a10664e63677bd8301b47d9cf7c16d3"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/RepresentativeBench.cs",
+      "sha256": "7c23412e2512c299057ffda1eaadfcd9d74ca3d2549aa904f10907fcb3b10a84"
+    },
+    {
+      "path": "benchmarks/PumaDB.PrimitiveBench/ValueBench.cs",
+      "sha256": "e9909e34cff8031a70ee1ddaf84f600f4e2d3f58d14badc6c00841d4d7d9709d"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/ApiBench.Runtime.cs",
+      "sha256": "93b3b4c3d75e690ecd3979db99e031861f7c2ddc4dc58fdb09c083f811b58938"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/ApiBench.cs",
+      "sha256": "224d194db2439f6e26f6eb9ddefa48f39a54a160786c89a5fe6f999013d70165"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/BuiltinsBench.cs",
+      "sha256": "7bddfbaf400676796d2b3be62ee13783d5fdea83527e0e3036c1b8d2cb79a115"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/DmlBench.cs",
+      "sha256": "e4fac9c3d5d34919a35047d4e317e6e76c09a58a9d90d2c9d791fe6e30b5cb14"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/ExecutionBench.cs",
+      "sha256": "22dfe243e447f271caefef37c026a2b49e5a10c13b045a05aac451495f78dca9"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/ExtensionsBench.cs",
+      "sha256": "5f30956ac22626bc9ffabeda498567c4c2f59ab1c6cab9bda56008fb2f5b9b73"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/FtsLookupBench.cs",
+      "sha256": "394d0ac9f733d4ec59ace160ad2e82413d28488bcf9e1a897b59faffc6a6d6ab"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/FtsMaintenanceBench.cs",
+      "sha256": "dd18d938977a414c2768ce2715838f47f56e2dc72a8c8fc75ef8269001e69101"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/FtsMergeBench.cs",
+      "sha256": "9d45746b2b8db4c935b56f00dc7fde34f8b2f0507e5855745a53820fb741085f"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M15CoverageDiagnostics.cs",
+      "sha256": "71700fa6a1f5e56af0aac6f5e2d2d9024735220a5d88b6f82c117019f6002a8c"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M15DiagnosticsNative.cs",
+      "sha256": "011e418aa673bdd29cb989194776a71e92a467e098019716188e2f457b52e462"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M15ExtensionsDiagnostics.cs",
+      "sha256": "7d4f89b64055e5b07027f93fd4b922a18143189a8dde1dcf68ecf224caf82f1f"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M15MaintenanceDiagnostics.cs",
+      "sha256": "19e26b63f84f41bfb069225e5f0f50751e6708c93cc541477d5cf11bbaeb884a"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M15MergeDiagnostics.cs",
+      "sha256": "e091497c6aaaabc10c5489075d438ad58046607ddee47adb9096bb23ff41fc42"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M15QueryDiagnostics.cs",
+      "sha256": "0c32d81cbb87f7c6e56a8664680335dcf8a50de9514d98edeaa9318d00d4df9e"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M16Diagnostics.cs",
+      "sha256": "812d4e25cafe13ae15713987a76796cb820b31702ba1c200113edb89588051d3"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M16DiagnosticsNative.cs",
+      "sha256": "5071f05c81aeca762d69e497b6265f6ba1d62dea83620e18dce73a098cf1f31d"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M16Fts4Diagnostics.cs",
+      "sha256": "8961f8692c2176d01f51fd7238857e3765e885b225f618f72b7874e4307e3d24"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M16TailFixtures.cs",
+      "sha256": "4cdde3d7b3751b1835c59fe5145ddfa5e4265441cfdf1aa4f708f8f7570bbd43"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M16WalDiagnostics.cs",
+      "sha256": "15c7be5c89151bfc511ae58264f72e13d924ee37e2b035ab3ab2168d3c4f7a0b"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M17SourceBench.cs",
+      "sha256": "b971534de55fe4cb2d38708446e57636569a57fe6c15dc5a3ff1dd4b2fd7c566"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/M19RtreeDiagnostics.cs",
+      "sha256": "361d141205678051a5e235136fcf0f4826c41c2d3ddd4ba96f8844af70b72401"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/MaintenanceBench.cs",
+      "sha256": "49cd96505790ce663da22e29fa50d5d9d277be74aa4f70eda17c0f93da4ae6f7"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/ParityMaintenanceBench.cs",
+      "sha256": "80e69770acf9584db9afb039027e3a2e95399ba021329b95d49cefa7f01064dd"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/PrepareBench.cs",
+      "sha256": "9bdfc74111d1816314a05d013df39498e42b55f58aa9f38c2ed80bd1ff1dd618"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/Program.cs",
+      "sha256": "bfd7518da62f69ce855540e9fb66a1ce952607d53f2a5b932959d6027a58f872"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/PumaDB.SqlBench.csproj",
+      "sha256": "96c922b4d6fb7e89c548f022d203654b05e15b8d38eba3251928e31f011cbf30"
+    },
+    {
+      "path": "benchmarks/PumaDB.SqlBench/QueryBench.cs",
+      "sha256": "bc43fd9c3b20aafc468c843ae88802a7a3894d1be850d0571c922d8c2c7eaa02"
+    },
+    {
+      "path": "benchmarks/PumaDB.StorageInvestigation/CountingVfs.cs",
+      "sha256": "7d18259c5a2703b0f77f85cf0ea9116e723b238b0dbaf3f654b85d166da57115"
+    },
+    {
+      "path": "benchmarks/PumaDB.StorageInvestigation/Program.cs",
+      "sha256": "9f99248cb371ff301e8bdae0c39a73a0eee1b3915fdddecd7e3febfc66c82394"
+    },
+    {
+      "path": "benchmarks/PumaDB.StorageInvestigation/PumaDB.StorageInvestigation.csproj",
+      "sha256": "cb42cadae0fba2481f73ad02003ff23591fdae29ff8cde4f8e1600e5a91996c6"
+    },
+    {
+      "path": "benchmarks/PumaDB.StorageInvestigation/README.md",
+      "sha256": "b270afc9ca14eaa99711a0346c07b5741018fe85bd8fd2b825aaf747e0837d44"
+    },
+    {
+      "path": "benchmarks/PumaDB.VfsBench/Program.cs",
+      "sha256": "b33cd7322c7a0c6356147f3bd05b8fe82d45196a8cc443996e281893ee349ca6"
+    },
+    {
+      "path": "benchmarks/PumaDB.VfsBench/PumaDB.VfsBench.csproj",
+      "sha256": "fb39d075f509f82813ac4e516fda1c5b7c97221e1e330987675c6f0fffa24c8c"
+    },
+    {
+      "path": "benchmarks/PumaDB.VfsBench/README.md",
+      "sha256": "739be4cae223f8c3530f437c5761c9ae37931459e082ec24f98764903235d8eb"
+    },
+    {
+      "path": "benchmarks/README.md",
+      "sha256": "c5d5e5980d699cdcb5e8d35e199efae8318f8414845b9f4ab1d1032491e27427"
+    },
+    {
+      "path": "benchmarks/report.schema.json",
+      "sha256": "dbd8251f1116cbd2b95fae446dbeb071701014396a9ebfd90ee7e53fea7a3d1e"
+    },
+    {
+      "path": "Directory.Build.props",
+      "sha256": "4c0204e07d388061c48b6d9b3dda01078bd59a72548bb20ec0132b925fd5ece8"
+    },
+    {
+      "path": "global.json",
+      "sha256": "ce61f5ae207d33d00594c77c5999c7f0dc66434e85a85f38090335d588438974"
+    },
+    {
+      "path": "docs/performance/performance-status.md",
+      "sha256": "4009cb7778fe7c5cc7c3d7ea49e49bc00126be1469deeb2f1ce7aa885b314b26"
+    },
+    {
+      "path": "docs/performance/performance-m19-final-macos-scenarios.md",
+      "sha256": "53582e9a8a4b6508c270b46aaec41eab4dbac1fa4bdc9ea71d71ac8f632c2d8e"
+    },
+    {
+      "path": "docs/performance/performance-m19-final-windows-scenarios.md",
+      "sha256": "d129b43398405644038ba629d96ee544a2772ff62fd8e552d5e5f038c253c225"
+    },
+    {
+      "path": "docs/performance/performance-m19-final-linux-scenarios.md",
+      "sha256": "9f659906a0245212ec01bb3874869764177c5947224bc4baeb6b2538a93ec5ab"
+    },
+    {
+      "path": "docs/testing/m19-three-platform-qualification.md",
+      "sha256": "74fa312c8864fea50d5984fca9b9be03630addb0c19572406c63dc2eb82e3c6e"
+    }
+  ]
+}

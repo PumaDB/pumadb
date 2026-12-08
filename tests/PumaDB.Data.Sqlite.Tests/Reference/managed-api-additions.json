@@ -1,0 +1,13 @@
+[
+  {
+    "key": "Provider.SqliteBlob::Reopen(System.Int64)",
+    "signature": "Public, Virtual, HideBySig, VtableLayoutMask [] (System.Int64 rowid [None;NotNull/NotNull;]) -> System.Void NotNull/NotNull []",
+    "reason": "M20.9 explicitly requests reopen. Microsoft.Data.Sqlite 10.0.14 has no managed Reopen method. This named PumaDB addition delegates to BlobHandle.Reopen; tests compare the native sqlite3_blob_reopen operation and separately test stream position and disposal."
+  },
+  {
+    "key": "Provider.SqliteBlob::get_Length()",
+    "referenceSignature": "Public, Virtual, HideBySig, SpecialName [[System.Runtime.CompilerServices.CompilerGeneratedAttribute()]] () -> System.Int64 NotNull/NotNull []",
+    "signature": "Public, Virtual, HideBySig, SpecialName [] () -> System.Int64 NotNull/NotNull []",
+    "reason": "M20.9 Reopen updates the current row length. Its getter reads a mutable private field, so it no longer has the implementation-only CompilerGeneratedAttribute. The public signature and virtual behavior are unchanged."
+  }
+]

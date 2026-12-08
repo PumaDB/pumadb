@@ -1,0 +1,713 @@
+hash-threshold 8
+
+statement ok
+CREATE TABLE tab0(col0 INTEGER, col1 INTEGER, col2 INTEGER)
+
+statement ok
+CREATE TABLE tab1(col0 INTEGER, col1 INTEGER, col2 INTEGER)
+
+statement ok
+CREATE TABLE tab2(col0 INTEGER, col1 INTEGER, col2 INTEGER)
+
+statement ok
+INSERT INTO tab0 VALUES(97,1,99)
+
+statement ok
+INSERT INTO tab0 VALUES(15,81,47)
+
+statement ok
+INSERT INTO tab0 VALUES(87,21,10)
+
+statement ok
+INSERT INTO tab1 VALUES(51,14,96)
+
+statement ok
+INSERT INTO tab1 VALUES(85,5,59)
+
+statement ok
+INSERT INTO tab1 VALUES(91,47,68)
+
+statement ok
+INSERT INTO tab2 VALUES(64,77,40)
+
+statement ok
+INSERT INTO tab2 VALUES(75,67,58)
+
+statement ok
+INSERT INTO tab2 VALUES(46,51,23)
+
+query I rowsort
+SELECT ALL ( + 39 ) * 15 FROM tab1
+----
+585
+585
+585
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-1
+SELECT DISTINCT 20 / - 97 FROM tab0
+----
+0
+
+query III rowsort
+SELECT DISTINCT * FROM tab2 WHERE - col2 + col1 IS NOT NULL
+----
+9 values hashing to 75c998aa53ac83218cbf2feb962d0a49
+
+query II rowsort
+SELECT ALL + col1 AS col0, col2 AS col2 FROM tab1
+----
+14
+96
+47
+68
+5
+59
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-4
+SELECT + + MIN ( ALL - + 32 ) AS col0, + COUNT ( * ) * + COUNT ( * ) FROM ( tab0 AS cor0 CROSS JOIN tab0 cor1 )
+----
+-32
+81
+
+query III rowsort
+SELECT + + col0 AS col0, col2, - + col2 FROM tab2 AS cor0
+----
+9 values hashing to 07f4d5785b161b1fdf2cce5e95bba1fd
+
+query II rowsort
+SELECT - - col0, 37 + col2 AS col2 FROM tab2 AS cor0
+----
+46
+60
+64
+77
+75
+95
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-7
+SELECT DISTINCT - col2 / - 46 AS col1 FROM tab1 AS cor0
+----
+1
+2
+
+query I rowsort
+SELECT ALL - 98 AS col1 FROM tab1 cor0
+----
+-98
+-98
+-98
+
+query III rowsort
+SELECT DISTINCT * FROM tab1 AS cor0 WHERE NOT - 78 IS NOT NULL
+----
+
+
+
+
+
+
+
+skipif mysql # not compatible
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query I rowsort label-10
+SELECT DISTINCT - CAST ( NULL AS INTEGER ) / - 0 col0 FROM tab0 AS cor0 WHERE NOT ( - CAST ( NULL AS INTEGER ) ) IS NOT NULL
+----
+NULL
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-11
+SELECT - COUNT ( ALL + + col1 ) AS col2, COUNT ( ALL - - col1 ) FROM tab1
+----
+-3
+3
+
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-12
+SELECT - col1 / + - col0 * - - 36 * + col2 FROM tab1
+----
+0
+0
+0
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-13
+SELECT - COUNT ( * ) * - 31 AS col2 FROM tab0
+----
+93
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query II rowsort label-14
+SELECT ALL 81 + + - CAST ( + 31 AS INTEGER ) * + 73 + - 76 AS col0, + 77 * + ( COUNT ( * ) ) col2 FROM tab0 cor0
+----
+-2258
+231
+
+query I rowsort
+SELECT ALL - - 41 + + - col2 FROM tab0 AS cor0
+----
+-58
+-6
+31
+
+query I rowsort
+SELECT ALL 4 AS col1 FROM tab2 AS cor0 WHERE NULL IS NULL
+----
+4
+4
+4
+
+query III rowsort
+SELECT DISTINCT * FROM tab1 AS cor0 WHERE + 69 IS NULL
+----
+
+query II rowsort
+SELECT 38 AS col2, - col0 AS col2 FROM tab2 WHERE + col2 IS NOT NULL
+----
+38
+-46
+38
+-64
+38
+-75
+
+query I rowsort
+SELECT DISTINCT + 30 AS col0 FROM tab0, tab1 AS cor0
+----
+30
+
+query I rowsort
+SELECT - 30 + + 5 * - ( col1 ) FROM tab2 AS cor0
+----
+-285
+-365
+-415
+
+query III rowsort
+SELECT ALL * FROM tab1 AS cor0 WHERE 70 IS NULL
+----
+
+query I rowsort
+SELECT ALL 16 + + col2 FROM tab0 AS cor0
+----
+115
+26
+63
+
+query I rowsort
+SELECT + 84 + + + 29 AS col1 FROM tab2 AS cor0
+----
+113
+113
+113
+
+query I rowsort
+SELECT ( - - 98 ) FROM tab2 AS cor0
+----
+98
+98
+98
+
+query III rowsort
+SELECT * FROM tab0 AS cor0 WHERE NULL NOT IN ( + col2, - col2 * - - 87 )
+----
+
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query I rowsort
+SELECT ALL - col0 * - 95 - - + col0 * + 45 + - + col1 col0 FROM tab0
+----
+12159
+13579
+2019
+
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query I rowsort
+SELECT - 9 col2 FROM tab1
+----
+-9
+-9
+-9
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-28
+SELECT SUM ( + + col0 ) FROM tab0
+----
+199
+
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query I rowsort
+SELECT + + col2 * - col0 + - col2 col2 FROM tab1 WHERE NULL > + - col0 + - 72
+----
+
+query II rowsort
+SELECT - 42 - col0 AS col0, col2 AS col1 FROM tab0
+----
+-129
+10
+-139
+99
+-57
+47
+
+query I rowsort
+SELECT ALL col0 - - col1 * col0 FROM tab2
+----
+2392
+4992
+5100
+
+query II rowsort
+SELECT ALL - col2 * col1 AS col1, - 8 FROM tab1
+----
+-1344
+-8
+-295
+-8
+-3196
+-8
+
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-33
+SELECT ALL - - CAST ( + CAST ( - col0 AS INTEGER ) AS INTEGER ) AS col2 FROM tab0 cor0
+----
+-15
+-87
+-97
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-34
+SELECT ALL SUM ( - col0 ) FROM tab0 AS cor0
+----
+-199
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-35
+SELECT 45 / - COUNT ( * ) FROM tab2 AS cor0
+----
+-15
+
+
+
+
+
+
+
+skipif mysql # not compatible
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query I rowsort label-36
+SELECT - COUNT ( * ) + CAST ( + 13 AS INTEGER ) col1 FROM tab1 AS cor0 CROSS JOIN tab0 AS cor1
+----
+4
+
+query I rowsort
+SELECT ( col1 ) AS col0 FROM tab0 WHERE NOT ( - + col1 ) >= NULL
+----
+
+query I rowsort
+SELECT DISTINCT + 39 * col1 AS col1 FROM tab1 cor0
+----
+1833
+195
+546
+
+query I rowsort
+SELECT DISTINCT 99 * - + col2 AS col1 FROM tab2 AS cor0
+----
+-2277
+-3960
+-5742
+
+query III rowsort
+SELECT ALL * FROM tab1 AS cor0 WHERE NOT NULL <= 43
+----
+
+query III rowsort
+SELECT * FROM tab1 cor0 WHERE NOT NULL BETWEEN 66 AND + + col0
+----
+
+query I rowsort
+SELECT ALL + col2 * col0 * + col0 AS col0 FROM tab1 AS cor0
+----
+249696
+426275
+563108
+
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-43
+SELECT ALL + + col0 / + - col1 AS col1 FROM tab0 AS cor0
+----
+-4
+-97
+0
+
+query II rowsort
+SELECT DISTINCT + col2 * + 97 * - 54, - col2 AS col0 FROM tab1 cor0
+----
+-309042
+-59
+-356184
+-68
+-502848
+-96
+
+query I rowsort
+SELECT 82 * + 4 AS col1 FROM tab2 AS cor0
+----
+328
+328
+328
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-46
+SELECT MIN ( DISTINCT col1 ) * - + AVG ( DISTINCT + ( - + CAST ( NULL AS INTEGER ) ) ) AS col2, COUNT ( ALL - col0 ) AS col2 FROM tab2 AS cor0
+----
+NULL
+3
+
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query II rowsort
+SELECT ALL - col0, + 85 + - col2 col1 FROM tab1 AS cor0
+----
+-51
+-11
+-85
+26
+-91
+17
+
+query II rowsort
+SELECT - col1, col1 AS col0 FROM tab2
+----
+-51
+51
+-67
+67
+-77
+77
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-49
+SELECT ALL MIN ( ALL - - 37 ) AS col2 FROM tab2
+----
+37
+
+query I rowsort
+SELECT ALL col1 * + 50 * col2 FROM tab1
+----
+14750
+159800
+67200
+
+query I rowsort
+SELECT ALL col0 * - + col2 AS col0 FROM tab1
+----
+-4896
+-5015
+-6188
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-52
+SELECT - COUNT ( * ) AS col1 FROM tab0, tab2 AS cor0
+----
+-9
+
+query II rowsort
+SELECT col2, col0 FROM tab1
+----
+59
+85
+68
+91
+96
+51
+
+query I rowsort
+SELECT ALL + 23 + - 42 AS col0 FROM tab2
+----
+-19
+-19
+-19
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-55
+SELECT DISTINCT - SUM ( DISTINCT - + col2 ) + + - 98 AS col2 FROM tab1 AS cor0
+----
+125
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-56
+SELECT 41 + + MIN ( + col0 ) + + COUNT ( * ) * + - 48 FROM tab0 cor0
+----
+-88
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query I rowsort label-57
+SELECT DISTINCT + COUNT ( * ) * - 88 FROM tab1 AS cor0 WHERE NOT ( NULL ) IS NULL
+----
+0
+
+query I rowsort
+SELECT ALL col1 FROM tab1 AS cor0 WHERE + 55 IS NOT NULL
+----
+14
+47
+5
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-59
+SELECT + + 62 AS col0, CAST ( NULL AS INTEGER ) * - COUNT ( * ) FROM tab0 AS cor0 WHERE 62 IN ( col0 - - 10, col1, ( - 41 ) )
+----
+62
+NULL
+
+query III rowsort
+SELECT * FROM tab2 AS cor0 WHERE ( NOT ( + col0 ) NOT BETWEEN ( NULL ) AND NULL )
+----
+
+skipif postgresql # PostgreSQL requires AS when renaming output columns
+query I rowsort
+SELECT DISTINCT 75 + - col0 col1 FROM tab2 AS cor0
+----
+0
+11
+29
+
+query III rowsort
+SELECT DISTINCT * FROM tab2 cor0 WHERE + col2 < - 92 * + 57 * - col0 + col2
+----
+9 values hashing to 75c998aa53ac83218cbf2feb962d0a49
+
+query I rowsort
+SELECT ALL + + col1 * + - col1 + - 70 + - 99 AS col1 FROM tab2 AS cor0
+----
+-2770
+-4658
+-6098
+
+query I rowsort
+SELECT 62 - col2 + 1 AS col1 FROM tab0 AS cor0
+----
+-36
+16
+53
+
+
+
+
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-65
+SELECT DISTINCT col0 / - col2, col0 FROM tab2 AS cor0
+----
+-1
+64
+-1
+75
+-2
+46
+
+query I rowsort
+SELECT - + ( - + col0 ) * + - col1 - + - 64 AS col2 FROM tab2 cor0
+----
+-2282
+-4864
+-4961
+
+query I rowsort
+SELECT + 93 + + ( - - col2 ) FROM tab0 AS cor0
+----
+103
+140
+192
+
+query III rowsort
+SELECT DISTINCT * FROM tab0 AS cor0 WHERE ( NULL ) NOT IN ( col2 + col2, col0, + 62, - col0 + col2 + col1 )
+----
+
+
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-69
+SELECT DISTINCT 22 + - 77 * - COUNT ( + col1 ), 81 AS col1 FROM tab0
+----
+253
+81
+
+query I rowsort
+SELECT ALL col0 - - - 29 FROM tab1
+----
+22
+56
+62
+
+query I rowsort
+SELECT - - col2 * - + col1 + col1 * - col1 FROM tab2 WHERE NULL <> NULL
+----
+
+
+
+
+
+
+skipif mysql # not compatible
+query II rowsort label-72
+SELECT DISTINCT - col1 AS col2, col2 AS col2 FROM tab1 WHERE - - CAST ( + - col1 AS REAL ) NOT BETWEEN - col0 AND NULL
+----
+
+query I rowsort
+SELECT 50 + + + col0 FROM tab1
+----
+101
+135
+141
+
+query II rowsort
+SELECT DISTINCT col2, - col0 FROM tab2
+----
+23
+-46
+40
+-64
+58
+-75

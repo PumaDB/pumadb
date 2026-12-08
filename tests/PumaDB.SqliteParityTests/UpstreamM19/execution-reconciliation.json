@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "discoveredTests": 867456,
+  "originalParameterOwners": 498532,
+  "originalRetained": 497695,
+  "originalNamedExclusions": 837,
+  "newTestsPerBuild": 846,
+  "affectedAdapterTestsPerBuild": 168,
+  "fullCompanionOwners": 16,
+  "literalSourceTests": 497,
+  "literalEarlierIndividualPorts": 45,
+  "literalBraceIdentities": 338,
+  "correctedHistoricalNames": 17,
+  "missing": [],
+  "duplicateOwners": [],
+  "orphanedOwners": [],
+  "inputs": [
+    {
+      "path": "artifacts/m19-reconcile/discovery-final-current.jsonl",
+      "sha256": "d742c19acf1cff957a7ca4f13ae5e6f121adb83d8726b648be4a4a3a1fa7be23"
+    },
+    {
+      "path": "artifacts/m19-reconcile/discovery-final-current.jsonl.summary.json",
+      "sha256": "e5d2e889302d41637d07331f9ed2dd063826069e40cacede349337b1390383d1"
+    },
+    {
+      "path": "artifacts/m19-reconcile/tests-debug-qualified/reconciliation.trx",
+      "sha256": "a7ea76ba88ece6a95c1e6299e50123a2af91f0961a93e01ef515dee3595582fa"
+    },
+    {
+      "path": "artifacts/m19-reconcile/tests-release-qualified/reconciliation.trx",
+      "sha256": "1f48f9a36b159608970b67d28e7c4229f990f72afdd6bf4ac1ee7612d16f17f9"
+    },
+    {
+      "path": "artifacts/m19-reconcile/orchestration-evidence/orchestration.trx",
+      "sha256": "adc8abf5d9dfe894bc400e3cb6c5f33cd9bb8ee402eb6dea760530bc3c07e0b7"
+    },
+    {
+      "path": "artifacts/m19-reconcile/literal-braces/literal-braces.trx",
+      "sha256": "9aa34836f9424a6147ff93107bd7e9e498e8ef100d0ead8ef993d8734a5a9d69"
+    },
+    {
+      "path": "artifacts/m19-feature-verification/execution-name-aliases-022.json",
+      "sha256": "5371e68e0a2562b1c1e0e426072f26219ea7c1501cbb9684382da5ff6fe3742d"
+    },
+    {
+      "path": "tests/PumaDB.SqliteParityTests/UpstreamM19/admission.json",
+      "sha256": "ed1237d229777f4bad34dc39991d21f68141c1ec41b34031c34dbb1826aec4fd"
+    },
+    {
+      "path": "tests/PumaDB.SqliteParityTests/UpstreamM19/manual-equivalents.json",
+      "sha256": "428d61871d7616df0c41506f747a1d0f69584285bce6f1f452b420c4e0fb3958"
+    },
+    {
+      "path": "tests/PumaDB.SqliteParityTests/Upstream/cases.json",
+      "sha256": "3369a894cdce104500cffeceeb97b3ed10d1da411b428fcef14ed8266897f59f"
+    }
+  ],
+  "boundary": "Discovery is not execution. Every source/manual parameter is discovered exactly once; historical native/managed traces are independently audited. New fast owners execute freshly in both builds; the 16 companion owners verify explicit complete frozen executions. All 497 selected literal-source tests execute freshly. M19.14 owns a fresh full-suite and cross-platform execution, not replaced by this reconciliation."
+}

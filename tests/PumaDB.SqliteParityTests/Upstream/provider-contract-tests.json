@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "scope": "Original provider behavior tests, owned separately from source-traceable upstream ports and harness checks. Exact executed names are required; these cases never increase the upstream port denominator.",
+  "tests": [
+    "ThreeReadersPrepareScalarAndNonQueryMatchReference",
+    "BatchesCaptureBindingsPerStatementAndReuseAfterClose",
+    "DerivedJoinAndRecursiveReadersInterleaveWithoutChangingRows",
+    "ActiveCommandReuseIsRejectedWithoutClosingItsReader",
+    "PreparingInvalidSiblingPreservesSuspendedRead",
+    "ReadOnlyPragmasCanInspectWhileAQueryIsSuspended",
+    "ReusedPlansRefreshSchemaBetweenOverlappingExecutions"
+  ]
+}

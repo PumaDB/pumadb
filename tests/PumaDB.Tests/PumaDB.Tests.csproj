@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../benchmarks/Fixtures/M16Fixtures.cs" Link="Fixtures/M16Fixtures.cs" />
+    <Compile Include="../../benchmarks/Fixtures/M16ExecutionFixtures.cs" Link="M16ExecutionFixtures.cs" />
+    <Compile Include="../../docs/examples/ApiExamples.cs" Link="Examples/ApiExamples.cs" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.0" />
+    <PackageReference Include="NUnit" Version="4.3.2" />
+    <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
+    <ProjectReference Include="../../src/PumaDB/PumaDB.csproj" />
+    <ProjectReference Include="../../tools/PumaDB.StorageWorker/PumaDB.StorageWorker.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>

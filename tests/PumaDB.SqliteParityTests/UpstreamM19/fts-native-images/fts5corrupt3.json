@@ -1,0 +1,31 @@
+{
+  "source": "ext/fts5/test/fts5corrupt3.test",
+  "sourceSha256": "02b570106c16012c542609d160019cf2fcf4683e8464c927918439ac048ab2c7",
+  "capture": "artifacts/m19-fts/native-fixtures-1040",
+  "captureSourceSha256": "5c1d4c1bc779aa31fc2b1001c4902d95a80bb0c7a9226fd859e0f97c8576a1c1",
+  "captureEventsSha256": "b2194676d2032fb2527e6d5b06921b7e1ba7472141237586acc74a87d718fcf1",
+  "originalAssertions": 2021,
+  "fixtures": [
+    {
+      "phase": "3.6",
+      "file": "fts5corrupt3-3.6.db",
+      "sha256": "8ad3986e83a666123a956d6adc0a42304640035ba70670ddf0836f8b93239dac",
+      "md5": "b30a7b91c6627b48226c8d4c87344671",
+      "bytes": 69632
+    },
+    {
+      "phase": "3.10",
+      "file": "fts5corrupt3-3.10.db",
+      "sha256": "4cc506927258c4d43b455b42e6cfda9031f99b7d5680854ecd158b189358daf8",
+      "md5": "a531fd07ad8863bc9b3ee22f5e0d99d7",
+      "bytes": 129024
+    },
+    {
+      "phase": "4.0",
+      "file": "fts5corrupt3-4.0.db",
+      "sha256": "d1b67574b964e9d4e6fc0c953a5c1a0a6e844e8f53cc4f66ff74cb0f64bd5d1c",
+      "md5": "a3fe12d1d4a82dd91a0904379626626e",
+      "bytes": 25600
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Worker/**/*.cs" />
+    <Compile Remove="ReferenceConsumer/**/*.cs" />
+    <ProjectReference Include="ReferenceConsumer/PumaDB.ProviderMigration.Reference.csproj" />
+    <ProjectReference Include="Worker/PumaDB.ProviderWorker.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="../../src/PumaDB.Data.Sqlite/PumaDB.Data.Sqlite.csproj" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.0" />
+    <PackageReference Include="NUnit" Version="4.3.2" />
+    <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="[10.0.14]" />
+    <PackageReference Include="Dapper" Version="[2.1.66]" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite.Core" Version="[10.0.14]" />
+    <Compile Include="../../tools/PumaDB.ProviderReference/ApiContract.cs" Link="ApiContract.cs" />
+    <None Update="Reference/**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

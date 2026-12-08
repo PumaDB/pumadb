@@ -1,0 +1,63 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PumaDB.Data.Sqlite/PumaDB.Data.Sqlite.csproj" />
+    <Project Path="src/PumaDB/PumaDB.csproj" />
+    <Project Path="src/PumaDB.Async/PumaDB.Async.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PumaDB.AsyncTests/PumaDB.AsyncTests.csproj" />
+    <Project Path="tests/PumaDB.AsyncTests/Worker/PumaDB.AsyncWorker.csproj" />
+    <Project Path="tests/PumaDB.Data.Sqlite.Tests/PumaDB.Data.Sqlite.Tests.csproj" />
+    <Project Path="tests/PumaDB.Data.Sqlite.Tests/ReferenceConsumer/PumaDB.ProviderMigration.Reference.csproj" />
+    <Project Path="tests/PumaDB.Data.Sqlite.Tests/Worker/PumaDB.ProviderWorker.csproj" />
+    <Project Path="tests/PumaDB.SamplesTests/PumaDB.SamplesTests.csproj" />
+    <Project Path="tests/PumaDB.Tests/PumaDB.Tests.csproj" />
+    <Project Path="tests/PumaDB.SqliteParityTests/PumaDB.SqliteParityTests.csproj" />
+    <Project Path="tests/PumaDB.SqliteParityTests/Worker/PumaDB.SqliteParityWorker.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/PumaDB.PackageAudit/PumaDB.PackageAudit.csproj" />
+    <Project Path="tools/PumaDB.ProviderReference/PumaDB.ProviderReference.csproj" />
+    <Project Path="tools/PumaDB.QualificationWorker/PumaDB.QualificationWorker.csproj" />
+    <Project Path="tools/PumaDB.PlatformSmoke/PumaDB.PlatformSmoke.csproj" />
+    <Project Path="tools/PumaDB.StorageWorker/PumaDB.StorageWorker.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/ProviderUsage/ProviderUsage.csproj" />
+    <Project Path="samples/AsyncUsage/AsyncUsage.csproj" />
+    <Project Path="samples/BackupAndMaintenance/BackupAndMaintenance.csproj" />
+    <Project Path="samples/BasicUsage/BasicUsage.csproj" />
+    <Project Path="samples/BlobAttachments/BlobAttachments.csproj" />
+    <Project Path="samples/ConcurrencyAndWal/ConcurrencyAndWal.csproj" />
+    <Project Path="samples/CustomVirtualTables/CustomVirtualTables.csproj" />
+    <Project Path="samples/DataTypes/DataTypes.csproj" />
+    <Project Path="samples/EnterpriseOrders/EnterpriseOrders.csproj" />
+    <Project Path="samples/Fts4Search/Fts4Search.csproj" />
+    <Project Path="samples/Fts5Search/Fts5Search.csproj" />
+    <Project Path="samples/GettingStarted/GettingStarted.csproj" />
+    <Project Path="samples/HooksAndDiagnostics/HooksAndDiagnostics.csproj" />
+    <Project Path="samples/JsonDocuments/JsonDocuments.csproj" />
+    <Project Path="samples/ManagedFunctions/ManagedFunctions.csproj" />
+    <Project Path="samples/MemoryAndAttachedDatabases/MemoryAndAttachedDatabases.csproj" />
+    <Project Path="samples/PreparedAndStreaming/PreparedAndStreaming.csproj" />
+    <Project Path="samples/ProjectTracker/ProjectTracker.csproj" />
+    <Project Path="samples/QueryRecipes/QueryRecipes.csproj" />
+    <Project Path="samples/ResourceBudgets/ResourceBudgets.csproj" />
+    <Project Path="samples/SchemaEvolution/SchemaEvolution.csproj" />
+    <Project Path="samples/SerializedImages/SerializedImages.csproj" />
+    <Project Path="samples/SpatialCatalog/SpatialCatalog.csproj" />
+    <Project Path="samples/SqlOwnership/SqlOwnership.csproj" />
+    <Project Path="samples/Transactions/Transactions.csproj" />
+    <Project Path="samples/WindowAndStatistics/WindowAndStatistics.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/PumaDB.AsyncBench/PumaDB.AsyncBench.csproj" />
+    <Project Path="benchmarks/PumaDB.PrimitiveBench/PumaDB.PrimitiveBench.csproj" />
+    <Project Path="benchmarks/PumaDB.VfsBench/PumaDB.VfsBench.csproj" />
+    <Project Path="benchmarks/PumaDB.PagerBench/PumaDB.PagerBench.csproj" />
+    <Project Path="benchmarks/PumaDB.PagerWorkloads/PumaDB.PagerWorkloads.csproj" />
+    <Project Path="benchmarks/PumaDB.BtreeBench/PumaDB.BtreeBench.csproj" />
+    <Project Path="benchmarks/PumaDB.ProviderBench/PumaDB.ProviderBench.csproj" />
+    <Project Path="benchmarks/PumaDB.SqlBench/PumaDB.SqlBench.csproj" />
+  </Folder>
+</Solution>

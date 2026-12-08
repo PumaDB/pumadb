@@ -1,0 +1,27 @@
+{
+  "version": "3.54.0",
+  "downloaded_on": "2026-10-13",
+  "release_date": "2026-10-09",
+  "release_page": "https://www.sqlite.org/releaselog/3_54_0.html",
+  "download_page": "https://www.sqlite.org/download.html",
+  "source_id": "2026-10-09 15:46:58 be8d059e9a49089ab2dce5ed26dd87aaf598fdc5fbe0b107c0dd758464bcd5e3",
+  "sqlite3_c_sha3_256": "8efd453d08a7cfc4c79de5923153036cdc4dcaa254d4f1e617be6a2a98828f9e",
+  "archives": [
+    {
+      "kind": "source",
+      "url": "https://www.sqlite.org/2026/sqlite-src-3540000.zip",
+      "archive": "archives/sqlite-src-3540000.zip",
+      "directory": "source",
+      "bytes": 14881448,
+      "sha3_256": "a5c29342ca185abcda332448fbb27c536661245be27e20199b46c49099b0e15e"
+    },
+    {
+      "kind": "amalgamation",
+      "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540000.zip",
+      "archive": "archives/sqlite-amalgamation-3540000.zip",
+      "directory": "amalgamation",
+      "bytes": 2990479,
+      "sha3_256": "7b670a62fdfbd672b75fef004cb703c8a3e87d3a5cc7d675b4a08337004a2d93"
+    }
+  ]
+}

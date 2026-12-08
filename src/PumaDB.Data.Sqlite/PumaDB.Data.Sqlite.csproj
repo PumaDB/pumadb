@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>ADO.NET provider over the managed PumaDB engine.</Description>
+    <PackageVersion>0.1.0-preview.m20</PackageVersion>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../PumaDB/PumaDB.csproj" />
+    <InternalsVisibleTo Include="PumaDB.Data.Sqlite.Tests" />
+    <None Include="../../vendor/microsoft-data-sqlite/10.0.14/LICENSE.txt" Pack="true" PackagePath="licenses/Microsoft.Data.Sqlite.LICENSE.txt" />
+    <None Update="README.md" Pack="true" PackagePath="README.md" />
+  </ItemGroup>
+</Project>

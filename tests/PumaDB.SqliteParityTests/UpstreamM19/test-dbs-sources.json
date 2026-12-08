@@ -1,0 +1,203 @@
+{
+  "snapshot": "c87c1f65759eca4580a0574a682c0cd272fab44a5794263d1053a699a2f890de",
+  "manifestSha256": "57767d1c3c4daccc3118552baba10827f3337cac5224c4ec017907a3e3f3ff04",
+  "root": "artifacts/m19-implementation/corpora/test-dbs/c87c1f65759eca4580a0574a682c0cd272fab44a5794263d1053a699a2f890de",
+  "files": [
+    {
+      "path": "TPC-H-small.db",
+      "fossilHash": "6b77cc7d218aaacc0e24e6ecdf1e81f91f6c1961723bb0c3ad784e8750209981",
+      "sha256": "15b12b3d876b351c9970c1216fa8332ece3caf5707d7e608b51ac8c8a6a8610a",
+      "bytes": 11063296,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "bigendianwal.db",
+      "fossilHash": "164203bccfe7edfd9a00eaf2219431b180ed42b683430b07549c3189162d57d9",
+      "sha256": "d5e682388e4a3c56642a69f40f9cf65dffd572a64ba354de9b84382883cfc4cb",
+      "bytes": 4096,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "bigendianwal.db-wal",
+      "fossilHash": "4ad26ada48753707af4ef9c672fa7acaf0ae5ffcde37b2eb879aac4fe5aab391",
+      "sha256": "7405b42e8bd336bb1941ff80614590c6840b60778df7189e9d0b5673212435ec",
+      "bytes": 24752,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "build-ssb.txt",
+      "fossilHash": "c6e0b8c337cc971895cf95650e54d214083c20778f431e1e0ea59dd08dadaac0",
+      "sha256": "3072897567dbdaa31d589af0b36341af2cf7b040a9473aabd1a0c26b2260ad4e",
+      "bytes": 6024,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "corrupt/corrupt001-readme.txt",
+      "fossilHash": "2db770cc8f948a27c493cf7fe126a399a01bead564bd688cfc49ca8a0c14c5ff",
+      "sha256": "4dc2944193a3a57bea5441fccab7b12f036e81ece8501cc06097ce5518abc79d",
+      "bytes": 3350,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "corrupt/corrupt001.db",
+      "fossilHash": "a72a830e04c750b5043713ce26364068c3b82254ee722556eec3b75eca818d3a",
+      "sha256": "bca1b04338210213cf67e810b5f069c74b559ad65611417a351c56a4ee71f06a",
+      "bytes": 9216,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "demo01.db",
+      "fossilHash": "0cb7d8f2251e6dd5397429f2d75e2c7e95dccf5520eb7db9d9824e264193b29c",
+      "sha256": "e58a2a9761432aff628b7dfa9dc1e1188c4b28bb70da16f2f499a24a26f77673",
+      "bytes": 516096,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "employee.db",
+      "fossilHash": "6d0e30186a4e3924e9496f786258ea9c2c3a0ef3673b24fa59466fb34eaa05ae",
+      "sha256": "d0874088b5e20f20449d83fa0bb480c8f91c6fd6c1a3c0b3bf7ca46e36e625f9",
+      "bytes": 240087040,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "kjvbible-u16be.db",
+      "fossilHash": "45e12576de4ff6a738edacbb4b6da7432e11a0e2389d88400f0f4d4bf469ad0d",
+      "sha256": "9668b3bc47c0b39163e3b9481c0ccb0b7fdfed935aea4e69ba52b0cf4fe0db69",
+      "bytes": 8912896,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "kjvbible-u8.db",
+      "fossilHash": "83eee2c7459dc5809483dc3714a7b735d70aef7ec0a7c6aa119c4b5ad59bb8e4",
+      "sha256": "a384063e99cdb5a4af666fb5d707643f4510095f66189e8542f610f20e90a654",
+      "bytes": 4960256,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "littleendianwal.db",
+      "fossilHash": "d8ca28ffa1d12fda8fe7e6d8e9955324c1f9bb679e92584daf423121dd06375d",
+      "sha256": "bc22c7612c530f9c348b0b32706b8aebff76de03242a59ac72e149914d2242d9",
+      "bytes": 4096,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "littleendianwal.db-wal",
+      "fossilHash": "e2d1030f00c7c85397213d6a1dcab4acca8c25cf8c7bb5d93e623aff48274896",
+      "sha256": "92ed88a44f90d257b04eb2dd937c790777bd9de66e2692633b1dd726b9f96968",
+      "bytes": 24752,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "manyblobs-4k.db",
+      "fossilHash": "60b3c927696b601013338926a640386949e51fa5a0caec0f91c3d350cf1f7fed",
+      "sha256": "c136f140f19b559bffeaa00e55f2c0369bf569ef6ba5640a07bdc2bd87be7142",
+      "bytes": 25849856,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "manyblobs-512.db",
+      "fossilHash": "ea5a218afb35a24df6419bee329b6f60b6073f06e3234f64b89f4a5d070b2b8c",
+      "sha256": "a305a0bca4e2693ac7cc8c92efc4e0b3c424fc2eedc5943cbfd1c2c1861e58f5",
+      "bytes": 18199040,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "multilinetext.db",
+      "fossilHash": "e0e354cb03b1b91498e76412838b57eff8f6269eeb4ea2a9dd6df192f67eb92c",
+      "sha256": "4475071c6f4827bfb038ae4a9cfbe8c2314ef11c9efb84321b548f304c040841",
+      "bytes": 647168,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "random-json.db",
+      "fossilHash": "344cdfaa3f82510fc821f32687d5d98c5f6dfe7bcb1d7a855273842a8bd1b8f6",
+      "sha256": "d54aa99935e8d2631299b39936774a42d832186c2ca73896059d6706bb1ffe9b",
+      "bytes": 55989248,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "rbu/README.txt",
+      "fossilHash": "b587b6f6c47dbc59409be71a8d1be86aeae1b18e01833ca559717590179872b5",
+      "sha256": "eef53506ce5f897e1cf55a2b228188ce5c28cb7cf7167c2946f082543669392e",
+      "bytes": 476,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rbu/kjvbible-u16be.sql",
+      "fossilHash": "07a459e4f0a1f142ef3ca939262900140f6c408244537859fc02f0709ceb567c",
+      "sha256": "6109abb3c529d7ef890530d1be97a0c36e4a8a5a2c4ad7266cbaf985125c5d04",
+      "bytes": 766,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rbu/kjvbible-u8.sql",
+      "fossilHash": "07a459e4f0a1f142ef3ca939262900140f6c408244537859fc02f0709ceb567c",
+      "sha256": "6109abb3c529d7ef890530d1be97a0c36e4a8a5a2c4ad7266cbaf985125c5d04",
+      "bytes": 766,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rbu/manyblobs-4k.sql",
+      "fossilHash": "e169e6d654401274f64433c637da5258534c206d8304d99575bbf6889146f4f8",
+      "sha256": "b54d60198be37e61905972a96736cae66268ef889710b51275886f420267112b",
+      "bytes": 242,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rbu/manyblobs-512.sql",
+      "fossilHash": "f06cb5a1c3691c8f6c8aba93b033d195aae91054c4dba3336c34ae2ce84de625",
+      "sha256": "824005c16f4d990cbd9fd488f28cea285e74b55fb430baa2b241b01708d6298d",
+      "bytes": 239,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rbu/rbu_round_trip.tcl",
+      "fossilHash": "7445ed1ddbf91302cf1500a59f970675540d86be463b40ca957fbe3fb9eb4f0c",
+      "sha256": "16107fb8ecbd680a8de010136e899124d13a23402331b186710c6056994f3871",
+      "bytes": 6121,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rbu/run_rbu_tests.tcl",
+      "fossilHash": "d768309c5669c1569ed48bce0e60bac56e244471a488e9f3e02b22d0b72a46b1",
+      "sha256": "b8e17dc8debd1b5c1717aa9ceca70bf01e54056e0d67f01d2eb89115f0b7c550",
+      "bytes": 718,
+      "executionScope": "excluded-rbu"
+    },
+    {
+      "path": "rt5i.db",
+      "fossilHash": "90f2959f474a35c24e0140e3b96f51d2fde520e7449d7ad8b35bde7b121bb2a4",
+      "sha256": "07cacde6acd864ac6723df4942db80231218f490bb9f6b03782b35e4836c2fec",
+      "bytes": 46923776,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "selftest.txt",
+      "fossilHash": "602a5a0b0566fd57416f6d97d80510c8a7dbc057b6979e7f66e896a13045f02e",
+      "sha256": "a8faf2f1541e5ce44d4707e743af7ed078840eb3bb0c66cadb358a6b53318c0e",
+      "bytes": 347,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "sqliterepo.db",
+      "fossilHash": "c379c28a01b23759cb41230c8e874ee8baaee08c6ef16c2dcbc1bacdf7996136",
+      "sha256": "5c92d096abbe6be04d6616f51e0f155e5663f6aac14555a03858bb793d97865f",
+      "bytes": 110624768,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "ssb-queries.txt",
+      "fossilHash": "768e7fe3c98d16c4371efa55528e5db8564e205490b2ad9c848ccc8b0ca495bb",
+      "sha256": "9bee641fd0a9867ed2e233b6a3ad8f1dad59c77f48781be373edaa06f9ef9860",
+      "bytes": 4689,
+      "executionScope": "requires-case-review"
+    },
+    {
+      "path": "ssb-small.db",
+      "fossilHash": "e0169edff06e7f489cb28014c8124b498f75353b3fdac045c850c983c623dab3",
+      "sha256": "5f17db6c96e9d652acd6c0e49bd7281e38d27098511e2b80f86c15c618b14ca8",
+      "bytes": 4247552,
+      "executionScope": "requires-case-review"
+    }
+  ]
+}

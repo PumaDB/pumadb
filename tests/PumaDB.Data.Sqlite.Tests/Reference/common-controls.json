@@ -1,0 +1,3100 @@
+[
+  {
+    "source": "artifacts/m19-final/candidate-v315/benchmarks/results/m19-final-v320-common-default-after-manifest.json",
+    "sha256": "0b843ee3dc3497d1a0631b11256cb0c1f0170726485d695685d19f6833025d20",
+    "runtimePolicy": "default",
+    "scenarioCount": 28,
+    "engineSha256": "879cd505fa9aabf7497b24723f2525a970940f8d0ceebcb67f255bb70e2863a7",
+    "method": "28 scenarios; two processes per family; reverse family order in second sweep. Existing 3/4 warmups and 7 alternating pairs. Filtered histories are a new baseline. Setup/result checks are outside timing. Foreground-only writes, not checkpoint-inclusive. Batch dispersion is NOT transaction p95; see M12/M17 companion latency/I/O qualification.",
+    "sourceAndNativeFiles": {
+      "artifacts/native/api/libpumadb_api_bench.dylib": "0dd28343cae08d512a9fa7e97cb6e5d7ae8bed02ca00d425f264b79127459d93",
+      "artifacts/native/api/metadata.json": "ac4bb06fb83f7dca71c8dacc9a49253c6847f862c44e61965798c7b4941556b1",
+      "artifacts/native/btree/libpumadb_btree_bench.dylib": "e7dea368b9b0094cb982885dd243f3bef99c629560c354eafa91e5d2df2d03e0",
+      "artifacts/native/btree/metadata.json": "13df39f771f88e0101c29ffc5393905d3808af73a503ecca1ca0d368004f5401",
+      "artifacts/native/builtins/libpumadb_builtins_bench.dylib": "5c13bd70614a63b7afc3a23815dfed10e10533e3e9b1d17cad1d558e855d9dd6",
+      "artifacts/native/builtins/metadata.json": "885db9540ab93b1ba42fc0fd4f001cef22a2466a0a97c11fa851bdd01b1353ce",
+      "artifacts/native/codec/libsqlite3-codec.dylib": "718c580c28ded6b9e9948b1878c4b60b7b02da602f8ac92f41d66a1ef32c95af",
+      "artifacts/native/codec-investigation/libcodec-investigation.dylib": "cd6baeb7cfe9b424c49bab72fa8342ee13cb370c790e4ef4d38bb5bebc354978",
+      "artifacts/native/default/libsqlite3.dylib": "c86932dd749746a9c0155b43bc8bb9145a42a96cc56d739c572f7b710fb3851a",
+      "artifacts/native/default/metadata.json": "60b8eabc633494ca756fd9b88b6335fb27cad161ba7e6f7a5515ee4f4c0e9c1b",
+      "artifacts/native/enabled/libsqlite3.dylib": "c972993c7bd98b9c0c7aa8020bd4e3c93766945dbdee59a406e793b31569bdba",
+      "artifacts/native/enabled/metadata.json": "eb3beea52af6bed8c26829a94c7423371dca3e3564e5b536c451f0ebe8a5d91c",
+      "artifacts/native/extensions/libpumadb_extensions_bench.dylib": "e73e3ae3834b9e6f15c91b8b9bdeeb6bda9fbc11e2600a48d9931de32fb2d6d1",
+      "artifacts/native/extensions/metadata.json": "1d700508afc6f4a03de6a8437424bf8de3df6add17db588583e517887ec70f43",
+      "artifacts/native/m15-diagnostics/libpumadb_m15_diagnostics.dylib": "36478a257ffc0849768e2a995cd95f590a6ee90263908c2e5230ee35fb46c2de",
+      "artifacts/native/m15-diagnostics/metadata.json": "87057f313b96be75faf7b0b9530872bfe03d073030ac3379469367b7137ec5c9",
+      "artifacts/native/m16-diagnostics/libpumadb_m16_diagnostics.dylib": "fbb1a3a1807dd049d346f5f8148019113721cc36b50da23d9df35c3464c8a485",
+      "artifacts/native/m16-diagnostics/metadata.json": "eba09d79e90115414079af8d2f8e3d94cf27fe3f724eff897e38d00ca6f04953",
+      "artifacts/native/m19-crash-helper/receipt.json": "057e0e97b9b2652e9ab503e092a6a9acaeef0022f5d80c8390858076d35b1a61",
+      "artifacts/native/m19-testfixture/m19observer.dylib": "19ef015c0a70ac3b63afed1eb9a1fce214c798c5792b4f60f379350358d3196d",
+      "artifacts/native/m19-testfixture/metadata.json": "9ac1f0aa98025a0196f6fb721f81ab938b597c970b6b7a0124d703606f3d5a0f",
+      "artifacts/native/pager/libpumadb_pager_bench.dylib": "b4520d42d9162588120233340be2aaeb652f42c77855c253085497e04891b66f",
+      "artifacts/native/pager/metadata.json": "02468b5351c0efa73318669a42a7e06205443721922e9dba1fe04fa5d13ae47a",
+      "artifacts/native/pager-investigation/libpumadb_pager_investigation.dylib": "d54bcc31466b261725d9a06658ebb124f99145626342ea93e16d874660ce4bd4",
+      "artifacts/native/pager-investigation/metadata.json": "078dcf621273ca5866ccad415fa29817366e4cd8d2b7660cb40bebd9e79882d2",
+      "artifacts/native/pager-workloads/libpumadb_pager_workloads.dylib": "57b6b66980c57faac868e201e586b792454041ad114a0151fbcbd9ef3967bd7c",
+      "artifacts/native/pager-workloads/metadata.json": "54aa40feb4c4b9fc8558b2ac188d88cb634e3584459cb2d62d982947063362ad",
+      "artifacts/native/query/libpumadb_query_bench.dylib": "0ee2ca55f7ca5a7195b392c2b06eb18425f50e9adff9bd9cfc1bd0e7e8babefb",
+      "artifacts/native/query/metadata.json": "0a88a97924d53a6a37353d7241aeb09f644308290e4b260cefb4c2ca56ad4aec",
+      "artifacts/native/sql/libpumadb_sql_bench.dylib": "abbcd2b863a8132c8d8c85a00712c0eb27d6667cd3e7c03fed05bf379a95d4e7",
+      "artifacts/native/sql/metadata.json": "eaeb51f1c8ef793f668eeb26770d47f47e239da404c6fe03cf536a7da2e2aeb5",
+      "artifacts/native/vfs/libpumadb_vfs_bench.dylib": "de327414b74411de59be4a04e179c3b824ebb1a724f9853e30f054727448a0b3",
+      "artifacts/native/vfs/metadata.json": "88aa8a8dde293d8c865c58ec95c768c71309053c042366d205b2d97d42bc0053",
+      "src/PumaDB/Api/Database.AdvancedQuery.cs": "8fdf3b1033a97b084fb20e006b4e7298280bd25c48a2498d5f6c5a723aa0ce0f",
+      "src/PumaDB/Api/Database.AggregateDistinct.cs": "5594e5d68bae81dd07b42cecf54c4dc731a64b68b2790355d01b27504c841cf0",
+      "src/PumaDB/Api/Database.AggregateExpressions.cs": "d9e0df779d4e0b0856fea2b2bb1138093903cdfb0317d78545328dd228624092",
+      "src/PumaDB/Api/Database.AggregateScan.cs": "292f45f6d6fe11bf89147e47e704f320237615c1dcc5fa11d042e2a6409b5fa3",
+      "src/PumaDB/Api/Database.AggregateShortcuts.cs": "7b48b2aefdd322a0e0d0292c0b1556f2a504fc04e6177bb56feff60d30918ef0",
+      "src/PumaDB/Api/Database.Aggregates.cs": "2dbf600ea82a8d2be2972f814079e533af953f4c1706b3d7722e4ea4f0b44ebc",
+      "src/PumaDB/Api/Database.AsyncOwnership.cs": "a0e29858dd445dbee73ef95228316335cbca83f73219e079d0fd8e24794632da",
+      "src/PumaDB/Api/Database.AutomaticAccess.cs": "eaa563c232f55515d8fd4d7e183b25e9ed7ece71d7be4b078e7ca56ba7b7e0ae",
+      "src/PumaDB/Api/Database.BlockSorting.cs": "0e9c0d1c426f2f6261ee9041d5ca64c1ffbbaca65ef4262401c15841a6ba5639",
+      "src/PumaDB/Api/Database.Callbacks.cs": "cdefeee092c7dbada13052f751f18b0e4dfc1e26752de13a96b7b20500ff5d02",
+      "src/PumaDB/Api/Database.CheckDependencies.cs": "5029945cd9fd55d0ad3094ea86e9d2a139d2c9409f45c0376689f550c5fbb2b5",
+      "src/PumaDB/Api/Database.CollationValidation.cs": "51c569e7fec3a6fac6119fe6f9a0079d376bef937d014c43a3767e6eec9e51bd",
+      "src/PumaDB/Api/Database.Collations.cs": "b5e80d0c85d3edeeec9d206576c8097cab2371b52ec2c0f7a1044e1e1709b14f",
+      "src/PumaDB/Api/Database.Compounds.cs": "b541708c0dc0311b8a4b880da8e0b3ff7e695fdc04961f35e868eb886d7e1b48",
+      "src/PumaDB/Api/Database.Configuration.cs": "1d4d1a4a827225873cda6acb4f5a355b9536e2aec049318edf7e47b8d687af91",
+      "src/PumaDB/Api/Database.Controls.cs": "eef81b2d8e3a21b69ae53fe97f3b999ee0ac06a57d65531566e4c807ca61a49a",
+      "src/PumaDB/Api/Database.CoveringAccess.cs": "02743a7624c9303a1733b4c254999ecf6960926483e4d0e4a0e3ef2386657174",
+      "src/PumaDB/Api/Database.Dml.cs": "968f6f7eb2df41a87264afa8fc51cc6cb69b005e48548aed3f932df77d1230cb",
+      "src/PumaDB/Api/Database.ExistsPlanning.cs": "bbe3d72840fcb41ee079d4e5d999582ac124906ff9251e1e28e812498327dc1f",
+      "src/PumaDB/Api/Database.ForeignAuthorization.cs": "1cb41eb623deecdcdd651ecd9aef223ce6d04c6112d8dde969dbea5b1d806f15",
+      "src/PumaDB/Api/Database.ForeignChildren.cs": "4be98cd8c69aab75a479f67c4a6f59e79b66c41ccf7f28781f4e94fde1f27cdb",
+      "src/PumaDB/Api/Database.ForeignKeys.cs": "c17686f16157e6edf836758d57ef19f9772d0aa11ebf1d511dc48bdd016f010a",
+      "src/PumaDB/Api/Database.FtsLocale.cs": "02c3b3e354c65e4ddfd0dfbcc75f84d52614b7a5aa43028755935892eaf85f53",
+      "src/PumaDB/Api/Database.Functions.cs": "e23b9784f15c1c01d089c32eec303c7eec8954ef11e6a95bd7297958d676dffb",
+      "src/PumaDB/Api/Database.GeneratedTransfer.cs": "5328ca59fd65376c3d8af740b27decc77486139a15674c21a4b669cf0c716dcf",
+      "src/PumaDB/Api/Database.HashAggregation.cs": "aa3e19452adc793abe0e67cfeafe52bed90e5d92b6f0e0fab4517bc8e307e1e8",
+      "src/PumaDB/Api/Database.HavingPushdown.cs": "7d226639a2dc045e6ab6b2fefd746dfef7a7aa6f9f780e736f0fc6378be2c8ae",
+      "src/PumaDB/Api/Database.InEarlyOut.cs": "24d1689e3753418a513b37fb976815b6ae4793d349ee1e27d18d7c50a949c45f",
+      "src/PumaDB/Api/Database.InIndex.cs": "8eb8b37a3459207d83d68b605fedfbdcd29038b2080d403e0567aaa19f92be91",
+      "src/PumaDB/Api/Database.IndexDependencies.cs": "371fc1cadc6bf48037a8bd312beea79e4cd12aaf011096142dc985cc95250d18",
+      "src/PumaDB/Api/Database.IndexExpressions.cs": "c86b4380afb972bc2c748d1bc793105538cc8151d25f8443ddc29c5e54ad738c",
+      "src/PumaDB/Api/Database.InsertInput.cs": "403281984d4d50140904a83a483beb48a5d6dee5ada996e298a638d653e7b509",
+      "src/PumaDB/Api/Database.Introspection.cs": "2b11a6ce8a1ce3078c1f201a5c735c67898d548d4b687582c9294017c0918d5b",
+      "src/PumaDB/Api/Database.JoinAccessDependencies.cs": "3da54cf3aa7c407eba579deb25a067948ae71ecafa7a8437c3b002eba9b1a5d9",
+      "src/PumaDB/Api/Database.LiveReads.cs": "069ff11db164bbddd50bb8c2221d6e3a58a432e5cd4ff9f764999e605e049835",
+      "src/PumaDB/Api/Database.Maintenance.cs": "0c6557c57a4d9b1811321b10da6d2f86fe5534e050eb96c54f190de7baadfaac",
+      "src/PumaDB/Api/Database.MaintenanceResults.cs": "baab538a8854669996f7111ff156657a225bf9c8c3553e986bf266620840ece2",
+      "src/PumaDB/Api/Database.NullConstraints.cs": "2a31d12ef2e023ea5788e9e6fca5ac6273b1efe58ea14a853067f0b6f1141862",
+      "src/PumaDB/Api/Database.NullIndexOrder.cs": "51c5ba9268385468994c5e58a23cd8ac41ee74fa97c4996e5fa70307091159fc",
+      "src/PumaDB/Api/Database.OptimizerTesting.cs": "0e0d87bf44ea52ee6e636c2fa8dff6387e81af5855c498fe01c337c496c44e95",
+      "src/PumaDB/Api/Database.Percentiles.cs": "8afe198e2ec7edae6065109bab86be0036c3afaa598670f524742f74194ad98f",
+      "src/PumaDB/Api/Database.Planner.cs": "b8712f62490e2fedfca0e838cb54fc24f2977bd60bb1d1a7969d513dde930b5e",
+      "src/PumaDB/Api/Database.PointAccess.cs": "2656c4ae3652565eb6ad419fb29fd1c82a13c2173c594ea87f144db3e36bb6a8",
+      "src/PumaDB/Api/Database.Pragma.cs": "2bfde1916de5ba62544c3726a2e32041b62531b3773360f2d41de87f79057d28",
+      "src/PumaDB/Api/Database.PragmaRuntime.cs": "61dee0c4c3e2951455d717a6f1e395dcbb28377e255c57715e03e927e9457354",
+      "src/PumaDB/Api/Database.PredicateOrder.cs": "09033ad89db5b68c6f31bef8a1a54261059d3bbd47041e732d5de0b3ff278088",
+      "src/PumaDB/Api/Database.PreparedUpdate.cs": "ce47540d2d068847aa9981a00a2c947df202488abacf27280dcf14006219d25c",
+      "src/PumaDB/Api/Database.Query.cs": "b8d9b5eb68f127b1f9dec7f4cdc96e22159bc83dd90010bcd107883826e9fd62",
+      "src/PumaDB/Api/Database.QueryAccessFrame.cs": "f04e41448ff15f595a1a550fc54bafcf8ead0a5fc1d67c5fd04f0de49295f414",
+      "src/PumaDB/Api/Database.QueryChildren.cs": "f38c7bd5331f8929cacc27bb60799e2ef9ed2ca2afb477edab57b8847336420a",
+      "src/PumaDB/Api/Database.QueryColumns.cs": "126565f306db20883c6809878159031306436b80b3c3ce56ae8c6e10c08f4d5d",
+      "src/PumaDB/Api/Database.QueryOrder.cs": "5ed86a36e34a30211bed837fb8e979a22ad220d6389945cee53185aaf6c3a769",
+      "src/PumaDB/Api/Database.QueryPipeline.cs": "6d17e7f61cbb42e022ff34c1e30c042dbba7f23b5b4d7cbe570c53f1b9b8f6c1",
+      "src/PumaDB/Api/Database.QueryPreparation.cs": "de669fef51035a28a01606e403edf6fb2db44204f1d70eafb8e611fea76f259d",
+      "src/PumaDB/Api/Database.QueryProperties.cs": "58ffcc3f532e1ed1a090fe3dad8cf3811541e473bd66757d9e81f95eb5d8333a",
+      "src/PumaDB/Api/Database.QueryResiduals.cs": "9b33177bf5f605576bae895218b7e92603c8e7a15a409c88904a23497ce29465",
+      "src/PumaDB/Api/Database.QueryRewrites.cs": "b625090ec63c8f21808bf2fd07c93cd3a19948f07e5a2cb5b4fc1ba037164aa8",
+      "src/PumaDB/Api/Database.QuerySelectivity.cs": "d6c1acfd6fb4bdcd5a98efa50213b722315f4983d90f8792e72ad652ddda1c2c",
+      "src/PumaDB/Api/Database.Schema.cs": "3c541c22bc562d6fc4f4e4b582e6961f3843bef8f7bea89dc3992ef277a5aee6",
+      "src/PumaDB/Api/Database.SchemaAuthorization.cs": "295fd3c30dbbd64addc4b87de990994f0bb518e667c4a4c94183adad91877d24",
+      "src/PumaDB/Api/Database.SchemaRename.cs": "8d22dc0f541f19ba0b3df0c62e7659eb9b3a303dd38266603a2ac20840c8aa0c",
+      "src/PumaDB/Api/Database.SortedSetAccess.cs": "eb4a2d587aac8f24f99356be17ad7b64b96ef57ffb072fb4e022b799cac1be50",
+      "src/PumaDB/Api/Database.SqlSourceCache.cs": "f464cac2d4da52200fd9d99330690e121722dcd749a6e06c1fb38a2f2d0a23d8",
+      "src/PumaDB/Api/Database.StaleIndexes.cs": "360fd80f5c242d7ee8ab87060397779d48bf3545d16d6f1d459ed57df65bf423",
+      "src/PumaDB/Api/Database.StarQueries.cs": "26293e501744c3ea502a64d2f2b273a358d1a49d8ddf6fd01a526adbfdad7295",
+      "src/PumaDB/Api/Database.Statistics.cs": "7c34fa6afc8577f2d82819fe5ed44a90db312e14222aef48ebd3066efeb78679",
+      "src/PumaDB/Api/Database.Storage.cs": "dfa36b6ee9f3083aa9e67d35bae1f968b2b87a79760a6d8f662e8416fe1727c7",
+      "src/PumaDB/Api/Database.TemporaryTriggers.cs": "f4726ac1049526a75e979c2feee41dbd7e1f7972fbbe00982a362a668a233319",
+      "src/PumaDB/Api/Database.Transactions.cs": "c89c33f29fae87cadfca1e099d1a94bca35cd41ce9fd87d762fb9a7df60a65b4",
+      "src/PumaDB/Api/Database.UnionPushdown.cs": "04847675da32ababda78ea6e2ad375b064ed2f5a9d6018e698b2b2c5d7e62d34",
+      "src/PumaDB/Api/Database.UnusedJoins.cs": "f13a387ff39c184e09f4757dc25cf1b1f4d5ecd9806015ab20b4d8fc218babaf",
+      "src/PumaDB/Api/Database.VectorAccess.cs": "fb3307a7d9e081c0823bfe8a37c08aea776c0955c805ec03b2d8ed677b08a825",
+      "src/PumaDB/Api/Database.VectorRanges.cs": "6eaa5994379a5529d8cb3c6a025f6a09d155fea552fd064c200445e03c657371",
+      "src/PumaDB/Api/Database.ViewExpansion.cs": "d9bbfb4e2b1e5750fe6f746fbb84f7c976a9de29266cffbbf6376cb854e56e53",
+      "src/PumaDB/Api/Database.VirtualCursorFrame.cs": "47ed8ccbbfa10b5b00a5bde097e981e8c74b782e23dedd4b277888e19f59655c",
+      "src/PumaDB/Api/Database.VirtualPlanner.cs": "1cc58f825f9a5746715397238a9557d78753d2c90b2f912a87d7b4e5e6e06bee",
+      "src/PumaDB/Api/Database.VirtualRowValues.cs": "77623de3e4e460a376957ec2a6343cd9e8405585c8b44429b67bffbc91d5fd10",
+      "src/PumaDB/Api/Database.VirtualTables.cs": "a9b4b3473cd88558f95b5e5ed6721e097b11a727a4907a7021050bba801a06c9",
+      "src/PumaDB/Api/Database.Window.cs": "cd153e266176643830cb454a01cade88e8ef1ad99b736f90c3f1253245d80449",
+      "src/PumaDB/Api/Database.WindowAggregateValidation.cs": "d1241592ce744ba1d0190686461b9ac7858487c7d4c53c0a01c55aa0dd66c1db",
+      "src/PumaDB/Api/Database.WindowOrdering.cs": "af3a6ea7a131aa5a038d2da60ad4140c81bcaf8cc6170f2d9072a9a4ce79b21e",
+      "src/PumaDB/Api/Database.WindowPushdown.cs": "d63bd4b37e2343152e15b48b8e15db5315b05d14a7c2e2a36e7d6d88ea25c61a",
+      "src/PumaDB/Api/Database.WindowStorage.cs": "c4c167a61ec06e2c714ccebced95410d5f0ca5136ba618519b5110abdca93f99",
+      "src/PumaDB/Api/Database.WindowStreaming.cs": "af486682d436a1ab47d31877f2d027c7663eb8c108263b3764345765147a22ac",
+      "src/PumaDB/Api/Database.WindowUpdate.cs": "3e0c1585e64bccdc3b0220e5b886875bf565bb83545e656f661aff5d3d1c66c4",
+      "src/PumaDB/Api/Database.cs": "4e1bbb783ca2f3335b5b5f29e79e3104b882f5f92ba14bd9b564744397bb4dc8",
+      "src/PumaDB/Api/DatabaseOptions.cs": "1060dab4e96910ca948cf2373c627a9ec808e066253a20b69a88a43fbeed630f",
+      "src/PumaDB/Api/EngineInfo.cs": "cf887d08159b8e9f391c90f97b44df6fb6e51cc968d958af19cefd0009de02ba",
+      "src/PumaDB/Api/FtsFunctions.cs": "ed94632f4d0dcb08d7921b0370c6275663db3a1b3245bf394ecb8f7cd6d435ce",
+      "src/PumaDB/Api/FtsTokenizers.cs": "a4692ddb5ca206d899eafe3a8f37085bf92ef71f6ad36a14f15a4795a605d0e8",
+      "src/PumaDB/Api/Functions.cs": "87943df6fed18999377c82a919513b1fa07f78e83043bd1d169a82e73b157869",
+      "src/PumaDB/Api/ManagedAggregate.cs": "9201c53ce089e08155b3b6170469640152911db6e4f3fdc0a8c8424c31d52edf",
+      "src/PumaDB/Api/RtreeCallbacks.cs": "cb2e6477dce4a7923df3cb4087b41104163b89ede4bee1039ca3b9df8b84221e",
+      "src/PumaDB/Api/SqliteFilename.cs": "8a023df6dfaa7fd0ceaf6b5029911956c100a9abae499ca31ba223ad45955656",
+      "src/PumaDB/Api/SqliteUtilities.cs": "4623547ead0f30a3eb63ef046511cc5fe2a8366114b0ca8ce67bf56a53954f81",
+      "src/PumaDB/Api/Statement.Shadow.cs": "f1ff7ba6b84f6e71208a3c511f2f925c9f2131bed17fc273cafe6a11b1165d40",
+      "src/PumaDB/Api/Statement.cs": "27adf6a4ec6534a7f5437228e00895a733bf35c1bd5e1d5dbe172359dcfc08c8",
+      "src/PumaDB/Api/StatementDiagnostics.cs": "2b9c0d4487c13b19beadc68684af95b899659c5e1c4c11fb29b8f1a794f7d268",
+      "src/PumaDB/Api/VirtualTables.cs": "8e44b0751e59f0b407af48c2f54667c9a1f8817bb90eb4dca9485c88bf3f3632",
+      "src/PumaDB/Configuration/ScopePolicy.cs": "484ca5ab3c36c2fbb89f91f714f3186687104297c157f6a7d3578c1bfd253fe1",
+      "src/PumaDB/Core/BinaryCodec.cs": "ee6445fe00d6b7320cfe0f182429912ae71a26d913b5adaeb55f68a4155638e9",
+      "src/PumaDB/Core/EngineException.cs": "fcd3e4cc44b44201fd23175b7b784f7fb897b545edf0e283a8f703f82509848c",
+      "src/PumaDB/Core/EngineLimits.cs": "880cd81aaac648421f257e38393e7a37fa7bed50a692fc43771141dc14a32613",
+      "src/PumaDB/Core/PreparationDiagnostics.cs": "3efa3200a0f2f4d6d5b26227b3fd15e69677834bd4d9725be1dfd0d9b7146d88",
+      "src/PumaDB/Core/RecordCodec.Index.cs": "1ce8ec1a91e15257dffc858f2ef3ebf6a371cfe09abc7d707a676e58debc6d83",
+      "src/PumaDB/Core/RecordCodec.cs": "67da78e7b26d2da2bd7e444d74c8eb76b0caecf3475f82eec1eda7e185b100b6",
+      "src/PumaDB/Core/ResultCode.cs": "a8688f736c479992e1061a27abbacec8f4038ee6ca0e62d27ca5e753c5f190bd",
+      "src/PumaDB/Core/SmallReferenceSet.cs": "f57cb43a998b2b440a6c4f11625f822ee1e2be4e5ba264fc28ed168d033cc461",
+      "src/PumaDB/Core/SqliteVarint.cs": "db689ff01898dc6127a388303de25363721856dc8c74690e3bf5c8e04d1a2d92",
+      "src/PumaDB/Core/WorkDiagnostics.cs": "3039386de13b773f0d3a4b4775bde1bbc1ea6c6fae3cc1732f93b445e7275d62",
+      "src/PumaDB/Extensions/BuiltinFtsTokenizer.cs": "459ec2550e6776c54fe275d29292ccce63ec3618622c5a353e0143c2f66673fa",
+      "src/PumaDB/Extensions/Fts4Compaction.cs": "0d689e46313a050e718555199062086ea61af34ba8528cd2fa63c5cecdd5df85",
+      "src/PumaDB/Extensions/Fts4Deferred.cs": "7dd053a3e97356bde05752471ec4102caf32f5990852e924a7f711d889959efa",
+      "src/PumaDB/Extensions/Fts4IncrementalMerge.cs": "c2db5b5465cd191cb5e7f85af8c6fff5c86769297c90a9069a33129fa55f355a",
+      "src/PumaDB/Extensions/Fts4InteriorWriter.cs": "c40bc21e19b06b0cea75b1443d4bc65e29236ab92df6266da65082550129a632",
+      "src/PumaDB/Extensions/Fts4QueryCache.cs": "94c388316cace539cde3583b1fd9ee80f0a4d20f9308e40b304d9ad0099eaf90",
+      "src/PumaDB/Extensions/Fts4StreamingMerge.cs": "580b64bcbc49ccbc6a7352d3df3c6380094353bb601802f6c25e3a399fbed1ed",
+      "src/PumaDB/Extensions/Fts5Auxiliary.cs": "936ca3f1fbc5482f147cd9595f6584cb5b7ec1d66afbb3247b744809dc8eba34",
+      "src/PumaDB/Extensions/Fts5DoclistWriter.cs": "c5d2c9f13b3985edf27c35ec6d6eb0af0ead88c20754d32ad080d60766ab6417",
+      "src/PumaDB/Extensions/Fts5ExternalDelete.cs": "869e3482697bf699a8163e5e6ecc816bc2badaaa4ee3d2849bb66877ff99971c",
+      "src/PumaDB/Extensions/Fts5Index.cs": "326bc366870b428af4ec396cd019efd3d4f78ed641d4ce8fb942689e086c545d",
+      "src/PumaDB/Extensions/Fts5IndexIntegrity.cs": "308a3409f2a754f53a26a9bb9b722ad8c34284e1bc38b6067eb2c86eb81a8b72",
+      "src/PumaDB/Extensions/Fts5Merge.cs": "45345105b42410639f99b2c99cc8fc770f43ea4528cb197832f4e023bd6a973a",
+      "src/PumaDB/Extensions/Fts5PackedPosting.cs": "bce9f9d2c7279b00d97c6f1671088c511d4aeb871dcb5ecbd43a2ec10452444a",
+      "src/PumaDB/Extensions/Fts5Positions.cs": "31c1316e278891c8e2f9051a9182fa27df6074bd2462ae3124c99933ef41bba3",
+      "src/PumaDB/Extensions/Fts5PostingStream.cs": "71f027aba40ee7bdf756b35200121bf9e684f51ea9beb8d240ade78ccc34de4c",
+      "src/PumaDB/Extensions/Fts5QueryCache.cs": "e8680db3931c1040a62e5362854da40a4f7ce2118d09e77edc0708e9bfdf6cf2",
+      "src/PumaDB/Extensions/Fts5ReadSource.cs": "690afdf69dc13194f39263a621840b08a8b3d5e79e2576605d65f7e2ad1a876d",
+      "src/PumaDB/Extensions/Fts5Reader.cs": "dd8980c60ad70fda2472fabef96e5fff2deb0a669112b6849336856fc4b006f1",
+      "src/PumaDB/Extensions/Fts5SecureDelete.cs": "b6bc52304af940433d78a1f1ba088bafeabac9d18c896394f267e8dbaf3a514a",
+      "src/PumaDB/Extensions/Fts5SegmentCursor.cs": "e93cc07c394bf21552b240cab7edb23d37f066f7d237b1ab7c18e31870bbf617",
+      "src/PumaDB/Extensions/Fts5SegmentSeek.cs": "029f69130b36da61967e4515ea1294c0a4f9eede3bb578b968bbfb3ee0f4d37e",
+      "src/PumaDB/Extensions/Fts5Storage.cs": "db2716b9b53c111d787b4968653d64b88279917fbfadd494b4f78a2708280e26",
+      "src/PumaDB/Extensions/Fts5Tombstones.cs": "33a24ac9f7fd6f545a2107fc53bc4e9dff29795903c111e7d89c435f16f97ee9",
+      "src/PumaDB/Extensions/FtsAuxiliary.cs": "da8fb8c335bf7c51ababc9f3b5f9d9f5d41e730173407413ed35dbe8b1ade060",
+      "src/PumaDB/Extensions/FtsConfig.cs": "e0a5e68e795bddc53968ae29a433e6e82fcbce1e2536459d8c7a636255722639",
+      "src/PumaDB/Extensions/FtsIndex.cs": "bcf05e92ec643f014c5088d55f80f36a6cc77bacc5dfc4c216b7702fc164d1a7",
+      "src/PumaDB/Extensions/FtsIntegrity.cs": "68ab6bf25513864648f1301a8b196a4d01916b7f74f5814ee8c9426e81459292",
+      "src/PumaDB/Extensions/FtsModule.cs": "989bec3e05aa6ccd3396a7dc59ce2ff098b3ade287a9956f299f6e43444523ea",
+      "src/PumaDB/Extensions/FtsPattern.cs": "ef1ec8fff7a3644a707aafbe4703db5c75f41ab7e4da14d0a7ed5b0168ba6613",
+      "src/PumaDB/Extensions/FtsPendingUndo.cs": "571a5aa13433fe4d4d3f9874ee352485ae317316dd80085d4d72f73d5956dc83",
+      "src/PumaDB/Extensions/FtsQuery.BasicLex.cs": "6ea29f7281b54c8f0c071391e79c5b7e1046330299f1a59328af4984a990e366",
+      "src/PumaDB/Extensions/FtsQuery.Streaming.cs": "519de99992974ca7f8162efd518d5087ca23bce0eba952f3c60e1fb5ebf3965e",
+      "src/PumaDB/Extensions/FtsQuery.Testing.cs": "e2e0516802774215e3824f48c38b014fe14a3c25f54fb6ddf397a95321ec35e9",
+      "src/PumaDB/Extensions/FtsQuery.cs": "10877bb2c1dd81164c460053c45277f7eca58988d2020a301c95e3c7189aef91",
+      "src/PumaDB/Extensions/FtsShadowSql.cs": "7fc512f6c274c5f21fcf08e3953041dc7b6e1d74586f76aa136e8a823c1714f4",
+      "src/PumaDB/Extensions/FtsUnicode.Generated.cs": "bfa4d14fa62faf352ddc8174d1cd46b0b6b28174682948e7e52cfc6bc85c723c",
+      "src/PumaDB/Extensions/FtsUnicode.cs": "b355188c31a9acc7bfa2d61fe2ea86d722fcdcf6fec049c7031356d5ba3c6012",
+      "src/PumaDB/Extensions/FtsUtilityModules.cs": "4df882f8b984e1221a004fb9295779bb8f58bedf4f3c2948a341a38cc61ac0d0",
+      "src/PumaDB/Extensions/FtsVocabModule.cs": "ef51959873920309a3e32997431cba5b099dccd6d1145953f35ab4f72980b416",
+      "src/PumaDB/Extensions/FtsWriteView.cs": "cd98d2b023097da1bdb713efecbb7731f7a78d320e1e0ef6952ddbf3209b0db9",
+      "src/PumaDB/Extensions/PorterStemmer.cs": "03e37cf6b474dc8aa9ff678889535f61116554dfb57cf9b35e470f838694df06",
+      "src/PumaDB/Extensions/RtreeCursor.cs": "8a8fac628eb0efef305a67856ec28129723bc89f28516b4eea0d7ec731a087dd",
+      "src/PumaDB/Extensions/RtreeFunctions.cs": "753818df0af42a855a9efe2cb99b100f997e7337406433e338236dc127ba8bb6",
+      "src/PumaDB/Extensions/RtreeIntegrity.cs": "b4c16c7bcdfac02764f885793ae82be43fece65dbd541131efc2274bfb52ccd8",
+      "src/PumaDB/Extensions/RtreeModule.cs": "42597c1561a8aeeebac8edf2fa54a9bff3660da007542df03c1944031854eb32",
+      "src/PumaDB/Extensions/RtreeReadNodes.cs": "f67ac55fa5762dcd787e58576d6668fed66c2e003f1b955ed9aeade4240ca817",
+      "src/PumaDB/Extensions/RtreeShadowSql.cs": "db8693c0de9567adefb6af59ff5845d33e1799884d060df6b407c611c15809c9",
+      "src/PumaDB/Extensions/ShadowStore.cs": "d680ca5e7777e6304add28df274b253f0d0b555c8ccf8ba68d6228a78e98185f",
+      "src/PumaDB/Json/JsonAggregate.cs": "84c0da932b5d478e49882218615b15eaefb0c5f26796ed5ff35b22050cd426f9",
+      "src/PumaDB/Json/JsonBinary.Editor.cs": "4a83f99ddc684715cfbe8fe3389ed967c3d98971fbf302b8df44aa6ee001f199",
+      "src/PumaDB/Json/JsonBinary.Paths.cs": "726c843fee3e9fd50837f328ff9ee31dac7d45dac0850af70f9cbdf5d9823049",
+      "src/PumaDB/Json/JsonBinary.Values.cs": "cce672cbdcf023fc84e90a5beac6d06ba9d62c27f49fa3adf3c4c851c7379232",
+      "src/PumaDB/Json/JsonBinary.cs": "7e35af7e80290194e98608074d29948df345de5f6d7bb3a5f7c7d19c35885a75",
+      "src/PumaDB/Json/JsonFunctions.cs": "82f6907fe935d933d5afcec99134ec4f55d501e824ac930fc3943ee1a88779bb",
+      "src/PumaDB/Json/JsonTableModule.cs": "25cd775e4a6999864c596087214e0dcdc7e470bc480d0e6e0eaaa8775cdd3ae2",
+      "src/PumaDB/Maintenance/DatabaseImage.cs": "9be3d5c0f680dbf3bf16dd6691c58117ec74de48703545de0440dde6e6e9acae",
+      "src/PumaDB/Memory/BufferLease.cs": "6c5823f04d1f01ba7dbd5d7b68de1f4d23dc8a077f76963cb325cc2682dd8a88",
+      "src/PumaDB/Memory/ManagedBufferLimits.cs": "6b04b435d4d965083954bb9514ff7f7c2d05dd6f51d5ac74cc450e95bb3b7c00",
+      "src/PumaDB/Memory/ResourceBudget.cs": "dc6afc30974f20b1a913db8157ee25a37b9b7ce766c8c5596aeb8983f560b2c6",
+      "src/PumaDB/Memory/ScratchArena.cs": "b392c656dd9b62fee6b4150a878a1f78c5b33dd136d8737533dd49cd8ba508f0",
+      "src/PumaDB/Platform/IVfs.cs": "ed6aa43a329fc00f80e9eda22867dd33ffce7cd4c7eae86316e07dfbb6b10668",
+      "src/PumaDB/Platform/LinuxNative.cs": "f1e0b668295e41ddb639afc58bee2350c0eece0b911c673016138b675a9e146d",
+      "src/PumaDB/Platform/LinuxVfs.cs": "0e7300becdd3105880cf82c47578415ffa24db0315546ddf07dd79c8d687b0e2",
+      "src/PumaDB/Platform/MacOsNative.cs": "98769619199c0d4b42dd1dcf0b64a229cd7296164723ed7653848ac7c029d843",
+      "src/PumaDB/Platform/MacOsVfs.cs": "f3cd2d2cbbb92c34fafd956a1f70c68008a971b7991dc8780a2b1080b45304fe",
+      "src/PumaDB/Platform/MemoryVfs.cs": "8fd786e4a5754e65dd9a1cb5a13d5bde16c17913e0b6128655fbb3c6f27e1e0b",
+      "src/PumaDB/Platform/Native/pumadb_vfs.c": "107889bfdae530cea43f9bbf9379e49f8d04ac1e716583275aadada0650abe63",
+      "src/PumaDB/Platform/Native/pumadb_vfs_linux.c": "a0b0219f466fe3298e370727601f72d3c9928e68906c0c43cfc3afd7d8f2f12b",
+      "src/PumaDB/Platform/PlatformVfs.cs": "aa98cf05e716318696dc4ceb3dcf66108db262ce2b4f7bd33cfc7c8f5a12fcd8",
+      "src/PumaDB/Platform/UnixNoFollow.cs": "1e63fb5e3334784c4e93b72ad46516d727573837aadbaef784d021be215acc64",
+      "src/PumaDB/Platform/WindowsNative.cs": "387872331f0e63646fdf7ecdf291a67290a878cf5c02c7429147972989073ace",
+      "src/PumaDB/Platform/WindowsVfs.cs": "47c67af3504165e225a9b808bbe8fd7258b06fb4f9021b58200fab72a42698dd",
+      "src/PumaDB/PumaDB.csproj": "ba6b79dd0f2f67a10edff146b6bca0f540071bfead143d455f39a1f8558547b2",
+      "src/PumaDB/Schema/RowConstraints.cs": "cef8a82feb5de548752feb4e2b8ab401c59c3b7ca08f1aa6983ec73acffad45f",
+      "src/PumaDB/Schema/SchemaCatalog.cs": "37c3eb6334947e2b9ac49cd7ec29dced1c656dee616d2a099aecce27591f240a",
+      "src/PumaDB/Schema/SchemaModels.cs": "dd7d16e0c8a5fe87886f7af9ac5f11b23f0fa56b881141b18041365ad992e032",
+      "src/PumaDB/Schema/SchemaParser.cs": "cd1d4533b21ea090d778f38d142c92949e110b48d87d77648f648350ed973d1d",
+      "src/PumaDB/Schema/VirtualTableDefinition.cs": "c59e76b86752ab1289f2e8770396178dd23e049eaa91808f1f2acd437f7bf1a8",
+      "src/PumaDB/Sql/ExpressionParser.cs": "e37815937cc209f95c7d75d3fe9a58027dd7afe0b66a3a43558b638d5ad29d92",
+      "src/PumaDB/Sql/PragmaTableModule.cs": "6868ee926fed871be206698f872096c2f305bce164858647bae849cd1a3a701a",
+      "src/PumaDB/Sql/RuntimeCatalog.Generated.cs": "03cc309b9929ed718c335396c6871f12142b17e696127c807d06a541564bead0",
+      "src/PumaDB/Sql/RuntimeCatalog.cs": "a2111be7d01d2ce35f39c6ca905e8a8efc87c4d01ab683152b09c5b130fc8fcd",
+      "src/PumaDB/Sql/SqlCompleteness.cs": "46107eb8e11f00a706e73d8b5053b79f797a2cdfc32e43130547231c829de709",
+      "src/PumaDB/Sql/SqlExpression.cs": "c12b654a8fa98cf8e6eff939050f4a6b8823504d799639efe696f44c45bcefd8",
+      "src/PumaDB/Sql/SqlFunctionCatalog.Generated.cs": "3ee12324595daa2c36b4db0be916e8dc5b21e0359169233a195b532cc3f6332b",
+      "src/PumaDB/Sql/SqlGrammar.Generated.cs": "ea1044addc9d304d90177cf8f38e2dd0ad24866a7ce547e7dfc1ac505dab7807",
+      "src/PumaDB/Sql/SqlNameScope.cs": "8a18f73d9ed1635de54f7c228cdfc9c2e16b3a1188b99e8df5324d4ab28d0f6e",
+      "src/PumaDB/Sql/SqlParameterMap.cs": "399464af5ad526e49a5bb5f1edfe537cf0a5835e8add5fd4880e423e3aeff6ec",
+      "src/PumaDB/Sql/SqlParser.cs": "1a05957f7ada0b94ce77d8f00dc3129059ad85192e5679d45d1fbf4b174c1666",
+      "src/PumaDB/Sql/SqlSyntax.cs": "2e3f7cf03e03ecd4cde165aa36a96ee7cbeff56902725d19880c24ea1a211ce8",
+      "src/PumaDB/Sql/SqlTokenizer.cs": "6c240e480170cbc8ff8ea2ff30f1342b3108b1dc6783aedf9bf01830ff725d87",
+      "src/PumaDB/Sql/SqlUtf8.cs": "f05cd804879bb2160f73dd79b30c0be8382b4ca55635b67ac9678cb4673a0ac5",
+      "src/PumaDB/Storage/BtreeBalance.cs": "709c638e0df606f36d6392f136e5cb0f4bc1b93e8085c60ad188c01c2ddd1456",
+      "src/PumaDB/Storage/BtreeBulkTransfer.cs": "2dbf372cd238dbf0469842ee02e0c72caf6a2e80b5d7db6f03984f8902f7483d",
+      "src/PumaDB/Storage/BtreeCount.cs": "12a051eba51f30c038c542885752ae78f9e58ddb3397219735c16b4872a46cda",
+      "src/PumaDB/Storage/BtreeCursor.cs": "d5db3c25eb8acec54f0867b9a2fd13c4fa5111d5f066c6601ae5ce737b3fd8d0",
+      "src/PumaDB/Storage/BtreeDatabase.cs": "896664d66e59c01749969f72de90865d6cd3cf281cd189a8052c3f7f68224ee3",
+      "src/PumaDB/Storage/BtreeIndexAppend.cs": "47ee6f0842f96013f5306677187d7be43a056dab710b70d5493053c56901f8c1",
+      "src/PumaDB/Storage/BtreeIndexBalance.cs": "e105fd4b537509c1bcdf528da760143f6ccc584bb5b8e99c0a94c7f50477d95d",
+      "src/PumaDB/Storage/BtreeIndexDelete.cs": "2d6787aefb769cc7ad5221f39a1d4940628b0dde5ca43e17e66cf5289fd0c112",
+      "src/PumaDB/Storage/BtreeIndexDeletePosition.cs": "384a824b391663d72882338555a2e1d49b16ea02ef46be1e8d3e2d9e0006dfe8",
+      "src/PumaDB/Storage/BtreeIndexInteriorDelete.cs": "2ea05395283339615a0e07a5cabfa0250fcc8feaad3be8d0c4ed549404b01a1e",
+      "src/PumaDB/Storage/BtreeIndexLeafBalance.cs": "d3ec3bc94ae40ed35376bf5d62d3c41ace569940a0cb1d8e32e546060f5b3f42",
+      "src/PumaDB/Storage/BtreeIndexLeafMerge.cs": "42b035cf804b093d37d4c7a88d580509e7f0181346d1b9d2c63dfceaa986e7dc",
+      "src/PumaDB/Storage/BtreeIndexLocalInsert.cs": "a64afea08efd930f941da6df1bd605973fd6dfc4d57b49a63a20eac6267ccac8",
+      "src/PumaDB/Storage/BtreeIndexPosition.cs": "8a03ede6583e1c4197a97198a8d747f27cfe2c8830d7b8b3ef3373bdb66ca030",
+      "src/PumaDB/Storage/BtreeIndexReadCursor.cs": "ec140caa4a2e88b0ee5f9fa84e87d3c2551396a61348afc1ded747a84d7b0a6b",
+      "src/PumaDB/Storage/BtreeIndexReplace.cs": "1cea1f60ae5844e238fe6c7cb940500645e54787bd70a576ed5fc2c15ba4b722",
+      "src/PumaDB/Storage/BtreeIndexTransfer.cs": "3f97914fad150fc0a4eade02166b14f4976c165d0c9da0fc86562f23ea2d9e79",
+      "src/PumaDB/Storage/BtreeLocalInsert.cs": "814ae04e7a971df75c0ca080d7e0d3e7e02dcb5b3b7744d41772e2ec1b74dadf",
+      "src/PumaDB/Storage/BtreeLocalMutation.cs": "894ec0705c4730102b97a123f2cec722b36acb5dfc78ebf94ba071017a8e9c5d",
+      "src/PumaDB/Storage/BtreeLocalResize.cs": "51c708d92cb4cf6d1c39d2c77b0c690d49dc69f0e0f15070ffeed6584a1c7e57",
+      "src/PumaDB/Storage/BtreeMutation.cs": "21941511477f96ec67051560e7babf05f34c23086fe7a98c157b086b9c453291",
+      "src/PumaDB/Storage/BtreePayload.cs": "2fc602d4e31ad4dbc70cf9198af87d52bc7224a4ac20c3b0900b5001fad80d86",
+      "src/PumaDB/Storage/BtreeQuickAppend.cs": "c90be1225f31a7175c2f2a596c3f312f81d90a4742e169421fbf35426ad756c3",
+      "src/PumaDB/Storage/BtreeReadCursor.cs": "58ff17c4b68879a6f8b7c75c0d6886ac8c6eb1d0373f7a916653736f7e862088",
+      "src/PumaDB/Storage/BtreeReadValidation.cs": "6049230766ba6d8f7ee049b27c2f88f1a687e7f94b692e148249ef4f1ed63a04",
+      "src/PumaDB/Storage/BtreeRecordComparer.cs": "4a26f788ee6e8e451e71c0d1f07e76918be5547aa0fa01d75805dd71fba390cb",
+      "src/PumaDB/Storage/BtreeTableAppend.cs": "38c0e642fd055071581cce8910840de30d24c8b20246a2696df4ffc727194f9a",
+      "src/PumaDB/Storage/BtreeTableDelete.cs": "ab2eaee9ba3942f73c334a0521ddb29fdc8a09161d2b77d94adffe3056b41046",
+      "src/PumaDB/Storage/BtreeTableOverwrite.cs": "c7d00d3781196c5e00a75320f5cda8039b1ef9dac81e6f087df18bd8c034009a",
+      "src/PumaDB/Storage/BtreeTablePosition.cs": "2d64117ed40e5880414565d956f5fbd0083a66928c8a370c5d97819915da6608",
+      "src/PumaDB/Storage/BtreeTableReplace.cs": "ee238b6fa2ca82a19e3538edef10ae9ca299d8ca1939413a6307a50a7bcb60d4",
+      "src/PumaDB/Storage/BtreeTableResizePatch.cs": "cc34df34e0a0b1def4dc44d9d6fb381927071bb507c68b5a5a42de13aea2ef1f",
+      "src/PumaDB/Storage/BtreeTableSetCursor.cs": "37a68ece737acb80c772b27c4d9108b7db9e30b8ef658e1f19f45b1598302898",
+      "src/PumaDB/Storage/BtreeTransfer.cs": "24512e99c134d17e879cfde7bb017126a43637f7d1746c075c6b6fc8712abef3",
+      "src/PumaDB/Storage/BtreeVacuum.cs": "37339510ba8cb9db3d52d51828a1a27bc8f75f60debf492e8a3dd007e31c0c38",
+      "src/PumaDB/Storage/EphemeralKeySet.cs": "ec5d5ecb9bb73e513599aecb849df2398a514044a93a0056064b27bd9347c916",
+      "src/PumaDB/Storage/EphemeralLookup.cs": "2e4be59d86aed25e6473f63058238d66601db8e41bd9d6040af5051a60c35791",
+      "src/PumaDB/Storage/EphemeralQueue.cs": "21d2c9e157ea3d69cf2308c7bc9c0f3745076fb158f96a51b17e1aa9c9a05f9b",
+      "src/PumaDB/Storage/EphemeralRowStore.cs": "8920de4afd91613d69b82611aace0f7e211925cfeb659454593c7ff4baaab6b8",
+      "src/PumaDB/Storage/EphemeralRowidSet.cs": "d639e820d7a3c2a37dbae5c8a4dad6dbc200031d70f57bb7e46393bc510ff186",
+      "src/PumaDB/Storage/PageCache.cs": "386ad8a6faa9d0c4d5409bf0626ca8e80a1015789b123ab70cc60e861fbc192a",
+      "src/PumaDB/Storage/PagePager.cs": "520b83180829d6017ddee011ace5066e14c3acc13df98ca306a9dc81efad069b",
+      "src/PumaDB/Storage/PagePatch.cs": "f78e2292be6188f8567eec433353dafcd723a5eabc76968f9c24682ac4b3f96b",
+      "src/PumaDB/Storage/PagerOptions.cs": "2df836fbdb4e4ff0c4ec0d49b2cae606ad5f36cfb8fd5ed673515ef448de4a66",
+      "src/PumaDB/Storage/QueryMemory.cs": "36776359e8c9b78b7d527ac46f95c81f84ad263751d605ccef56f92018621e72",
+      "src/PumaDB/Storage/RecordSorter.cs": "81d6492dd28c652f0828692fe57905accc13266a086639045993c5c8709e3300",
+      "src/PumaDB/Storage/SpillableList.cs": "de8f6288fc8b713cd41593ed7b2d6926b7bf4e2dbc13cd121db758209fb7a9a0",
+      "src/PumaDB/Storage/UndoStore.Spill.cs": "457a527dfb123fae88b5165d164b6ec765153c26a5177e825181f361dbf85efe",
+      "src/PumaDB/Storage/UndoStore.cs": "6bcd3cf6c8837023c577681426ea0c461107481936f33aa0f2bc8370e226f2f2",
+      "src/PumaDB/Storage/WalFormat.cs": "d6ba2d36a76b77dbeef83eb9bb8b29e9236006ea8a28aa1923b4e2f89a392b67",
+      "src/PumaDB/Storage/WalIndex.cs": "66e3e90298c78fef3225773abf01e42e9c36497d01326a2e69a10728babb2fcb",
+      "src/PumaDB/Storage/WalLog.cs": "8acc6cd04d855ab0103031ab7d96e8d32108993c890b7af6e55884fd9405053d",
+      "src/PumaDB/Values/SqlValue.cs": "41aa33223930ece5120d9fce8e604f6184e3100daa8825b21b0ab9858d57f3a4",
+      "src/PumaDB/Values/SqliteAffinity.cs": "b3f21aa2a0d94ccbbd31e181999cc3eff5c7b91cf8d7da55df966c2ad127704d",
+      "src/PumaDB/Values/SqliteDateTime.cs": "d5d233aac01b0fe7d49170d68ebc29ad8054347b9ab169734c988c49588c745a",
+      "src/PumaDB/Values/SqliteNumeric.Printf.cs": "ae4839927ed5211b6f770fe0a97a4ba518be4a57e80cca4b5f7c96fb6e33c8fc",
+      "src/PumaDB/Values/SqliteNumeric.Tables.cs": "1af6f7f7d73c9f9f3884f5b0ac5b7f2b524c815f7f45f38b1fe3257c35effe84",
+      "src/PumaDB/Values/SqliteNumeric.cs": "c1a502a8b7ceb9980f4fa0f4941aea9efc157fef8e1d174f837303048f1a2c03",
+      "src/PumaDB/Values/SqlitePrintf.cs": "7fcfd94b394b746eeeb11e066cae485797affcf9dd414dedeb2494896a595b97",
+      "src/PumaDB/Values/SqliteText.cs": "29346464cbcaeb56cec2e57adb6f46d99f2bab6d87198f546406dbad00f7ed9f",
+      "src/PumaDB/Vm/AggregateAccumulator.cs": "2c93009909fe82e830e95d845ada963ae6e0636edd6133f369c20c0c3ea3289b",
+      "src/PumaDB/Vm/BoundExpression.cs": "0e362fa0900dc19e0f480fee539717a6447f48599fee5a5c7f3be996ea1b95b8",
+      "src/PumaDB/Vm/BoundKeyComparison.cs": "db8c9f7934ca36b155ab78527bf91783d7f6203086ebae4917b4da853bce454c",
+      "src/PumaDB/Vm/DeferredRecordProjection.cs": "c410225b2d4c711bd07de3a30ca78da0e5a7797bb5188f1224d1e85cb7a7612b",
+      "src/PumaDB/Vm/ExpressionRuntime.Builtins.cs": "c2284581b7bc36b33e90d974fcb7c5ab14bfeff95d33b0721eb5275575042978",
+      "src/PumaDB/Vm/ExpressionRuntime.Subqueries.cs": "bb849fe8301b2bffc87b8f2c6e5f5f0b860f6dc0ae1933ec3f5c6b09424ef0b1",
+      "src/PumaDB/Vm/ExpressionRuntime.cs": "d69d4c5ec0a5daec287430ad9732b0869e9e58232615a635851db0d7e9c5c300",
+      "src/PumaDB/Vm/InsertRegisters.cs": "c86d9bce79b957d96b61cc2cd7cef7565736021c2342b68135313a60a0b97b41",
+      "src/PumaDB/Vm/PercentileAccumulator.cs": "69b6564fdc7c48233fc449055f59a1c222b782ce51115250db2d0b87abba1052",
+      "src/PumaDB/Vm/ProjectionProgram.Integers.cs": "5a750b11b49c07d3173d6d9bda9aa6f15e8b48eb7c46598f5b71b19d1e776eab",
+      "src/PumaDB/Vm/ProjectionProgram.Schema.cs": "a3a16c11ad2f4cc077a5651bfd1841662dbaf4364c6913909d571673e85643a3",
+      "src/PumaDB/Vm/ProjectionProgram.cs": "774c10276bd97677829ac1a7cb6bac64d55adb10d862ad319b245729e3a87ec3",
+      "src/PumaDB/Vm/QueryKeyComparer.cs": "7bb8fb5837579a874ce3dca209f06ebbac474a76f2b840626aecd9ee9b9fa5ae",
+      "src/PumaDB/Vm/QueryOrderComparer.cs": "9765dc1fff19bac678e00c11edda9450e446a3209a233b2a3775ef02b4059940",
+      "src/PumaDB/Vm/QueryRowLayout.cs": "b8b756f24d37a58303685266ad1eec8a0aadd9b6d87ff0bb9e95ba15cc5178cc",
+      "src/PumaDB/Vm/RowValidationProgram.cs": "4949aa632ddd585613855d56ba58d2c79b3df2cdc090cf2d8e189b6a47b9fc56",
+      "src/PumaDB/Vm/RowWriteExpressions.cs": "0bdefefd184042f991f32b17c573d3a71e29216843c6aa1f474ea21cde57ee2e",
+      "src/PumaDB/Vm/SqlCompiler.Queries.cs": "ff0eeefb57f19dee44847acf88f584fed01bfa6464c7896d22c69068ef898835",
+      "src/PumaDB/Vm/SqlProgram.cs": "6c8922ac6e8083b0a4a9ef2646575cd5c6f8dfe53427398334d0dfd22342e21a",
+      "src/PumaDB/Vm/SqlRow.cs": "af8fcbe5e3f78d63e6e9af3dccbdd42d507f6695802f3669f49d93b50ff195a7",
+      "src/PumaDB/Vm/SqlSemanticValidator.Aggregates.cs": "61a2bcd81998fbc5e353316a36308bd825c40bad6eaf18e95b69a5bd0960834b",
+      "src/PumaDB/Vm/SqlSemanticValidator.Children.cs": "d7f786f6fe945057fcf7bec1e7b64106476d30f248f0c5ed04993b17a0846dd1",
+      "src/PumaDB/Vm/SqlSemanticValidator.CompoundOrder.cs": "5f80fd1f20555d67a5ae28a64b56e9b3587e67c6b97b8633bfb5f8cf9f43b868",
+      "src/PumaDB/Vm/SqlSemanticValidator.Defaults.cs": "015aac1ed01d3ecf0df779a749de02cf1beb2bfc9a3ed13ecee3ffc9532b5e43",
+      "src/PumaDB/Vm/SqlSemanticValidator.ForeignKeys.cs": "97a1c4d3ac7c25a19c0e8fbbfa0214ad184fac51aa4ea1f4d27199abead9c134",
+      "src/PumaDB/Vm/SqlSemanticValidator.Joins.cs": "a0da4f68c928187a2318f0be12465b294589958be7e99f53dbda3f81138c5d8a",
+      "src/PumaDB/Vm/SqlSemanticValidator.NestedFrom.cs": "31ccb3a48938f16806a126304281eb3cd55a11e050cbe6b0c9eb9a31631b53d3",
+      "src/PumaDB/Vm/SqlSemanticValidator.Queries.cs": "4a6e4a0ebd92e41394f2b12862171168e4afb5cd5b74afc104a6b9586af47107",
+      "src/PumaDB/Vm/SqlSemanticValidator.RowValues.cs": "cf2c69d9149aac3f9779e2d0a8f32e388e4368acd18fe8b90e295c6c2c5a78c4",
+      "src/PumaDB/Vm/SqlSemanticValidator.Schema.cs": "d95952bbac07e0e5fd00e24b04d205c0193c02100894b3c8018ffe941e286174",
+      "src/PumaDB/Vm/SqlSemanticValidator.cs": "d84b46dc29325cc69da4785fa32b5671b4ca511e71f39420d56c1a1355639d30",
+      "src/PumaDB/Vm/SqliteMath.cs": "850168757547da733aff7092a9bcde93fd83c82d69ed1fa877af305a2cf6afff",
+      "src/PumaDB/Vm/SumAccumulator.cs": "354131bbab7844922c0dc90b06dff17f71d55e34e62691b7e81bbf51457d6713",
+      "src/PumaDB/Vm/TableSelect.cs": "19c6cc633a0f7efa17eaca0c80240b156c0e557e55dcb5446ae5e220afc1c570",
+      "src/PumaDB/Vm/TriggerInputRegisters.cs": "ada7ae13428db97c72a68947adc7a538bc49228d816084a06bb2bc8fc333360f",
+      "src/PumaDB/Vm/UpdateRegisters.cs": "76a47dc1dfaae4afb9f112ad32b32c6467be86d9764ea9594d6a9c5705505e1d",
+      "src/PumaDB/Vm/VmMachine.cs": "f6929aa14d04e62757339bb64c63a7587c72e027322424eea13552462ee1fe15",
+      "src/PumaDB/Vm/WindowSpec.cs": "d4eda5b78ce77ff8c17d9c6df29f26269157c461c36b96759d54dd752fe1d8bb",
+      "src/PumaDB/Vm/WindowValues.cs": "0795319850c72e631b4245d91b408054aca38cde6876108e86a39781f8a91e9f",
+      "src/PumaDB/Vm/WriteIndexRegisters.cs": "fd156d1f21a6d97bfdbc4c101c6885b9fd4d46d8c655477e06702d6481adddaf",
+      "tools/native/api-benchmark.c": "eb939108e13d23b2203c83f9eefaff79481318394a90f8454d77b0ad189360c7",
+      "tools/native/benchmark-clock.h": "905aec93fc8213c514f3122e3dc0b84d02e2ecd270eef5d9d44c7ba3c94b2758",
+      "tools/native/benchmark.c": "474b34be77f09011a3490591f407131b9f3893a12877426edfb9775c2542c0ef",
+      "tools/native/btree-benchmark.c": "eadd8731901a84586754ace2a62ce3102db8e86e22a0269370e8270c6d064d49",
+      "tools/native/btree-index-benchmark.c": "bd559a5aa32d7ef2f421e1885fe910e922df0bbaa528d5997b0f281910f230a6",
+      "tools/native/builtins-benchmark.c": "0d14ca4e07805362a0db4f07984c218a77ab94d321a1f927ee66bbca1056f801",
+      "tools/native/checksum-benchmark.c": "5910ba0654a8af1d136660e7e05e6838ddc90b70d33f28033e7895996b19b081",
+      "tools/native/codec-benchmark.c": "2d019632629467e34945c02139d110f5a72467dc6455bc3678f9f381b71ce35d",
+      "tools/native/comparison-benchmark.c": "08505bc8d530fbc5e470e0f521454ba01fefd17a227f20960c03ff6d8598613e",
+      "tools/native/dml-benchmark.c": "738d2fa3fb045e0b181ecbdcd204a735dcc9c6f52a3f5353a56465bc0cdeed2c",
+      "tools/native/execution-benchmark.c": "f557dd05c787fda089aa98c8339a49d71d022ba91c0596c160136311e3f815c4",
+      "tools/native/extensions-benchmark.c": "8c06f457bb447b72c5db47fa137e25a65534c72dcb1a937b22b4f9c3d296d1f4",
+      "tools/native/m15-diagnostics.c": "4c9e1610338d7728abddd1c2c08eaf349a3ef0fd356cd4a5bfd3092016d23909",
+      "tools/native/m16-diagnostics.c": "1050126448cf14f12b3c64fb84280c9a3f8be7c86e05e262f85d192b4ed8bb6d",
+      "tools/native/maintenance-benchmark.c": "4532fa663a3d863397e62747042cf84f9e00f30c01e8ba3165f0b72e232f6c8c",
+      "tools/native/pager-benchmark.c": "5154ceea8ed5ea3bb89d8219324a08adf4b1d6559affbcbbd056f033e3433290",
+      "tools/native/pager-investigation.c": "f4a6d914a5a7082cad0e942a35194b872d94b77edfe79fd019462736afe71618",
+      "tools/native/pager-workloads.c": "3a97715fd7a744eb4c294d3b3d750a03588ca403a9e56012239b409b5ca65eea",
+      "tools/native/prepare-benchmark.c": "4bfa98fbb2ea3f72d02b76e5670c7b5c7d91f14bf5404c871cfde60792747f1f",
+      "tools/native/query-benchmark.c": "21e7a7910add555f941a4019704abe04be126c82596b12ade6a0596a661a06dc",
+      "tools/native/record-benchmark.c": "819e1d206fdf14b0399689bddd1749c0ecd580d843a69c85124d54d69d2761b3",
+      "tools/native/sql-benchmark.c": "4b551106c4d48642bf9bd033ed219ee2742a9d803e7ee6cffaaad8b32fa6c870",
+      "tools/native/value-benchmark.c": "9ab4c1e9964316962a40b2117ff8388f74c90c41adcd32cf68b30b17fe014153",
+      "tools/native/vfs-benchmark.c": "d32bff3c0073aa6fb38b065baab2b3b8432eef27ee55c26ed082576608295819",
+      "tools/native/windows-shell.c": "045bb1cecd4089b42ef4523dad42d6d93ed335e910af1db5a892d1de0d3c9ebd"
+    },
+    "measurements": [
+      {
+        "family": "sql",
+        "identity": "/prepare_finalize//NORMAL",
+        "repeat": 1,
+        "slowdown": 6.462627624735118,
+        "nativeMs": 1.0382,
+        "managedMs": 6.7095,
+        "nativeDispersion": {
+          "minimumMs": 0.9623,
+          "maximumMs": 1.0511,
+          "medianMs": 1.0382,
+          "medianAbsoluteDeviationMs": 0.012899999999999912
+        },
+        "managedDispersion": {
+          "minimumMs": 6.5714,
+          "maximumMs": 16.2781,
+          "medianMs": 6.7095,
+          "medianAbsoluteDeviationMs": 0.13810000000000056
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/prepared_primary_key_lookup//NORMAL",
+        "repeat": 1,
+        "slowdown": 4.842704149933066,
+        "nativeMs": 1.7928,
+        "managedMs": 8.682,
+        "nativeDispersion": {
+          "minimumMs": 1.628,
+          "maximumMs": 1.8428,
+          "medianMs": 1.7928,
+          "medianAbsoluteDeviationMs": 0.04200000000000004
+        },
+        "managedDispersion": {
+          "minimumMs": 7.9091,
+          "maximumMs": 9.2503,
+          "medianMs": 8.682,
+          "medianAbsoluteDeviationMs": 0.5227000000000004
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//NORMAL",
+        "repeat": 1,
+        "slowdown": 4.884650317892824,
+        "nativeMs": 0.2202,
+        "managedMs": 1.0756,
+        "nativeDispersion": {
+          "minimumMs": 0.2069,
+          "maximumMs": 0.2383,
+          "medianMs": 0.2202,
+          "medianAbsoluteDeviationMs": 0.010000000000000009
+        },
+        "managedDispersion": {
+          "minimumMs": 0.9678,
+          "maximumMs": 8.5596,
+          "medianMs": 1.0756,
+          "medianAbsoluteDeviationMs": 0.07619999999999993
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//FULL",
+        "repeat": 1,
+        "slowdown": 3.9774241302738713,
+        "nativeMs": 0.2702,
+        "managedMs": 1.0747,
+        "nativeDispersion": {
+          "minimumMs": 0.2542,
+          "maximumMs": 0.2986,
+          "medianMs": 0.2702,
+          "medianAbsoluteDeviationMs": 0.007599999999999996
+        },
+        "managedDispersion": {
+          "minimumMs": 1.0347,
+          "maximumMs": 1.1503,
+          "medianMs": 1.0747,
+          "medianAbsoluteDeviationMs": 0.02079999999999993
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.960219682351195,
+        "nativeMs": 0.6737,
+        "managedMs": 1.3206,
+        "nativeDispersion": {
+          "minimumMs": 0.6226,
+          "maximumMs": 0.7122,
+          "medianMs": 0.6737,
+          "medianAbsoluteDeviationMs": 0.0242
+        },
+        "managedDispersion": {
+          "minimumMs": 1.2538,
+          "maximumMs": 1.3867,
+          "medianMs": 1.3206,
+          "medianAbsoluteDeviationMs": 0.0242
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//FULL",
+        "repeat": 1,
+        "slowdown": 1.3892898261773048,
+        "nativeMs": 3.5611,
+        "managedMs": 4.9474,
+        "nativeDispersion": {
+          "minimumMs": 3.2817,
+          "maximumMs": 3.8142,
+          "medianMs": 3.5611,
+          "medianAbsoluteDeviationMs": 0.1495000000000002
+        },
+        "managedDispersion": {
+          "minimumMs": 4.8447,
+          "maximumMs": 5.1627,
+          "medianMs": 4.9474,
+          "medianAbsoluteDeviationMs": 0.06440000000000001
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_same_rowid//NORMAL",
+        "repeat": 1,
+        "slowdown": 0.942348221153636,
+        "nativeMs": 35.678292,
+        "managedMs": 33.621375,
+        "nativeDispersion": {
+          "minimumMs": 34.764541,
+          "maximumMs": 43.820084,
+          "medianMs": 35.678292,
+          "medianAbsoluteDeviationMs": 0.9137509999999978
+        },
+        "managedDispersion": {
+          "minimumMs": 33.18525,
+          "maximumMs": 36.730208,
+          "medianMs": 33.621375,
+          "medianAbsoluteDeviationMs": 0.2790419999999969
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_changed_rowid//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.0610447777267789,
+        "nativeMs": 41.506417,
+        "managedMs": 44.040167,
+        "nativeDispersion": {
+          "minimumMs": 40.50675,
+          "maximumMs": 42.122625,
+          "medianMs": 41.506417,
+          "medianAbsoluteDeviationMs": 0.16299899999999923
+        },
+        "managedDispersion": {
+          "minimumMs": 43.99,
+          "maximumMs": 56.412625,
+          "medianMs": 44.040167,
+          "medianAbsoluteDeviationMs": 0.050166999999994744
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_pages//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.0311753143148894,
+        "nativeMs": 47.007,
+        "managedMs": 48.472458,
+        "nativeDispersion": {
+          "minimumMs": 45.862959,
+          "maximumMs": 48.606167,
+          "medianMs": 47.007,
+          "medianAbsoluteDeviationMs": 0.35583400000000154
+        },
+        "managedDispersion": {
+          "minimumMs": 47.055209,
+          "maximumMs": 51.776333,
+          "medianMs": 48.472458,
+          "medianAbsoluteDeviationMs": 0.9787079999999975
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_moving_rowids//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.0295114503664236,
+        "nativeMs": 64.047208,
+        "managedMs": 65.937334,
+        "nativeDispersion": {
+          "minimumMs": 63.037167,
+          "maximumMs": 64.75675,
+          "medianMs": 64.047208,
+          "medianAbsoluteDeviationMs": 0.6344169999999991
+        },
+        "managedDispersion": {
+          "minimumMs": 65.611917,
+          "maximumMs": 66.593125,
+          "medianMs": 65.937334,
+          "medianAbsoluteDeviationMs": 0.29324899999998877
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_all_values_changed//NORMAL",
+        "repeat": 1,
+        "slowdown": 0.9849330956076585,
+        "nativeMs": 33.998291,
+        "managedMs": 33.486042,
+        "nativeDispersion": {
+          "minimumMs": 33.578834,
+          "maximumMs": 34.489333,
+          "medianMs": 33.998291,
+          "medianAbsoluteDeviationMs": 0.24295899999999904
+        },
+        "managedDispersion": {
+          "minimumMs": 33.296,
+          "maximumMs": 33.603292,
+          "medianMs": 33.486042,
+          "medianAbsoluteDeviationMs": 0.06124900000000366
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_all_values_changed//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.0617380625475499,
+        "nativeMs": 46.932166,
+        "managedMs": 49.829667,
+        "nativeDispersion": {
+          "minimumMs": 46.131791,
+          "maximumMs": 48.220875,
+          "medianMs": 46.932166,
+          "medianAbsoluteDeviationMs": 0.21770899999999926
+        },
+        "managedDispersion": {
+          "minimumMs": 49.153292,
+          "maximumMs": 51.065375,
+          "medianMs": 49.829667,
+          "medianAbsoluteDeviationMs": 0.313126000000004
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/update_with_unaffected_index//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.0737128261544475,
+        "nativeMs": 20.717792,
+        "managedMs": 22.244959,
+        "nativeDispersion": {
+          "minimumMs": 20.376625,
+          "maximumMs": 21.170083,
+          "medianMs": 20.717792,
+          "medianAbsoluteDeviationMs": 0.17379199999999884
+        },
+        "managedDispersion": {
+          "minimumMs": 22.161167,
+          "maximumMs": 22.773041,
+          "medianMs": 22.244959,
+          "medianAbsoluteDeviationMs": 0.08379200000000253
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-1.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/prepare/",
+        "repeat": 1,
+        "slowdown": 10.594833446634942,
+        "nativeMs": 0.1471,
+        "managedMs": 1.5585,
+        "nativeDispersion": {
+          "minimumMs": 0.1462,
+          "maximumMs": 0.1502,
+          "medianMs": 0.1471,
+          "medianAbsoluteDeviationMs": 0.0009000000000000119
+        },
+        "managedDispersion": {
+          "minimumMs": 1.4857,
+          "maximumMs": 1.5856,
+          "medianMs": 1.5585,
+          "medianAbsoluteDeviationMs": 0.01550000000000007
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-scan-1.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/execute/",
+        "repeat": 1,
+        "slowdown": 2.7830411328388407,
+        "nativeMs": 1.1864,
+        "managedMs": 3.3018,
+        "nativeDispersion": {
+          "minimumMs": 1.1716,
+          "maximumMs": 1.2001,
+          "medianMs": 1.1864,
+          "medianAbsoluteDeviationMs": 0.005800000000000027
+        },
+        "managedDispersion": {
+          "minimumMs": 3.2779,
+          "maximumMs": 3.3957,
+          "medianMs": 3.3018,
+          "medianAbsoluteDeviationMs": 0.020300000000000207
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-scan-1.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/prepare/",
+        "repeat": 1,
+        "slowdown": 13.468413978494626,
+        "nativeMs": 0.2976,
+        "managedMs": 4.0082,
+        "nativeDispersion": {
+          "minimumMs": 0.2935,
+          "maximumMs": 0.302,
+          "medianMs": 0.2976,
+          "medianAbsoluteDeviationMs": 0.0025000000000000022
+        },
+        "managedDispersion": {
+          "minimumMs": 3.9572,
+          "maximumMs": 4.6015,
+          "medianMs": 4.0082,
+          "medianAbsoluteDeviationMs": 0.0510000000000006
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-aggregate-1.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/execute/",
+        "repeat": 1,
+        "slowdown": 9.028078385492835,
+        "nativeMs": 0.3419,
+        "managedMs": 3.0867,
+        "nativeDispersion": {
+          "minimumMs": 0.3397,
+          "maximumMs": 0.3488,
+          "medianMs": 0.3419,
+          "medianAbsoluteDeviationMs": 0.0012000000000000344
+        },
+        "managedDispersion": {
+          "minimumMs": 3.0434,
+          "maximumMs": 4.3749,
+          "medianMs": 3.0867,
+          "medianAbsoluteDeviationMs": 0.043299999999999894
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-aggregate-1.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/prepare/",
+        "repeat": 1,
+        "slowdown": 11.202197802197803,
+        "nativeMs": 0.2275,
+        "managedMs": 2.5485,
+        "nativeDispersion": {
+          "minimumMs": 0.2245,
+          "maximumMs": 0.2317,
+          "medianMs": 0.2275,
+          "medianAbsoluteDeviationMs": 0.002799999999999997
+        },
+        "managedDispersion": {
+          "minimumMs": 2.4265,
+          "maximumMs": 3.1633,
+          "medianMs": 2.5485,
+          "medianAbsoluteDeviationMs": 0.08330000000000037
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-sort_top100-1.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/execute/",
+        "repeat": 1,
+        "slowdown": 5.369463681752295,
+        "nativeMs": 0.6209,
+        "managedMs": 3.3339,
+        "nativeDispersion": {
+          "minimumMs": 0.6139,
+          "maximumMs": 0.6387,
+          "medianMs": 0.6209,
+          "medianAbsoluteDeviationMs": 0.0027000000000000357
+        },
+        "managedDispersion": {
+          "minimumMs": 3.2581,
+          "maximumMs": 4.5799,
+          "medianMs": 3.3339,
+          "medianAbsoluteDeviationMs": 0.06709999999999994
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-sort_top100-1.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/prepare/",
+        "repeat": 1,
+        "slowdown": 21.385496183206104,
+        "nativeMs": 0.3406,
+        "managedMs": 7.2839,
+        "nativeDispersion": {
+          "minimumMs": 0.332,
+          "maximumMs": 0.4016,
+          "medianMs": 0.3406,
+          "medianAbsoluteDeviationMs": 0.005900000000000016
+        },
+        "managedDispersion": {
+          "minimumMs": 7.1066,
+          "maximumMs": 7.3269,
+          "medianMs": 7.2839,
+          "medianAbsoluteDeviationMs": 0.02149999999999963
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-join-1.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/execute/",
+        "repeat": 1,
+        "slowdown": 12.42634022794428,
+        "nativeMs": 0.2369,
+        "managedMs": 2.9438,
+        "nativeDispersion": {
+          "minimumMs": 0.231,
+          "maximumMs": 0.2373,
+          "medianMs": 0.2369,
+          "medianAbsoluteDeviationMs": 0.00040000000000001146
+        },
+        "managedDispersion": {
+          "minimumMs": 2.8817,
+          "maximumMs": 2.9949,
+          "medianMs": 2.9438,
+          "medianAbsoluteDeviationMs": 0.0045999999999999375
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-join-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/term//memory",
+        "repeat": 1,
+        "slowdown": 4.951324633600774,
+        "nativeMs": 4.416999816894531,
+        "managedMs": 21.87,
+        "nativeDispersion": {
+          "minimumMs": 4.383999824523926,
+          "maximumMs": 4.497000217437744,
+          "medianMs": 4.416999816894531,
+          "medianAbsoluteDeviationMs": 0.021000385284423828
+        },
+        "managedDispersion": {
+          "minimumMs": 12.122,
+          "maximumMs": 52.8464,
+          "medianMs": 21.87,
+          "medianAbsoluteDeviationMs": 9.748000000000001
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/update-changing//memory",
+        "repeat": 1,
+        "slowdown": 5.134120169458646,
+        "nativeMs": 1.5240001678466797,
+        "managedMs": 7.8244,
+        "nativeDispersion": {
+          "minimumMs": 1.502000331878662,
+          "maximumMs": 1.5570001602172852,
+          "medianMs": 1.5240001678466797,
+          "medianAbsoluteDeviationMs": 0.01399993896484375
+        },
+        "managedDispersion": {
+          "minimumMs": 7.751,
+          "maximumMs": 7.8725,
+          "medianMs": 7.8244,
+          "medianAbsoluteDeviationMs": 0.02919999999999945
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/term//memory",
+        "repeat": 1,
+        "slowdown": 3.443398164347759,
+        "nativeMs": 3.9079999923706055,
+        "managedMs": 13.4568,
+        "nativeDispersion": {
+          "minimumMs": 3.6100001335144043,
+          "maximumMs": 4.047999858856201,
+          "medianMs": 3.9079999923706055,
+          "medianAbsoluteDeviationMs": 0.08700037002563477
+        },
+        "managedDispersion": {
+          "minimumMs": 12.4671,
+          "maximumMs": 18.3454,
+          "medianMs": 13.4568,
+          "medianAbsoluteDeviationMs": 0.6593999999999998
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/update-changing//memory",
+        "repeat": 1,
+        "slowdown": 4.365685571183217,
+        "nativeMs": 1.3260002136230469,
+        "managedMs": 5.7889,
+        "nativeDispersion": {
+          "minimumMs": 1.314000129699707,
+          "maximumMs": 1.3530001640319824,
+          "medianMs": 1.3260002136230469,
+          "medianAbsoluteDeviationMs": 0.009000301361083984
+        },
+        "managedDispersion": {
+          "minimumMs": 5.6127,
+          "maximumMs": 5.929,
+          "medianMs": 5.7889,
+          "medianAbsoluteDeviationMs": 0.08879999999999999
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/range//memory",
+        "repeat": 1,
+        "slowdown": 5.426536930956249,
+        "nativeMs": 2.309999942779541,
+        "managedMs": 12.5353,
+        "nativeDispersion": {
+          "minimumMs": 2.2740001678466797,
+          "maximumMs": 2.38100004196167,
+          "medianMs": 2.309999942779541,
+          "medianAbsoluteDeviationMs": 0.017000198364257812
+        },
+        "managedDispersion": {
+          "minimumMs": 12.2016,
+          "maximumMs": 15.231,
+          "medianMs": 12.5353,
+          "medianAbsoluteDeviationMs": 0.3216000000000001
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-rtree-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/point//memory",
+        "repeat": 1,
+        "slowdown": 7.241063223427764,
+        "nativeMs": 4.420000076293945,
+        "managedMs": 32.0055,
+        "nativeDispersion": {
+          "minimumMs": 4.257999897003174,
+          "maximumMs": 4.515999794006348,
+          "medianMs": 4.420000076293945,
+          "medianAbsoluteDeviationMs": 0.07399988174438477
+        },
+        "managedDispersion": {
+          "minimumMs": 29.6294,
+          "maximumMs": 34.5853,
+          "medianMs": 32.0055,
+          "medianAbsoluteDeviationMs": 1.5587000000000018
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-rtree-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/update-changing//memory",
+        "repeat": 1,
+        "slowdown": 7.780192586774975,
+        "nativeMs": 0.5100002288818359,
+        "managedMs": 3.9679,
+        "nativeDispersion": {
+          "minimumMs": 0.5039997100830078,
+          "maximumMs": 0.5139999389648438,
+          "medianMs": 0.5100002288818359,
+          "medianAbsoluteDeviationMs": 0.001999378204345703
+        },
+        "managedDispersion": {
+          "minimumMs": 3.843,
+          "maximumMs": 4.6624,
+          "medianMs": 3.9679,
+          "medianAbsoluteDeviationMs": 0.05779999999999941
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-rtree-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/range//memory",
+        "repeat": 2,
+        "slowdown": 5.307613338643829,
+        "nativeMs": 2.3249998092651367,
+        "managedMs": 12.3402,
+        "nativeDispersion": {
+          "minimumMs": 2.2930002212524414,
+          "maximumMs": 2.363999843597412,
+          "medianMs": 2.3249998092651367,
+          "medianAbsoluteDeviationMs": 0.02700042724609375
+        },
+        "managedDispersion": {
+          "minimumMs": 11.9567,
+          "maximumMs": 15.0173,
+          "medianMs": 12.3402,
+          "medianAbsoluteDeviationMs": 0.34199999999999875
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-rtree-2.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/point//memory",
+        "repeat": 2,
+        "slowdown": 5.6662968299529,
+        "nativeMs": 4.510000228881836,
+        "managedMs": 25.555,
+        "nativeDispersion": {
+          "minimumMs": 4.326000213623047,
+          "maximumMs": 4.678999900817871,
+          "medianMs": 4.510000228881836,
+          "medianAbsoluteDeviationMs": 0.05100059509277344
+        },
+        "managedDispersion": {
+          "minimumMs": 23.5685,
+          "maximumMs": 34.4262,
+          "medianMs": 25.555,
+          "medianAbsoluteDeviationMs": 1.9144000000000005
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-rtree-2.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/update-changing//memory",
+        "repeat": 2,
+        "slowdown": 6.72441507506947,
+        "nativeMs": 0.5160002708435059,
+        "managedMs": 3.4698,
+        "nativeDispersion": {
+          "minimumMs": 0.5099997520446777,
+          "maximumMs": 0.5359997749328613,
+          "medianMs": 0.5160002708435059,
+          "medianAbsoluteDeviationMs": 0.005000114440917969
+        },
+        "managedDispersion": {
+          "minimumMs": 3.4175,
+          "maximumMs": 3.9817,
+          "medianMs": 3.4698,
+          "medianAbsoluteDeviationMs": 0.0490999999999997
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-rtree-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/term//memory",
+        "repeat": 2,
+        "slowdown": 11.519052751674312,
+        "nativeMs": 4.519000053405762,
+        "managedMs": 52.0546,
+        "nativeDispersion": {
+          "minimumMs": 4.400000095367432,
+          "maximumMs": 4.5889997482299805,
+          "medianMs": 4.519000053405762,
+          "medianAbsoluteDeviationMs": 0.05499982833862305
+        },
+        "managedDispersion": {
+          "minimumMs": 49.279,
+          "maximumMs": 62.1775,
+          "medianMs": 52.0546,
+          "medianAbsoluteDeviationMs": 1.2982999999999976
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/update-changing//memory",
+        "repeat": 2,
+        "slowdown": 4.844603044564739,
+        "nativeMs": 1.5380001068115234,
+        "managedMs": 7.451,
+        "nativeDispersion": {
+          "minimumMs": 1.5010004043579102,
+          "maximumMs": 1.619999885559082,
+          "medianMs": 1.5380001068115234,
+          "medianAbsoluteDeviationMs": 0.032000064849853516
+        },
+        "managedDispersion": {
+          "minimumMs": 7.2877,
+          "maximumMs": 7.7339,
+          "medianMs": 7.451,
+          "medianAbsoluteDeviationMs": 0.1172999999999993
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/term//memory",
+        "repeat": 2,
+        "slowdown": 14.634775067460284,
+        "nativeMs": 3.8590002059936523,
+        "managedMs": 56.4756,
+        "nativeDispersion": {
+          "minimumMs": 3.7259998321533203,
+          "maximumMs": 3.996999740600586,
+          "medianMs": 3.8590002059936523,
+          "medianAbsoluteDeviationMs": 0.10099983215332031
+        },
+        "managedDispersion": {
+          "minimumMs": 54.7977,
+          "maximumMs": 58.2208,
+          "medianMs": 56.4756,
+          "medianAbsoluteDeviationMs": 1.3252000000000024
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/update-changing//memory",
+        "repeat": 2,
+        "slowdown": 1.9761331070157375,
+        "nativeMs": 1.3239998817443848,
+        "managedMs": 2.6164,
+        "nativeDispersion": {
+          "minimumMs": 1.309000015258789,
+          "maximumMs": 1.3489999771118164,
+          "medianMs": 1.3239998817443848,
+          "medianAbsoluteDeviationMs": 0.014999866485595703
+        },
+        "managedDispersion": {
+          "minimumMs": 2.5747,
+          "maximumMs": 2.6825,
+          "medianMs": 2.6164,
+          "medianAbsoluteDeviationMs": 0.02740000000000009
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-fts-2.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/prepare/",
+        "repeat": 2,
+        "slowdown": 21.203389830508474,
+        "nativeMs": 0.3422,
+        "managedMs": 7.2558,
+        "nativeDispersion": {
+          "minimumMs": 0.3331,
+          "maximumMs": 0.3498,
+          "medianMs": 0.3422,
+          "medianAbsoluteDeviationMs": 0.004400000000000015
+        },
+        "managedDispersion": {
+          "minimumMs": 7.086,
+          "maximumMs": 7.5099,
+          "medianMs": 7.2558,
+          "medianAbsoluteDeviationMs": 0.04319999999999968
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-join-2.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/execute/",
+        "repeat": 2,
+        "slowdown": 12.349617672047577,
+        "nativeMs": 0.2354,
+        "managedMs": 2.9071,
+        "nativeDispersion": {
+          "minimumMs": 0.233,
+          "maximumMs": 0.2372,
+          "medianMs": 0.2354,
+          "medianAbsoluteDeviationMs": 0.0012000000000000066
+        },
+        "managedDispersion": {
+          "minimumMs": 2.8536,
+          "maximumMs": 3.0087,
+          "medianMs": 2.9071,
+          "medianAbsoluteDeviationMs": 0.018599999999999728
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-join-2.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/prepare/",
+        "repeat": 2,
+        "slowdown": 10.840051457975987,
+        "nativeMs": 0.2332,
+        "managedMs": 2.5279,
+        "nativeDispersion": {
+          "minimumMs": 0.2287,
+          "maximumMs": 0.236,
+          "medianMs": 0.2332,
+          "medianAbsoluteDeviationMs": 0.0022999999999999965
+        },
+        "managedDispersion": {
+          "minimumMs": 2.4488,
+          "maximumMs": 3.1715,
+          "medianMs": 2.5279,
+          "medianAbsoluteDeviationMs": 0.0479999999999996
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-sort_top100-2.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/execute/",
+        "repeat": 2,
+        "slowdown": 5.389690387420976,
+        "nativeMs": 0.6169,
+        "managedMs": 3.3249,
+        "nativeDispersion": {
+          "minimumMs": 0.613,
+          "maximumMs": 0.6368,
+          "medianMs": 0.6169,
+          "medianAbsoluteDeviationMs": 0.0039000000000000146
+        },
+        "managedDispersion": {
+          "minimumMs": 3.2579,
+          "maximumMs": 4.5784,
+          "medianMs": 3.3249,
+          "medianAbsoluteDeviationMs": 0.06599999999999984
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-sort_top100-2.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/prepare/",
+        "repeat": 2,
+        "slowdown": 13.61963394342762,
+        "nativeMs": 0.3005,
+        "managedMs": 4.0927,
+        "nativeDispersion": {
+          "minimumMs": 0.2954,
+          "maximumMs": 0.3545,
+          "medianMs": 0.3005,
+          "medianAbsoluteDeviationMs": 0.004500000000000004
+        },
+        "managedDispersion": {
+          "minimumMs": 3.9593,
+          "maximumMs": 4.5591,
+          "medianMs": 4.0927,
+          "medianAbsoluteDeviationMs": 0.033799999999999386
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-aggregate-2.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/execute/",
+        "repeat": 2,
+        "slowdown": 9.143151087595532,
+        "nativeMs": 0.3402,
+        "managedMs": 3.1105,
+        "nativeDispersion": {
+          "minimumMs": 0.3377,
+          "maximumMs": 0.3488,
+          "medianMs": 0.3402,
+          "medianAbsoluteDeviationMs": 0.0013000000000000234
+        },
+        "managedDispersion": {
+          "minimumMs": 3.0656,
+          "maximumMs": 4.5979,
+          "medianMs": 3.1105,
+          "medianAbsoluteDeviationMs": 0.04490000000000016
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-aggregate-2.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/prepare/",
+        "repeat": 2,
+        "slowdown": 10.080906148867316,
+        "nativeMs": 0.1545,
+        "managedMs": 1.5575,
+        "nativeDispersion": {
+          "minimumMs": 0.1522,
+          "maximumMs": 0.1667,
+          "medianMs": 0.1545,
+          "medianAbsoluteDeviationMs": 0.0020000000000000018
+        },
+        "managedDispersion": {
+          "minimumMs": 1.4598,
+          "maximumMs": 1.6402,
+          "medianMs": 1.5575,
+          "medianAbsoluteDeviationMs": 0.0035999999999998256
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-scan-2.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/execute/",
+        "repeat": 2,
+        "slowdown": 2.6558252427184468,
+        "nativeMs": 1.236,
+        "managedMs": 3.2826,
+        "nativeDispersion": {
+          "minimumMs": 1.1984,
+          "maximumMs": 1.2624,
+          "medianMs": 1.236,
+          "medianAbsoluteDeviationMs": 0.013199999999999878
+        },
+        "managedDispersion": {
+          "minimumMs": 3.2571,
+          "maximumMs": 3.4659,
+          "medianMs": 3.2826,
+          "medianAbsoluteDeviationMs": 0.01869999999999994
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-query-scan-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_same_rowid//NORMAL",
+        "repeat": 2,
+        "slowdown": 0.9546015366927815,
+        "nativeMs": 33.810792,
+        "managedMs": 32.275834,
+        "nativeDispersion": {
+          "minimumMs": 33.106584,
+          "maximumMs": 34.664458,
+          "medianMs": 33.810792,
+          "medianAbsoluteDeviationMs": 0.4309999999999974
+        },
+        "managedDispersion": {
+          "minimumMs": 32.131625,
+          "maximumMs": 36.521584,
+          "medianMs": 32.275834,
+          "medianAbsoluteDeviationMs": 0.05479200000000617
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_changed_rowid//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.0916383065308495,
+        "nativeMs": 41.113167,
+        "managedMs": 44.880708,
+        "nativeDispersion": {
+          "minimumMs": 40.548833,
+          "maximumMs": 42.232667,
+          "medianMs": 41.113167,
+          "medianAbsoluteDeviationMs": 0.30137500000000017
+        },
+        "managedDispersion": {
+          "minimumMs": 43.70325,
+          "maximumMs": 52.484125,
+          "medianMs": 44.880708,
+          "medianAbsoluteDeviationMs": 1.1774580000000014
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_pages//NORMAL",
+        "repeat": 2,
+        "slowdown": 0.9854063508226734,
+        "nativeMs": 47.383625,
+        "managedMs": 46.692125,
+        "nativeDispersion": {
+          "minimumMs": 46.032167,
+          "maximumMs": 48.294791,
+          "medianMs": 47.383625,
+          "medianAbsoluteDeviationMs": 0.3279160000000019
+        },
+        "managedDispersion": {
+          "minimumMs": 46.469625,
+          "maximumMs": 50.508084,
+          "medianMs": 46.692125,
+          "medianAbsoluteDeviationMs": 0.2224999999999966
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_moving_rowids//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.0486881868186106,
+        "nativeMs": 63.31275,
+        "managedMs": 66.395333,
+        "nativeDispersion": {
+          "minimumMs": 62.91025,
+          "maximumMs": 64.126167,
+          "medianMs": 63.31275,
+          "medianAbsoluteDeviationMs": 0.27283400000000313
+        },
+        "managedDispersion": {
+          "minimumMs": 65.7845,
+          "maximumMs": 67.984708,
+          "medianMs": 66.395333,
+          "medianAbsoluteDeviationMs": 0.5058750000000032
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_all_values_changed//NORMAL",
+        "repeat": 2,
+        "slowdown": 0.9780518451139755,
+        "nativeMs": 33.746208,
+        "managedMs": 33.005541,
+        "nativeDispersion": {
+          "minimumMs": 33.448792,
+          "maximumMs": 34.487208,
+          "medianMs": 33.746208,
+          "medianAbsoluteDeviationMs": 0.29741600000000545
+        },
+        "managedDispersion": {
+          "minimumMs": 32.8825,
+          "maximumMs": 33.182917,
+          "medianMs": 33.005541,
+          "medianAbsoluteDeviationMs": 0.04570900000000222
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_all_values_changed//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.0556965350574021,
+        "nativeMs": 46.472083,
+        "managedMs": 49.060417,
+        "nativeDispersion": {
+          "minimumMs": 46.015708,
+          "maximumMs": 48.076875,
+          "medianMs": 46.472083,
+          "medianAbsoluteDeviationMs": 0.15625
+        },
+        "managedDispersion": {
+          "minimumMs": 48.543416,
+          "maximumMs": 50.77,
+          "medianMs": 49.060417,
+          "medianAbsoluteDeviationMs": 0.28762499999999847
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/update_with_unaffected_index//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.0735911952338202,
+        "nativeMs": 20.532334,
+        "managedMs": 22.043333,
+        "nativeDispersion": {
+          "minimumMs": 20.444708,
+          "maximumMs": 21.212167,
+          "medianMs": 20.532334,
+          "medianAbsoluteDeviationMs": 0.0328749999999971
+        },
+        "managedDispersion": {
+          "minimumMs": 21.959667,
+          "maximumMs": 22.8605,
+          "medianMs": 22.043333,
+          "medianAbsoluteDeviationMs": 0.0836660000000009
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-indexed-writes-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/prepare_finalize//NORMAL",
+        "repeat": 2,
+        "slowdown": 6.831171422869686,
+        "nativeMs": 1.0022,
+        "managedMs": 6.8462,
+        "nativeDispersion": {
+          "minimumMs": 0.9626,
+          "maximumMs": 1.01,
+          "medianMs": 1.0022,
+          "medianAbsoluteDeviationMs": 0.006000000000000005
+        },
+        "managedDispersion": {
+          "minimumMs": 6.7603,
+          "maximumMs": 16.0049,
+          "medianMs": 6.8462,
+          "medianAbsoluteDeviationMs": 0.08589999999999964
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/prepared_primary_key_lookup//NORMAL",
+        "repeat": 2,
+        "slowdown": 4.880808977366386,
+        "nativeMs": 1.5773,
+        "managedMs": 7.6985,
+        "nativeDispersion": {
+          "minimumMs": 1.5619,
+          "maximumMs": 1.636,
+          "medianMs": 1.5773,
+          "medianAbsoluteDeviationMs": 0.008500000000000174
+        },
+        "managedDispersion": {
+          "minimumMs": 7.5925,
+          "maximumMs": 7.9264,
+          "medianMs": 7.6985,
+          "medianAbsoluteDeviationMs": 0.09830000000000005
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//NORMAL",
+        "repeat": 2,
+        "slowdown": 4.734497014239779,
+        "nativeMs": 0.2177,
+        "managedMs": 1.0307,
+        "nativeDispersion": {
+          "minimumMs": 0.1922,
+          "maximumMs": 0.2837,
+          "medianMs": 0.2177,
+          "medianAbsoluteDeviationMs": 0.010000000000000009
+        },
+        "managedDispersion": {
+          "minimumMs": 0.9354,
+          "maximumMs": 8.3894,
+          "medianMs": 1.0307,
+          "medianAbsoluteDeviationMs": 0.020999999999999908
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//FULL",
+        "repeat": 2,
+        "slowdown": 4.074133120765245,
+        "nativeMs": 0.2509,
+        "managedMs": 1.0222,
+        "nativeDispersion": {
+          "minimumMs": 0.2323,
+          "maximumMs": 0.2808,
+          "medianMs": 0.2509,
+          "medianAbsoluteDeviationMs": 0.018600000000000005
+        },
+        "managedDispersion": {
+          "minimumMs": 0.9988,
+          "maximumMs": 1.2045,
+          "medianMs": 1.0222,
+          "medianAbsoluteDeviationMs": 0.02210000000000001
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.935204162068422,
+        "nativeMs": 0.6343,
+        "managedMs": 1.2275,
+        "nativeDispersion": {
+          "minimumMs": 0.5902,
+          "maximumMs": 0.658,
+          "medianMs": 0.6343,
+          "medianAbsoluteDeviationMs": 0.005400000000000071
+        },
+        "managedDispersion": {
+          "minimumMs": 1.1826,
+          "maximumMs": 1.3998,
+          "medianMs": 1.2275,
+          "medianAbsoluteDeviationMs": 0.040899999999999936
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//FULL",
+        "repeat": 2,
+        "slowdown": 1.4876557863501483,
+        "nativeMs": 3.37,
+        "managedMs": 5.0134,
+        "nativeDispersion": {
+          "minimumMs": 3.205,
+          "maximumMs": 3.5775,
+          "medianMs": 3.37,
+          "medianAbsoluteDeviationMs": 0.09739999999999993
+        },
+        "managedDispersion": {
+          "minimumMs": 4.8747,
+          "maximumMs": 5.7778,
+          "medianMs": 5.0134,
+          "medianAbsoluteDeviationMs": 0.10419999999999963
+        },
+        "report": "benchmarks/results/m19-final-v320-common-default-after-sql-2.json"
+      }
+    ]
+  },
+  {
+    "source": "artifacts/m19-final/candidate-v315/benchmarks/results/m19-final-v320-common-untiered-after-manifest.json",
+    "sha256": "e651cb680d9379ca19676b05038649699e88a25d3e518433252f9ab77833f694",
+    "runtimePolicy": "untiered",
+    "scenarioCount": 28,
+    "engineSha256": "879cd505fa9aabf7497b24723f2525a970940f8d0ceebcb67f255bb70e2863a7",
+    "method": "28 scenarios; two processes per family; reverse family order in second sweep. Existing 3/4 warmups and 7 alternating pairs. Filtered histories are a new baseline. Setup/result checks are outside timing. Foreground-only writes, not checkpoint-inclusive. Batch dispersion is NOT transaction p95; see M12/M17 companion latency/I/O qualification.",
+    "sourceAndNativeFiles": {
+      "artifacts/native/api/libpumadb_api_bench.dylib": "0dd28343cae08d512a9fa7e97cb6e5d7ae8bed02ca00d425f264b79127459d93",
+      "artifacts/native/api/metadata.json": "ac4bb06fb83f7dca71c8dacc9a49253c6847f862c44e61965798c7b4941556b1",
+      "artifacts/native/btree/libpumadb_btree_bench.dylib": "e7dea368b9b0094cb982885dd243f3bef99c629560c354eafa91e5d2df2d03e0",
+      "artifacts/native/btree/metadata.json": "13df39f771f88e0101c29ffc5393905d3808af73a503ecca1ca0d368004f5401",
+      "artifacts/native/builtins/libpumadb_builtins_bench.dylib": "5c13bd70614a63b7afc3a23815dfed10e10533e3e9b1d17cad1d558e855d9dd6",
+      "artifacts/native/builtins/metadata.json": "885db9540ab93b1ba42fc0fd4f001cef22a2466a0a97c11fa851bdd01b1353ce",
+      "artifacts/native/codec/libsqlite3-codec.dylib": "718c580c28ded6b9e9948b1878c4b60b7b02da602f8ac92f41d66a1ef32c95af",
+      "artifacts/native/codec-investigation/libcodec-investigation.dylib": "cd6baeb7cfe9b424c49bab72fa8342ee13cb370c790e4ef4d38bb5bebc354978",
+      "artifacts/native/default/libsqlite3.dylib": "c86932dd749746a9c0155b43bc8bb9145a42a96cc56d739c572f7b710fb3851a",
+      "artifacts/native/default/metadata.json": "60b8eabc633494ca756fd9b88b6335fb27cad161ba7e6f7a5515ee4f4c0e9c1b",
+      "artifacts/native/enabled/libsqlite3.dylib": "c972993c7bd98b9c0c7aa8020bd4e3c93766945dbdee59a406e793b31569bdba",
+      "artifacts/native/enabled/metadata.json": "eb3beea52af6bed8c26829a94c7423371dca3e3564e5b536c451f0ebe8a5d91c",
+      "artifacts/native/extensions/libpumadb_extensions_bench.dylib": "e73e3ae3834b9e6f15c91b8b9bdeeb6bda9fbc11e2600a48d9931de32fb2d6d1",
+      "artifacts/native/extensions/metadata.json": "1d700508afc6f4a03de6a8437424bf8de3df6add17db588583e517887ec70f43",
+      "artifacts/native/m15-diagnostics/libpumadb_m15_diagnostics.dylib": "36478a257ffc0849768e2a995cd95f590a6ee90263908c2e5230ee35fb46c2de",
+      "artifacts/native/m15-diagnostics/metadata.json": "87057f313b96be75faf7b0b9530872bfe03d073030ac3379469367b7137ec5c9",
+      "artifacts/native/m16-diagnostics/libpumadb_m16_diagnostics.dylib": "fbb1a3a1807dd049d346f5f8148019113721cc36b50da23d9df35c3464c8a485",
+      "artifacts/native/m16-diagnostics/metadata.json": "eba09d79e90115414079af8d2f8e3d94cf27fe3f724eff897e38d00ca6f04953",
+      "artifacts/native/m19-crash-helper/receipt.json": "057e0e97b9b2652e9ab503e092a6a9acaeef0022f5d80c8390858076d35b1a61",
+      "artifacts/native/m19-testfixture/m19observer.dylib": "19ef015c0a70ac3b63afed1eb9a1fce214c798c5792b4f60f379350358d3196d",
+      "artifacts/native/m19-testfixture/metadata.json": "9ac1f0aa98025a0196f6fb721f81ab938b597c970b6b7a0124d703606f3d5a0f",
+      "artifacts/native/pager/libpumadb_pager_bench.dylib": "b4520d42d9162588120233340be2aaeb652f42c77855c253085497e04891b66f",
+      "artifacts/native/pager/metadata.json": "02468b5351c0efa73318669a42a7e06205443721922e9dba1fe04fa5d13ae47a",
+      "artifacts/native/pager-investigation/libpumadb_pager_investigation.dylib": "d54bcc31466b261725d9a06658ebb124f99145626342ea93e16d874660ce4bd4",
+      "artifacts/native/pager-investigation/metadata.json": "078dcf621273ca5866ccad415fa29817366e4cd8d2b7660cb40bebd9e79882d2",
+      "artifacts/native/pager-workloads/libpumadb_pager_workloads.dylib": "57b6b66980c57faac868e201e586b792454041ad114a0151fbcbd9ef3967bd7c",
+      "artifacts/native/pager-workloads/metadata.json": "54aa40feb4c4b9fc8558b2ac188d88cb634e3584459cb2d62d982947063362ad",
+      "artifacts/native/query/libpumadb_query_bench.dylib": "0ee2ca55f7ca5a7195b392c2b06eb18425f50e9adff9bd9cfc1bd0e7e8babefb",
+      "artifacts/native/query/metadata.json": "0a88a97924d53a6a37353d7241aeb09f644308290e4b260cefb4c2ca56ad4aec",
+      "artifacts/native/sql/libpumadb_sql_bench.dylib": "abbcd2b863a8132c8d8c85a00712c0eb27d6667cd3e7c03fed05bf379a95d4e7",
+      "artifacts/native/sql/metadata.json": "eaeb51f1c8ef793f668eeb26770d47f47e239da404c6fe03cf536a7da2e2aeb5",
+      "artifacts/native/vfs/libpumadb_vfs_bench.dylib": "de327414b74411de59be4a04e179c3b824ebb1a724f9853e30f054727448a0b3",
+      "artifacts/native/vfs/metadata.json": "88aa8a8dde293d8c865c58ec95c768c71309053c042366d205b2d97d42bc0053",
+      "src/PumaDB/Api/Database.AdvancedQuery.cs": "8fdf3b1033a97b084fb20e006b4e7298280bd25c48a2498d5f6c5a723aa0ce0f",
+      "src/PumaDB/Api/Database.AggregateDistinct.cs": "5594e5d68bae81dd07b42cecf54c4dc731a64b68b2790355d01b27504c841cf0",
+      "src/PumaDB/Api/Database.AggregateExpressions.cs": "d9e0df779d4e0b0856fea2b2bb1138093903cdfb0317d78545328dd228624092",
+      "src/PumaDB/Api/Database.AggregateScan.cs": "292f45f6d6fe11bf89147e47e704f320237615c1dcc5fa11d042e2a6409b5fa3",
+      "src/PumaDB/Api/Database.AggregateShortcuts.cs": "7b48b2aefdd322a0e0d0292c0b1556f2a504fc04e6177bb56feff60d30918ef0",
+      "src/PumaDB/Api/Database.Aggregates.cs": "2dbf600ea82a8d2be2972f814079e533af953f4c1706b3d7722e4ea4f0b44ebc",
+      "src/PumaDB/Api/Database.AsyncOwnership.cs": "a0e29858dd445dbee73ef95228316335cbca83f73219e079d0fd8e24794632da",
+      "src/PumaDB/Api/Database.AutomaticAccess.cs": "eaa563c232f55515d8fd4d7e183b25e9ed7ece71d7be4b078e7ca56ba7b7e0ae",
+      "src/PumaDB/Api/Database.BlockSorting.cs": "0e9c0d1c426f2f6261ee9041d5ca64c1ffbbaca65ef4262401c15841a6ba5639",
+      "src/PumaDB/Api/Database.Callbacks.cs": "cdefeee092c7dbada13052f751f18b0e4dfc1e26752de13a96b7b20500ff5d02",
+      "src/PumaDB/Api/Database.CheckDependencies.cs": "5029945cd9fd55d0ad3094ea86e9d2a139d2c9409f45c0376689f550c5fbb2b5",
+      "src/PumaDB/Api/Database.CollationValidation.cs": "51c569e7fec3a6fac6119fe6f9a0079d376bef937d014c43a3767e6eec9e51bd",
+      "src/PumaDB/Api/Database.Collations.cs": "b5e80d0c85d3edeeec9d206576c8097cab2371b52ec2c0f7a1044e1e1709b14f",
+      "src/PumaDB/Api/Database.Compounds.cs": "b541708c0dc0311b8a4b880da8e0b3ff7e695fdc04961f35e868eb886d7e1b48",
+      "src/PumaDB/Api/Database.Configuration.cs": "1d4d1a4a827225873cda6acb4f5a355b9536e2aec049318edf7e47b8d687af91",
+      "src/PumaDB/Api/Database.Controls.cs": "eef81b2d8e3a21b69ae53fe97f3b999ee0ac06a57d65531566e4c807ca61a49a",
+      "src/PumaDB/Api/Database.CoveringAccess.cs": "02743a7624c9303a1733b4c254999ecf6960926483e4d0e4a0e3ef2386657174",
+      "src/PumaDB/Api/Database.Dml.cs": "968f6f7eb2df41a87264afa8fc51cc6cb69b005e48548aed3f932df77d1230cb",
+      "src/PumaDB/Api/Database.ExistsPlanning.cs": "bbe3d72840fcb41ee079d4e5d999582ac124906ff9251e1e28e812498327dc1f",
+      "src/PumaDB/Api/Database.ForeignAuthorization.cs": "1cb41eb623deecdcdd651ecd9aef223ce6d04c6112d8dde969dbea5b1d806f15",
+      "src/PumaDB/Api/Database.ForeignChildren.cs": "4be98cd8c69aab75a479f67c4a6f59e79b66c41ccf7f28781f4e94fde1f27cdb",
+      "src/PumaDB/Api/Database.ForeignKeys.cs": "c17686f16157e6edf836758d57ef19f9772d0aa11ebf1d511dc48bdd016f010a",
+      "src/PumaDB/Api/Database.FtsLocale.cs": "02c3b3e354c65e4ddfd0dfbcc75f84d52614b7a5aa43028755935892eaf85f53",
+      "src/PumaDB/Api/Database.Functions.cs": "e23b9784f15c1c01d089c32eec303c7eec8954ef11e6a95bd7297958d676dffb",
+      "src/PumaDB/Api/Database.GeneratedTransfer.cs": "5328ca59fd65376c3d8af740b27decc77486139a15674c21a4b669cf0c716dcf",
+      "src/PumaDB/Api/Database.HashAggregation.cs": "aa3e19452adc793abe0e67cfeafe52bed90e5d92b6f0e0fab4517bc8e307e1e8",
+      "src/PumaDB/Api/Database.HavingPushdown.cs": "7d226639a2dc045e6ab6b2fefd746dfef7a7aa6f9f780e736f0fc6378be2c8ae",
+      "src/PumaDB/Api/Database.InEarlyOut.cs": "24d1689e3753418a513b37fb976815b6ae4793d349ee1e27d18d7c50a949c45f",
+      "src/PumaDB/Api/Database.InIndex.cs": "8eb8b37a3459207d83d68b605fedfbdcd29038b2080d403e0567aaa19f92be91",
+      "src/PumaDB/Api/Database.IndexDependencies.cs": "371fc1cadc6bf48037a8bd312beea79e4cd12aaf011096142dc985cc95250d18",
+      "src/PumaDB/Api/Database.IndexExpressions.cs": "c86b4380afb972bc2c748d1bc793105538cc8151d25f8443ddc29c5e54ad738c",
+      "src/PumaDB/Api/Database.InsertInput.cs": "403281984d4d50140904a83a483beb48a5d6dee5ada996e298a638d653e7b509",
+      "src/PumaDB/Api/Database.Introspection.cs": "2b11a6ce8a1ce3078c1f201a5c735c67898d548d4b687582c9294017c0918d5b",
+      "src/PumaDB/Api/Database.JoinAccessDependencies.cs": "3da54cf3aa7c407eba579deb25a067948ae71ecafa7a8437c3b002eba9b1a5d9",
+      "src/PumaDB/Api/Database.LiveReads.cs": "069ff11db164bbddd50bb8c2221d6e3a58a432e5cd4ff9f764999e605e049835",
+      "src/PumaDB/Api/Database.Maintenance.cs": "0c6557c57a4d9b1811321b10da6d2f86fe5534e050eb96c54f190de7baadfaac",
+      "src/PumaDB/Api/Database.MaintenanceResults.cs": "baab538a8854669996f7111ff156657a225bf9c8c3553e986bf266620840ece2",
+      "src/PumaDB/Api/Database.NullConstraints.cs": "2a31d12ef2e023ea5788e9e6fca5ac6273b1efe58ea14a853067f0b6f1141862",
+      "src/PumaDB/Api/Database.NullIndexOrder.cs": "51c5ba9268385468994c5e58a23cd8ac41ee74fa97c4996e5fa70307091159fc",
+      "src/PumaDB/Api/Database.OptimizerTesting.cs": "0e0d87bf44ea52ee6e636c2fa8dff6387e81af5855c498fe01c337c496c44e95",
+      "src/PumaDB/Api/Database.Percentiles.cs": "8afe198e2ec7edae6065109bab86be0036c3afaa598670f524742f74194ad98f",
+      "src/PumaDB/Api/Database.Planner.cs": "b8712f62490e2fedfca0e838cb54fc24f2977bd60bb1d1a7969d513dde930b5e",
+      "src/PumaDB/Api/Database.PointAccess.cs": "2656c4ae3652565eb6ad419fb29fd1c82a13c2173c594ea87f144db3e36bb6a8",
+      "src/PumaDB/Api/Database.Pragma.cs": "2bfde1916de5ba62544c3726a2e32041b62531b3773360f2d41de87f79057d28",
+      "src/PumaDB/Api/Database.PragmaRuntime.cs": "61dee0c4c3e2951455d717a6f1e395dcbb28377e255c57715e03e927e9457354",
+      "src/PumaDB/Api/Database.PredicateOrder.cs": "09033ad89db5b68c6f31bef8a1a54261059d3bbd47041e732d5de0b3ff278088",
+      "src/PumaDB/Api/Database.PreparedUpdate.cs": "ce47540d2d068847aa9981a00a2c947df202488abacf27280dcf14006219d25c",
+      "src/PumaDB/Api/Database.Query.cs": "b8d9b5eb68f127b1f9dec7f4cdc96e22159bc83dd90010bcd107883826e9fd62",
+      "src/PumaDB/Api/Database.QueryAccessFrame.cs": "f04e41448ff15f595a1a550fc54bafcf8ead0a5fc1d67c5fd04f0de49295f414",
+      "src/PumaDB/Api/Database.QueryChildren.cs": "f38c7bd5331f8929cacc27bb60799e2ef9ed2ca2afb477edab57b8847336420a",
+      "src/PumaDB/Api/Database.QueryColumns.cs": "126565f306db20883c6809878159031306436b80b3c3ce56ae8c6e10c08f4d5d",
+      "src/PumaDB/Api/Database.QueryOrder.cs": "5ed86a36e34a30211bed837fb8e979a22ad220d6389945cee53185aaf6c3a769",
+      "src/PumaDB/Api/Database.QueryPipeline.cs": "6d17e7f61cbb42e022ff34c1e30c042dbba7f23b5b4d7cbe570c53f1b9b8f6c1",
+      "src/PumaDB/Api/Database.QueryPreparation.cs": "de669fef51035a28a01606e403edf6fb2db44204f1d70eafb8e611fea76f259d",
+      "src/PumaDB/Api/Database.QueryProperties.cs": "58ffcc3f532e1ed1a090fe3dad8cf3811541e473bd66757d9e81f95eb5d8333a",
+      "src/PumaDB/Api/Database.QueryResiduals.cs": "9b33177bf5f605576bae895218b7e92603c8e7a15a409c88904a23497ce29465",
+      "src/PumaDB/Api/Database.QueryRewrites.cs": "b625090ec63c8f21808bf2fd07c93cd3a19948f07e5a2cb5b4fc1ba037164aa8",
+      "src/PumaDB/Api/Database.QuerySelectivity.cs": "d6c1acfd6fb4bdcd5a98efa50213b722315f4983d90f8792e72ad652ddda1c2c",
+      "src/PumaDB/Api/Database.Schema.cs": "3c541c22bc562d6fc4f4e4b582e6961f3843bef8f7bea89dc3992ef277a5aee6",
+      "src/PumaDB/Api/Database.SchemaAuthorization.cs": "295fd3c30dbbd64addc4b87de990994f0bb518e667c4a4c94183adad91877d24",
+      "src/PumaDB/Api/Database.SchemaRename.cs": "8d22dc0f541f19ba0b3df0c62e7659eb9b3a303dd38266603a2ac20840c8aa0c",
+      "src/PumaDB/Api/Database.SortedSetAccess.cs": "eb4a2d587aac8f24f99356be17ad7b64b96ef57ffb072fb4e022b799cac1be50",
+      "src/PumaDB/Api/Database.SqlSourceCache.cs": "f464cac2d4da52200fd9d99330690e121722dcd749a6e06c1fb38a2f2d0a23d8",
+      "src/PumaDB/Api/Database.StaleIndexes.cs": "360fd80f5c242d7ee8ab87060397779d48bf3545d16d6f1d459ed57df65bf423",
+      "src/PumaDB/Api/Database.StarQueries.cs": "26293e501744c3ea502a64d2f2b273a358d1a49d8ddf6fd01a526adbfdad7295",
+      "src/PumaDB/Api/Database.Statistics.cs": "7c34fa6afc8577f2d82819fe5ed44a90db312e14222aef48ebd3066efeb78679",
+      "src/PumaDB/Api/Database.Storage.cs": "dfa36b6ee9f3083aa9e67d35bae1f968b2b87a79760a6d8f662e8416fe1727c7",
+      "src/PumaDB/Api/Database.TemporaryTriggers.cs": "f4726ac1049526a75e979c2feee41dbd7e1f7972fbbe00982a362a668a233319",
+      "src/PumaDB/Api/Database.Transactions.cs": "c89c33f29fae87cadfca1e099d1a94bca35cd41ce9fd87d762fb9a7df60a65b4",
+      "src/PumaDB/Api/Database.UnionPushdown.cs": "04847675da32ababda78ea6e2ad375b064ed2f5a9d6018e698b2b2c5d7e62d34",
+      "src/PumaDB/Api/Database.UnusedJoins.cs": "f13a387ff39c184e09f4757dc25cf1b1f4d5ecd9806015ab20b4d8fc218babaf",
+      "src/PumaDB/Api/Database.VectorAccess.cs": "fb3307a7d9e081c0823bfe8a37c08aea776c0955c805ec03b2d8ed677b08a825",
+      "src/PumaDB/Api/Database.VectorRanges.cs": "6eaa5994379a5529d8cb3c6a025f6a09d155fea552fd064c200445e03c657371",
+      "src/PumaDB/Api/Database.ViewExpansion.cs": "d9bbfb4e2b1e5750fe6f746fbb84f7c976a9de29266cffbbf6376cb854e56e53",
+      "src/PumaDB/Api/Database.VirtualCursorFrame.cs": "47ed8ccbbfa10b5b00a5bde097e981e8c74b782e23dedd4b277888e19f59655c",
+      "src/PumaDB/Api/Database.VirtualPlanner.cs": "1cc58f825f9a5746715397238a9557d78753d2c90b2f912a87d7b4e5e6e06bee",
+      "src/PumaDB/Api/Database.VirtualRowValues.cs": "77623de3e4e460a376957ec2a6343cd9e8405585c8b44429b67bffbc91d5fd10",
+      "src/PumaDB/Api/Database.VirtualTables.cs": "a9b4b3473cd88558f95b5e5ed6721e097b11a727a4907a7021050bba801a06c9",
+      "src/PumaDB/Api/Database.Window.cs": "cd153e266176643830cb454a01cade88e8ef1ad99b736f90c3f1253245d80449",
+      "src/PumaDB/Api/Database.WindowAggregateValidation.cs": "d1241592ce744ba1d0190686461b9ac7858487c7d4c53c0a01c55aa0dd66c1db",
+      "src/PumaDB/Api/Database.WindowOrdering.cs": "af3a6ea7a131aa5a038d2da60ad4140c81bcaf8cc6170f2d9072a9a4ce79b21e",
+      "src/PumaDB/Api/Database.WindowPushdown.cs": "d63bd4b37e2343152e15b48b8e15db5315b05d14a7c2e2a36e7d6d88ea25c61a",
+      "src/PumaDB/Api/Database.WindowStorage.cs": "c4c167a61ec06e2c714ccebced95410d5f0ca5136ba618519b5110abdca93f99",
+      "src/PumaDB/Api/Database.WindowStreaming.cs": "af486682d436a1ab47d31877f2d027c7663eb8c108263b3764345765147a22ac",
+      "src/PumaDB/Api/Database.WindowUpdate.cs": "3e0c1585e64bccdc3b0220e5b886875bf565bb83545e656f661aff5d3d1c66c4",
+      "src/PumaDB/Api/Database.cs": "4e1bbb783ca2f3335b5b5f29e79e3104b882f5f92ba14bd9b564744397bb4dc8",
+      "src/PumaDB/Api/DatabaseOptions.cs": "1060dab4e96910ca948cf2373c627a9ec808e066253a20b69a88a43fbeed630f",
+      "src/PumaDB/Api/EngineInfo.cs": "cf887d08159b8e9f391c90f97b44df6fb6e51cc968d958af19cefd0009de02ba",
+      "src/PumaDB/Api/FtsFunctions.cs": "ed94632f4d0dcb08d7921b0370c6275663db3a1b3245bf394ecb8f7cd6d435ce",
+      "src/PumaDB/Api/FtsTokenizers.cs": "a4692ddb5ca206d899eafe3a8f37085bf92ef71f6ad36a14f15a4795a605d0e8",
+      "src/PumaDB/Api/Functions.cs": "87943df6fed18999377c82a919513b1fa07f78e83043bd1d169a82e73b157869",
+      "src/PumaDB/Api/ManagedAggregate.cs": "9201c53ce089e08155b3b6170469640152911db6e4f3fdc0a8c8424c31d52edf",
+      "src/PumaDB/Api/RtreeCallbacks.cs": "cb2e6477dce4a7923df3cb4087b41104163b89ede4bee1039ca3b9df8b84221e",
+      "src/PumaDB/Api/SqliteFilename.cs": "8a023df6dfaa7fd0ceaf6b5029911956c100a9abae499ca31ba223ad45955656",
+      "src/PumaDB/Api/SqliteUtilities.cs": "4623547ead0f30a3eb63ef046511cc5fe2a8366114b0ca8ce67bf56a53954f81",
+      "src/PumaDB/Api/Statement.Shadow.cs": "f1ff7ba6b84f6e71208a3c511f2f925c9f2131bed17fc273cafe6a11b1165d40",
+      "src/PumaDB/Api/Statement.cs": "27adf6a4ec6534a7f5437228e00895a733bf35c1bd5e1d5dbe172359dcfc08c8",
+      "src/PumaDB/Api/StatementDiagnostics.cs": "2b9c0d4487c13b19beadc68684af95b899659c5e1c4c11fb29b8f1a794f7d268",
+      "src/PumaDB/Api/VirtualTables.cs": "8e44b0751e59f0b407af48c2f54667c9a1f8817bb90eb4dca9485c88bf3f3632",
+      "src/PumaDB/Configuration/ScopePolicy.cs": "484ca5ab3c36c2fbb89f91f714f3186687104297c157f6a7d3578c1bfd253fe1",
+      "src/PumaDB/Core/BinaryCodec.cs": "ee6445fe00d6b7320cfe0f182429912ae71a26d913b5adaeb55f68a4155638e9",
+      "src/PumaDB/Core/EngineException.cs": "fcd3e4cc44b44201fd23175b7b784f7fb897b545edf0e283a8f703f82509848c",
+      "src/PumaDB/Core/EngineLimits.cs": "880cd81aaac648421f257e38393e7a37fa7bed50a692fc43771141dc14a32613",
+      "src/PumaDB/Core/PreparationDiagnostics.cs": "3efa3200a0f2f4d6d5b26227b3fd15e69677834bd4d9725be1dfd0d9b7146d88",
+      "src/PumaDB/Core/RecordCodec.Index.cs": "1ce8ec1a91e15257dffc858f2ef3ebf6a371cfe09abc7d707a676e58debc6d83",
+      "src/PumaDB/Core/RecordCodec.cs": "67da78e7b26d2da2bd7e444d74c8eb76b0caecf3475f82eec1eda7e185b100b6",
+      "src/PumaDB/Core/ResultCode.cs": "a8688f736c479992e1061a27abbacec8f4038ee6ca0e62d27ca5e753c5f190bd",
+      "src/PumaDB/Core/SmallReferenceSet.cs": "f57cb43a998b2b440a6c4f11625f822ee1e2be4e5ba264fc28ed168d033cc461",
+      "src/PumaDB/Core/SqliteVarint.cs": "db689ff01898dc6127a388303de25363721856dc8c74690e3bf5c8e04d1a2d92",
+      "src/PumaDB/Core/WorkDiagnostics.cs": "3039386de13b773f0d3a4b4775bde1bbc1ea6c6fae3cc1732f93b445e7275d62",
+      "src/PumaDB/Extensions/BuiltinFtsTokenizer.cs": "459ec2550e6776c54fe275d29292ccce63ec3618622c5a353e0143c2f66673fa",
+      "src/PumaDB/Extensions/Fts4Compaction.cs": "0d689e46313a050e718555199062086ea61af34ba8528cd2fa63c5cecdd5df85",
+      "src/PumaDB/Extensions/Fts4Deferred.cs": "7dd053a3e97356bde05752471ec4102caf32f5990852e924a7f711d889959efa",
+      "src/PumaDB/Extensions/Fts4IncrementalMerge.cs": "c2db5b5465cd191cb5e7f85af8c6fff5c86769297c90a9069a33129fa55f355a",
+      "src/PumaDB/Extensions/Fts4InteriorWriter.cs": "c40bc21e19b06b0cea75b1443d4bc65e29236ab92df6266da65082550129a632",
+      "src/PumaDB/Extensions/Fts4QueryCache.cs": "94c388316cace539cde3583b1fd9ee80f0a4d20f9308e40b304d9ad0099eaf90",
+      "src/PumaDB/Extensions/Fts4StreamingMerge.cs": "580b64bcbc49ccbc6a7352d3df3c6380094353bb601802f6c25e3a399fbed1ed",
+      "src/PumaDB/Extensions/Fts5Auxiliary.cs": "936ca3f1fbc5482f147cd9595f6584cb5b7ec1d66afbb3247b744809dc8eba34",
+      "src/PumaDB/Extensions/Fts5DoclistWriter.cs": "c5d2c9f13b3985edf27c35ec6d6eb0af0ead88c20754d32ad080d60766ab6417",
+      "src/PumaDB/Extensions/Fts5ExternalDelete.cs": "869e3482697bf699a8163e5e6ecc816bc2badaaa4ee3d2849bb66877ff99971c",
+      "src/PumaDB/Extensions/Fts5Index.cs": "326bc366870b428af4ec396cd019efd3d4f78ed641d4ce8fb942689e086c545d",
+      "src/PumaDB/Extensions/Fts5IndexIntegrity.cs": "308a3409f2a754f53a26a9bb9b722ad8c34284e1bc38b6067eb2c86eb81a8b72",
+      "src/PumaDB/Extensions/Fts5Merge.cs": "45345105b42410639f99b2c99cc8fc770f43ea4528cb197832f4e023bd6a973a",
+      "src/PumaDB/Extensions/Fts5PackedPosting.cs": "bce9f9d2c7279b00d97c6f1671088c511d4aeb871dcb5ecbd43a2ec10452444a",
+      "src/PumaDB/Extensions/Fts5Positions.cs": "31c1316e278891c8e2f9051a9182fa27df6074bd2462ae3124c99933ef41bba3",
+      "src/PumaDB/Extensions/Fts5PostingStream.cs": "71f027aba40ee7bdf756b35200121bf9e684f51ea9beb8d240ade78ccc34de4c",
+      "src/PumaDB/Extensions/Fts5QueryCache.cs": "e8680db3931c1040a62e5362854da40a4f7ce2118d09e77edc0708e9bfdf6cf2",
+      "src/PumaDB/Extensions/Fts5ReadSource.cs": "690afdf69dc13194f39263a621840b08a8b3d5e79e2576605d65f7e2ad1a876d",
+      "src/PumaDB/Extensions/Fts5Reader.cs": "dd8980c60ad70fda2472fabef96e5fff2deb0a669112b6849336856fc4b006f1",
+      "src/PumaDB/Extensions/Fts5SecureDelete.cs": "b6bc52304af940433d78a1f1ba088bafeabac9d18c896394f267e8dbaf3a514a",
+      "src/PumaDB/Extensions/Fts5SegmentCursor.cs": "e93cc07c394bf21552b240cab7edb23d37f066f7d237b1ab7c18e31870bbf617",
+      "src/PumaDB/Extensions/Fts5SegmentSeek.cs": "029f69130b36da61967e4515ea1294c0a4f9eede3bb578b968bbfb3ee0f4d37e",
+      "src/PumaDB/Extensions/Fts5Storage.cs": "db2716b9b53c111d787b4968653d64b88279917fbfadd494b4f78a2708280e26",
+      "src/PumaDB/Extensions/Fts5Tombstones.cs": "33a24ac9f7fd6f545a2107fc53bc4e9dff29795903c111e7d89c435f16f97ee9",
+      "src/PumaDB/Extensions/FtsAuxiliary.cs": "da8fb8c335bf7c51ababc9f3b5f9d9f5d41e730173407413ed35dbe8b1ade060",
+      "src/PumaDB/Extensions/FtsConfig.cs": "e0a5e68e795bddc53968ae29a433e6e82fcbce1e2536459d8c7a636255722639",
+      "src/PumaDB/Extensions/FtsIndex.cs": "bcf05e92ec643f014c5088d55f80f36a6cc77bacc5dfc4c216b7702fc164d1a7",
+      "src/PumaDB/Extensions/FtsIntegrity.cs": "68ab6bf25513864648f1301a8b196a4d01916b7f74f5814ee8c9426e81459292",
+      "src/PumaDB/Extensions/FtsModule.cs": "989bec3e05aa6ccd3396a7dc59ce2ff098b3ade287a9956f299f6e43444523ea",
+      "src/PumaDB/Extensions/FtsPattern.cs": "ef1ec8fff7a3644a707aafbe4703db5c75f41ab7e4da14d0a7ed5b0168ba6613",
+      "src/PumaDB/Extensions/FtsPendingUndo.cs": "571a5aa13433fe4d4d3f9874ee352485ae317316dd80085d4d72f73d5956dc83",
+      "src/PumaDB/Extensions/FtsQuery.BasicLex.cs": "6ea29f7281b54c8f0c071391e79c5b7e1046330299f1a59328af4984a990e366",
+      "src/PumaDB/Extensions/FtsQuery.Streaming.cs": "519de99992974ca7f8162efd518d5087ca23bce0eba952f3c60e1fb5ebf3965e",
+      "src/PumaDB/Extensions/FtsQuery.Testing.cs": "e2e0516802774215e3824f48c38b014fe14a3c25f54fb6ddf397a95321ec35e9",
+      "src/PumaDB/Extensions/FtsQuery.cs": "10877bb2c1dd81164c460053c45277f7eca58988d2020a301c95e3c7189aef91",
+      "src/PumaDB/Extensions/FtsShadowSql.cs": "7fc512f6c274c5f21fcf08e3953041dc7b6e1d74586f76aa136e8a823c1714f4",
+      "src/PumaDB/Extensions/FtsUnicode.Generated.cs": "bfa4d14fa62faf352ddc8174d1cd46b0b6b28174682948e7e52cfc6bc85c723c",
+      "src/PumaDB/Extensions/FtsUnicode.cs": "b355188c31a9acc7bfa2d61fe2ea86d722fcdcf6fec049c7031356d5ba3c6012",
+      "src/PumaDB/Extensions/FtsUtilityModules.cs": "4df882f8b984e1221a004fb9295779bb8f58bedf4f3c2948a341a38cc61ac0d0",
+      "src/PumaDB/Extensions/FtsVocabModule.cs": "ef51959873920309a3e32997431cba5b099dccd6d1145953f35ab4f72980b416",
+      "src/PumaDB/Extensions/FtsWriteView.cs": "cd98d2b023097da1bdb713efecbb7731f7a78d320e1e0ef6952ddbf3209b0db9",
+      "src/PumaDB/Extensions/PorterStemmer.cs": "03e37cf6b474dc8aa9ff678889535f61116554dfb57cf9b35e470f838694df06",
+      "src/PumaDB/Extensions/RtreeCursor.cs": "8a8fac628eb0efef305a67856ec28129723bc89f28516b4eea0d7ec731a087dd",
+      "src/PumaDB/Extensions/RtreeFunctions.cs": "753818df0af42a855a9efe2cb99b100f997e7337406433e338236dc127ba8bb6",
+      "src/PumaDB/Extensions/RtreeIntegrity.cs": "b4c16c7bcdfac02764f885793ae82be43fece65dbd541131efc2274bfb52ccd8",
+      "src/PumaDB/Extensions/RtreeModule.cs": "42597c1561a8aeeebac8edf2fa54a9bff3660da007542df03c1944031854eb32",
+      "src/PumaDB/Extensions/RtreeReadNodes.cs": "f67ac55fa5762dcd787e58576d6668fed66c2e003f1b955ed9aeade4240ca817",
+      "src/PumaDB/Extensions/RtreeShadowSql.cs": "db8693c0de9567adefb6af59ff5845d33e1799884d060df6b407c611c15809c9",
+      "src/PumaDB/Extensions/ShadowStore.cs": "d680ca5e7777e6304add28df274b253f0d0b555c8ccf8ba68d6228a78e98185f",
+      "src/PumaDB/Json/JsonAggregate.cs": "84c0da932b5d478e49882218615b15eaefb0c5f26796ed5ff35b22050cd426f9",
+      "src/PumaDB/Json/JsonBinary.Editor.cs": "4a83f99ddc684715cfbe8fe3389ed967c3d98971fbf302b8df44aa6ee001f199",
+      "src/PumaDB/Json/JsonBinary.Paths.cs": "726c843fee3e9fd50837f328ff9ee31dac7d45dac0850af70f9cbdf5d9823049",
+      "src/PumaDB/Json/JsonBinary.Values.cs": "cce672cbdcf023fc84e90a5beac6d06ba9d62c27f49fa3adf3c4c851c7379232",
+      "src/PumaDB/Json/JsonBinary.cs": "7e35af7e80290194e98608074d29948df345de5f6d7bb3a5f7c7d19c35885a75",
+      "src/PumaDB/Json/JsonFunctions.cs": "82f6907fe935d933d5afcec99134ec4f55d501e824ac930fc3943ee1a88779bb",
+      "src/PumaDB/Json/JsonTableModule.cs": "25cd775e4a6999864c596087214e0dcdc7e470bc480d0e6e0eaaa8775cdd3ae2",
+      "src/PumaDB/Maintenance/DatabaseImage.cs": "9be3d5c0f680dbf3bf16dd6691c58117ec74de48703545de0440dde6e6e9acae",
+      "src/PumaDB/Memory/BufferLease.cs": "6c5823f04d1f01ba7dbd5d7b68de1f4d23dc8a077f76963cb325cc2682dd8a88",
+      "src/PumaDB/Memory/ManagedBufferLimits.cs": "6b04b435d4d965083954bb9514ff7f7c2d05dd6f51d5ac74cc450e95bb3b7c00",
+      "src/PumaDB/Memory/ResourceBudget.cs": "dc6afc30974f20b1a913db8157ee25a37b9b7ce766c8c5596aeb8983f560b2c6",
+      "src/PumaDB/Memory/ScratchArena.cs": "b392c656dd9b62fee6b4150a878a1f78c5b33dd136d8737533dd49cd8ba508f0",
+      "src/PumaDB/Platform/IVfs.cs": "ed6aa43a329fc00f80e9eda22867dd33ffce7cd4c7eae86316e07dfbb6b10668",
+      "src/PumaDB/Platform/LinuxNative.cs": "f1e0b668295e41ddb639afc58bee2350c0eece0b911c673016138b675a9e146d",
+      "src/PumaDB/Platform/LinuxVfs.cs": "0e7300becdd3105880cf82c47578415ffa24db0315546ddf07dd79c8d687b0e2",
+      "src/PumaDB/Platform/MacOsNative.cs": "98769619199c0d4b42dd1dcf0b64a229cd7296164723ed7653848ac7c029d843",
+      "src/PumaDB/Platform/MacOsVfs.cs": "f3cd2d2cbbb92c34fafd956a1f70c68008a971b7991dc8780a2b1080b45304fe",
+      "src/PumaDB/Platform/MemoryVfs.cs": "8fd786e4a5754e65dd9a1cb5a13d5bde16c17913e0b6128655fbb3c6f27e1e0b",
+      "src/PumaDB/Platform/Native/pumadb_vfs.c": "107889bfdae530cea43f9bbf9379e49f8d04ac1e716583275aadada0650abe63",
+      "src/PumaDB/Platform/Native/pumadb_vfs_linux.c": "a0b0219f466fe3298e370727601f72d3c9928e68906c0c43cfc3afd7d8f2f12b",
+      "src/PumaDB/Platform/PlatformVfs.cs": "aa98cf05e716318696dc4ceb3dcf66108db262ce2b4f7bd33cfc7c8f5a12fcd8",
+      "src/PumaDB/Platform/UnixNoFollow.cs": "1e63fb5e3334784c4e93b72ad46516d727573837aadbaef784d021be215acc64",
+      "src/PumaDB/Platform/WindowsNative.cs": "387872331f0e63646fdf7ecdf291a67290a878cf5c02c7429147972989073ace",
+      "src/PumaDB/Platform/WindowsVfs.cs": "47c67af3504165e225a9b808bbe8fd7258b06fb4f9021b58200fab72a42698dd",
+      "src/PumaDB/PumaDB.csproj": "ba6b79dd0f2f67a10edff146b6bca0f540071bfead143d455f39a1f8558547b2",
+      "src/PumaDB/Schema/RowConstraints.cs": "cef8a82feb5de548752feb4e2b8ab401c59c3b7ca08f1aa6983ec73acffad45f",
+      "src/PumaDB/Schema/SchemaCatalog.cs": "37c3eb6334947e2b9ac49cd7ec29dced1c656dee616d2a099aecce27591f240a",
+      "src/PumaDB/Schema/SchemaModels.cs": "dd7d16e0c8a5fe87886f7af9ac5f11b23f0fa56b881141b18041365ad992e032",
+      "src/PumaDB/Schema/SchemaParser.cs": "cd1d4533b21ea090d778f38d142c92949e110b48d87d77648f648350ed973d1d",
+      "src/PumaDB/Schema/VirtualTableDefinition.cs": "c59e76b86752ab1289f2e8770396178dd23e049eaa91808f1f2acd437f7bf1a8",
+      "src/PumaDB/Sql/ExpressionParser.cs": "e37815937cc209f95c7d75d3fe9a58027dd7afe0b66a3a43558b638d5ad29d92",
+      "src/PumaDB/Sql/PragmaTableModule.cs": "6868ee926fed871be206698f872096c2f305bce164858647bae849cd1a3a701a",
+      "src/PumaDB/Sql/RuntimeCatalog.Generated.cs": "03cc309b9929ed718c335396c6871f12142b17e696127c807d06a541564bead0",
+      "src/PumaDB/Sql/RuntimeCatalog.cs": "a2111be7d01d2ce35f39c6ca905e8a8efc87c4d01ab683152b09c5b130fc8fcd",
+      "src/PumaDB/Sql/SqlCompleteness.cs": "46107eb8e11f00a706e73d8b5053b79f797a2cdfc32e43130547231c829de709",
+      "src/PumaDB/Sql/SqlExpression.cs": "c12b654a8fa98cf8e6eff939050f4a6b8823504d799639efe696f44c45bcefd8",
+      "src/PumaDB/Sql/SqlFunctionCatalog.Generated.cs": "3ee12324595daa2c36b4db0be916e8dc5b21e0359169233a195b532cc3f6332b",
+      "src/PumaDB/Sql/SqlGrammar.Generated.cs": "ea1044addc9d304d90177cf8f38e2dd0ad24866a7ce547e7dfc1ac505dab7807",
+      "src/PumaDB/Sql/SqlNameScope.cs": "8a18f73d9ed1635de54f7c228cdfc9c2e16b3a1188b99e8df5324d4ab28d0f6e",
+      "src/PumaDB/Sql/SqlParameterMap.cs": "399464af5ad526e49a5bb5f1edfe537cf0a5835e8add5fd4880e423e3aeff6ec",
+      "src/PumaDB/Sql/SqlParser.cs": "1a05957f7ada0b94ce77d8f00dc3129059ad85192e5679d45d1fbf4b174c1666",
+      "src/PumaDB/Sql/SqlSyntax.cs": "2e3f7cf03e03ecd4cde165aa36a96ee7cbeff56902725d19880c24ea1a211ce8",
+      "src/PumaDB/Sql/SqlTokenizer.cs": "6c240e480170cbc8ff8ea2ff30f1342b3108b1dc6783aedf9bf01830ff725d87",
+      "src/PumaDB/Sql/SqlUtf8.cs": "f05cd804879bb2160f73dd79b30c0be8382b4ca55635b67ac9678cb4673a0ac5",
+      "src/PumaDB/Storage/BtreeBalance.cs": "709c638e0df606f36d6392f136e5cb0f4bc1b93e8085c60ad188c01c2ddd1456",
+      "src/PumaDB/Storage/BtreeBulkTransfer.cs": "2dbf372cd238dbf0469842ee02e0c72caf6a2e80b5d7db6f03984f8902f7483d",
+      "src/PumaDB/Storage/BtreeCount.cs": "12a051eba51f30c038c542885752ae78f9e58ddb3397219735c16b4872a46cda",
+      "src/PumaDB/Storage/BtreeCursor.cs": "d5db3c25eb8acec54f0867b9a2fd13c4fa5111d5f066c6601ae5ce737b3fd8d0",
+      "src/PumaDB/Storage/BtreeDatabase.cs": "896664d66e59c01749969f72de90865d6cd3cf281cd189a8052c3f7f68224ee3",
+      "src/PumaDB/Storage/BtreeIndexAppend.cs": "47ee6f0842f96013f5306677187d7be43a056dab710b70d5493053c56901f8c1",
+      "src/PumaDB/Storage/BtreeIndexBalance.cs": "e105fd4b537509c1bcdf528da760143f6ccc584bb5b8e99c0a94c7f50477d95d",
+      "src/PumaDB/Storage/BtreeIndexDelete.cs": "2d6787aefb769cc7ad5221f39a1d4940628b0dde5ca43e17e66cf5289fd0c112",
+      "src/PumaDB/Storage/BtreeIndexDeletePosition.cs": "384a824b391663d72882338555a2e1d49b16ea02ef46be1e8d3e2d9e0006dfe8",
+      "src/PumaDB/Storage/BtreeIndexInteriorDelete.cs": "2ea05395283339615a0e07a5cabfa0250fcc8feaad3be8d0c4ed549404b01a1e",
+      "src/PumaDB/Storage/BtreeIndexLeafBalance.cs": "d3ec3bc94ae40ed35376bf5d62d3c41ace569940a0cb1d8e32e546060f5b3f42",
+      "src/PumaDB/Storage/BtreeIndexLeafMerge.cs": "42b035cf804b093d37d4c7a88d580509e7f0181346d1b9d2c63dfceaa986e7dc",
+      "src/PumaDB/Storage/BtreeIndexLocalInsert.cs": "a64afea08efd930f941da6df1bd605973fd6dfc4d57b49a63a20eac6267ccac8",
+      "src/PumaDB/Storage/BtreeIndexPosition.cs": "8a03ede6583e1c4197a97198a8d747f27cfe2c8830d7b8b3ef3373bdb66ca030",
+      "src/PumaDB/Storage/BtreeIndexReadCursor.cs": "ec140caa4a2e88b0ee5f9fa84e87d3c2551396a61348afc1ded747a84d7b0a6b",
+      "src/PumaDB/Storage/BtreeIndexReplace.cs": "1cea1f60ae5844e238fe6c7cb940500645e54787bd70a576ed5fc2c15ba4b722",
+      "src/PumaDB/Storage/BtreeIndexTransfer.cs": "3f97914fad150fc0a4eade02166b14f4976c165d0c9da0fc86562f23ea2d9e79",
+      "src/PumaDB/Storage/BtreeLocalInsert.cs": "814ae04e7a971df75c0ca080d7e0d3e7e02dcb5b3b7744d41772e2ec1b74dadf",
+      "src/PumaDB/Storage/BtreeLocalMutation.cs": "894ec0705c4730102b97a123f2cec722b36acb5dfc78ebf94ba071017a8e9c5d",
+      "src/PumaDB/Storage/BtreeLocalResize.cs": "51c708d92cb4cf6d1c39d2c77b0c690d49dc69f0e0f15070ffeed6584a1c7e57",
+      "src/PumaDB/Storage/BtreeMutation.cs": "21941511477f96ec67051560e7babf05f34c23086fe7a98c157b086b9c453291",
+      "src/PumaDB/Storage/BtreePayload.cs": "2fc602d4e31ad4dbc70cf9198af87d52bc7224a4ac20c3b0900b5001fad80d86",
+      "src/PumaDB/Storage/BtreeQuickAppend.cs": "c90be1225f31a7175c2f2a596c3f312f81d90a4742e169421fbf35426ad756c3",
+      "src/PumaDB/Storage/BtreeReadCursor.cs": "58ff17c4b68879a6f8b7c75c0d6886ac8c6eb1d0373f7a916653736f7e862088",
+      "src/PumaDB/Storage/BtreeReadValidation.cs": "6049230766ba6d8f7ee049b27c2f88f1a687e7f94b692e148249ef4f1ed63a04",
+      "src/PumaDB/Storage/BtreeRecordComparer.cs": "4a26f788ee6e8e451e71c0d1f07e76918be5547aa0fa01d75805dd71fba390cb",
+      "src/PumaDB/Storage/BtreeTableAppend.cs": "38c0e642fd055071581cce8910840de30d24c8b20246a2696df4ffc727194f9a",
+      "src/PumaDB/Storage/BtreeTableDelete.cs": "ab2eaee9ba3942f73c334a0521ddb29fdc8a09161d2b77d94adffe3056b41046",
+      "src/PumaDB/Storage/BtreeTableOverwrite.cs": "c7d00d3781196c5e00a75320f5cda8039b1ef9dac81e6f087df18bd8c034009a",
+      "src/PumaDB/Storage/BtreeTablePosition.cs": "2d64117ed40e5880414565d956f5fbd0083a66928c8a370c5d97819915da6608",
+      "src/PumaDB/Storage/BtreeTableReplace.cs": "ee238b6fa2ca82a19e3538edef10ae9ca299d8ca1939413a6307a50a7bcb60d4",
+      "src/PumaDB/Storage/BtreeTableResizePatch.cs": "cc34df34e0a0b1def4dc44d9d6fb381927071bb507c68b5a5a42de13aea2ef1f",
+      "src/PumaDB/Storage/BtreeTableSetCursor.cs": "37a68ece737acb80c772b27c4d9108b7db9e30b8ef658e1f19f45b1598302898",
+      "src/PumaDB/Storage/BtreeTransfer.cs": "24512e99c134d17e879cfde7bb017126a43637f7d1746c075c6b6fc8712abef3",
+      "src/PumaDB/Storage/BtreeVacuum.cs": "37339510ba8cb9db3d52d51828a1a27bc8f75f60debf492e8a3dd007e31c0c38",
+      "src/PumaDB/Storage/EphemeralKeySet.cs": "ec5d5ecb9bb73e513599aecb849df2398a514044a93a0056064b27bd9347c916",
+      "src/PumaDB/Storage/EphemeralLookup.cs": "2e4be59d86aed25e6473f63058238d66601db8e41bd9d6040af5051a60c35791",
+      "src/PumaDB/Storage/EphemeralQueue.cs": "21d2c9e157ea3d69cf2308c7bc9c0f3745076fb158f96a51b17e1aa9c9a05f9b",
+      "src/PumaDB/Storage/EphemeralRowStore.cs": "8920de4afd91613d69b82611aace0f7e211925cfeb659454593c7ff4baaab6b8",
+      "src/PumaDB/Storage/EphemeralRowidSet.cs": "d639e820d7a3c2a37dbae5c8a4dad6dbc200031d70f57bb7e46393bc510ff186",
+      "src/PumaDB/Storage/PageCache.cs": "386ad8a6faa9d0c4d5409bf0626ca8e80a1015789b123ab70cc60e861fbc192a",
+      "src/PumaDB/Storage/PagePager.cs": "520b83180829d6017ddee011ace5066e14c3acc13df98ca306a9dc81efad069b",
+      "src/PumaDB/Storage/PagePatch.cs": "f78e2292be6188f8567eec433353dafcd723a5eabc76968f9c24682ac4b3f96b",
+      "src/PumaDB/Storage/PagerOptions.cs": "2df836fbdb4e4ff0c4ec0d49b2cae606ad5f36cfb8fd5ed673515ef448de4a66",
+      "src/PumaDB/Storage/QueryMemory.cs": "36776359e8c9b78b7d527ac46f95c81f84ad263751d605ccef56f92018621e72",
+      "src/PumaDB/Storage/RecordSorter.cs": "81d6492dd28c652f0828692fe57905accc13266a086639045993c5c8709e3300",
+      "src/PumaDB/Storage/SpillableList.cs": "de8f6288fc8b713cd41593ed7b2d6926b7bf4e2dbc13cd121db758209fb7a9a0",
+      "src/PumaDB/Storage/UndoStore.Spill.cs": "457a527dfb123fae88b5165d164b6ec765153c26a5177e825181f361dbf85efe",
+      "src/PumaDB/Storage/UndoStore.cs": "6bcd3cf6c8837023c577681426ea0c461107481936f33aa0f2bc8370e226f2f2",
+      "src/PumaDB/Storage/WalFormat.cs": "d6ba2d36a76b77dbeef83eb9bb8b29e9236006ea8a28aa1923b4e2f89a392b67",
+      "src/PumaDB/Storage/WalIndex.cs": "66e3e90298c78fef3225773abf01e42e9c36497d01326a2e69a10728babb2fcb",
+      "src/PumaDB/Storage/WalLog.cs": "8acc6cd04d855ab0103031ab7d96e8d32108993c890b7af6e55884fd9405053d",
+      "src/PumaDB/Values/SqlValue.cs": "41aa33223930ece5120d9fce8e604f6184e3100daa8825b21b0ab9858d57f3a4",
+      "src/PumaDB/Values/SqliteAffinity.cs": "b3f21aa2a0d94ccbbd31e181999cc3eff5c7b91cf8d7da55df966c2ad127704d",
+      "src/PumaDB/Values/SqliteDateTime.cs": "d5d233aac01b0fe7d49170d68ebc29ad8054347b9ab169734c988c49588c745a",
+      "src/PumaDB/Values/SqliteNumeric.Printf.cs": "ae4839927ed5211b6f770fe0a97a4ba518be4a57e80cca4b5f7c96fb6e33c8fc",
+      "src/PumaDB/Values/SqliteNumeric.Tables.cs": "1af6f7f7d73c9f9f3884f5b0ac5b7f2b524c815f7f45f38b1fe3257c35effe84",
+      "src/PumaDB/Values/SqliteNumeric.cs": "c1a502a8b7ceb9980f4fa0f4941aea9efc157fef8e1d174f837303048f1a2c03",
+      "src/PumaDB/Values/SqlitePrintf.cs": "7fcfd94b394b746eeeb11e066cae485797affcf9dd414dedeb2494896a595b97",
+      "src/PumaDB/Values/SqliteText.cs": "29346464cbcaeb56cec2e57adb6f46d99f2bab6d87198f546406dbad00f7ed9f",
+      "src/PumaDB/Vm/AggregateAccumulator.cs": "2c93009909fe82e830e95d845ada963ae6e0636edd6133f369c20c0c3ea3289b",
+      "src/PumaDB/Vm/BoundExpression.cs": "0e362fa0900dc19e0f480fee539717a6447f48599fee5a5c7f3be996ea1b95b8",
+      "src/PumaDB/Vm/BoundKeyComparison.cs": "db8c9f7934ca36b155ab78527bf91783d7f6203086ebae4917b4da853bce454c",
+      "src/PumaDB/Vm/DeferredRecordProjection.cs": "c410225b2d4c711bd07de3a30ca78da0e5a7797bb5188f1224d1e85cb7a7612b",
+      "src/PumaDB/Vm/ExpressionRuntime.Builtins.cs": "c2284581b7bc36b33e90d974fcb7c5ab14bfeff95d33b0721eb5275575042978",
+      "src/PumaDB/Vm/ExpressionRuntime.Subqueries.cs": "bb849fe8301b2bffc87b8f2c6e5f5f0b860f6dc0ae1933ec3f5c6b09424ef0b1",
+      "src/PumaDB/Vm/ExpressionRuntime.cs": "d69d4c5ec0a5daec287430ad9732b0869e9e58232615a635851db0d7e9c5c300",
+      "src/PumaDB/Vm/InsertRegisters.cs": "c86d9bce79b957d96b61cc2cd7cef7565736021c2342b68135313a60a0b97b41",
+      "src/PumaDB/Vm/PercentileAccumulator.cs": "69b6564fdc7c48233fc449055f59a1c222b782ce51115250db2d0b87abba1052",
+      "src/PumaDB/Vm/ProjectionProgram.Integers.cs": "5a750b11b49c07d3173d6d9bda9aa6f15e8b48eb7c46598f5b71b19d1e776eab",
+      "src/PumaDB/Vm/ProjectionProgram.Schema.cs": "a3a16c11ad2f4cc077a5651bfd1841662dbaf4364c6913909d571673e85643a3",
+      "src/PumaDB/Vm/ProjectionProgram.cs": "774c10276bd97677829ac1a7cb6bac64d55adb10d862ad319b245729e3a87ec3",
+      "src/PumaDB/Vm/QueryKeyComparer.cs": "7bb8fb5837579a874ce3dca209f06ebbac474a76f2b840626aecd9ee9b9fa5ae",
+      "src/PumaDB/Vm/QueryOrderComparer.cs": "9765dc1fff19bac678e00c11edda9450e446a3209a233b2a3775ef02b4059940",
+      "src/PumaDB/Vm/QueryRowLayout.cs": "b8b756f24d37a58303685266ad1eec8a0aadd9b6d87ff0bb9e95ba15cc5178cc",
+      "src/PumaDB/Vm/RowValidationProgram.cs": "4949aa632ddd585613855d56ba58d2c79b3df2cdc090cf2d8e189b6a47b9fc56",
+      "src/PumaDB/Vm/RowWriteExpressions.cs": "0bdefefd184042f991f32b17c573d3a71e29216843c6aa1f474ea21cde57ee2e",
+      "src/PumaDB/Vm/SqlCompiler.Queries.cs": "ff0eeefb57f19dee44847acf88f584fed01bfa6464c7896d22c69068ef898835",
+      "src/PumaDB/Vm/SqlProgram.cs": "6c8922ac6e8083b0a4a9ef2646575cd5c6f8dfe53427398334d0dfd22342e21a",
+      "src/PumaDB/Vm/SqlRow.cs": "af8fcbe5e3f78d63e6e9af3dccbdd42d507f6695802f3669f49d93b50ff195a7",
+      "src/PumaDB/Vm/SqlSemanticValidator.Aggregates.cs": "61a2bcd81998fbc5e353316a36308bd825c40bad6eaf18e95b69a5bd0960834b",
+      "src/PumaDB/Vm/SqlSemanticValidator.Children.cs": "d7f786f6fe945057fcf7bec1e7b64106476d30f248f0c5ed04993b17a0846dd1",
+      "src/PumaDB/Vm/SqlSemanticValidator.CompoundOrder.cs": "5f80fd1f20555d67a5ae28a64b56e9b3587e67c6b97b8633bfb5f8cf9f43b868",
+      "src/PumaDB/Vm/SqlSemanticValidator.Defaults.cs": "015aac1ed01d3ecf0df779a749de02cf1beb2bfc9a3ed13ecee3ffc9532b5e43",
+      "src/PumaDB/Vm/SqlSemanticValidator.ForeignKeys.cs": "97a1c4d3ac7c25a19c0e8fbbfa0214ad184fac51aa4ea1f4d27199abead9c134",
+      "src/PumaDB/Vm/SqlSemanticValidator.Joins.cs": "a0da4f68c928187a2318f0be12465b294589958be7e99f53dbda3f81138c5d8a",
+      "src/PumaDB/Vm/SqlSemanticValidator.NestedFrom.cs": "31ccb3a48938f16806a126304281eb3cd55a11e050cbe6b0c9eb9a31631b53d3",
+      "src/PumaDB/Vm/SqlSemanticValidator.Queries.cs": "4a6e4a0ebd92e41394f2b12862171168e4afb5cd5b74afc104a6b9586af47107",
+      "src/PumaDB/Vm/SqlSemanticValidator.RowValues.cs": "cf2c69d9149aac3f9779e2d0a8f32e388e4368acd18fe8b90e295c6c2c5a78c4",
+      "src/PumaDB/Vm/SqlSemanticValidator.Schema.cs": "d95952bbac07e0e5fd00e24b04d205c0193c02100894b3c8018ffe941e286174",
+      "src/PumaDB/Vm/SqlSemanticValidator.cs": "d84b46dc29325cc69da4785fa32b5671b4ca511e71f39420d56c1a1355639d30",
+      "src/PumaDB/Vm/SqliteMath.cs": "850168757547da733aff7092a9bcde93fd83c82d69ed1fa877af305a2cf6afff",
+      "src/PumaDB/Vm/SumAccumulator.cs": "354131bbab7844922c0dc90b06dff17f71d55e34e62691b7e81bbf51457d6713",
+      "src/PumaDB/Vm/TableSelect.cs": "19c6cc633a0f7efa17eaca0c80240b156c0e557e55dcb5446ae5e220afc1c570",
+      "src/PumaDB/Vm/TriggerInputRegisters.cs": "ada7ae13428db97c72a68947adc7a538bc49228d816084a06bb2bc8fc333360f",
+      "src/PumaDB/Vm/UpdateRegisters.cs": "76a47dc1dfaae4afb9f112ad32b32c6467be86d9764ea9594d6a9c5705505e1d",
+      "src/PumaDB/Vm/VmMachine.cs": "f6929aa14d04e62757339bb64c63a7587c72e027322424eea13552462ee1fe15",
+      "src/PumaDB/Vm/WindowSpec.cs": "d4eda5b78ce77ff8c17d9c6df29f26269157c461c36b96759d54dd752fe1d8bb",
+      "src/PumaDB/Vm/WindowValues.cs": "0795319850c72e631b4245d91b408054aca38cde6876108e86a39781f8a91e9f",
+      "src/PumaDB/Vm/WriteIndexRegisters.cs": "fd156d1f21a6d97bfdbc4c101c6885b9fd4d46d8c655477e06702d6481adddaf",
+      "tools/native/api-benchmark.c": "eb939108e13d23b2203c83f9eefaff79481318394a90f8454d77b0ad189360c7",
+      "tools/native/benchmark-clock.h": "905aec93fc8213c514f3122e3dc0b84d02e2ecd270eef5d9d44c7ba3c94b2758",
+      "tools/native/benchmark.c": "474b34be77f09011a3490591f407131b9f3893a12877426edfb9775c2542c0ef",
+      "tools/native/btree-benchmark.c": "eadd8731901a84586754ace2a62ce3102db8e86e22a0269370e8270c6d064d49",
+      "tools/native/btree-index-benchmark.c": "bd559a5aa32d7ef2f421e1885fe910e922df0bbaa528d5997b0f281910f230a6",
+      "tools/native/builtins-benchmark.c": "0d14ca4e07805362a0db4f07984c218a77ab94d321a1f927ee66bbca1056f801",
+      "tools/native/checksum-benchmark.c": "5910ba0654a8af1d136660e7e05e6838ddc90b70d33f28033e7895996b19b081",
+      "tools/native/codec-benchmark.c": "2d019632629467e34945c02139d110f5a72467dc6455bc3678f9f381b71ce35d",
+      "tools/native/comparison-benchmark.c": "08505bc8d530fbc5e470e0f521454ba01fefd17a227f20960c03ff6d8598613e",
+      "tools/native/dml-benchmark.c": "738d2fa3fb045e0b181ecbdcd204a735dcc9c6f52a3f5353a56465bc0cdeed2c",
+      "tools/native/execution-benchmark.c": "f557dd05c787fda089aa98c8339a49d71d022ba91c0596c160136311e3f815c4",
+      "tools/native/extensions-benchmark.c": "8c06f457bb447b72c5db47fa137e25a65534c72dcb1a937b22b4f9c3d296d1f4",
+      "tools/native/m15-diagnostics.c": "4c9e1610338d7728abddd1c2c08eaf349a3ef0fd356cd4a5bfd3092016d23909",
+      "tools/native/m16-diagnostics.c": "1050126448cf14f12b3c64fb84280c9a3f8be7c86e05e262f85d192b4ed8bb6d",
+      "tools/native/maintenance-benchmark.c": "4532fa663a3d863397e62747042cf84f9e00f30c01e8ba3165f0b72e232f6c8c",
+      "tools/native/pager-benchmark.c": "5154ceea8ed5ea3bb89d8219324a08adf4b1d6559affbcbbd056f033e3433290",
+      "tools/native/pager-investigation.c": "f4a6d914a5a7082cad0e942a35194b872d94b77edfe79fd019462736afe71618",
+      "tools/native/pager-workloads.c": "3a97715fd7a744eb4c294d3b3d750a03588ca403a9e56012239b409b5ca65eea",
+      "tools/native/prepare-benchmark.c": "4bfa98fbb2ea3f72d02b76e5670c7b5c7d91f14bf5404c871cfde60792747f1f",
+      "tools/native/query-benchmark.c": "21e7a7910add555f941a4019704abe04be126c82596b12ade6a0596a661a06dc",
+      "tools/native/record-benchmark.c": "819e1d206fdf14b0399689bddd1749c0ecd580d843a69c85124d54d69d2761b3",
+      "tools/native/sql-benchmark.c": "4b551106c4d48642bf9bd033ed219ee2742a9d803e7ee6cffaaad8b32fa6c870",
+      "tools/native/value-benchmark.c": "9ab4c1e9964316962a40b2117ff8388f74c90c41adcd32cf68b30b17fe014153",
+      "tools/native/vfs-benchmark.c": "d32bff3c0073aa6fb38b065baab2b3b8432eef27ee55c26ed082576608295819",
+      "tools/native/windows-shell.c": "045bb1cecd4089b42ef4523dad42d6d93ed335e910af1db5a892d1de0d3c9ebd"
+    },
+    "measurements": [
+      {
+        "family": "sql",
+        "identity": "/prepare_finalize//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.203690978698341,
+        "nativeMs": 1.0187,
+        "managedMs": 1.2262,
+        "nativeDispersion": {
+          "minimumMs": 0.9722,
+          "maximumMs": 1.1933,
+          "medianMs": 1.0187,
+          "medianAbsoluteDeviationMs": 0.024899999999999922
+        },
+        "managedDispersion": {
+          "minimumMs": 1.1381,
+          "maximumMs": 1.2542,
+          "medianMs": 1.2262,
+          "medianAbsoluteDeviationMs": 0.028000000000000025
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/prepared_primary_key_lookup//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.1533209978944683,
+        "nativeMs": 1.5673,
+        "managedMs": 1.8076,
+        "nativeDispersion": {
+          "minimumMs": 1.548,
+          "maximumMs": 1.7609,
+          "medianMs": 1.5673,
+          "medianAbsoluteDeviationMs": 0.019299999999999873
+        },
+        "managedDispersion": {
+          "minimumMs": 1.7827,
+          "maximumMs": 2.0506,
+          "medianMs": 1.8076,
+          "medianAbsoluteDeviationMs": 0.024900000000000144
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.2948148148148146,
+        "nativeMs": 0.2025,
+        "managedMs": 0.2622,
+        "nativeDispersion": {
+          "minimumMs": 0.1923,
+          "maximumMs": 0.218,
+          "medianMs": 0.2025,
+          "medianAbsoluteDeviationMs": 0.009300000000000003
+        },
+        "managedDispersion": {
+          "minimumMs": 0.2412,
+          "maximumMs": 0.2747,
+          "medianMs": 0.2622,
+          "medianAbsoluteDeviationMs": 0.012500000000000011
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//FULL",
+        "repeat": 1,
+        "slowdown": 1.3093297101449277,
+        "nativeMs": 0.2208,
+        "managedMs": 0.2891,
+        "nativeDispersion": {
+          "minimumMs": 0.2137,
+          "maximumMs": 0.2539,
+          "medianMs": 0.2208,
+          "medianAbsoluteDeviationMs": 0.007099999999999995
+        },
+        "managedDispersion": {
+          "minimumMs": 0.265,
+          "maximumMs": 0.3384,
+          "medianMs": 0.2891,
+          "medianAbsoluteDeviationMs": 0.018399999999999972
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.2154633314383172,
+        "nativeMs": 0.7036,
+        "managedMs": 0.8552,
+        "nativeDispersion": {
+          "minimumMs": 0.6795,
+          "maximumMs": 0.7236,
+          "medianMs": 0.7036,
+          "medianAbsoluteDeviationMs": 0.011900000000000022
+        },
+        "managedDispersion": {
+          "minimumMs": 0.8357,
+          "maximumMs": 0.9188,
+          "medianMs": 0.8552,
+          "medianAbsoluteDeviationMs": 0.019499999999999962
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-1.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//FULL",
+        "repeat": 1,
+        "slowdown": 1.2777052663530124,
+        "nativeMs": 3.2945,
+        "managedMs": 4.2094,
+        "nativeDispersion": {
+          "minimumMs": 3.1411,
+          "maximumMs": 3.5446,
+          "medianMs": 3.2945,
+          "medianAbsoluteDeviationMs": 0.11360000000000037
+        },
+        "managedDispersion": {
+          "minimumMs": 4.0811,
+          "maximumMs": 4.444,
+          "medianMs": 4.2094,
+          "medianAbsoluteDeviationMs": 0.11709999999999976
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_same_rowid//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.1447440180109094,
+        "nativeMs": 33.410417,
+        "managedMs": 38.246375,
+        "nativeDispersion": {
+          "minimumMs": 32.640833,
+          "maximumMs": 34.072791,
+          "medianMs": 33.410417,
+          "medianAbsoluteDeviationMs": 0.4723760000000041
+        },
+        "managedDispersion": {
+          "minimumMs": 38.092833,
+          "maximumMs": 38.472959,
+          "medianMs": 38.246375,
+          "medianAbsoluteDeviationMs": 0.09883299999999906
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_changed_rowid//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.2262669087422553,
+        "nativeMs": 41.116083,
+        "managedMs": 50.419292,
+        "nativeDispersion": {
+          "minimumMs": 40.265125,
+          "maximumMs": 41.997917,
+          "medianMs": 41.116083,
+          "medianAbsoluteDeviationMs": 0.42574999999999363
+        },
+        "managedDispersion": {
+          "minimumMs": 49.974583,
+          "maximumMs": 50.732458,
+          "medianMs": 50.419292,
+          "medianAbsoluteDeviationMs": 0.25304200000000066
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_pages//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.1289309786583612,
+        "nativeMs": 45.632625,
+        "managedMs": 51.516084,
+        "nativeDispersion": {
+          "minimumMs": 45.34825,
+          "maximumMs": 46.618875,
+          "medianMs": 45.632625,
+          "medianAbsoluteDeviationMs": 0.28437499999999716
+        },
+        "managedDispersion": {
+          "minimumMs": 51.203166,
+          "maximumMs": 52.176625,
+          "medianMs": 51.516084,
+          "medianAbsoluteDeviationMs": 0.31291799999999625
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_moving_rowids//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.071853208250218,
+        "nativeMs": 62.994167,
+        "managedMs": 67.5205,
+        "nativeDispersion": {
+          "minimumMs": 62.660166,
+          "maximumMs": 63.853084,
+          "medianMs": 62.994167,
+          "medianAbsoluteDeviationMs": 0.2714169999999996
+        },
+        "managedDispersion": {
+          "minimumMs": 66.993792,
+          "maximumMs": 67.688875,
+          "medianMs": 67.5205,
+          "medianAbsoluteDeviationMs": 0.1389999999999958
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_all_values_changed//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.149578104246033,
+        "nativeMs": 33.358833,
+        "managedMs": 38.348584,
+        "nativeDispersion": {
+          "minimumMs": 33.009042,
+          "maximumMs": 33.683542,
+          "medianMs": 33.358833,
+          "medianAbsoluteDeviationMs": 0.25508299999999906
+        },
+        "managedDispersion": {
+          "minimumMs": 38.186459,
+          "maximumMs": 38.504875,
+          "medianMs": 38.348584,
+          "medianAbsoluteDeviationMs": 0.07745900000000461
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_all_values_changed//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.145751501422271,
+        "nativeMs": 46.932333,
+        "managedMs": 53.772791,
+        "nativeDispersion": {
+          "minimumMs": 46.516292,
+          "maximumMs": 47.432542,
+          "medianMs": 46.932333,
+          "medianAbsoluteDeviationMs": 0.18633299999999764
+        },
+        "managedDispersion": {
+          "minimumMs": 53.278916,
+          "maximumMs": 54.05,
+          "medianMs": 53.772791,
+          "medianAbsoluteDeviationMs": 0.27091800000000177
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/update_with_unaffected_index//NORMAL",
+        "repeat": 1,
+        "slowdown": 1.326422146654741,
+        "nativeMs": 20.291209,
+        "managedMs": 26.914709,
+        "nativeDispersion": {
+          "minimumMs": 19.54275,
+          "maximumMs": 20.452833,
+          "medianMs": 20.291209,
+          "medianAbsoluteDeviationMs": 0.14950099999999722
+        },
+        "managedDispersion": {
+          "minimumMs": 26.635583,
+          "maximumMs": 27.293917,
+          "medianMs": 26.914709,
+          "medianAbsoluteDeviationMs": 0.18754299999999802
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-1.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/prepare/",
+        "repeat": 1,
+        "slowdown": 1.6827676240208875,
+        "nativeMs": 0.1532,
+        "managedMs": 0.2578,
+        "nativeDispersion": {
+          "minimumMs": 0.1494,
+          "maximumMs": 0.1717,
+          "medianMs": 0.1532,
+          "medianAbsoluteDeviationMs": 0.0022000000000000075
+        },
+        "managedDispersion": {
+          "minimumMs": 0.2525,
+          "maximumMs": 0.2594,
+          "medianMs": 0.2578,
+          "medianAbsoluteDeviationMs": 0.0014000000000000123
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-scan-1.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/execute/",
+        "repeat": 1,
+        "slowdown": 0.8172289551261054,
+        "nativeMs": 1.2212,
+        "managedMs": 0.998,
+        "nativeDispersion": {
+          "minimumMs": 1.2121,
+          "maximumMs": 1.2237,
+          "medianMs": 1.2212,
+          "medianAbsoluteDeviationMs": 0.0022999999999999687
+        },
+        "managedDispersion": {
+          "minimumMs": 0.9652,
+          "maximumMs": 0.9985,
+          "medianMs": 0.998,
+          "medianAbsoluteDeviationMs": 0.000500000000000056
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-scan-1.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/prepare/",
+        "repeat": 1,
+        "slowdown": 2.6863406408094437,
+        "nativeMs": 0.2965,
+        "managedMs": 0.7965,
+        "nativeDispersion": {
+          "minimumMs": 0.2935,
+          "maximumMs": 0.3099,
+          "medianMs": 0.2965,
+          "medianAbsoluteDeviationMs": 0.0030000000000000027
+        },
+        "managedDispersion": {
+          "minimumMs": 0.7895,
+          "maximumMs": 1.686,
+          "medianMs": 0.7965,
+          "medianAbsoluteDeviationMs": 0.007000000000000006
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-aggregate-1.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/execute/",
+        "repeat": 1,
+        "slowdown": 1.576934306569343,
+        "nativeMs": 0.3425,
+        "managedMs": 0.5401,
+        "nativeDispersion": {
+          "minimumMs": 0.3388,
+          "maximumMs": 0.3517,
+          "medianMs": 0.3425,
+          "medianAbsoluteDeviationMs": 0.0015000000000000013
+        },
+        "managedDispersion": {
+          "minimumMs": 0.537,
+          "maximumMs": 0.5676,
+          "medianMs": 0.5401,
+          "medianAbsoluteDeviationMs": 0.0011999999999999789
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-aggregate-1.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/prepare/",
+        "repeat": 1,
+        "slowdown": 2.15216440752077,
+        "nativeMs": 0.2287,
+        "managedMs": 0.4922,
+        "nativeDispersion": {
+          "minimumMs": 0.224,
+          "maximumMs": 0.2579,
+          "medianMs": 0.2287,
+          "medianAbsoluteDeviationMs": 0.0032000000000000084
+        },
+        "managedDispersion": {
+          "minimumMs": 0.4345,
+          "maximumMs": 1.172,
+          "medianMs": 0.4922,
+          "medianAbsoluteDeviationMs": 0.008700000000000041
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-sort_top100-1.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/execute/",
+        "repeat": 1,
+        "slowdown": 1.9894769907334693,
+        "nativeMs": 0.6367,
+        "managedMs": 1.2667,
+        "nativeDispersion": {
+          "minimumMs": 0.6319,
+          "maximumMs": 0.677,
+          "medianMs": 0.6367,
+          "medianAbsoluteDeviationMs": 0.0048000000000000265
+        },
+        "managedDispersion": {
+          "minimumMs": 1.2627,
+          "maximumMs": 1.275,
+          "medianMs": 1.2667,
+          "medianAbsoluteDeviationMs": 0.0040000000000000036
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-sort_top100-1.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/prepare/",
+        "repeat": 1,
+        "slowdown": 4.45391061452514,
+        "nativeMs": 0.358,
+        "managedMs": 1.5945,
+        "nativeDispersion": {
+          "minimumMs": 0.3517,
+          "maximumMs": 0.3636,
+          "medianMs": 0.358,
+          "medianAbsoluteDeviationMs": 0.0017000000000000348
+        },
+        "managedDispersion": {
+          "minimumMs": 1.5715,
+          "maximumMs": 1.6602,
+          "medianMs": 1.5945,
+          "medianAbsoluteDeviationMs": 0.02180000000000004
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-join-1.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/execute/",
+        "repeat": 1,
+        "slowdown": 2.26551724137931,
+        "nativeMs": 0.232,
+        "managedMs": 0.5256,
+        "nativeDispersion": {
+          "minimumMs": 0.2312,
+          "maximumMs": 0.2333,
+          "medianMs": 0.232,
+          "medianAbsoluteDeviationMs": 0.0007000000000000062
+        },
+        "managedDispersion": {
+          "minimumMs": 0.5238,
+          "maximumMs": 0.5847,
+          "medianMs": 0.5256,
+          "medianAbsoluteDeviationMs": 0.0010000000000000009
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-join-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/term//memory",
+        "repeat": 1,
+        "slowdown": 1.9689899610803512,
+        "nativeMs": 4.505000114440918,
+        "managedMs": 8.8703,
+        "nativeDispersion": {
+          "minimumMs": 4.370999813079834,
+          "maximumMs": 4.619000434875488,
+          "medianMs": 4.505000114440918,
+          "medianAbsoluteDeviationMs": 0.014999866485595703
+        },
+        "managedDispersion": {
+          "minimumMs": 8.8248,
+          "maximumMs": 9.1569,
+          "medianMs": 8.8703,
+          "medianAbsoluteDeviationMs": 0.025299999999999656
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/update-changing//memory",
+        "repeat": 1,
+        "slowdown": 1.0110753554401963,
+        "nativeMs": 1.5529999732971191,
+        "managedMs": 1.5702,
+        "nativeDispersion": {
+          "minimumMs": 1.5160002708435059,
+          "maximumMs": 1.6009998321533203,
+          "medianMs": 1.5529999732971191,
+          "medianAbsoluteDeviationMs": 0.024000167846679688
+        },
+        "managedDispersion": {
+          "minimumMs": 1.5656,
+          "maximumMs": 1.5989,
+          "medianMs": 1.5702,
+          "medianAbsoluteDeviationMs": 0.0045999999999999375
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/term//memory",
+        "repeat": 1,
+        "slowdown": 2.4890005347651387,
+        "nativeMs": 3.881999969482422,
+        "managedMs": 9.6623,
+        "nativeDispersion": {
+          "minimumMs": 3.6019997596740723,
+          "maximumMs": 3.9640002250671387,
+          "medianMs": 3.881999969482422,
+          "medianAbsoluteDeviationMs": 0.051999568939208984
+        },
+        "managedDispersion": {
+          "minimumMs": 9.4789,
+          "maximumMs": 10.0783,
+          "medianMs": 9.6623,
+          "medianAbsoluteDeviationMs": 0.1499000000000006
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-1.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/update-changing//memory",
+        "repeat": 1,
+        "slowdown": 1.1525921648946784,
+        "nativeMs": 1.3309998512268066,
+        "managedMs": 1.5341,
+        "nativeDispersion": {
+          "minimumMs": 1.319000244140625,
+          "maximumMs": 1.429999828338623,
+          "medianMs": 1.3309998512268066,
+          "medianAbsoluteDeviationMs": 0.01199960708618164
+        },
+        "managedDispersion": {
+          "minimumMs": 1.5272,
+          "maximumMs": 1.5748,
+          "medianMs": 1.5341,
+          "medianAbsoluteDeviationMs": 0.006299999999999972
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/range//memory",
+        "repeat": 1,
+        "slowdown": 1.7297926979136609,
+        "nativeMs": 2.36299991607666,
+        "managedMs": 4.0875,
+        "nativeDispersion": {
+          "minimumMs": 2.3450002670288086,
+          "maximumMs": 2.3949999809265137,
+          "medianMs": 2.36299991607666,
+          "medianAbsoluteDeviationMs": 0.0039997100830078125
+        },
+        "managedDispersion": {
+          "minimumMs": 3.9757,
+          "maximumMs": 4.374,
+          "medianMs": 4.0875,
+          "medianAbsoluteDeviationMs": 0.11180000000000057
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-rtree-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/point//memory",
+        "repeat": 1,
+        "slowdown": 1.8855594149129475,
+        "nativeMs": 4.611999988555908,
+        "managedMs": 8.6962,
+        "nativeDispersion": {
+          "minimumMs": 4.548000335693359,
+          "maximumMs": 4.663000106811523,
+          "medianMs": 4.611999988555908,
+          "medianAbsoluteDeviationMs": 0.03900003433227539
+        },
+        "managedDispersion": {
+          "minimumMs": 8.594,
+          "maximumMs": 8.9443,
+          "medianMs": 8.6962,
+          "medianAbsoluteDeviationMs": 0.10219999999999985
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-rtree-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/update-changing//memory",
+        "repeat": 1,
+        "slowdown": 1.6252811426948803,
+        "nativeMs": 0.5339999198913574,
+        "managedMs": 0.8679,
+        "nativeDispersion": {
+          "minimumMs": 0.5300002098083496,
+          "maximumMs": 0.5479998588562012,
+          "medianMs": 0.5339999198913574,
+          "medianAbsoluteDeviationMs": 0.0020003318786621094
+        },
+        "managedDispersion": {
+          "minimumMs": 0.8569,
+          "maximumMs": 1.2537,
+          "medianMs": 0.8679,
+          "medianAbsoluteDeviationMs": 0.010700000000000043
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-rtree-1.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/range//memory",
+        "repeat": 2,
+        "slowdown": 1.7570742650773203,
+        "nativeMs": 2.2899999618530273,
+        "managedMs": 4.0237,
+        "nativeDispersion": {
+          "minimumMs": 2.261000156402588,
+          "maximumMs": 2.3010001182556152,
+          "medianMs": 2.2899999618530273,
+          "medianAbsoluteDeviationMs": 0.008999824523925781
+        },
+        "managedDispersion": {
+          "minimumMs": 3.9515,
+          "maximumMs": 4.3181,
+          "medianMs": 4.0237,
+          "medianAbsoluteDeviationMs": 0.07220000000000004
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-rtree-2.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/point//memory",
+        "repeat": 2,
+        "slowdown": 1.927895567713459,
+        "nativeMs": 4.437999725341797,
+        "managedMs": 8.556,
+        "nativeDispersion": {
+          "minimumMs": 4.398000240325928,
+          "maximumMs": 4.578999996185303,
+          "medianMs": 4.437999725341797,
+          "medianAbsoluteDeviationMs": 0.037000179290771484
+        },
+        "managedDispersion": {
+          "minimumMs": 8.5319,
+          "maximumMs": 8.9619,
+          "medianMs": 8.556,
+          "medianAbsoluteDeviationMs": 0.0240999999999989
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-rtree-2.json"
+      },
+      {
+        "family": "rtree",
+        "identity": "rtree/update-changing//memory",
+        "repeat": 2,
+        "slowdown": 1.68563271359708,
+        "nativeMs": 0.5219998359680176,
+        "managedMs": 0.8799,
+        "nativeDispersion": {
+          "minimumMs": 0.5149998664855957,
+          "maximumMs": 0.5809998512268066,
+          "medianMs": 0.5219998359680176,
+          "medianAbsoluteDeviationMs": 0.0029997825622558594
+        },
+        "managedDispersion": {
+          "minimumMs": 0.8631,
+          "maximumMs": 1.186,
+          "medianMs": 0.8799,
+          "medianAbsoluteDeviationMs": 0.013700000000000045
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-rtree-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/term//memory",
+        "repeat": 2,
+        "slowdown": 1.9763951300099316,
+        "nativeMs": 4.515999794006348,
+        "managedMs": 8.9254,
+        "nativeDispersion": {
+          "minimumMs": 4.4670000076293945,
+          "maximumMs": 4.863999843597412,
+          "medianMs": 4.515999794006348,
+          "medianAbsoluteDeviationMs": 0.048999786376953125
+        },
+        "managedDispersion": {
+          "minimumMs": 8.4371,
+          "maximumMs": 9.24,
+          "medianMs": 8.9254,
+          "medianAbsoluteDeviationMs": 0.12160000000000082
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts4/update-changing//memory",
+        "repeat": 2,
+        "slowdown": 1.0337253484416933,
+        "nativeMs": 1.5300002098083496,
+        "managedMs": 1.5816,
+        "nativeDispersion": {
+          "minimumMs": 1.5079998970031738,
+          "maximumMs": 1.5739998817443848,
+          "medianMs": 1.5300002098083496,
+          "medianAbsoluteDeviationMs": 0.019999980926513672
+        },
+        "managedDispersion": {
+          "minimumMs": 1.5679,
+          "maximumMs": 1.7337,
+          "medianMs": 1.5816,
+          "medianAbsoluteDeviationMs": 0.0020999999999999908
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/term//memory",
+        "repeat": 2,
+        "slowdown": 2.447788918511898,
+        "nativeMs": 3.867000102996826,
+        "managedMs": 9.4656,
+        "nativeDispersion": {
+          "minimumMs": 3.633999824523926,
+          "maximumMs": 4.194000244140625,
+          "medianMs": 3.867000102996826,
+          "medianAbsoluteDeviationMs": 0.07700014114379883
+        },
+        "managedDispersion": {
+          "minimumMs": 9.4113,
+          "maximumMs": 9.8613,
+          "medianMs": 9.4656,
+          "medianAbsoluteDeviationMs": 0.05429999999999957
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-2.json"
+      },
+      {
+        "family": "fts",
+        "identity": "fts5/update-changing//memory",
+        "repeat": 2,
+        "slowdown": 1.13519356837434,
+        "nativeMs": 1.3439998626708984,
+        "managedMs": 1.5257,
+        "nativeDispersion": {
+          "minimumMs": 1.3179998397827148,
+          "maximumMs": 1.4449996948242188,
+          "medianMs": 1.3439998626708984,
+          "medianAbsoluteDeviationMs": 0.01399993896484375
+        },
+        "managedDispersion": {
+          "minimumMs": 1.517,
+          "maximumMs": 1.5588,
+          "medianMs": 1.5257,
+          "medianAbsoluteDeviationMs": 0.007099999999999884
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-fts-2.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/prepare/",
+        "repeat": 2,
+        "slowdown": 4.506113164628945,
+        "nativeMs": 0.3517,
+        "managedMs": 1.5848,
+        "nativeDispersion": {
+          "minimumMs": 0.3419,
+          "maximumMs": 0.3643,
+          "medianMs": 0.3517,
+          "medianAbsoluteDeviationMs": 0.0025000000000000022
+        },
+        "managedDispersion": {
+          "minimumMs": 1.5699,
+          "maximumMs": 1.6753,
+          "medianMs": 1.5848,
+          "medianAbsoluteDeviationMs": 0.014899999999999913
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-join-2.json"
+      },
+      {
+        "family": "query-join",
+        "identity": "/join/execute/",
+        "repeat": 2,
+        "slowdown": 2.2651579846285226,
+        "nativeMs": 0.2342,
+        "managedMs": 0.5305,
+        "nativeDispersion": {
+          "minimumMs": 0.2337,
+          "maximumMs": 0.2346,
+          "medianMs": 0.2342,
+          "medianAbsoluteDeviationMs": 0.0002999999999999947
+        },
+        "managedDispersion": {
+          "minimumMs": 0.5287,
+          "maximumMs": 0.5312,
+          "medianMs": 0.5305,
+          "medianAbsoluteDeviationMs": 0.000500000000000056
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-join-2.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/prepare/",
+        "repeat": 2,
+        "slowdown": 2.1953467954345918,
+        "nativeMs": 0.2278,
+        "managedMs": 0.5001,
+        "nativeDispersion": {
+          "minimumMs": 0.2223,
+          "maximumMs": 0.2337,
+          "medianMs": 0.2278,
+          "medianAbsoluteDeviationMs": 0.0030999999999999917
+        },
+        "managedDispersion": {
+          "minimumMs": 0.4327,
+          "maximumMs": 1.185,
+          "medianMs": 0.5001,
+          "medianAbsoluteDeviationMs": 0.04149999999999998
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-sort_top100-2.json"
+      },
+      {
+        "family": "query-sort_top100",
+        "identity": "/sort_top100/execute/",
+        "repeat": 2,
+        "slowdown": 1.8730434782608698,
+        "nativeMs": 0.6325,
+        "managedMs": 1.1847,
+        "nativeDispersion": {
+          "minimumMs": 0.6281,
+          "maximumMs": 0.6512,
+          "medianMs": 0.6325,
+          "medianAbsoluteDeviationMs": 0.0043999999999999595
+        },
+        "managedDispersion": {
+          "minimumMs": 1.1817,
+          "maximumMs": 1.2162,
+          "medianMs": 1.1847,
+          "medianAbsoluteDeviationMs": 0.0029000000000001247
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-sort_top100-2.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/prepare/",
+        "repeat": 2,
+        "slowdown": 2.6952603471295062,
+        "nativeMs": 0.2996,
+        "managedMs": 0.8075,
+        "nativeDispersion": {
+          "minimumMs": 0.2958,
+          "maximumMs": 0.3101,
+          "medianMs": 0.2996,
+          "medianAbsoluteDeviationMs": 0.0030999999999999917
+        },
+        "managedDispersion": {
+          "minimumMs": 0.7942,
+          "maximumMs": 1.6315,
+          "medianMs": 0.8075,
+          "medianAbsoluteDeviationMs": 0.013299999999999979
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-aggregate-2.json"
+      },
+      {
+        "family": "query-aggregate",
+        "identity": "/aggregate/execute/",
+        "repeat": 2,
+        "slowdown": 1.4751155833559966,
+        "nativeMs": 0.3677,
+        "managedMs": 0.5424,
+        "nativeDispersion": {
+          "minimumMs": 0.3603,
+          "maximumMs": 0.3716,
+          "medianMs": 0.3677,
+          "medianAbsoluteDeviationMs": 0.003899999999999959
+        },
+        "managedDispersion": {
+          "minimumMs": 0.5398,
+          "maximumMs": 0.5442,
+          "medianMs": 0.5424,
+          "medianAbsoluteDeviationMs": 0.00029999999999996696
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-aggregate-2.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/prepare/",
+        "repeat": 2,
+        "slowdown": 1.625,
+        "nativeMs": 0.1576,
+        "managedMs": 0.2561,
+        "nativeDispersion": {
+          "minimumMs": 0.156,
+          "maximumMs": 0.1589,
+          "medianMs": 0.1576,
+          "medianAbsoluteDeviationMs": 0.0008999999999999841
+        },
+        "managedDispersion": {
+          "minimumMs": 0.2532,
+          "maximumMs": 0.2641,
+          "medianMs": 0.2561,
+          "medianAbsoluteDeviationMs": 0.0028000000000000247
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-scan-2.json"
+      },
+      {
+        "family": "query-scan",
+        "identity": "/scan/execute/",
+        "repeat": 2,
+        "slowdown": 0.7736500040118751,
+        "nativeMs": 1.2463,
+        "managedMs": 0.9642,
+        "nativeDispersion": {
+          "minimumMs": 1.2448,
+          "maximumMs": 1.2628,
+          "medianMs": 1.2463,
+          "medianAbsoluteDeviationMs": 0.0008000000000001339
+        },
+        "managedDispersion": {
+          "minimumMs": 0.9505,
+          "maximumMs": 0.9961,
+          "medianMs": 0.9642,
+          "medianAbsoluteDeviationMs": 0.009199999999999986
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-query-scan-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_same_rowid//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.1218502896736016,
+        "nativeMs": 34.241125,
+        "managedMs": 38.413416,
+        "nativeDispersion": {
+          "minimumMs": 33.6385,
+          "maximumMs": 34.617583,
+          "medianMs": 34.241125,
+          "medianAbsoluteDeviationMs": 0.16654199999999975
+        },
+        "managedDispersion": {
+          "minimumMs": 38.252542,
+          "maximumMs": 38.631792,
+          "medianMs": 38.413416,
+          "medianAbsoluteDeviationMs": 0.1342909999999975
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_changed_rowid//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.2202658225463294,
+        "nativeMs": 41.560583,
+        "managedMs": 50.714959,
+        "nativeDispersion": {
+          "minimumMs": 40.328417,
+          "maximumMs": 42.328833,
+          "medianMs": 41.560583,
+          "medianAbsoluteDeviationMs": 0.6024169999999955
+        },
+        "managedDispersion": {
+          "minimumMs": 50.160375,
+          "maximumMs": 51.614,
+          "medianMs": 50.714959,
+          "medianAbsoluteDeviationMs": 0.1829180000000008
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_pages//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.089094486166771,
+        "nativeMs": 47.367791,
+        "managedMs": 51.588,
+        "nativeDispersion": {
+          "minimumMs": 46.670333,
+          "maximumMs": 47.81275,
+          "medianMs": 47.367791,
+          "medianAbsoluteDeviationMs": 0.4449590000000043
+        },
+        "managedDispersion": {
+          "minimumMs": 51.161542,
+          "maximumMs": 51.809792,
+          "medianMs": 51.588,
+          "medianAbsoluteDeviationMs": 0.10908299999999826
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_moving_rowids//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.062057363271228,
+        "nativeMs": 63.581625,
+        "managedMs": 67.527333,
+        "nativeDispersion": {
+          "minimumMs": 61.740959,
+          "maximumMs": 63.958458,
+          "medianMs": 63.581625,
+          "medianAbsoluteDeviationMs": 0.37683299999999775
+        },
+        "managedDispersion": {
+          "minimumMs": 66.886125,
+          "maximumMs": 67.912417,
+          "medianMs": 67.527333,
+          "medianAbsoluteDeviationMs": 0.10699900000000184
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_all_values_changed//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.152059490765552,
+        "nativeMs": 33.820375,
+        "managedMs": 38.963084,
+        "nativeDispersion": {
+          "minimumMs": 33.307041,
+          "maximumMs": 34.305417,
+          "medianMs": 33.820375,
+          "medianAbsoluteDeviationMs": 0.41029100000000085
+        },
+        "managedDispersion": {
+          "minimumMs": 38.373875,
+          "maximumMs": 40.856333,
+          "medianMs": 38.963084,
+          "medianAbsoluteDeviationMs": 0.37445900000000165
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/indexed_update_interior_all_values_changed//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.1383218487680444,
+        "nativeMs": 47.037334,
+        "managedMs": 53.543625,
+        "nativeDispersion": {
+          "minimumMs": 46.871208,
+          "maximumMs": 48.610208,
+          "medianMs": 47.037334,
+          "medianAbsoluteDeviationMs": 0.045959000000003414
+        },
+        "managedDispersion": {
+          "minimumMs": 53.30225,
+          "maximumMs": 54.789833,
+          "medianMs": 53.543625,
+          "medianAbsoluteDeviationMs": 0.2413749999999979
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "indexed-writes",
+        "identity": "/update_with_unaffected_index//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.340661780277855,
+        "nativeMs": 20.828333,
+        "managedMs": 27.92375,
+        "nativeDispersion": {
+          "minimumMs": 20.080959,
+          "maximumMs": 21.1375,
+          "medianMs": 20.828333,
+          "medianAbsoluteDeviationMs": 0.25620899999999835
+        },
+        "managedDispersion": {
+          "minimumMs": 26.935917,
+          "maximumMs": 29.40775,
+          "medianMs": 27.92375,
+          "medianAbsoluteDeviationMs": 0.769916000000002
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-indexed-writes-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/prepare_finalize//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.1636848868241574,
+        "nativeMs": 1.0117,
+        "managedMs": 1.1773,
+        "nativeDispersion": {
+          "minimumMs": 0.9833,
+          "maximumMs": 1.0395,
+          "medianMs": 1.0117,
+          "medianAbsoluteDeviationMs": 0.015199999999999991
+        },
+        "managedDispersion": {
+          "minimumMs": 1.0952,
+          "maximumMs": 1.211,
+          "medianMs": 1.1773,
+          "medianAbsoluteDeviationMs": 0.03069999999999995
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/prepared_primary_key_lookup//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.1632198536430163,
+        "nativeMs": 1.5715,
+        "managedMs": 1.828,
+        "nativeDispersion": {
+          "minimumMs": 1.5573,
+          "maximumMs": 1.5822,
+          "medianMs": 1.5715,
+          "medianAbsoluteDeviationMs": 0.008899999999999908
+        },
+        "managedDispersion": {
+          "minimumMs": 1.8159,
+          "maximumMs": 1.9244,
+          "medianMs": 1.828,
+          "medianAbsoluteDeviationMs": 0.007900000000000018
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.2691521961184882,
+        "nativeMs": 0.1958,
+        "managedMs": 0.2485,
+        "nativeDispersion": {
+          "minimumMs": 0.1896,
+          "maximumMs": 0.2062,
+          "medianMs": 0.1958,
+          "medianAbsoluteDeviationMs": 0.0058
+        },
+        "managedDispersion": {
+          "minimumMs": 0.2284,
+          "maximumMs": 0.2794,
+          "medianMs": 0.2485,
+          "medianAbsoluteDeviationMs": 0.010000000000000009
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/batched_insert//FULL",
+        "repeat": 2,
+        "slowdown": 1.2395505617977527,
+        "nativeMs": 0.2225,
+        "managedMs": 0.2758,
+        "nativeDispersion": {
+          "minimumMs": 0.214,
+          "maximumMs": 0.2627,
+          "medianMs": 0.2225,
+          "medianAbsoluteDeviationMs": 0.008500000000000008
+        },
+        "managedDispersion": {
+          "minimumMs": 0.272,
+          "maximumMs": 0.2855,
+          "medianMs": 0.2758,
+          "medianAbsoluteDeviationMs": 0.00269999999999998
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//NORMAL",
+        "repeat": 2,
+        "slowdown": 1.2638218346052017,
+        "nativeMs": 0.6421,
+        "managedMs": 0.8115,
+        "nativeDispersion": {
+          "minimumMs": 0.6349,
+          "maximumMs": 0.6707,
+          "medianMs": 0.6421,
+          "medianAbsoluteDeviationMs": 0.006700000000000039
+        },
+        "managedDispersion": {
+          "minimumMs": 0.7658,
+          "maximumMs": 0.8556,
+          "medianMs": 0.8115,
+          "medianAbsoluteDeviationMs": 0.02300000000000002
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-2.json"
+      },
+      {
+        "family": "sql",
+        "identity": "/single_insert_commits//FULL",
+        "repeat": 2,
+        "slowdown": 1.2966628959276019,
+        "nativeMs": 3.1824,
+        "managedMs": 4.1265,
+        "nativeDispersion": {
+          "minimumMs": 3.0346,
+          "maximumMs": 3.511,
+          "medianMs": 3.1824,
+          "medianAbsoluteDeviationMs": 0.13309999999999977
+        },
+        "managedDispersion": {
+          "minimumMs": 4.0324,
+          "maximumMs": 4.325,
+          "medianMs": 4.1265,
+          "medianAbsoluteDeviationMs": 0.07979999999999965
+        },
+        "report": "benchmarks/results/m19-final-v320-common-untiered-after-sql-2.json"
+      }
+    ]
+  }
+]

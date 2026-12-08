@@ -1,0 +1,4 @@
+# Source, report and fixture inventories verify the original bytes on every OS.
+* -text
+*.zip binary
+*.gz binary

@@ -1,0 +1,616 @@
+{
+  "complete": true,
+  "boundary": "Complete original campaigns/companions, with original and adapted contracts explicit. Timings are separate diagnostics. Raw native/managed receipts and executed engine hashes remain separate; frozen evidence verification is not a fresh execution of the currently loaded engine.",
+  "records": [
+    {
+      "key": "tcl/speed1",
+      "qualification": "artifacts/m19-reconcile/speed1-qualified.json",
+      "qualificationSha256": "bee16e59d201ffd9732e557a6aeff92ac137a2a58d9e76ee8e8ffc1b3ae12a9c",
+      "complete": true,
+      "kind": "tcl",
+      "report": "artifacts/m19-reconcile/speed1-final/report.json",
+      "reportSha256": "20b04f6d5aec88231e98514d7121f8f7292a3f689b11a1c1bdba7a0c05097daf",
+      "engineSha256": "b48ccc269a9d6fa5502a8fd74deca401a44eb65e1622ef3534a3caabb0e59c26",
+      "workerSha256": "d5be3329421f81fac9c3d097bb993443f419e9b847b22a8e731057e78d3f6722",
+      "sources": [
+        {
+          "source": "test/speed1.test",
+          "sourceSha256": "2663f7e4f5032cb11325996d40cdca14f2ec47d6f5554d1979cfecac57d2464b",
+          "modernSha256": "74f7c5f01c5108a3a3cf1dc48f1a217c5db51b97fa225ab74ce7f2b9400d821d",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 497.78716495772824,
+              "events": "artifacts/m19-reconcile/speed1-final/speed1/Normal/native/events.jsonl",
+              "eventsSha256": "ecb4edf29e48af38a5d1193d8fbe5f004d4076ff5aa8a755f9bd07e788f93546",
+              "stageObservationsSha256": "5821ac49143cae92f88abdbb97fccda425fcadb985bf02717f015e40b350b77b"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 140.40024933312088,
+              "events": "artifacts/m19-reconcile/speed1-final/speed1/Normal/puma/events.jsonl",
+              "eventsSha256": "6e8fc38944b06dce6dff1778c8954af5595286e2bc74ca52b472b0fcdbcc926b",
+              "stageObservationsSha256": "5821ac49143cae92f88abdbb97fccda425fcadb985bf02717f015e40b350b77b"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 461.0789837911725,
+              "events": "artifacts/m19-reconcile/speed1-final/speed1/Full/native/events.jsonl",
+              "eventsSha256": "7320628100ca266ba3475adaf1411cca709fffebd3c38a32f509273fd6ee5c2d",
+              "stageObservationsSha256": "5821ac49143cae92f88abdbb97fccda425fcadb985bf02717f015e40b350b77b"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 151.27801387477666,
+              "events": "artifacts/m19-reconcile/speed1-final/speed1/Full/puma/events.jsonl",
+              "eventsSha256": "06a092165007cd45398b2a1c7d6a539bb278222c6dd4e83ff861eba0b5887a4d",
+              "stageObservationsSha256": "5821ac49143cae92f88abdbb97fccda425fcadb985bf02717f015e40b350b77b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tcl/speed2",
+      "qualification": "artifacts/m19-reconcile/speed2-qualified.json",
+      "qualificationSha256": "dc6e173d3f439c68e0020c0e4f0ccb0a0ae3ffea670eb57907fa29462486a7ab",
+      "complete": true,
+      "kind": "tcl",
+      "report": "artifacts/m19-reconcile/speed2-final/report.json",
+      "reportSha256": "4a5169ea62c8a6ee6441a2548678979a148e0739e8e980c2daa785235af69ec8",
+      "engineSha256": "b48ccc269a9d6fa5502a8fd74deca401a44eb65e1622ef3534a3caabb0e59c26",
+      "workerSha256": "d5be3329421f81fac9c3d097bb993443f419e9b847b22a8e731057e78d3f6722",
+      "sources": [
+        {
+          "source": "test/speed2.test",
+          "sourceSha256": "e2c4a8235c8f12dc882316911d2435f13616b7e1cce5d40dd3e856f131d4131f",
+          "modernSha256": "af3e2a65b599ce9285c81204c933dc397690d5428e8262b08db8baa763afff24",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 30,
+              "seconds": 1015.5128685003147,
+              "events": "artifacts/m19-reconcile/speed2-final/speed2/Normal/native/events.jsonl",
+              "eventsSha256": "9842aabbb1cbed7a670ba764bfe382107622309dc3ab0470fba6908828e7b825",
+              "stageObservationsSha256": "4d5e01fcddf6e11408827ca0f573f0f725847f9a6a3a9776b1d893459706ce6e"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 30,
+              "seconds": 247.28899575024843,
+              "events": "artifacts/m19-reconcile/speed2-final/speed2/Normal/puma/events.jsonl",
+              "eventsSha256": "2a0be745656ad81bc9a9cb6d1152ab739eab88c5fdd96b7e759cb7d44be2ed09",
+              "stageObservationsSha256": "4d5e01fcddf6e11408827ca0f573f0f725847f9a6a3a9776b1d893459706ce6e"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 30,
+              "seconds": 952.0142275420949,
+              "events": "artifacts/m19-reconcile/speed2-final/speed2/Full/native/events.jsonl",
+              "eventsSha256": "0ea05f4ccfdb55ec149bcdeeee8c489a6bdc41123359b7f4ffeb66a549f29182",
+              "stageObservationsSha256": "4d5e01fcddf6e11408827ca0f573f0f725847f9a6a3a9776b1d893459706ce6e"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 30,
+              "seconds": 236.87885958282277,
+              "events": "artifacts/m19-reconcile/speed2-final/speed2/Full/puma/events.jsonl",
+              "eventsSha256": "ac244c6dda1352954ad9ff9bb4d3f61e0fe82a557b619bfbb176aa773dc41e92",
+              "stageObservationsSha256": "4d5e01fcddf6e11408827ca0f573f0f725847f9a6a3a9776b1d893459706ce6e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tcl/speed3",
+      "qualification": "artifacts/m19-reconcile/speed3-qualified.json",
+      "qualificationSha256": "7e327dedd97599cd59c5871daf1fdcce1f5333fc0fb8e45d41022cc21c52434b",
+      "complete": true,
+      "kind": "tcl",
+      "report": "artifacts/m19-reconcile/speed3-final-3/report.json",
+      "reportSha256": "0628a1fecdfe0d5edbdb272f1d5761595890004fde2eabb149a06afa1e0d7eca",
+      "engineSha256": "b48ccc269a9d6fa5502a8fd74deca401a44eb65e1622ef3534a3caabb0e59c26",
+      "workerSha256": "32c36709418cb9144f52b659e3c50c5cd396e0ee684696a32b498697f2feac18",
+      "sources": [
+        {
+          "source": "test/speed3.test",
+          "sourceSha256": "197f769ec44510e534005c92b0cad5a869d2875b5edbbd55b9e65a994cb70fe0",
+          "modernSha256": "1271839c96c83fa946c1ee5bbb28eba0a70ffb10dc07dd602e542eef3fcff911",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 4,
+              "stages": 4,
+              "seconds": 1.7625957923009992,
+              "events": "artifacts/m19-reconcile/speed3-final-3/speed3/Normal/native/events.jsonl",
+              "eventsSha256": "8bd0dcb47303495d70f3c3d20ff3427ab05da5d86ca3feee01ae8a658b6ad28e",
+              "stageObservationsSha256": "e198388517dd62f37dbcaddfa5beef2c88ebe9aec65a03e0fdab8b16d9195b9e"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 4,
+              "stages": 4,
+              "seconds": 3.1383626251481473,
+              "events": "artifacts/m19-reconcile/speed3-final-3/speed3/Normal/puma/events.jsonl",
+              "eventsSha256": "ad25a09565d71f29bbf4450ffdaa841bb9e823b1ad369b2a726374b07de9f5c0",
+              "stageObservationsSha256": "e198388517dd62f37dbcaddfa5beef2c88ebe9aec65a03e0fdab8b16d9195b9e"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 4,
+              "stages": 4,
+              "seconds": 1.3557802089489996,
+              "events": "artifacts/m19-reconcile/speed3-final-3/speed3/Full/native/events.jsonl",
+              "eventsSha256": "6e6a636bea8ecd803bc215a98db60430c9045b6ec9198ae902d625dbd74c56b5",
+              "stageObservationsSha256": "e198388517dd62f37dbcaddfa5beef2c88ebe9aec65a03e0fdab8b16d9195b9e"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 4,
+              "stages": 4,
+              "seconds": 3.036646082997322,
+              "events": "artifacts/m19-reconcile/speed3-final-3/speed3/Full/puma/events.jsonl",
+              "eventsSha256": "95aa0b6ec3776ac4da957f29cf25b4ee906b2f10ef8ccc6a87a0a0e0e0ee4b02",
+              "stageObservationsSha256": "e198388517dd62f37dbcaddfa5beef2c88ebe9aec65a03e0fdab8b16d9195b9e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tcl/speed4",
+      "qualification": "artifacts/m19-reconcile/speed4-qualified.json",
+      "qualificationSha256": "74e1f1b76b01266f4e0527a182ef641179ed2e751faa0afc8d643931356745b7",
+      "complete": true,
+      "kind": "tcl",
+      "report": "artifacts/m19-reconcile/speed4-final/report.json",
+      "reportSha256": "980b5db04e2b87ccbcf700e41fa46b88c1173f6a8a7cdbfe01926d6532d67aaa",
+      "engineSha256": "b48ccc269a9d6fa5502a8fd74deca401a44eb65e1622ef3534a3caabb0e59c26",
+      "workerSha256": "d5be3329421f81fac9c3d097bb993443f419e9b847b22a8e731057e78d3f6722",
+      "sources": [
+        {
+          "source": "test/speed4.test",
+          "sourceSha256": "bc974b4c24cebaaebe33c30f00c8a58aad595a2a3e82c2b0e3a94fd52dcd1101",
+          "modernSha256": "fec2b60cf371360d2790458829089d0ae76cccf0c2b29072addece3d8e7a0af5",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 0,
+              "stages": 11,
+              "seconds": 40.58695437479764,
+              "events": "artifacts/m19-reconcile/speed4-final/speed4/Normal/native/events.jsonl",
+              "eventsSha256": "a22009002c8960a17b263334264c55b17ef09fb796ca8a6a9ad6d430e3e163c0",
+              "stageObservationsSha256": "93320ef73166e887cabd08370755facc028b9d588b5fe98cfc72a5821826b396"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 0,
+              "stages": 11,
+              "seconds": 45.52752845920622,
+              "events": "artifacts/m19-reconcile/speed4-final/speed4/Normal/puma/events.jsonl",
+              "eventsSha256": "702a6c813aaeadf0a1cb8fe2c6de461dd2395cf280a096536067105faed14463",
+              "stageObservationsSha256": "93320ef73166e887cabd08370755facc028b9d588b5fe98cfc72a5821826b396"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 0,
+              "stages": 11,
+              "seconds": 39.87464266596362,
+              "events": "artifacts/m19-reconcile/speed4-final/speed4/Full/native/events.jsonl",
+              "eventsSha256": "358326f6fa3917ca1c7199cfa2dbdf744938747b08179131e67c5fdd28aa5951",
+              "stageObservationsSha256": "93320ef73166e887cabd08370755facc028b9d588b5fe98cfc72a5821826b396"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 0,
+              "stages": 11,
+              "seconds": 47.618552582804114,
+              "events": "artifacts/m19-reconcile/speed4-final/speed4/Full/puma/events.jsonl",
+              "eventsSha256": "bb0ef862d8c231cf8a2f8bf50a44e374a7331e4fadb30fe458a769249f52ca74",
+              "stageObservationsSha256": "93320ef73166e887cabd08370755facc028b9d588b5fe98cfc72a5821826b396"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tcl/speed1p",
+      "qualification": "artifacts/m19-reconcile/speed-prepared-qualified.json",
+      "qualificationSha256": "614e2732b4118d06b7082e553fa3ee139cca3a748889241af094d4feb818b5d5",
+      "complete": true,
+      "kind": "tcl",
+      "report": "artifacts/m19-reconcile/speed-prepared-3/report.json",
+      "reportSha256": "716bb0be857054dec3f2d42366c4b6a30a73ee04f21c2d30b520b24494c9fb75",
+      "engineSha256": "b48ccc269a9d6fa5502a8fd74deca401a44eb65e1622ef3534a3caabb0e59c26",
+      "workerSha256": "988cd22f3a76f6da61958bb7719782de0d63a6e7d0dd69a694a9377ede8904d5",
+      "sources": [
+        {
+          "source": "test/speed1p.test",
+          "sourceSha256": "ea78ed00861e3ede5f0db9f70d47909fce763623ce2c6926e24c5a40b7dce934",
+          "modernSha256": "13529ee0863f78ec1de6176e5a97eef1950670b42101feefdf925f44d2b8e41a",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 47.043301332741976,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Normal/native/events.jsonl",
+              "eventsSha256": "40f8b928c769c95889ea2b4e31834b1f180c3457eb19c0ee8aa2a78dcf1c69d7",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 136.1020092079416,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Normal/puma/events.jsonl",
+              "eventsSha256": "2457537ef4b620cd44cb867aadac96bee8bfbbec73f05f1c813d1f552b71b705",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 50.34246458299458,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Full/native/events.jsonl",
+              "eventsSha256": "23c6fa2f1e09c33c9afc017f962bce462bd1dba33704672030adf225109aff4b",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 111.3846586663276,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Full/puma/events.jsonl",
+              "eventsSha256": "16ec3a6a83cf126660378ab0cd0b152f6b1f1706d773fb4e4c1aed0fe8d5da0c",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            }
+          ]
+        },
+        {
+          "source": "test/speed4p.test",
+          "sourceSha256": "6f91b043022715e4d0fa16d205171dc9cdcc9d0ff392861fc0dd7b147c05f809",
+          "modernSha256": "79667022779cbdaa108ab6ab07dd57e5653c515da4b5f7b16a04bc2e45aaf1ca",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 28.187608832959086,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Normal/native/events.jsonl",
+              "eventsSha256": "1cdbcb785d3eb8793eb12d180fb91102758d44d039ec2efad159cb695a0ea21b",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 73.15942908404395,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Normal/puma/events.jsonl",
+              "eventsSha256": "990eced864de8daabb07cde259fe7e7d706a9999fd4fcc43cb9c265493e35d75",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 30.828208042308688,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Full/native/events.jsonl",
+              "eventsSha256": "e369b1764d669473d30ba9755e48fb612a03fb252a1aaccfc259e04157090369",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 66.02047508303076,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Full/puma/events.jsonl",
+              "eventsSha256": "2722af79defcb79b7d12fe649256354c9b97a6c9c5c103cdf5110af16f7af368",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tcl/speed4p",
+      "qualification": "artifacts/m19-reconcile/speed-prepared-qualified.json",
+      "qualificationSha256": "614e2732b4118d06b7082e553fa3ee139cca3a748889241af094d4feb818b5d5",
+      "complete": true,
+      "kind": "tcl",
+      "report": "artifacts/m19-reconcile/speed-prepared-3/report.json",
+      "reportSha256": "716bb0be857054dec3f2d42366c4b6a30a73ee04f21c2d30b520b24494c9fb75",
+      "engineSha256": "b48ccc269a9d6fa5502a8fd74deca401a44eb65e1622ef3534a3caabb0e59c26",
+      "workerSha256": "988cd22f3a76f6da61958bb7719782de0d63a6e7d0dd69a694a9377ede8904d5",
+      "sources": [
+        {
+          "source": "test/speed1p.test",
+          "sourceSha256": "ea78ed00861e3ede5f0db9f70d47909fce763623ce2c6926e24c5a40b7dce934",
+          "modernSha256": "13529ee0863f78ec1de6176e5a97eef1950670b42101feefdf925f44d2b8e41a",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 47.043301332741976,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Normal/native/events.jsonl",
+              "eventsSha256": "40f8b928c769c95889ea2b4e31834b1f180c3457eb19c0ee8aa2a78dcf1c69d7",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 136.1020092079416,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Normal/puma/events.jsonl",
+              "eventsSha256": "2457537ef4b620cd44cb867aadac96bee8bfbbec73f05f1c813d1f552b71b705",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 50.34246458299458,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Full/native/events.jsonl",
+              "eventsSha256": "23c6fa2f1e09c33c9afc017f962bce462bd1dba33704672030adf225109aff4b",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 3,
+              "stages": 23,
+              "seconds": 111.3846586663276,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed1p/Full/puma/events.jsonl",
+              "eventsSha256": "16ec3a6a83cf126660378ab0cd0b152f6b1f1706d773fb4e4c1aed0fe8d5da0c",
+              "stageObservationsSha256": "870e8228ada9d83024dd57fc37742ba950405409b9833720d86739b1083d3f0c"
+            }
+          ]
+        },
+        {
+          "source": "test/speed4p.test",
+          "sourceSha256": "6f91b043022715e4d0fa16d205171dc9cdcc9d0ff392861fc0dd7b147c05f809",
+          "modernSha256": "79667022779cbdaa108ab6ab07dd57e5653c515da4b5f7b16a04bc2e45aaf1ca",
+          "runs": [
+            {
+              "backend": "native",
+              "mode": "Normal",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 28.187608832959086,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Normal/native/events.jsonl",
+              "eventsSha256": "1cdbcb785d3eb8793eb12d180fb91102758d44d039ec2efad159cb695a0ea21b",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            },
+            {
+              "backend": "puma",
+              "mode": "Normal",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 73.15942908404395,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Normal/puma/events.jsonl",
+              "eventsSha256": "990eced864de8daabb07cde259fe7e7d706a9999fd4fcc43cb9c265493e35d75",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            },
+            {
+              "backend": "native",
+              "mode": "Full",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 30.828208042308688,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Full/native/events.jsonl",
+              "eventsSha256": "e369b1764d669473d30ba9755e48fb612a03fb252a1aaccfc259e04157090369",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            },
+            {
+              "backend": "puma",
+              "mode": "Full",
+              "assertions": 0,
+              "stages": 14,
+              "seconds": 66.02047508303076,
+              "events": "artifacts/m19-reconcile/speed-prepared-3/speed4p/Full/puma/events.jsonl",
+              "eventsSha256": "2722af79defcb79b7d12fe649256354c9b97a6c9c5c103cdf5110af16f7af368",
+              "stageObservationsSha256": "56fc160e165dc196d1759432eefa2a7b1fc9510ca598e0cbccd70eeb90137118"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sql/speedtest1",
+      "qualification": "artifacts/m19-reconcile/c-speed-qualified.json",
+      "qualificationSha256": "d0d25f84d7415dbc3a789431fcd2e0b2ca416a7f6ffa20e107080741e4b4eeba",
+      "complete": true,
+      "kind": "sql",
+      "source": "speedtest1-mix1",
+      "report": "artifacts/m19-reconcile/c-speed-ordered/report.json",
+      "reportSha256": "b638e7c5409a89fdd42701113365b4dba5f227b9e7d4b8c9ef610a8e262f5e3a",
+      "runs": [
+        {
+          "mode": "NORMAL",
+          "stages": 85,
+          "statements": 644440,
+          "rows": 488271,
+          "opens": 300,
+          "nativeMs": 6119.452599999956,
+          "managedMs": 23862.001699997625,
+          "diagnosticSlowdown": 3.899368662484255,
+          "recordsSha256": "1f943cc9b47d02bbc56a36dbdfec5d25fb1e9e23fe5bbeb74bae5f28f1b09164",
+          "coverageSha256": "4a3e822ddec5eaa73cbe639e322cd988caed2540b5757bc962717a5e0c283999",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        },
+        {
+          "mode": "FULL",
+          "stages": 85,
+          "statements": 644440,
+          "rows": 488271,
+          "opens": 300,
+          "nativeMs": 5709.7040000018,
+          "managedMs": 22536.14579997853,
+          "diagnosticSlowdown": 3.9469902117467783,
+          "recordsSha256": "1f943cc9b47d02bbc56a36dbdfec5d25fb1e9e23fe5bbeb74bae5f28f1b09164",
+          "coverageSha256": "4a3e822ddec5eaa73cbe639e322cd988caed2540b5757bc962717a5e0c283999",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        }
+      ]
+    },
+    {
+      "key": "sql/wordcount",
+      "qualification": "artifacts/m19-reconcile/wordcount-qualified.json",
+      "qualificationSha256": "07f011e82d168e19ffbc6c0a050d41891eb05622b8034b4706a3d5ee3fee6a5b",
+      "complete": true,
+      "kind": "sql",
+      "source": "wordcount",
+      "report": "artifacts/m19-reconcile/wordcount-ordered/report.json",
+      "reportSha256": "7ea81eedbc41bdc3d5c539d0a67533709a9eddbf9f6f1f13882ec3f83b51c882",
+      "runs": [
+        {
+          "mode": "NORMAL",
+          "stages": 28,
+          "statements": 1903962,
+          "rows": 232726,
+          "opens": 0,
+          "nativeMs": 4361.857900016254,
+          "managedMs": 9878.761300016717,
+          "diagnosticSlowdown": 2.2648058525656936,
+          "recordsSha256": "91ac76db05fb5520ffb6954776101f204de91ba52f467e3d0c47b194a2cb6c5d",
+          "coverageSha256": "22caa8b8ab78d07b125baaf628498c4041a760cb4c23c6401623ef7b536ec06d",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        },
+        {
+          "mode": "FULL",
+          "stages": 28,
+          "statements": 1903962,
+          "rows": 232726,
+          "opens": 0,
+          "nativeMs": 4190.538999995589,
+          "managedMs": 9097.02250003616,
+          "diagnosticSlowdown": 2.1708478312803523,
+          "recordsSha256": "91ac76db05fb5520ffb6954776101f204de91ba52f467e3d0c47b194a2cb6c5d",
+          "coverageSha256": "22caa8b8ab78d07b125baaf628498c4041a760cb4c23c6401623ef7b536ec06d",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        }
+      ]
+    },
+    {
+      "key": "sql/startup-atrc",
+      "qualification": "artifacts/m19-reconcile/startup-qualified.json",
+      "qualificationSha256": "56ec6a2cecd8b6bc478c06783a36bc1b896834bf4c0690910cb2a68b1d496964",
+      "complete": true,
+      "kind": "sql",
+      "source": "startup-atrc",
+      "report": "artifacts/m19-reconcile/startup-ordered/report.json",
+      "reportSha256": "66a1d3db08df4320689d729b009ccd9a69cdd9bfdc28c9d498fea0f8ecb6ce1c",
+      "runs": [
+        {
+          "mode": "NORMAL",
+          "stages": 3,
+          "statements": 142,
+          "rows": 88,
+          "opens": 1,
+          "nativeMs": 8.618100000000007,
+          "managedMs": 240.89250000000024,
+          "diagnosticSlowdown": 27.951926758798347,
+          "recordsSha256": "29d9434a5f891e071251919c7506aabe7f877d29f5ba069026473420729d616a",
+          "coverageSha256": "999246b0b0bdbf379945e899f2a5d45cbbaf5c336c948f1ee663f27b504c9d43",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        },
+        {
+          "mode": "FULL",
+          "stages": 3,
+          "statements": 142,
+          "rows": 88,
+          "opens": 1,
+          "nativeMs": 15.149700000000005,
+          "managedMs": 249.33039999999997,
+          "diagnosticSlowdown": 16.4577780418094,
+          "recordsSha256": "e3a4f81103e5d3a4e8b71ac5f198664b0b740cb65be1f75d971799f87680d550",
+          "coverageSha256": "999246b0b0bdbf379945e899f2a5d45cbbaf5c336c948f1ee663f27b504c9d43",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        }
+      ]
+    },
+    {
+      "key": "sql/json-monitor",
+      "qualification": "artifacts/m19-reconcile/json-monitor-qualified.json",
+      "qualificationSha256": "d658e2f506ef6d1bef598291c955ffdd96c7c7af4b4e4b72f4c4cc427cad7155",
+      "complete": true,
+      "kind": "sql",
+      "source": "json-monitor",
+      "report": "artifacts/m19-reconcile/json-monitor-ordered/report.json",
+      "reportSha256": "98aeeac66e7e6398b4ffda65331047812d4b3eb5eafeb4cc09df8c4268e2ce61",
+      "runs": [
+        {
+          "mode": "NORMAL",
+          "stages": 3,
+          "statements": 7329,
+          "rows": 19,
+          "opens": 0,
+          "nativeMs": 1033.0640999999996,
+          "managedMs": 2550.086899999999,
+          "diagnosticSlowdown": 2.468469187923576,
+          "recordsSha256": "101d9370dc29adb83fa33db0b52ecde1dc3f0db7cffa52579815feb120f54fdf",
+          "coverageSha256": "b26c80694d7c3d78eedb19db421d22343980316fb75980547868554942e45bb9",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        },
+        {
+          "mode": "FULL",
+          "stages": 3,
+          "statements": 7329,
+          "rows": 19,
+          "opens": 0,
+          "nativeMs": 1127.2427999999998,
+          "managedMs": 2543.810299999999,
+          "diagnosticSlowdown": 2.256665822128116,
+          "recordsSha256": "101d9370dc29adb83fa33db0b52ecde1dc3f0db7cffa52579815feb120f54fdf",
+          "coverageSha256": "b26c80694d7c3d78eedb19db421d22343980316fb75980547868554942e45bb9",
+          "engineSha256": "df5d6002ff85e35691f243724a47a0ffaa4e056527ad2cdc78cd7770827b965f"
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "path": "artifacts/m19-reconcile/final-evidence.json",
+    "sha256": "b09a27ed425529b71ecd715fced12fada1e54c4d44f53ab0e7f965c0ffb06eaa"
+  }
+}

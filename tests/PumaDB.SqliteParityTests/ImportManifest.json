@@ -1,0 +1,759 @@
+{
+  "source": "tmp/PumaDB.SqliteParityTests",
+  "originalSqliteVersion": "3.53.4",
+  "currentSqliteVersion": "3.54.0",
+  "sourceCases": 13743,
+  "originalHarnessAndProviderTests": 53,
+  "files": [
+    {
+      "source": "Cases/AggregatesPorts.cs",
+      "target": "Cases/AggregatesPorts.cs",
+      "sha256": "b96bae2fdf987801d2ddda4831998505378401881a210b4c21693cbb26aab08f",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/DmlPorts.cs",
+      "target": "Cases/DmlPorts.cs",
+      "sha256": "a92005c1d939d6ee2a1724649ade7cc9b7fa2c96253aaadc36d767dfa58cba9b",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/ExpandedSqlPorts.cs",
+      "target": "Cases/ExpandedSqlPorts.cs",
+      "sha256": "b923eb58cd3b3411b371a9ff8c723b5190e4f5b869b2ba83c571be6a81a0b33c",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/FtsPorts.cs",
+      "target": "Cases/FtsPorts.cs",
+      "sha256": "e73f8aea561c45e32a8ee699430c11446de5a1c99066062dd299d880ff7f67b6",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/FunctionsPorts.cs",
+      "target": "Cases/FunctionsPorts.cs",
+      "sha256": "3fecfb0a2f44b617165086bd0f8a1e8bff7d1ee5d6d0753c00a17c6eb872b46a",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/HistoricalPorts.cs",
+      "target": "Cases/HistoricalPorts.cs",
+      "sha256": "137f365f020a797d6de8fee2b259c01c9f11a36ded7cf255d1d9aa91c19eef67",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/JoinsPorts.cs",
+      "target": "Cases/JoinsPorts.cs",
+      "sha256": "53384e76db20994695daab59d0306e8226bf48b270bf553f883b74399cb519fa",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/JsonPorts.cs",
+      "target": "Cases/JsonPorts.cs",
+      "sha256": "7adf7071a02b77a23c9991446c8bfcfb4ce59014f8f418e2d9430d07ee55ca10",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/M18MemoryPorts.cs",
+      "target": "Cases/M18MemoryPorts.cs",
+      "sha256": "ac6242d63740c2d6bf58b8aa481e0d4187bfc7b87344076449131705864eaf80",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/M22Fts4Ports.cs",
+      "target": "Cases/M22Fts4Ports.cs",
+      "sha256": "37bc15607b562ce185462a29524d0ee4609f419a371703df95ead26cf5df014a",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/MacSpecialistPorts.cs",
+      "target": "Cases/MacSpecialistPorts.cs",
+      "sha256": "64ab7e951020ddd0111025a2849192fee747c7a23351b5a72de9f9553c6d7163",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/OverlapPorts.cs",
+      "target": "Cases/OverlapPorts.cs",
+      "sha256": "a606b81c6ae5a151b0a4739184b5366f9c70ae3df2f45169a77dd0df4370fedf",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/RtreePorts.cs",
+      "target": "Cases/RtreePorts.cs",
+      "sha256": "db7dc5838e8b12f6336070449bb6e154990459890b91caaec9fb48ece78ce6e1",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/Scalar/NullAndCoalesceTests.cs",
+      "target": "Cases/Scalar/NullAndCoalesceTests.cs",
+      "sha256": "55bebe87ccd4993520cbfd8f42ba53d83dc0f4400ab1abcd151e55f37e88a261",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/SchemaPorts.cs",
+      "target": "Cases/SchemaPorts.cs",
+      "sha256": "8baf91bfa36b718eff6197915a7fc39c270a24bc5cc7d7c4d96943eab650a0c4",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/SelectPorts.cs",
+      "target": "Cases/SelectPorts.cs",
+      "sha256": "1448a9c9cee7f46264c519199c534e2958ba5807f93cdca35742c9d5044ddd80",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/SmallSqlPorts.cs",
+      "target": "Cases/SmallSqlPorts.cs",
+      "sha256": "e5fd00f7ab48f66e41fdbe60e21ec72907f709028491c12d51f139453a1d7023",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/SqlLogicPorts.cs",
+      "target": "Cases/SqlLogicPorts.cs",
+      "sha256": "2ad361fb27b856012ae27b55a08f1c06b11176d5998b72b73d8ffc3b6b77ef32",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/StoragePorts.cs",
+      "target": "Cases/StoragePorts.cs",
+      "sha256": "91fca04a5a63a112567d32a5793a2c9663da9ada3f998431a95048b5a5341180",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/TransactionsPorts.cs",
+      "target": "Cases/TransactionsPorts.cs",
+      "sha256": "d6a5a373ea41e49339b7cc104dfa08f2c65cf651edcd29a3c0fa97121aa84fe6",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/ValuesPorts.cs",
+      "target": "Cases/ValuesPorts.cs",
+      "sha256": "14d987d0d9be7b4f66f8f3efebbeab8c564d638d8c64d0eeb1ebb9f71a760969",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/WithoutRowidFkeysPorts.cs",
+      "target": "Cases/WithoutRowidFkeysPorts.cs",
+      "sha256": "5031586be0fc870dea890ab0a4b3967b2a60c6b95ce6e166a1598d354d6d556a",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/WithoutRowidKeysPorts.cs",
+      "target": "Cases/WithoutRowidKeysPorts.cs",
+      "sha256": "bf4c6af87a71b7f92c6b448ea8dc3dda9a02f0470c979b41617a8de66dded3ee",
+      "preserveBytes": false
+    },
+    {
+      "source": "Cases/WithoutRowidTriggersPorts.cs",
+      "target": "Cases/WithoutRowidTriggersPorts.cs",
+      "sha256": "121ffe99407f5ce16d654c530facf7fbafe4aeb3c2dc165ce69649e5d204afd9",
+      "preserveBytes": false
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-001.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-001.test",
+      "sha256": "c47fab114ce83b6e2dff34c0496af28142cd2708719c7f0b5b59e2f64832ad3c",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-002.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-002.test",
+      "sha256": "ba2286817df1d5a4524458ce56ae8cf43aa1fe81d2eb6a6b1a0a6f9b4002395f",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-003.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-003.test",
+      "sha256": "a7109bde9dd2d0925bfc3caf234904235330c04f4c69f4e8c428dbeeb70dbb0a",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-004.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-004.test",
+      "sha256": "d21e8a900564ad2c362b03c5d551c92deaf63f4c6b3ddc239fdaa97846ce6e1a",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-005.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-005.test",
+      "sha256": "a73e4db8ac043aab4a7bf27dfd4ae261aadd1f2c43d5724a0cf4e74b18afea0a",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-006.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-006.test",
+      "sha256": "ec019d2794dd0779f349ceff08ea6cfcb6aac68f193fe3d3753c3217e6d54e54",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-007.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-007.test",
+      "sha256": "149a0449e73a0019585479057ca463035ea4a0d3c2e85087fb542f29cc4c58ec",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-008.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-008.test",
+      "sha256": "e6b78d04aab12a112d2b5d24cb259df2859cea6495db0ae1d5a83cdde462f62a",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-009.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-009.test",
+      "sha256": "886713506989abbf0d23a1fb94b60b0398645f600ffe1daf7e6202b874ddf67b",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-010.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-010.test",
+      "sha256": "47c6d94506224adfda20082dc25df531a8a1f6fde9cbaf35745372f35d6c655f",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-011.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-011.test",
+      "sha256": "43c894e23e9ab791c1150037d03347039ed71b1d50767197591a3b2dbee8a8a3",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-012.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-012.test",
+      "sha256": "ba9896acdb80c37f60baae1ebbbe9295c0284d91f8cafefdebdb327d64bc23bc",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-013.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-013.test",
+      "sha256": "205702b51eb964e6e886633a250f7dac361be8a5273d4c968ccd1d21706fa81d",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select1-014.test",
+      "target": "Fixtures/SqlLogic/M17.17-select1-014.test",
+      "sha256": "6c79eccde3cbcae7f62ca1b780c4a214c36940e9c524ba667b1f28e4f52c49af",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-001.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-001.test",
+      "sha256": "d8279e2c19631ea786b8af50661a9fa0966d87e01fc5aa4e5c9ce288dcee9b44",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-002.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-002.test",
+      "sha256": "e3970ab64e6c2693cd4d6d1c830f10eb39aec8ef5ee424554c052e107cbe35de",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-003.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-003.test",
+      "sha256": "8fe53f283ac302995074f1165418fcaef52514055a03944dd40357ebb4e93150",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-004.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-004.test",
+      "sha256": "9bd04074baa8d9d6469b627555ffee57c3e4a3407a74428e05c471adc277ed0b",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-005.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-005.test",
+      "sha256": "77e2f98bae0c1ebfbf2c343e25f932126e46852ed19c6e3be5663da3a21982d3",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-006.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-006.test",
+      "sha256": "7052f2dd147f91d0d9ab10298f95dced623597cf00c6318568f89af593854e3b",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-007.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-007.test",
+      "sha256": "fd8f1bb356548941dc8b8b5cdeca53b1e65439cc80607a2032e857fbf6ddb208",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-008.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-008.test",
+      "sha256": "49ed3156971f2306d86fc66110916639faf201a6b1a2c48b75772052fb7842c2",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-009.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-009.test",
+      "sha256": "065d086a561aac3e789ce8963f3875f056ed1ff4993c8f7d384bade3c5b0a184",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-010.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-010.test",
+      "sha256": "bec48e1f795d285c4edeaad8e277e9a45ec542ab279f24ea346acf2fd3814b81",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-011.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-011.test",
+      "sha256": "dcce699831506092406b2aa3ffcb63f23cc4f799134eff79237d0b57efd317bb",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-012.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-012.test",
+      "sha256": "8be1b840bdb2beb7856db6999da46a6b8f57ccea47c02b3da9411e27e443f5f8",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-013.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-013.test",
+      "sha256": "890317e29665eecf1f1640e5325a58a3d8e03cb2c1e3ee9249a87f3caf5af446",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.17-select2-014.test",
+      "target": "Fixtures/SqlLogic/M17.17-select2-014.test",
+      "sha256": "121ce588ca33bd4635f40d8edaf1867837f85e721466b611e7fbff86836ef9da",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-001.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-001.test",
+      "sha256": "4c4cf902a1c7b51fef1eb0191cdfee8e21b7d84c745c92db00ed0a664fad65e5",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-002.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-002.test",
+      "sha256": "cb7d2016ef3de84946a959bd4ce8f5a5924e6ca4b873094d708e956125d3f313",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-003.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-003.test",
+      "sha256": "f7d28d515b95dcc1fa9ea0c47a4d337b5bd4b1120fec8c244913e67b81f200b9",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-004.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-004.test",
+      "sha256": "eee0b9d625f71f19a81e6ccf92f205d11e141013055141d0a0b2d92258376e4a",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-005.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-005.test",
+      "sha256": "311da1ee814d09066f9526f0ef413970c94f457f47be45c82bd3fe26ba5d4867",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-006.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-006.test",
+      "sha256": "13eee798aa524e3685ba1dbed42e7c25c189836e29fa3c52d50efe5e04bfa07d",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select3-007.test",
+      "target": "Fixtures/SqlLogic/M17.18-select3-007.test",
+      "sha256": "c5425108980cda2c1cb886a74e05879e836192e56757982c3ca961c1286efb15",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-001.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-001.test",
+      "sha256": "6aeeea7c4ae39ffe98046e15bbf5dbcabd54a3c2cf97e8d8e57e9fc514ea6bb6",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-002.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-002.test",
+      "sha256": "447ff197088b20e32d263be6c48605919ac121fb0e292beee8153febfd89a6e8",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-003.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-003.test",
+      "sha256": "5e4d432bfd209d75630ce31924e89a307cb5fa5f9d2de6b05ccfc11a135ea9b6",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-004.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-004.test",
+      "sha256": "d7467ef345bc28a855f3e2ef93085d32e6a1bb205188150a3932c1c038eb9006",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-005.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-005.test",
+      "sha256": "8b9ed23cc912cf506f23566e0126f0f697840b05f5a66ff4b226ab9857e67036",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-006.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-006.test",
+      "sha256": "d82f0da4c50408fccd0958ed9268292a0d2f1da7ccbc4d69de8239096a21d040",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.18-select4-038.test",
+      "target": "Fixtures/SqlLogic/M17.18-select4-038.test",
+      "sha256": "b77d5b6c3566fca11a15f52915a0074c2822569b3c0487819db26cd89b20a968",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.19-index-between-1-slt_good_0-001.test",
+      "target": "Fixtures/SqlLogic/M17.19-index-between-1-slt_good_0-001.test",
+      "sha256": "8d41e6edeac55c5bec9ec6c2227c5007ae827dd342f1f3d3cd17ad719025f225",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.19-index-between-1-slt_good_0-002.test",
+      "target": "Fixtures/SqlLogic/M17.19-index-between-1-slt_good_0-002.test",
+      "sha256": "45ad4aaf22f9b8fabe556010bc7c5a1e6d284f03cc6596dda4bb8d56189d2f3a",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.19-index-between-1-slt_good_0-003.test",
+      "target": "Fixtures/SqlLogic/M17.19-index-between-1-slt_good_0-003.test",
+      "sha256": "6af8b29688db86c50b524bbd065e12f5fcaa6daf91a7a254e4d8bea9d5ceb7aa",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.19-random-aggregates-slt_good_0-001.test",
+      "target": "Fixtures/SqlLogic/M17.19-random-aggregates-slt_good_0-001.test",
+      "sha256": "bfe92b64b6627e16337d945668ad4172577ff94b6535978577d41a161bab93b6",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.19-random-aggregates-slt_good_0-002.test",
+      "target": "Fixtures/SqlLogic/M17.19-random-aggregates-slt_good_0-002.test",
+      "sha256": "4f577597ae7feffdbe647f232bbf23b5deadb0bef351e68fd83418620dc70bba",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/M17.19-random-aggregates-slt_good_0-003.test",
+      "target": "Fixtures/SqlLogic/M17.19-random-aggregates-slt_good_0-003.test",
+      "sha256": "dbd400c61156ca37e4e119f126804575f51f756602b5025cc73afd15e2455c51",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/in1.test",
+      "target": "Fixtures/SqlLogic/in1.test",
+      "sha256": "83d8958a4f86de196a0756e548f24c71db6edf2679d70393d546d542c84fc2fd",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/in2.test",
+      "target": "Fixtures/SqlLogic/in2.test",
+      "sha256": "2002fcdee665882916dea3de6172ba0ae9b5aae704d661d8f7daa810e1222383",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/select1.test",
+      "target": "Fixtures/SqlLogic/select1.test",
+      "sha256": "383dbc735dc9a9357a4180f64391209c19c069b0f525df9bdce70e726a652cb5",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/select2.test",
+      "target": "Fixtures/SqlLogic/select2.test",
+      "sha256": "3e1c36133f2302cbdb674a333bb361291644febaba27f8accce4cac45b57181f",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/select3.test",
+      "target": "Fixtures/SqlLogic/select3.test",
+      "sha256": "68d7346ba4aac643f80760abf3581c50eddf45b12eda49ce18abc4edfd935b04",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/select4.test",
+      "target": "Fixtures/SqlLogic/select4.test",
+      "sha256": "49cac5301b56da0a8ea988db7b2a3a0915ab3866293909d447a510c3ad9685de",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/select5.test",
+      "target": "Fixtures/SqlLogic/select5.test",
+      "sha256": "71006fb3be593f7f6b8a517b20da97f31ee5e9bf84523d1135454f8eecc0a255",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_aggfunc.test",
+      "target": "Fixtures/SqlLogic/slt_lang_aggfunc.test",
+      "sha256": "2a9d602e33c76766cba21d2f9a0e6ffda286f76445950ab187b544276c37abc9",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_createtrigger.test",
+      "target": "Fixtures/SqlLogic/slt_lang_createtrigger.test",
+      "sha256": "f348b256796d4ffd94d47f0a5571797eb6f52b4dc6b56df552a28573d5545361",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_createview.test",
+      "target": "Fixtures/SqlLogic/slt_lang_createview.test",
+      "sha256": "313eda94759b5798e0498b35658900fd1811b347ad3081a378e0a21e78b48113",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_dropindex.test",
+      "target": "Fixtures/SqlLogic/slt_lang_dropindex.test",
+      "sha256": "d8c7b2c4b3bc44ae2121bc05506959aac189a5dc45c67b987eb0cceb742a50f7",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_droptable.test",
+      "target": "Fixtures/SqlLogic/slt_lang_droptable.test",
+      "sha256": "4f4ecbc72c6a6d82b5cf54b2905431256ca8a901ff861c82d8d8b6a58ffef04b",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_droptrigger.test",
+      "target": "Fixtures/SqlLogic/slt_lang_droptrigger.test",
+      "sha256": "62bd45924ee477139d6c2d007c175c503bc43d42b6d2592dba7e6fb26cc9033d",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_dropview.test",
+      "target": "Fixtures/SqlLogic/slt_lang_dropview.test",
+      "sha256": "b57fde4c9d87bda2aa71c52c0fc45c0484e6fea68aae112dafc213feaecdf087",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_reindex.test",
+      "target": "Fixtures/SqlLogic/slt_lang_reindex.test",
+      "sha256": "399d32a15586fc505cf829e5b660ce8813e1bd7f523c8748dad7091a3cefaeec",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_replace.test",
+      "target": "Fixtures/SqlLogic/slt_lang_replace.test",
+      "sha256": "7bb1542253d0337cd99078f00d2016dc07858cd232fd9ecfcce0b1fa9ea52bd0",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/SqlLogic/slt_lang_update.test",
+      "target": "Fixtures/SqlLogic/slt_lang_update.test",
+      "sha256": "75c0dd5cc3ea56d33f584b7a8fdaa1fc362bb004deca9b0a519422decf5e2de2",
+      "preserveBytes": true
+    },
+    {
+      "source": "Fixtures/m22-fts4.json",
+      "target": "Fixtures/m22-fts4.json",
+      "sha256": "b0a89a0e09e143ee2ec1311a5ef7682f3f1c64e639b549e13edd616973e596b3",
+      "preserveBytes": true
+    },
+    {
+      "source": "Infrastructure/AdmissionLanes.cs",
+      "target": "Infrastructure/AdmissionLanes.cs",
+      "sha256": "db2f73d3613bd4c5c210a585e4e85700ed43579ea7d5025a942256311da8e8d3",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/HarnessContractTests.cs",
+      "target": "Infrastructure/HarnessContractTests.cs",
+      "sha256": "14c7148dc87d75238c347cbc6b7f13aef3a27d6478bbf3c1b5dd3b8df244ae37",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/PinnedOracle.cs",
+      "target": "Infrastructure/PinnedOracle.cs",
+      "sha256": "2b557479f0ae3b71bfd8ce436b1260a22700b302a18969c8e81858dd63a2064b",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/PortCase.cs",
+      "target": "Infrastructure/PortCase.cs",
+      "sha256": "16a5922c538eec306eeb4b1808950602f56a8d152ea4c38f255c05dcaca92af6",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/SqlLogic.cs",
+      "target": "Infrastructure/SqlLogic.cs",
+      "sha256": "ba9dcae340ea19f3b27c2c1d64aa69eea7a6d28a35aaf8cab3911f6f0c22506c",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/SqlLogicContractTests.cs",
+      "target": "Infrastructure/SqlLogicContractTests.cs",
+      "sha256": "430184f715b20d0b2f1a507a6bce4285de9245fe09616b446b06f9805ec5dce3",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/StatementHarnessTests.cs",
+      "target": "Infrastructure/StatementHarnessTests.cs",
+      "sha256": "a38c2ef95dd8dbce8ab063d8833c2afa6a6f7e5406e7ba94451540ce966b9edc",
+      "preserveBytes": false
+    },
+    {
+      "source": "Infrastructure/WorkerClient.cs",
+      "target": "Infrastructure/WorkerClient.cs",
+      "sha256": "5335ad38f6dcf86e2ea385b5a99a4bf13a3b0d66ded6b309a92945a4d64371c7",
+      "preserveBytes": false
+    },
+    {
+      "source": "Provider/OverlappingReadContractTests.cs",
+      "target": "Provider/OverlappingReadContractTests.cs",
+      "sha256": "0684a733a0a9820116ce369c2c1864d447c94f4bda551501bcf069f477d36b7b",
+      "preserveBytes": false
+    },
+    {
+      "source": "PumaDB.SqliteParityTests.csproj",
+      "target": "PumaDB.SqliteParityTests.csproj",
+      "sha256": "f86804af02d49c032b9bb229affd4cef480289949a68c204fc12066fb25d8474",
+      "preserveBytes": false
+    },
+    {
+      "source": "README.md",
+      "target": "README.md",
+      "sha256": "c6ad7e9c0a07636ff8849f35325b233617073ff02679674bd80d9de6ae074cc8",
+      "preserveBytes": false
+    },
+    {
+      "source": "Upstream/NOTICE.md",
+      "target": "Upstream/NOTICE.md",
+      "sha256": "2ac22fe037b22002132504388346b15befac475848e1f11e31c46fae00d9fb93",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/SQLLOGICTEST-COPYRIGHT.md",
+      "target": "Upstream/SQLLOGICTEST-COPYRIGHT.md",
+      "sha256": "ff72613ed2ee289ae0d8a9d6ba02f8df624ff8dabea04a4d1fa7bb26828ca5c9",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/admission-policy.json",
+      "target": "Upstream/admission-policy.json",
+      "sha256": "9bcc5669756b6ad809832ce03a45a49fa47bc8a542ac84424dc8f7e4d9341854",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/backup-inputs.json",
+      "target": "Upstream/backup-inputs.json",
+      "sha256": "2bcd22d64f41da5034aaa0181a34f06f50b170e9ebfe6dca31851f043cbbce67",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/batch-reviews.json",
+      "target": "Upstream/batch-reviews.json",
+      "sha256": "2fcba84fccf66e73e0a7a1f8c66867165cfa1c57c5f854ab55c5341cc2d86745",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/cases.json",
+      "target": "Upstream/cases.json",
+      "sha256": "3369a894cdce104500cffeceeb97b3ed10d1da411b428fcef14ed8266897f59f",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/harness-tests.json",
+      "target": "Upstream/harness-tests.json",
+      "sha256": "82fd0098b2c4dc79f9b3e48cbfc951dae3b4fd7de0178b7fa0da555eb9a4e5ac",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/inventory.json",
+      "target": "Upstream/inventory.json",
+      "sha256": "72693403812d2d9ba9baedacb71f9005c4d58bf7c0189e50fc0530c806ae0b64",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/json108-inputs.json",
+      "target": "Upstream/json108-inputs.json",
+      "sha256": "1204ad48e95280f535faa94f6e582e5e4b171c1e98cc805f6a027262b9ce4097",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/legacy-reconciliation.json",
+      "target": "Upstream/legacy-reconciliation.json",
+      "sha256": "f75afaf7cae0990df8bbf1787b555cd68dfb507f491e2c8c967a83e7d7c28a98",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/m17-sql-reviews.json",
+      "target": "Upstream/m17-sql-reviews.json",
+      "sha256": "87dd76ac3c02f4c3c135a911a90cce515b767d6d25099e53d2a582b643891f6b",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/m18-feature-reviews.json",
+      "target": "Upstream/m18-feature-reviews.json",
+      "sha256": "8ba2cc355da73900bded60e3059552e983eae2117de1460bef417b9f4b4c3c1e",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/m22-feature-reviews.json",
+      "target": "Upstream/m22-feature-reviews.json",
+      "sha256": "660583b51d47ebf69ad46164e20ea56f2cbe289dcbb9d82f77ce0c99ab4df20e",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/pagesize-inputs.json",
+      "target": "Upstream/pagesize-inputs.json",
+      "sha256": "a46dbafe02186ddce861aef05412c9d731ee8f3f063c17196897c6f6d21302b3",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/provider-contract-tests.json",
+      "target": "Upstream/provider-contract-tests.json",
+      "sha256": "78516c58148f294eeffe30ca189aec05f2b65551ccec4f5239ea362124341e3d",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/rtree-doc-inputs.json",
+      "target": "Upstream/rtree-doc-inputs.json",
+      "sha256": "a6d65bb8cad1e1bc94f8346e9d5dcaed8ab073a83352c7f4f230591ca0fefd40",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/rtree2-inputs.json",
+      "target": "Upstream/rtree2-inputs.json",
+      "sha256": "d734e57cc5827a4b767599819cc1bff30b4e56b5152f98aa54ab74634d1a548c",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/section-review.json",
+      "target": "Upstream/section-review.json",
+      "sha256": "8cce792c768d83db5b1ede08f5b8cbe4ae6f0e4d3678051ea640fc4bcfa51ec0",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/slt-generated-review.json",
+      "target": "Upstream/slt-generated-review.json",
+      "sha256": "dd62b6bbea9aeeb40206e7f537ee79e59307ab20b4d589aefa0630e47410c180",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/slt-reviews.json",
+      "target": "Upstream/slt-reviews.json",
+      "sha256": "1f489488d9a92a881f6768b03b145bcd88bf430a51fa81e07ca2be1ff312f7b4",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/slt-selection.json",
+      "target": "Upstream/slt-selection.json",
+      "sha256": "363243b5a76681b7878a9415ce5caa1005883e80567dd1733cfa9b8da71d1981",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/sources.json",
+      "target": "Upstream/sources.json",
+      "sha256": "cf8682fb25bef7ac2a14be913693a297327fe56983719d5be4fa520a8de8fff1",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/specialist-reviews.json",
+      "target": "Upstream/specialist-reviews.json",
+      "sha256": "fd0c91876333b8d3d769746735c456e02831fae3358b61a594a91e5192aea130",
+      "preserveBytes": true
+    },
+    {
+      "source": "Upstream/specialist-selection.json",
+      "target": "Upstream/specialist-selection.json",
+      "sha256": "e3eb38b9d39f07c2ab55506d24c80c22a522ff7c6d2361411e718cce7dedd9a8",
+      "preserveBytes": true
+    }
+  ]
+}

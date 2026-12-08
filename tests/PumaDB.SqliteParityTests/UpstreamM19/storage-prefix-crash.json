@@ -1,0 +1,155 @@
+{
+  "path": "test/crash4.test",
+  "sourceSha256": "12cd0839c39207b6dd9eda6b0c6683247a982a569da773a3c4b288435c181750",
+  "modernSourceSha256": "ad7ba71baee6a935dcc79c455c51656dddbeb032a167dee5da5deece8fe68891",
+  "patches": [
+    {
+      "startLine": 19,
+      "old": [],
+      "replacement": [
+        "",
+        "proc m19_prefix_signature {db} {",
+        "  set schema [$db eval {SELECT sql FROM sqlite_schema WHERE type='table' AND name='a'}]",
+        "  set rows {}",
+        "  if {$schema ne \"\"} {set rows [$db eval {SELECT id,name FROM a ORDER BY id}]}",
+        "  return [md5 [list $schema $rows]]",
+        "}",
+        "rename crashsql m19_prefix_original_crashsql",
+        "proc crashsql {args} {",
+        "  array set options [lrange $args 0 end-1]",
+        "  if {[lsort [array names options]] ne {-delay -file -seed -tclbody}} {error {Unreviewed prefix crash arguments}}",
+        "  # Begin from an empty, established WAL database. SQLite's initial",
+        "  # rollback-to-WAL header conversion has its own rollback-journal recovery,",
+        "  # which is outside the retained WAL-only policy.",
+        "  sqlite3 __m19_prefix_empty test.db",
+        "  __m19_prefix_empty eval \"PRAGMA journal_mode=WAL; PRAGMA synchronous=$::env(M19_SCHEDULE_DURABILITY)\"",
+        "  __m19_prefix_empty close",
+        "  set body \"db eval {PRAGMA journal_mode=WAL; PRAGMA synchronous=$::env(M19_SCHEDULE_DURABILITY)}\\n$options(-tclbody)\"",
+        "  # Every reopened child continues to use the simulated device and policy.",
+        "  set body [string map [list {sqlite3 db test.db} \"sqlite3 db test.db -vfs crash\\ndb eval {PRAGMA synchronous=$::env(M19_SCHEDULE_DURABILITY)}\"] $body]",
+        "  set ret [m19_prefix_original_crashsql -delay $options(-delay) -file $options(-file) -seed $options(-seed) -tclbody $body {}]",
+        "  set cut [lindex $ret 0]",
+        "  if {$cut && [lindex $ret 1] ne \"child process exited abnormally\"} {error \"Unexpected prefix crash child error: $ret\"}",
+        "  foreach suffix {{} -wal -shm} {file delete -force m19-prefix-native.db$suffix}",
+        "  foreach suffix {{} -wal} {",
+        "    if {[file exists test.db$suffix]} {file copy test.db$suffix m19-prefix-native.db$suffix}",
+        "  }",
+        "  if {$::m19_backend eq \"puma\"} {",
+        "    m19_native_sqlite3 __m19_prefix_reference m19-prefix-native.db",
+        "  } else {",
+        "    sqlite_orig __m19_prefix_reference m19-prefix-native.db",
+        "  }",
+        "  set integrity [__m19_prefix_reference eval {PRAGMA integrity_check}]",
+        "  set native [m19_prefix_signature __m19_prefix_reference]",
+        "  __m19_prefix_reference close",
+        "  set nativeIndex [lsearch -exact $::m19_prefix_signatures $native]",
+        "  if {$integrity ne \"ok\" || $nativeIndex<0 || (!$cut && $nativeIndex!=12)} {",
+        "    error \"Native prefix recovery failed: $integrity / $nativeIndex\"",
+        "  }",
+        "  set iteration $::cnt; set file $options(-file); set delay $options(-delay); set seed $options(-seed)",
+        "  m19_emit storage-crash-position $::m19_case [__m19_json one {",
+        "    SELECT json_object('iteration',CAST($iteration AS INTEGER),'file',$file,'position',CAST($delay AS INTEGER),",
+        "      'seed',CAST($seed AS INTEGER),'cut',CAST($cut AS INTEGER),'nativeIntegrity',$integrity,",
+        "      'nativeSignature',$native,'nativePrefix',CAST($nativeIndex AS INTEGER))",
+        "  }]",
+        "  return $ret",
+        "}"
+      ]
+    },
+    {
+      "startLine": 49,
+      "old": [],
+      "replacement": [
+        "set m19_prefix_signatures {}"
+      ]
+    },
+    {
+      "startLine": 50,
+      "old": [],
+      "replacement": [
+        "  lappend m19_prefix_signatures [m19_prefix_signature db]"
+      ]
+    },
+    {
+      "startLine": 53,
+      "old": [],
+      "replacement": [
+        "  lappend m19_prefix_signatures [m19_prefix_signature db]"
+      ]
+    },
+    {
+      "startLine": 66,
+      "old": [
+        "  forcedelete test.db test.db-journal"
+      ],
+      "replacement": [
+        "  forcedelete test.db test.db-wal test.db-shm"
+      ]
+    },
+    {
+      "startLine": 70,
+      "old": [
+        "    set file [expr {($cnt&1)?\"test.db\":\"test.db-journal\"}]"
+      ],
+      "replacement": [
+        "    set file [expr {($cnt&1)?\"test.db\":\"test.db-wal\"}]"
+      ]
+    }
+  ],
+  "timeoutSeconds": 3600,
+  "adaptation": "Review all 102 lines. Keep all twelve original autocommit commands, all thirteen full prefix checksums, the exact close/reopen before the last update, alternating main/WAL targets, all fifty original repetitions per sync-delay level and the loop through terminal success. Establish the empty WAL header before arming cuts; initial rollback-to-WAL conversion is outside the supported profile. Every original CREATE/INSERT/UPDATE still runs under the crash VFS. Every reopened child uses the actual simulated VFS and the selected NORMAL/FULL policy. Original rollback schedules run independently. Managed processes report every real cut or terminal close; a separate native cold copy must recover with integrity and the exact complete schema/ordered-row signature of one of the thirteen independently established prefixes, or the final prefix on terminal success. Parent recovery retains the original full committed-prefix checksum test. No seed, iteration or SQL statement is sampled; dynamic counts are qualified independently for each engine/policy.",
+  "excluded": {},
+  "evidence": {
+    "report": "artifacts/m19-storage/schedules-1078/report.json",
+    "reportSha256": "1065ff377ad53d04d57f2ab367b224de1756cfdaefae1ecb8b3f0f675ab62af4",
+    "engineSha256": "96cb7ba9fb21147612cf53773f8322167faf3972fbea4418047041ae1e9a8e53",
+    "populations": [
+      {
+        "profile": "original/native",
+        "assertions": 1653,
+        "events": "artifacts/m19-storage/schedules-1078/test/crash4.test/original/native/events.jsonl",
+        "eventsSha256": "fd188e0ee0085f924b5f0c89fa8fc535c4e693e4b18ee9cc366046c35b45f47c"
+      },
+      {
+        "profile": "Normal/native",
+        "assertions": 303,
+        "events": "artifacts/m19-storage/schedules-1078/test/crash4.test/Normal/native/events.jsonl",
+        "eventsSha256": "298b649da224fdb7deb2e981d08dc19b16de8cd21951e384ebcf786675718acf",
+        "positions": 101,
+        "cuts": 100,
+        "terminal": 1,
+        "processes": 0
+      },
+      {
+        "profile": "Normal/puma",
+        "assertions": 303,
+        "events": "artifacts/m19-storage/schedules-1078/test/crash4.test/Normal/puma/events.jsonl",
+        "eventsSha256": "c405352f6deb6f39315d0dc5cb93efffe57d2f88098ef30fd6d9c13ee165228a",
+        "positions": 101,
+        "cuts": 100,
+        "terminal": 1,
+        "processes": 101
+      },
+      {
+        "profile": "Full/native",
+        "assertions": 303,
+        "events": "artifacts/m19-storage/schedules-1078/test/crash4.test/Full/native/events.jsonl",
+        "eventsSha256": "093803d4f65bebd31ae2e748683935b854f3cea421d31919e39475f8f933750f",
+        "positions": 101,
+        "cuts": 100,
+        "terminal": 1,
+        "processes": 0
+      },
+      {
+        "profile": "Full/puma",
+        "assertions": 303,
+        "events": "artifacts/m19-storage/schedules-1078/test/crash4.test/Full/puma/events.jsonl",
+        "eventsSha256": "e803b3c3ddee42ec0da7730c535eb3eb036199b16560e6e10033cbb674782c5b",
+        "positions": 101,
+        "cuts": 100,
+        "terminal": 1,
+        "processes": 101
+      }
+    ]
+  }
+}

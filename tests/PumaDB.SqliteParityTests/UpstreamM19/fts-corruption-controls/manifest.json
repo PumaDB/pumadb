@@ -1,0 +1,50 @@
+[
+  {
+    "source": "test/fts3corrupt4.test",
+    "backend": "native",
+    "file": "fts3corrupt4-native.jsonl",
+    "sha256": "c8feac7df7360e2600165b7fb1e2a1832baa040c8fe4cc664a8d9e046836149a",
+    "events": "artifacts/m19-fts/manual-1077/test/fts3corrupt4.test/Normal/native/events.jsonl",
+    "eventsSha256": "ed8a3531e197bb98790d985eed008b6ebda4f37a11cb8f2babc60e6c73057796"
+  },
+  {
+    "source": "test/fts3corrupt4.test",
+    "backend": "puma",
+    "file": "fts3corrupt4-puma.jsonl",
+    "sha256": "182c4bb2ed7c54a41df77fffece8ce1756fe262da4660eac8f59034c4b369a05",
+    "events": "artifacts/m19-fts/manual-1077/test/fts3corrupt4.test/Normal/puma/events.jsonl",
+    "eventsSha256": "e966a9b0986175449df5287b2821b75d60bf6f3a2664a43d3af5efd96534dc5f"
+  },
+  {
+    "source": "ext/fts5/test/fts5corrupt3.test",
+    "backend": "native",
+    "file": "fts5corrupt3-native.jsonl",
+    "sha256": "2752fc447029b9030ae181ddcbbac1545577668267d03bc3240f8cbbeeeb63b4",
+    "events": "artifacts/m19-fts/manual-1075/ext/fts5/test/fts5corrupt3.test/Normal/native/events.jsonl",
+    "eventsSha256": "8b4d4bad317ee736c4dfa211b9f8f4e494b6ac8825c2be514597acef8e0359e1"
+  },
+  {
+    "source": "ext/fts5/test/fts5corrupt3.test",
+    "backend": "puma",
+    "file": "fts5corrupt3-puma.jsonl",
+    "sha256": "a0bf452f0de148e371dddd8194dbd3c77dce300c5a8ee8f0da12cfcd1ce98309",
+    "events": "artifacts/m19-final/fts-contracts-v18/sources/ext/fts5/test/fts5corrupt3.test/Normal/puma/events.jsonl",
+    "eventsSha256": "9ebc3a344dbb62adab483815198f6c8b11d1452be71f6ddbdafbb2516d33df2b"
+  },
+  {
+    "source": "ext/fts5/test/fts5corrupt5.test",
+    "backend": "native",
+    "file": "fts5corrupt5-native.jsonl",
+    "sha256": "1772dfda28a92f8b952f35fa8addb0bdfde506cac78e8ba7b230452bc05767be",
+    "events": "artifacts/m19-fts/manual-1077/ext/fts5/test/fts5corrupt5.test/Normal/native/events.jsonl",
+    "eventsSha256": "ca8ff47ca90a5a3e8d36aeefd34e86fb402e104885479444b46d6ff3efb25b77"
+  },
+  {
+    "source": "ext/fts5/test/fts5corrupt5.test",
+    "backend": "puma",
+    "file": "fts5corrupt5-puma.jsonl",
+    "sha256": "fa39f05190961aa9def903cff5861dafdc34c52ce8bb1fd754c1fffbfda15df3",
+    "events": "artifacts/m19-fts/manual-1077/ext/fts5/test/fts5corrupt5.test/Normal/puma/events.jsonl",
+    "eventsSha256": "a68c39c87c86a692338746bc0f46abfdeaee5b630bb369e205783b68a930a524"
+  }
+]

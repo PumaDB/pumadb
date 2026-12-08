@@ -1,0 +1,278 @@
+[
+  {
+    "Case": "aggnested.test:479:aggnested-10.1",
+    "Step": 0,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 0,
+      "Values": [
+        "1",
+        "2"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 0,
+      "Values": [],
+      "Error": 1,
+      "ErrorContains": "misuse of aggregate: sum()",
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  },
+  {
+    "Case": "altercons2.test:173:altercons2-8.1",
+    "Step": 1,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 1,
+      "Values": [],
+      "Error": 1,
+      "ErrorContains": "constraint may not be dropped: one",
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 1,
+      "Values": [],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  },
+  {
+    "Case": "date.test:88:date-2.4c",
+    "Step": 0,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 0,
+      "Values": [
+        "NULL"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 0,
+      "Values": [
+        "2003-10-20"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:209:rtreedoc-1-7.1",
+    "Step": 1,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 1,
+      "Values": [
+        "0",
+        "-2000000000",
+        "2000000000",
+        "-705032704",
+        "705032704",
+        "727379968",
+        "1316134912"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 1,
+      "Values": [
+        "0",
+        "-2000000000",
+        "2000000000",
+        "-2147483648",
+        "2147483647",
+        "-2147483648",
+        "2147483647"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:219:rtreedoc-1-7.2",
+    "Step": 1,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 1,
+      "Values": [
+        "0",
+        "-2000000000.0",
+        "2000000000.0",
+        "-1000000126976.0",
+        "10000000876544.0"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 1,
+      "Values": [
+        "0",
+        "-2000000000.0",
+        "2000000000.0",
+        "-1000000061440.0",
+        "10000000876544.0"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:657:rtreedoc-6-1.1",
+    "Step": 1,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 1,
+      "Values": [
+        "14",
+        "-1000000126976.0",
+        "1000000126976.0"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 1,
+      "Values": [
+        "14",
+        "-1000000061440.0",
+        "1000000061440.0"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1242:rtreedoc-10-1.1",
+    "Step": 1,
+    "Reason": "Rebased against pinned SQLite 3.54.0 on macOS arm64; the imported 3.53.4/platform golden differs.",
+    "Original": {
+      "Step": 1,
+      "Values": [
+        "333",
+        "0",
+        "1",
+        "1410065408",
+        "1410065409",
+        "-1410065409",
+        "-1410065408"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    },
+    "Current": {
+      "Step": 1,
+      "Values": [
+        "333",
+        "2147483647",
+        "2147483647",
+        "2147483647",
+        "2147483647",
+        "-2147483648",
+        "-2147483648"
+      ],
+      "Error": null,
+      "ErrorContains": null,
+      "RealRelativeTolerance": 0,
+      "TextFractionalZeroPadding": false,
+      "ApiError": null,
+      "InTransaction": null,
+      "BlobHex": false,
+      "ReferenceStep": null,
+      "ErrorExtended": null
+    }
+  }
+]

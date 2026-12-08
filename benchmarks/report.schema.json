@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PumaDB paired performance report",
+  "type": "object",
+  "required": ["schemaVersion", "kind", "nativeSourceId", "environment", "fixture", "method", "measurements"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "type": "string" },
+    "nativeSourceId": { "type": "string" },
+    "environment": { "type": "object" },
+    "fixture": { "type": "object" },
+    "method": { "type": "object", "required": ["slowdownFormula", "checkpointPolicy"] },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["workload", "durability", "status", "native", "managed", "slowdown"],
+        "properties": {
+          "workload": { "type": "string" },
+          "durability": { "enum": [null, "NORMAL", "FULL"] },
+          "status": { "type": "string" },
+          "native": { "$ref": "#/$defs/measurement" },
+          "managed": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/measurement" }] },
+          "slowdown": { "type": ["number", "null"], "exclusiveMinimum": 0 }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "managed": { "type": "null" } } },
+            "then": { "properties": { "slowdown": { "type": "null" } } }
+          }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "measurement": {
+      "type": "object",
+      "required": ["elapsedMs", "samplesMs"],
+      "properties": {
+        "elapsedMs": { "type": "number", "exclusiveMinimum": 0 },
+        "samplesMs": { "type": "array", "minItems": 1, "items": { "type": "number", "exclusiveMinimum": 0 } },
+        "operationsPerSecond": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "Case": "ext/rtree/rtree1.test:600:rtree1-14.3",
+    "Step": 1,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "in4.test:72:in4-2.4",
+    "Step": 1,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.1.2:{\"tn\":\"1\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtree1.test:689:rtree1-16.130",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.2.2:{\"tn\":\"2\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.7.2:{\"tn\":\"7\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.6.2:{\"tn\":\"6\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.3.2:{\"tn\":\"3\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "in4.test:68:in4-2.3",
+    "Step": 1,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreeJ.test:87:rtreeJ-1.7",
+    "Step": 5,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.5.2:{\"tn\":\"5\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreeJ.test:141:rtreeJ-1.11",
+    "Step": 3,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreeJ.test:56:rtreeJ-1.4",
+    "Step": 5,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtreedoc.test:1173:rtreedoc-9b-1.4.2:{\"tn\":\"4\"}",
+    "Step": 0,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  },
+  {
+    "Case": "ext/rtree/rtree1.test:639:rtree1-14.105",
+    "Step": 1,
+    "Reason": "SELECT has no ORDER BY; compare the complete typed row multiset, including multiplicities."
+  }
+]

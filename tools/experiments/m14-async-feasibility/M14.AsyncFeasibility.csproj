@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Deliberately use the already-built synchronous engine. This experiment is
+         outside PumaDB.sln and does not add an API or rebuild/package the engine. -->
+    <EngineDirectory Condition="'$(EngineDirectory)' == ''">$(MSBuildThisFileDirectory)../../../src/PumaDB/bin/Release/net10.0</EngineDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PumaDB"><HintPath>$(EngineDirectory)/PumaDB.dll</HintPath></Reference>
+    <None Include="$(EngineDirectory)/libpumadb_vfs.dylib" Link="libpumadb_vfs.dylib" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

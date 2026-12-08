@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "Id": "lock2:lock2:puma:native",
+      "Kind": "lock2",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": ""
+    },
+    {
+      "Id": "busy:busy:puma:native",
+      "Kind": "busy",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": ""
+    },
+    {
+      "Id": "busy2:checkpoint:puma:native",
+      "Kind": "checkpoint",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": ""
+    },
+    {
+      "Id": "tkt-5d863f876e:ticket:puma:native",
+      "Kind": "ticket",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": ""
+    },
+    {
+      "Id": "lock2:lock2:native:puma",
+      "Kind": "lock2",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "busy:busy:native:puma",
+      "Kind": "busy",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "busy2:checkpoint:native:puma",
+      "Kind": "checkpoint",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "tkt-5d863f876e:ticket:native:puma",
+      "Kind": "ticket",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "lock2:lock2:puma:puma",
+      "Kind": "lock2",
+      "Writer": "puma",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "busy:busy:puma:puma",
+      "Kind": "busy",
+      "Writer": "puma",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "busy2:checkpoint:puma:puma",
+      "Kind": "checkpoint",
+      "Writer": "puma",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "tkt-5d863f876e:ticket:puma:puma",
+      "Kind": "ticket",
+      "Writer": "puma",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "walbak:backup:puma:native:delete/delete/delete",
+      "Kind": "backup",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "delete/delete/delete"
+    },
+    {
+      "Id": "walbak:backup:puma:native:delete/wal/wal",
+      "Kind": "backup",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "delete/wal/wal"
+    },
+    {
+      "Id": "walbak:backup:puma:native:wal/delete/wal",
+      "Kind": "backup",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "wal/delete/wal"
+    },
+    {
+      "Id": "walbak:backup:puma:native:wal/wal/wal",
+      "Kind": "backup",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "wal/wal/wal"
+    },
+    {
+      "Id": "backup5:backup-in-use:puma:native",
+      "Kind": "backup-in-use",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": ""
+    },
+    {
+      "Id": "walbak:backup:native:puma:delete/delete/delete",
+      "Kind": "backup",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": "delete/delete/delete"
+    },
+    {
+      "Id": "walbak:backup:native:puma:delete/wal/wal",
+      "Kind": "backup",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": "delete/wal/wal"
+    },
+    {
+      "Id": "walbak:backup:native:puma:wal/delete/wal",
+      "Kind": "backup",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": "wal/delete/wal"
+    },
+    {
+      "Id": "walbak:backup:native:puma:wal/wal/wal",
+      "Kind": "backup",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": "wal/wal/wal"
+    },
+    {
+      "Id": "backup5:backup-in-use:native:puma",
+      "Kind": "backup-in-use",
+      "Writer": "native",
+      "Reader": "puma",
+      "Option": ""
+    },
+    {
+      "Id": "walcrash:wal-crash:puma:native:plain/BeforeWalCommit",
+      "Kind": "wal-crash",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "plain/BeforeWalCommit"
+    },
+    {
+      "Id": "walcrash:wal-crash:puma:native:plain/AfterWalCommit",
+      "Kind": "wal-crash",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "plain/AfterWalCommit"
+    },
+    {
+      "Id": "walcrash:wal-crash:puma:native:indexed/BeforeWalCommit",
+      "Kind": "wal-crash",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "indexed/BeforeWalCommit"
+    },
+    {
+      "Id": "walcrash:wal-crash:puma:native:indexed/AfterWalCommit",
+      "Kind": "wal-crash",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "indexed/AfterWalCommit"
+    },
+    {
+      "Id": "ioerr:recovery:puma:native:BeforeOperation",
+      "Kind": "recovery",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "BeforeOperation"
+    },
+    {
+      "Id": "ioerr:recovery:puma:native:AfterPrefix",
+      "Kind": "recovery",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "AfterPrefix"
+    },
+    {
+      "Id": "ioerr:recovery:puma:native:AfterOperation",
+      "Kind": "recovery",
+      "Writer": "puma",
+      "Reader": "native",
+      "Option": "AfterOperation"
+    }
+  ]
+}

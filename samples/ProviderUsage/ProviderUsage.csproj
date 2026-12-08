@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/PumaDB.Data.Sqlite/PumaDB.Data.Sqlite.csproj" />
+  </ItemGroup>
+</Project>

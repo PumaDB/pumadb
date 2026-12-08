@@ -1,0 +1,13 @@
+{
+  "sdk": "10.0.401",
+  "runtimes": [
+    "Microsoft.AspNetCore.App 10.0.12 [/usr/local/share/dotnet/shared/Microsoft.AspNetCore.App]",
+    "Microsoft.NETCore.App 10.0.12 [/usr/local/share/dotnet/shared/Microsoft.NETCore.App]"
+  ],
+  "globalJsonSha256": "ce61f5ae207d33d00594c77c5999c7f0dc66434e85a85f38090335d588438974",
+  "apiRows": 420,
+  "nativeSignatureBoundaryRows": 5,
+  "upstreamMethods": 514,
+  "upstreamCases": 689,
+  "engineSourceModified": false
+}

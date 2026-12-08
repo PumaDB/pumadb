@@ -1,0 +1,1912 @@
+{
+  "schemaVersion": 1,
+  "boundary": "Source-selection verification. Open means missing complete original ownership, not that every original identity is absent or that every probe failure is a product defect. Later routes are pending, not exclusions or passes. Existing evidence is not a blanket whole-file completion claim.",
+  "files": [
+    {
+      "path": "test/8_3_names.test",
+      "sourceSha256": "4029113bb2dc943de80d7ffecaf2c92f548965c13159a39a8a59d4d810481277",
+      "reviewedLines": 197,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "Whole-source early guard requires an optional compile/debug profile absent from the frozen product profiles. This review contributes no executed or skipped assertions; enabling the profile reopens review.",
+      "guard": {
+        "startLine": 20,
+        "endLine": 23,
+        "sha256": "99dded345a35e0f9af076677e4a01860a0d107ccb35a23f7fe88d46a406784dc",
+        "text": "ifcapable !8_3_names {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_8_3_NAMES"
+      ],
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/alterauth.test",
+      "sourceSha256": "fdfd854ea93865690c76db4cd52ee5a7189d38881660dde244523ed80619f19a",
+      "reviewedLines": 72,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Authorizer API callback action/argument/order/deny/ignore schedules remain M19.6. Internal native rename-helper authorization must be separated from the public ALTER authorization contract; existing FK authorization controls do not claim these original populations.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/alterauth2.test",
+      "sourceSha256": "0a3d9d5e10960cf5f127dcdd34d888e07fb44afd9fdd27eb16df8e51792fe025",
+      "reviewedLines": 170,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Authorizer API callback action/argument/order/deny/ignore schedules remain M19.6. Internal native rename-helper authorization must be separated from the public ALTER authorization contract; existing FK authorization controls do not claim these original populations.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/altercorrupt.test",
+      "sourceSha256": "c7f6147eef826156b2c102ddf67a5ac4cbd5c09457f17b771078705672156a39",
+      "reviewedLines": 181,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Both ALTER error assertions consume serialized corrupt database fixtures; retain original bytes and corruption cleanup in the storage/corpus lanes.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/alterfault.test",
+      "sourceSha256": "fbb9c41fa7aca22fd882731af07b24782c0fdd7533acac56e995a28ef7f5db7f",
+      "reviewedLines": 78,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/altermalloc.test",
+      "sourceSha256": "cb95ff9a5708274163108b810ded27ca6e41d06511ced3543f041957dab62a51",
+      "reviewedLines": 71,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/altermalloc2.test",
+      "sourceSha256": "99c54cdfc3fff536ac809343ec998e080c9eddf5f4c855067f712c8a37bf0dbd",
+      "reviewedLines": 127,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/altermalloc3.test",
+      "sourceSha256": "b71840759ed3294d5daf91492bba05fe6998d3420874f95128b2d24b7b9656bb",
+      "reviewedLines": 90,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/amatch1.test",
+      "sourceSha256": "c691ab0b45746a200df10bd1c0fe5c822bf3124de89126847e97bb00e84e1dc6",
+      "reviewedLines": 174,
+      "status": "later",
+      "tasks": [
+        "M19.7"
+      ],
+      "reason": "Retained FTS4/fts4aux/MATCH schedules and complete fixtures belong to M19.7; optional amatch matching is reviewed separately. No passing coverage inferred.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/atof1.test",
+      "sourceSha256": "aa5259c170e9a3c5e3a4845412af94cda164bfe3980d52e64e6c324063b90866",
+      "reviewedLines": 124,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/atof2.test",
+      "sourceSha256": "17ab6c9d53c8de84662ec4221645dd66c11fee8c37eaa82133705ad39f34fdc8",
+      "reviewedLines": 35,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/attachmalloc.test",
+      "sourceSha256": "7906b66d14b81f8207c07978d78eb48b514041e402e26d26680c95d847034fb5",
+      "reviewedLines": 78,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/auth.test",
+      "sourceSha256": "e683632c4604d506f93e6ad5e6b74e999df263322b697c9fd3bb7b6ac727291a",
+      "reviewedLines": 2703,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Authorizer API callback action/argument/order/deny/ignore schedules remain M19.6. Internal native rename-helper authorization must be separated from the public ALTER authorization contract; existing FK authorization controls do not claim these original populations.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/auth2.test",
+      "sourceSha256": "7e0272fdacd775a081551c681cd472d28335a12c94b5a37a303d77a3dff53d90",
+      "reviewedLines": 190,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Authorizer API callback action/argument/order/deny/ignore schedules remain M19.6. Internal native rename-helper authorization must be separated from the public ALTER authorization contract; existing FK authorization controls do not claim these original populations.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/auth3.test",
+      "sourceSha256": "3e31a087325fbd75274ca68f909f6899e94421ba9f84d8c3d4992aa0b55557ad",
+      "reviewedLines": 134,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Authorizer API callback action/argument/order/deny/ignore schedules remain M19.6. Internal native rename-helper authorization must be separated from the public ALTER authorization contract; existing FK authorization controls do not claim these original populations.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/autoanalyze1.test",
+      "sourceSha256": "2cf42069b32c15aaac76e3864eb0f6d3f11ae822652a509a928d19d869e46771",
+      "reviewedLines": 123,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "Whole-source early guard requires an optional compile/debug profile absent from the frozen product profiles. This review contributes no executed or skipped assertions; enabling the profile reopens review.",
+      "guard": {
+        "startLine": 32,
+        "endLine": 35,
+        "sha256": "e0c6962a8d77131fd62747a4485ec0e640078493022f012866fc84a55474f5b9",
+        "text": "ifcapable {!debug || !analyze || !vtab} {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "DEBUG"
+      ],
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/avfs.test",
+      "sourceSha256": "a7b8027f2c5eb15a24a77bc84447f433e3240c1c0fe4564ab0c479cfff3cb8dc",
+      "reviewedLines": 398,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Supported WAL/private-cache/VFS/file-identity and current-format interoperability contracts remain pending in storage/corpus work. Optional VFS and legacy executable/journal contracts are not blanket filename exclusions; prior scope review gives no execution credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/backcompat.test",
+      "sourceSha256": "52fe83133b4953ea08591367fa4f8f5ffab92e53a7e2a6d15016fb8dcbaa418d",
+      "reviewedLines": 524,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Supported WAL/private-cache/VFS/file-identity and current-format interoperability contracts remain pending in storage/corpus work. Optional VFS and legacy executable/journal contracts are not blanket filename exclusions; prior scope review gives no execution credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/badutf.test",
+      "sourceSha256": "bb4362855f19ff08077a6a7250802063cefeea0e9f98bd115a28a322d540cd4c",
+      "reviewedLines": 143,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/badutf2.test",
+      "sourceSha256": "81e9de96e8baeffa0202f4b51803a8fba31f86ad1fc5dd2c4231d2e1a154770d",
+      "reviewedLines": 127,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/bitvec.test",
+      "sourceSha256": "be5bd1b1fd3a2b571a8c5e409d8ec2d96b4b6d6275c0dd0de6fe8fd5b710aac9",
+      "reviewedLines": 195,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.13"
+      ],
+      "reason": "Native primitive/allocation-pressure controls and full stress/runner workloads retain the existing explicit M19.10/M19.13 route. No reduced or unexecuted workload is credited.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/cache.test",
+      "sourceSha256": "fa1f0ba579ebf63c9fd657a120cde461832055a1c91bf8d487e840853a41b1fa",
+      "reviewedLines": 140,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Cache-size/spill/flush and allocation/lock state are the central original invariants. Preserve supported WAL SQL/resource lifetime and review physical native metrics separately in API/storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/cacheflush.test",
+      "sourceSha256": "d4da6d8a3fe3e77328ed4ebd4ab0a2be7331b52474c2e3206d4ee4fd424897e9",
+      "reviewedLines": 323,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Cache-size/spill/flush and allocation/lock state are the central original invariants. Preserve supported WAL SQL/resource lifetime and review physical native metrics separately in API/storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/cachespill.test",
+      "sourceSha256": "080b52c5674b354d87e5489bfe623343c71ad71e1488611881f33c5a7c1e06a2",
+      "reviewedLines": 77,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Cache-size/spill/flush and allocation/lock state are the central original invariants. Preserve supported WAL SQL/resource lifetime and review physical native metrics separately in API/storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/checkfault.test",
+      "sourceSha256": "51a2a6d6f3c03f47ea3a7c911262ad33f44314bc814210d9fcc11aa7ba88068d",
+      "reviewedLines": 41,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/chunksize.test",
+      "sourceSha256": "887d1b18232a4b53743359d6097a8ba7394de4bbb4ba01949c64a9b89c1c94e6",
+      "reviewedLines": 41,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "File-control chunk allocation/data-version/size and lock observations require public managed or VFS equivalents; full native side effects remain storage/API work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/cksumvfs.test",
+      "sourceSha256": "c29211a8d8b0876788fb035f8890de908958984e43e7188df601cf461b346574",
+      "reviewedLines": 100,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Supported WAL/private-cache/VFS/file-identity and current-format interoperability contracts remain pending in storage/corpus work. Optional VFS and legacy executable/journal contracts are not blanket filename exclusions; prior scope review gives no execution credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/close.test",
+      "sourceSha256": "46d76437ec77886b7f38ea26a5f8a1f9f9d2658bbaf7838ab952c14b3ab568a4",
+      "reviewedLines": 89,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/collate1.test",
+      "sourceSha256": "eb255e8960c297aca2d374dbc69cf820f9d8b619fce303209b90fdfffdba6f43",
+      "reviewedLines": 452,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All 58 ordinary assertions have full paired WAL owners; only do_faultsim_test 9.1 allocation-failure injection remains M19.10. The source patch preserves adjacent 9.0 and 10.0 SQL.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/collate7.test",
+      "sourceSha256": "39dde52ea5a90f15d3e562edb80262c92302e93a5574b52d5a364e4341f931b0",
+      "reviewedLines": 72,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/collate8.test",
+      "sourceSha256": "ffa8d1968d9fb12a77166a346968bb0f476c07d668fd7d501d03ae0e2dcb9b93",
+      "reviewedLines": 157,
+      "status": "historical-complete",
+      "tasks": [],
+      "reason": "Every original identity already has an inherited named owner. The complete current native population matches those IDs, and fresh paired source probes and the recent full NUnit receipt pass. No new tests are credited.",
+      "historicalOwners": [
+        "SQLiteParity[collate8.test:22:collate8-1.1]",
+        "SQLiteParity[collate8.test:33:collate8-1.2]",
+        "SQLiteParity[collate8.test:38:collate8-1.3]",
+        "SQLiteParity[collate8.test:43:collate8-1.4]",
+        "SQLiteParity[collate8.test:48:collate8-1.5]",
+        "SQLiteParity[collate8.test:53:collate8-1.11]",
+        "SQLiteParity[collate8.test:58:collate8-1.12]",
+        "SQLiteParity[collate8.test:63:collate8-1.13]",
+        "SQLiteParity[collate8.test:68:collate8-1.14]",
+        "SQLiteParity[collate8.test:73:collate8-1.15]",
+        "SQLiteParity[collate8.test:83:collate8-2.1]",
+        "SQLiteParity[collate8.test:91:collate8-2.2]",
+        "SQLiteParity[collate8.test:96:collate8-2.3]",
+        "SQLiteParity[collate8.test:101:collate8-2.4]",
+        "SQLiteParity[collate8.test:106:collate8-2.5]",
+        "SQLiteParity[collate8.test:111:collate8-2.6]",
+        "SQLiteParity[collate8.test:116:collate8-2.7]",
+        "SQLiteParity[collate8.test:121:collate8-2.8]",
+        "SQLiteParity[collate8.test:130:collate8-3.1]",
+        "SQLiteParity[collate8.test:136:collate8-3.2]",
+        "SQLiteParity[collate8.test:141:collate8-3.3]",
+        "SQLiteParity[collate8.test:144:collate8-3.4]",
+        "SQLiteParity[collate8.test:151:collate8-3.5]"
+      ],
+      "nativeEvidence": {
+        "events": "artifacts/m19-query-schema-verification-20261024/query-schema-probes/test/collate8.test/native/events.jsonl",
+        "sha256": "9bc265ff637a1470e42c10f82b60151004f6be9e17b8b3c9fcc26f44f2aee062"
+      },
+      "inheritedOwnerCount": 23
+    },
+    {
+      "path": "test/colmeta.test",
+      "sourceSha256": "af59b1c4e9aa36567a7271d9b14a18c5498a47bd5202f8bffe3d245679256760",
+      "reviewedLines": 110,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/ctime.test",
+      "sourceSha256": "3b18767777a089a2f7d7451b1880414e045991c6d87430bfca3decccc67f83b3",
+      "reviewedLines": 259,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/dataversion1.test",
+      "sourceSha256": "f44af30de818dbb7f01804d6e8da316cb50d76f1fa61c71821c6ccec56c091b3",
+      "reviewedLines": 87,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "File-control chunk allocation/data-version/size and lock observations require public managed or VFS equivalents; full native side effects remain storage/API work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/dbstatus.test",
+      "sourceSha256": "a80ecac7667fb1eb8c00ebce25ca3fc6fca9fba8d61da44278ebd3f0fa8a158a",
+      "reviewedLines": 457,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/dbstatus2.test",
+      "sourceSha256": "2af55631d2390199e5d3ca0882bccb9fd7b2e6440222970044927e5e8cba0040",
+      "reviewedLines": 164,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/delete_db.test",
+      "sourceSha256": "9779b54ecae23bbae90dfebd81b027917331875a8e2a9bbd3bffa65b613cd15e",
+      "reviewedLines": 222,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/descidx2.test",
+      "sourceSha256": "702656a44f20f9e6cf11cbf679aa395d13bc84a885263ae747d55d54a35c25e4",
+      "reviewedLines": 186,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Initial 1.1/1.2 inspect current format-4 headers; 2.0 changes the database to legacy format 3 and all later descending-order goldens require DESC to be ignored. Keep current-header verification in storage and explicitly exclude legacy-format behavior, without treating descidx1/3 as equivalent exclusions.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/e_blobbytes.test",
+      "sourceSha256": "8c3a8775a66391b7d822f9d68b635e871fd7c824a20fac48189fda8773ae264d",
+      "reviewedLines": 79,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/e_blobclose.test",
+      "sourceSha256": "171af38895cba35121067c9e4d60f00fb839961625cc9f117bd705b34d93c713",
+      "reviewedLines": 175,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 3
+    },
+    {
+      "path": "test/e_blobopen.test",
+      "sourceSha256": "0b896e84aa4e6054fc14c9dd40af07090713c6bcdde1e354011ffd940cdad167",
+      "reviewedLines": 553,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 42
+    },
+    {
+      "path": "test/e_blobwrite.test",
+      "sourceSha256": "58e2422731e1452c330acb4165e0a0723e187e7d31e6c19ddf6ef3ceaef7c3f8",
+      "reviewedLines": 208,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 14
+    },
+    {
+      "path": "test/e_uri.test",
+      "sourceSha256": "a0f05f25e1486d254e75b7650402897f266aefd083e83bb077bb9ae3d235553e",
+      "reviewedLines": 465,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/e_vacuum.test",
+      "sourceSha256": "c3d4c553f1e3b45a4477db60e22b572d903773ca5f9c9baff6f870429f24bf5e",
+      "reviewedLines": 347,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Full maintenance/repacking/truncation and reader schedules remain the maintenance/storage API lanes, including WAL permutations. Individual inherited SQL ports do not close the physical or API population.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/enc.test",
+      "sourceSha256": "8e12d0fe1294bac407a8b3cd185244145d455776b61b4232d5aafb37ff01ebec",
+      "reviewedLines": 292,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 1
+    },
+    {
+      "path": "test/enc2.test",
+      "sourceSha256": "ae6e470943ba07011a09847abf85503caad09b5238383965d2c130c4a8cfb928",
+      "reviewedLines": 567,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 41
+    },
+    {
+      "path": "test/enc3.test",
+      "sourceSha256": "b104fad4a93a973f8860098880628307779b71fb4eccaf37711ba4b930980948",
+      "reviewedLines": 107,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 9
+    },
+    {
+      "path": "test/enc4.test",
+      "sourceSha256": "312bfc8a2357de75c317a2053d0db1a962488b276b9c07a01fa379d7e7d95e87",
+      "reviewedLines": 137,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/extension01.test",
+      "sourceSha256": "8d0cc9b90f6ec15431a607ad91d24ac8d2cf5f5ed051399bf30f99e1752e6a1b",
+      "reviewedLines": 83,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/external_reader.test",
+      "sourceSha256": "2e283e17d35cb699dc420c952b625dd99889cac298f9a871df4e7a48f2729d60",
+      "reviewedLines": 74,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.14"
+      ],
+      "reason": "Independent-process reader/shared-memory/path identity schedules require the storage/platform lanes. Windows-only symlink2 is pending platform execution, not an optional-feature exclusion.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/fallocate.test",
+      "sourceSha256": "6708444d77d97cc605f2b9986e01c591205ea8fbb2e618cf7bbe56b12e0bf5ee",
+      "reviewedLines": 157,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "File-control chunk allocation/data-version/size and lock observations require public managed or VFS equivalents; full native side effects remain storage/API work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/filectrl.test",
+      "sourceSha256": "59efb71d89c81a69b54805b654dec93087060416da1778347a9212fdd597b438",
+      "reviewedLines": 72,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "File-control chunk allocation/data-version/size and lock observations require public managed or VFS equivalents; full native side effects remain storage/API work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/filefmt.test",
+      "sourceSha256": "adb8e44ca2ee0d9cc77d4a451194c3f50548377a4f4cf7f37c839d1f429ef2d1",
+      "reviewedLines": 254,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 8
+    },
+    {
+      "path": "test/fkey_malloc.test",
+      "sourceSha256": "51894a6a4250c0133a0e9d5bcb3046974151f33d073511b54f53ed424cf7e99b",
+      "reviewedLines": 134,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/fpconv1.test",
+      "sourceSha256": "5d53f5517018817058d327a5826250d0601b515c8ab6285ba0db25b6646b3cc8",
+      "reviewedLines": 98,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/hidden.test",
+      "sourceSha256": "51f550ad6e27a2128e07584e16bf9c78854bbfbe5f349fa553a3742cb929c9d8",
+      "reviewedLines": 153,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "Whole-source early guard requires an optional compile/debug profile absent from the frozen product profiles. This review contributes no executed or skipped assertions; enabling the profile reopens review.",
+      "guard": {
+        "startLine": 19,
+        "endLine": 22,
+        "sha256": "7b33c81746032def1028cf07317f689c1b0ac5fe18dc8ac333d59fd957ee7aaf",
+        "text": "ifcapable !hiddencolumns {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_HIDDEN_COLUMNS"
+      ],
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/icu.test",
+      "sourceSha256": "24dde2a317d960785ae00c362ea21d90a0d94544ed21b2df086078a6403b8d72",
+      "reviewedLines": 200,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "Whole-source early guard requires an optional compile/debug profile absent from the frozen product profiles. This review contributes no executed or skipped assertions; enabling the profile reopens review.",
+      "guard": {
+        "startLine": 18,
+        "endLine": 21,
+        "sha256": "65ca4ffcb49f9aac8988199b57e645faac544b2d328b9ea19d911e6fe5c56561",
+        "text": "ifcapable !icu&&!icu_collations {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_ICU",
+        "ENABLE_ICU_COLLATIONS"
+      ],
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/imposter1.test",
+      "sourceSha256": "eab490f094fd0b07cc8a01f878d1f915a957a4c9165f6f28d63a8a3bb1f69124",
+      "reviewedLines": 142,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/incrcorrupt.test",
+      "sourceSha256": "30b39eedbc34d73936c716951975cf7970586e033cf47c082a8e868bc9f21c5a",
+      "reviewedLines": 126,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/incrvacuum.test",
+      "sourceSha256": "3bb20e699b1a7f5e4787d5a7f98cec6b7cdf306916fec654235020b70c2a1d82",
+      "reviewedLines": 892,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Full maintenance/repacking/truncation and reader schedules remain the maintenance/storage API lanes, including WAL permutations. Individual inherited SQL ports do not close the physical or API population.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/incrvacuum2.test",
+      "sourceSha256": "3411133f3aeb4905c61d8e2c1c76599b17f4642394b116353cbd2f188d5b1532",
+      "reviewedLines": 305,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Full maintenance/repacking/truncation and reader schedules remain the maintenance/storage API lanes, including WAL permutations. Individual inherited SQL ports do not close the physical or API population.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/incrvacuum3.test",
+      "sourceSha256": "b481339b0fb145364533a848f56fc19a8e27efca048ba9a71ddeab2093bae56a",
+      "reviewedLines": 153,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Full maintenance/repacking/truncation and reader schedules remain the maintenance/storage API lanes, including WAL permutations. Individual inherited SQL ports do not close the physical or API population.",
+      "inheritedOwnerCount": 36
+    },
+    {
+      "path": "test/incrvacuum_ioerr.test",
+      "sourceSha256": "4d5590fb9df257262f7081021df70ab9da8ad5adc9eea1949ffca66e7279dff0",
+      "reviewedLines": 182,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/indexfault.test",
+      "sourceSha256": "e2a2f8d2953bb201caefd237ff90aee78c7023871ee95f7f0a7aaa1cbfe30386",
+      "reviewedLines": 352,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/init.test",
+      "sourceSha256": "1d4e7243217e0ce2e0acd664ecbbfa05b56cb3eb6c234369135fa71b21d47622",
+      "reviewedLines": 82,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/insertfault.test",
+      "sourceSha256": "8edce8a5031c4a2659ef9ad20942cbe030ec70670c99f824a9e3f4c325f65d18",
+      "reviewedLines": 36,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/intreal.test",
+      "sourceSha256": "deb9a9941de3318880820d8564442c1f3fb383e7a26c77269d297e901a359dfd",
+      "reviewedLines": 259,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 8
+    },
+    {
+      "path": "test/io.test",
+      "sourceSha256": "49c344416c2fe97730f2e3f609ae98bf1798fed74755f13d97dacacfcb7dc129",
+      "reviewedLines": 645,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/lookaside.test",
+      "sourceSha256": "c57e45ea895576eac950d40c36989b941c50222c57c6b659535031064e117753",
+      "reviewedLines": 136,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.13"
+      ],
+      "reason": "Native primitive/allocation-pressure controls and full stress/runner workloads retain the existing explicit M19.10/M19.13 route. No reduced or unexecuted workload is credited.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/main.test",
+      "sourceSha256": "8356a001d1f2154012c82538d0e897c15d5956f6cd2b68cef92e277febf8ce28",
+      "reviewedLines": 481,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "All 93 retained assertions including every section-3 SQL/error case have full paired WAL owners. Only main-2.0 exact corrupt-open timing remains API/corruption work; its complete native original golden is retained.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/misc7.test",
+      "sourceSha256": "7d553bbbcb5f189881e4d6f20ca1c4a79bfbbafb6948339ed3dd20b593318177",
+      "reviewedLines": 596,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "All 14 independent SQL assertions in sections 7.1/7.2/both 7.3,9,14,15,18,22.1/22.2 have complete paired WAL owners. API/virtual-table sections 1-4,8,10-13,19-21 remain M19.6; descriptor/I/O/permission/corrupt-root sections 6,12,16,17,23,24 remain M19.10. Journal-only 5,7.0,22.3/22.4 are outside the WAL profile. Exact source patches retain every adjacent SQL section and full 256-row cache-pressure fixture.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/mjournal.test",
+      "sourceSha256": "9b13d56d3b5b7972c37b60d9c29f8a919f56369abe036c69a164d131652d1a6e",
+      "reviewedLines": 298,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/nan.test",
+      "sourceSha256": "8f4a68bcbfbc7c0e72f8d75f39ea4a5f01fc9f4115a8988494a7cf84a2ea9245",
+      "reviewedLines": 376,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/nolock.test",
+      "sourceSha256": "9acc50398a231fd56f65ab573007c657ac2b629bd9fe4ae7aad3d595c33f0a81",
+      "reviewedLines": 261,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Supported WAL/private-cache/VFS/file-identity and current-format interoperability contracts remain pending in storage/corpus work. Optional VFS and legacy executable/journal contracts are not blanket filename exclusions; prior scope review gives no execution credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/openv2.test",
+      "sourceSha256": "208a49ad90c2ece2f7621069abfd792fa08ea19ebd6b5ad4140f06173c2980a8",
+      "reviewedLines": 55,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/oserror.test",
+      "sourceSha256": "9703fd9f03828713dbf898f148e73e47e02e02e44bc15aa70320648584fd6adc",
+      "reviewedLines": 145,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/pendingrace.test",
+      "sourceSha256": "9e94dbb1562fc97732d828b18c30b2ede6a45fd3bdce7a3927392226def274c6",
+      "reviewedLines": 123,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/prefixes.test",
+      "sourceSha256": "67abc512ede288227037d658ff48654500ff4ef98edfb668c9faabf3a8fb0820",
+      "reviewedLines": 100,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/qrf01.test",
+      "sourceSha256": "157a2738eb2ecc232bb85a041f4addc9131770c299434b5ecb9c40cd2405df6b",
+      "reviewedLines": 1466,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/qrf02.test",
+      "sourceSha256": "63de861cbc334d2d308647de43f1e377c0934c78283bfafbee179a633f3ac3bd",
+      "reviewedLines": 47,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/qrf03.test",
+      "sourceSha256": "9fca6337921f8314cf74c90f6b4268b2c391238365df4665c0d5b03a82ba7dc6",
+      "reviewedLines": 176,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/qrf04.test",
+      "sourceSha256": "765eca20df05375203e795beb441df470daa1ddbe3c996eab1f9f9a9fbdcfd63",
+      "reviewedLines": 750,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/qrf05.test",
+      "sourceSha256": "89281286594fb026e1182f60f1d28d83664357da441eb27e65e0d8d72f184908",
+      "reviewedLines": 37,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/qrf06.test",
+      "sourceSha256": "39b8d06ffc3dc328ffff8eb0ddcd770794363b98ea9fafd5a00edc9e3d8b2788",
+      "reviewedLines": 576,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/rdonly.test",
+      "sourceSha256": "50a2bc07ccdab270268d805986cabc002ffc92c546c3a5d4168e8228ba486f2b",
+      "reviewedLines": 95,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/readonly.test",
+      "sourceSha256": "5d549d73dc76543b81d0d053aa7954b3c9035aaf40acc904a05ce21f657c1b53",
+      "reviewedLines": 58,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/recover.test",
+      "sourceSha256": "e808ff7bb5c1de050edcd65d8caf4b95dd51c7fd87a77e3d475d80e6c09b5f1d",
+      "reviewedLines": 182,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/reservebytes.test",
+      "sourceSha256": "448c0467813923be414eadc6791e8c9b02457ccda0b7f2eca4ef084ffe6ec4fe",
+      "reviewedLines": 51,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/returningfault.test",
+      "sourceSha256": "5f1d81ac0a23bd4c369b8de1bb03b4190050d61dee89152fe1f990fc3528e333",
+      "reviewedLines": 85,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/rowallock.test",
+      "sourceSha256": "fb19e5dfdb5aea766f9be06bab21a13413cd412a0d0717e55c0b9c113194f728",
+      "reviewedLines": 67,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.14"
+      ],
+      "reason": "Independent-process reader/shared-memory/path identity schedules require the storage/platform lanes. Windows-only symlink2 is pending platform execution, not an optional-feature exclusion.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/savepoint4.test",
+      "sourceSha256": "bf2e9f57e42b1a2b18ae5e5ea4161c93adb3496d4013937b9d590f8df2963893",
+      "reviewedLines": 169,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Process-crash/recovery schedules need the M19.10 process/VFS lane and their complete iteration counts; SQL setup alone does not execute the crash assertion.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/savepoint5.test",
+      "sourceSha256": "7b9cc535ec5e96f60e64f1231e3deac326cbc63ffef15b7f445c5e06c5837db1",
+      "reviewedLines": 46,
+      "status": "historical-complete",
+      "tasks": [],
+      "reason": "Every original identity already has an inherited named owner. The complete current native population matches those IDs, and fresh paired source probes and the recent full NUnit receipt pass. No new tests are credited.",
+      "historicalOwners": [
+        "SQLiteParity[savepoint5.test:20:savepoint5-1.1]",
+        "SQLiteParity[savepoint5.test:30:savepoint5-1.2]",
+        "SQLiteParity[savepoint5.test:36:savepoint5-1.3]"
+      ],
+      "nativeEvidence": {
+        "events": "artifacts/m19-query-schema-verification-20261024/query-schema-probes/test/savepoint5.test/native/events.jsonl",
+        "sha256": "6e90ece5367bb4a1285ae81a25f5f011fec3f287ce64e972fd0b8275e4f73ae0"
+      },
+      "inheritedOwnerCount": 3
+    },
+    {
+      "path": "test/savepoint7.test",
+      "sourceSha256": "b0afc063d316c5e4c8b8dbaa4e2f70a22f0e87e13ec4a7ab90f5eaf36c34d06d",
+      "reviewedLines": 132,
+      "status": "historical-complete",
+      "tasks": [],
+      "reason": "Every original identity already has an inherited named owner. The complete current native population matches those IDs, and fresh paired source probes and the recent full NUnit receipt pass. No new tests are credited.",
+      "historicalOwners": [
+        "SQLiteParity[savepoint7.test:104:savepoint7-3.248:{\"rows\":248}]",
+        "SQLiteParity[savepoint7.test:104:savepoint7-3.249:{\"rows\":249}]",
+        "SQLiteParity[savepoint7.test:104:savepoint7-3.250:{\"rows\":250}]",
+        "SQLiteParity[savepoint7.test:104:savepoint7-3.251:{\"rows\":251}]",
+        "SQLiteParity[savepoint7.test:104:savepoint7-3.252:{\"rows\":252}]",
+        "SQLiteParity[savepoint7.test:104:savepoint7-3.253:{\"rows\":253}]",
+        "SQLiteParity[savepoint7.test:21:savepoint7-1.1]",
+        "SQLiteParity[savepoint7.test:40:savepoint7-1.2]",
+        "SQLiteParity[savepoint7.test:52:savepoint7-1.3]",
+        "SQLiteParity[savepoint7.test:68:savepoint7-2.1]",
+        "SQLiteParity[savepoint7.test:82:savepoint7-2.2]"
+      ],
+      "nativeEvidence": {
+        "events": "artifacts/m19-query-schema-verification-20261024/query-schema-probes/test/savepoint7.test/native/events.jsonl",
+        "sha256": "03ca15e17baad09bfd08c3c5dbccc43ecc9286930be8e128a4ff574f3f3e3edc"
+      },
+      "inheritedOwnerCount": 11
+    },
+    {
+      "path": "test/savepointfault.test",
+      "sourceSha256": "52e130818c4e4b273104485031e2688c37bce32d06bf3a8582721c1c0b4249db",
+      "reviewedLines": 137,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/schemafault.test",
+      "sourceSha256": "8c57083f52fb036a8a800f4481f4e7af707e3dfd645c203cdc4878346cbb93e2",
+      "reviewedLines": 31,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/securedel2.test",
+      "sourceSha256": "40b78a77a6bd1719ec55e0cbb4f51982632d7618c64a5b007398ffdb8fb6d91d",
+      "reviewedLines": 94,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/shmlock.test",
+      "sourceSha256": "a606679d03db68db7fff4f5ab31ec42edbb97c24ebf5b2055c8e8002f5df055b",
+      "reviewedLines": 180,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/shortread1.test",
+      "sourceSha256": "c7c869eab8b484991ab6d6a2288d230c82c9f82fc4878e67c01b8e112f8e4fc8",
+      "reviewedLines": 52,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/shrink.test",
+      "sourceSha256": "4d3caa64698b1b5bf103667f91d8534c2e1d45a8c07867a084aef0457f8e2e59",
+      "reviewedLines": 55,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/soak.test",
+      "sourceSha256": "a88707780f72e74f9b32e5a248e183dc8820632f84d985946362a37c8186027c",
+      "reviewedLines": 90,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.13"
+      ],
+      "reason": "Native primitive/allocation-pressure controls and full stress/runner workloads retain the existing explicit M19.10/M19.13 route. No reduced or unexecuted workload is credited.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/softheap1.test",
+      "sourceSha256": "03f8465b08d0bb76df3653d946f0b90688e97b9de91591a62229e1b62534a434",
+      "reviewedLines": 74,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.13"
+      ],
+      "reason": "Native primitive/allocation-pressure controls and full stress/runner workloads retain the existing explicit M19.10/M19.13 route. No reduced or unexecuted workload is credited.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/sqllimits1.test",
+      "sourceSha256": "a0ff3fb993540998fb02324cafae5b81b6469d805bd8e48b10f754b58d234553",
+      "reviewedLines": 1012,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/stmt.test",
+      "sourceSha256": "795634b8a2ce634b413ff602ae21d3fb440c22a2a23141c00888d4b723705caf",
+      "reviewedLines": 104,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Assertions primarily inspect sqlite_open_file_count and statement-journal allocation/lifetime. Fixture CREATE/INSERT operations support that physical invariant; keep managed resource-lifetime review in M19.10 rather than fabricate native file counts.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/stmtrand.test",
+      "sourceSha256": "a3440bffa0e43ce0443a7c3d0161e31b530e70650fb0e1a11fafe413395df896",
+      "reviewedLines": 48,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.12"
+      ],
+      "reason": "Optional test extension/renderer/CLI-recovery outputs require explicit API/module review. QRF native rendering failures do not imply SQL engine defects; source SQL/error/binding counterparts remain reviewable API work, and corrupt recovery inputs belong to M19.12.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/subjournal.test",
+      "sourceSha256": "e34aa7330b4a82b6ef83fd03c6984264b09b61f5798b4749229d9c17b04d6ec0",
+      "reviewedLines": 69,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Complete independent original SQL prefix subjournal-1.0 through 1.2 is directly admitted with three paired assertions and no exclusions (subjournal-20). Lines 35 onward are the incremental-backup schedule: cache-pressure fixture, partial backup, mutations/savepoint rollback during that live backup, completion and destination integrity; retain together in M19.6. This route grants no backup coverage.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/substr.test",
+      "sourceSha256": "86ca65ac8c41fa6617ff364ecdd7e2e1a2139f146ef6cc681034cc9d97d9c55d",
+      "reviewedLines": 169,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/subtype1.test",
+      "sourceSha256": "f73f22ac0b326be6cb4caf56e8219994018ccc5b76e861d9880d72a81643582d",
+      "reviewedLines": 164,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/superlock.test",
+      "sourceSha256": "0cf1d74f8cc48f8c8d1f88ac652380fe7fc004665090183772e4bc731c09ef40",
+      "reviewedLines": 268,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Supported WAL/private-cache/VFS/file-identity and current-format interoperability contracts remain pending in storage/corpus work. Optional VFS and legacy executable/journal contracts are not blanket filename exclusions; prior scope review gives no execution credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/symlink.test",
+      "sourceSha256": "01cea4b2d2c274b7643756b21b996b945917f9dc75e7ab8c0db955e3d659a309",
+      "reviewedLines": 238,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.14"
+      ],
+      "reason": "Independent-process reader/shared-memory/path identity schedules require the storage/platform lanes. Windows-only symlink2 is pending platform execution, not an optional-feature exclusion.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/symlink2.test",
+      "sourceSha256": "bc168b6348908eaea3da7d46d132c3370437faf519047c0e91c6b12c88ffa929",
+      "reviewedLines": 118,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.14"
+      ],
+      "reason": "Independent-process reader/shared-memory/path identity schedules require the storage/platform lanes. Windows-only symlink2 is pending platform execution, not an optional-feature exclusion.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/syscall.test",
+      "sourceSha256": "0f547c45b16a7421cb242677467368f9198ab799a8ec1d98bac05e70f80960a8",
+      "reviewedLines": 278,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tabfunc01.test",
+      "sourceSha256": "ab8a680bf75654bb109c616a557f3ad942044197aefdb77d062a2cff3000100c",
+      "reviewedLines": 834,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.5"
+      ],
+      "reason": "Eponymous virtual-table constraint/API and optional series/remember fixtures remain M19.6; the JSON table-function tail retains M19.5. Preserve any core SQL counterparts when adapting the module fixtures.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tclsqlite.test",
+      "sourceSha256": "50585fc01754db2c63a6734e159e82bb8eb4049960e9fe99fa9354a07b5509e1",
+      "reviewedLines": 955,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tempdb.test",
+      "sourceSha256": "b9ebddc6a19cc5ce1b5bb3857361310dc088858be1bf963279c52cc6175811a9",
+      "reviewedLines": 98,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All five SQL/statement-rollback assertions have full paired WAL owners with original data size and errors. Native descriptor counts run independently; managed owners verify actual post-failure rows and transaction effects. Physical file-descriptor instrumentation remains M19.10.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tempdb2.test",
+      "sourceSha256": "4c4bd6c17298ef8d8b76c4eea4cfd94794fad48b752f3718980217f5b893e9ca",
+      "reviewedLines": 99,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All six row/rollback/reuse assertions already have inherited owners with the full 100x900-byte fixture. The sole unregistered 1.1 includes native PRAGMA lock_status; its physical-lock equivalent remains M19.10. Do not count the existing fixture as missing SQL coverage.",
+      "inheritedOwnerCount": 6
+    },
+    {
+      "path": "test/tkt-2d1a5c67d.test",
+      "sourceSha256": "b349dfb6e8f6269910328df8f23757de06a174a5f7a06d19b4dd62341b6acaaa",
+      "reviewedLines": 129,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "WAL cache-pressure and recovery regression: retain both complete cache_size=1..10 SQL schedules, 99 simultaneously open BLOB handles across COMMIT, and the copied database/WAL recovery pair. The SQL verifies storage state under pressure; these full M19.10 schedules and their public BLOB adapter dependency are pending, not a fault-only exclusion or passing setup credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-313723c356.test",
+      "sourceSha256": "b206ebc90c5a3b265d8af7411eaeaef921dfff1720daf26ce89b932d5fe13b80",
+      "reviewedLines": 57,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-3fe897352e.test",
+      "sourceSha256": "7feef6c813bfb6fc97ebb8b2e998c69a97ac2ae19ab0ad29439deb5b5e60cadc",
+      "reviewedLines": 60,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-5d863f876e.test",
+      "sourceSha256": "c5225947748abdb546d9022f6969635722970bd6fb83af55a41db936f22ef07b",
+      "reviewedLines": 55,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 3
+    },
+    {
+      "path": "test/tkt-5ee23731f.test",
+      "sourceSha256": "fb085db3b53e70e60172c0955f2acb933d373bd9febfb3c4c9f15a42425da142",
+      "reviewedLines": 42,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 1
+    },
+    {
+      "path": "test/tkt-9d68c883.test",
+      "sourceSha256": "1da187c7514fe87cd173a159c2ed3d79639742755a6fd7f8c7337b5bdfe62fb1",
+      "reviewedLines": 55,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-9f2eb3abac.test",
+      "sourceSha256": "ece7985fd4430885a1ac0087a56b93073c44ac174e15a91725d2ba866bef91b9",
+      "reviewedLines": 78,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Both independent original semantic cases 1.1 and 1.2 are directly admitted with exact composite-key bound/delete fixture (tkt9f2-20). The later reset, 2.0/2.1 setup, saved image, fault-restored SELECT and every OOM injection/control iteration remain together in M19.10; none is counted as an executed or skipped SQL case here.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-b72787b1.test",
+      "sourceSha256": "a90c1850ff4add42fc12366a153fedf7a25fba560f303a7a14b1eb5339bcc170",
+      "reviewedLines": 82,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-bd484a090c.test",
+      "sourceSha256": "7b98af3b957c896618c21d34849337c883c4655763465b6d9783b349fa51eb6d",
+      "reviewedLines": 38,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-bdc6bbbb38.test",
+      "sourceSha256": "c9279df9ed24079194cec9b720b21dc69851ef1df1f5e1a387d1c2d30fdb1f45",
+      "reviewedLines": 90,
+      "status": "later",
+      "tasks": [
+        "M19.7"
+      ],
+      "reason": "Retained FTS4/fts4aux/MATCH schedules and complete fixtures belong to M19.7; optional amatch matching is reviewed separately. No passing coverage inferred.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-cbd054fa6b.test",
+      "sourceSha256": "c90b847f99c36bdfbbf775d31358dc45171587662fa898dab43db52b7cfb2252",
+      "reviewedLines": 107,
+      "status": "excluded-profile",
+      "tasks": [],
+      "reason": "Whole-source early guard requires an optional compile/debug profile absent from the frozen product profiles. This review contributes no executed or skipped assertions; enabling the profile reopens review.",
+      "guard": {
+        "startLine": 19,
+        "endLine": 22,
+        "sha256": "8db0adf61eaaa2a175b019f2f2753cfcc70c9d997b05829a2700bc673b51eed0",
+        "text": "ifcapable !stat4 {\n  finish_test\n  return\n}\n"
+      },
+      "excludedCompileOptions": [
+        "ENABLE_STAT4"
+      ],
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-f3e5abed55.test",
+      "sourceSha256": "f7b54d16ab9396cb13e508e9ba9f00b2402ce3041d1755bbb9304c8594052955",
+      "reviewedLines": 116,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-f7b4edec.test",
+      "sourceSha256": "17d0f36826aceb337f4fb09158d942955f03637a733ca43afe06af4f5f0778b8",
+      "reviewedLines": 75,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Shared-cache/update-hook/busy-callback identity and lock scheduling need separate private-cache WAL equivalents. Actual shared-cache or rollback locking is not retained; callbacks and visibility are pending API/storage review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt-fc62af4523.test",
+      "sourceSha256": "e707aeae8afcc8491d310a0762a8176667b9c91f79f18660e930d9725f2bc1bc",
+      "reviewedLines": 84,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt1512.test",
+      "sourceSha256": "345d81acc978f6405cedfeb3357b1693291430dd889e02f91fe3d08444c1d79f",
+      "reviewedLines": 54,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt1514.test",
+      "sourceSha256": "28b0079666d27c94b46c7f56c47f4db55743c4490c9a82be09d75ffa40661f37",
+      "reviewedLines": 27,
+      "status": "historical-complete",
+      "tasks": [],
+      "reason": "Every original identity already has an inherited named owner. The complete current native population matches those IDs, and fresh paired source probes and the recent full NUnit receipt pass. No new tests are credited.",
+      "historicalOwners": [
+        "SQLiteParity[tkt1514.test:19:tkt1514-1.1]"
+      ],
+      "nativeEvidence": {
+        "events": "artifacts/m19-query-schema-verification-20261024/query-schema-probes/test/tkt1514.test/native/events.jsonl",
+        "sha256": "4b56fc61c7e7cef08ada3c2492e18315b8c3c56141180b074d09621e0b0a86d1"
+      },
+      "inheritedOwnerCount": 1
+    },
+    {
+      "path": "test/tkt1667.test",
+      "sourceSha256": "fcdbb5e66bfdf3911970a9d723060d40593b435463a05de6ac34e90c3c085982",
+      "reviewedLines": 83,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2213.test",
+      "sourceSha256": "4ddc12beef24bd184f3d2ace3ceab59cd1c9d6b56499ff234f75e3a41d2be260",
+      "reviewedLines": 29,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2332.test",
+      "sourceSha256": "c2b4964260eb9a4d20b85195d3b61c29992aa531768d9567bd80d51f9fed6929",
+      "reviewedLines": 67,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2409.test",
+      "sourceSha256": "f3724c084dd324a1a15e18474ed5bcfa242015b97a52759125d692b193935546",
+      "reviewedLines": 229,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2565.test",
+      "sourceSha256": "2148ad41de0faaf9a7c6d7fbe859d2ca5d875aaefe510046ece0cbd674f94135",
+      "reviewedLines": 92,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2686.test",
+      "sourceSha256": "7e4c49507ee6b1d8e602ef0b101f90a00dd0c603b803b4a728e04701b24ceeae",
+      "reviewedLines": 81,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2854.test",
+      "sourceSha256": "8b9b35619f22f641eb278882427f90cf0562a72430197a1e6a65b58294457b8e",
+      "reviewedLines": 139,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Shared-cache/update-hook/busy-callback identity and lock scheduling need separate private-cache WAL equivalents. Actual shared-cache or rollback locking is not retained; callbacks and visibility are pending API/storage review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt2920.test",
+      "sourceSha256": "44ccd8f03845b439f736314e87838147a0718254890bea3b461a471898bac895",
+      "reviewedLines": 78,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3080.test",
+      "sourceSha256": "6b1e68165ba65bb0015cc40401c50cc020d350c9dbb480c00c6d4807294c9552",
+      "reviewedLines": 77,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3093.test",
+      "sourceSha256": "4c966656e8498a512c2fe06c7f6ab96bc829d7ff7bab0256af35a78df0ecd7a4",
+      "reviewedLines": 86,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Shared-cache/update-hook/busy-callback identity and lock scheduling need separate private-cache WAL equivalents. Actual shared-cache or rollback locking is not retained; callbacks and visibility are pending API/storage review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3121.test",
+      "sourceSha256": "c9e23386a36c8bd350abbfe653d3a00643dcdc98b99ce8f317932e11972972da",
+      "reviewedLines": 50,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3457.test",
+      "sourceSha256": "8746c0600b5d7d2a7ec43c32d949191469ace21480b133893189b0c26d279422",
+      "reviewedLines": 105,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Hot/super-journal, journal-mode transition or rollback-lock recovery is central to these original schedules. M19.10 must distinguish excluded journal behavior from any separable retained WAL cleanup/visibility contracts; no new skip credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3508.test",
+      "sourceSha256": "53a7f53fb4c5a15d47c79abdff389cb7e4ea8fce8328598f1f1879d2696c56a9",
+      "reviewedLines": 38,
+      "status": "historical-complete",
+      "tasks": [],
+      "reason": "Every original identity already has an inherited named owner. The complete current native population matches those IDs, and fresh paired source probes and the recent full NUnit receipt pass. No new tests are credited.",
+      "historicalOwners": [
+        "SQLiteParity[tkt3508.test:17:tkt3508-1.1]"
+      ],
+      "nativeEvidence": {
+        "events": "artifacts/m19-query-schema-verification-20261024/query-schema-probes/test/tkt3508.test/native/events.jsonl",
+        "sha256": "5a9077c5999d9f4101cef33cc24583906782c9af1717591af0993f3f25a7aff2"
+      },
+      "inheritedOwnerCount": 1
+    },
+    {
+      "path": "test/tkt3793.test",
+      "sourceSha256": "ab6b851ef24cca0a8a69fc6318245117ab83229d3f3fb0b7030892f6c9a670d7",
+      "reviewedLines": 112,
+      "status": "later",
+      "tasks": [
+        "M19.6",
+        "M19.10"
+      ],
+      "reason": "Shared-cache/update-hook/busy-callback identity and lock scheduling need separate private-cache WAL equivalents. Actual shared-cache or rollback locking is not retained; callbacks and visibility are pending API/storage review.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3871.test",
+      "sourceSha256": "bf31ac1539b1fd3de919da62d4d8f4d4291a8f49bfdf4c74b77b4b2f862ed534",
+      "reviewedLines": 53,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Read-only statement/callback, prepared-statement lifetime, incremental BLOB or virtual-table callback APIs are the original focus. Preserve existing inherited owners (including the one complete read-only case) and port the remaining full API schedules in M19.6.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt3918.test",
+      "sourceSha256": "e319599af0a9276fea842f69223390edcf1e442db63b8335b4a763031dd39da9",
+      "reviewedLines": 59,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/tkt4018.test",
+      "sourceSha256": "758553ca4102cee195977cd219cea0d9add8186f6a2c8d1c852a90aa8896af2e",
+      "reviewedLines": 90,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "The regression observes WAL/VFS fault injection, vacuum/page movement, full-database rollback, locking-page geometry or process corruption. Its full non-failing and fault schedules remain storage work.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/trans.test",
+      "sourceSha256": "372c4b5533b02c6e32232878a3468df12c1be6e281393f4fb3968428261ef19e",
+      "reviewedLines": 994,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "All 246 ordinary assertions, forty original randomized growth/rollback iterations and observer/schema/hash checks have full paired WAL owners. Six process-abort section-8 assertions and 76 private sync/fullsync counters remain M19.10, with complete original native goldens. Schema hashes include all logical fields in stable order; physical root-page placement is an explicit representation boundary.",
+      "inheritedOwnerCount": 23
+    },
+    {
+      "path": "test/unixexcl.test",
+      "sourceSha256": "8dca658880c6a3b6eac27a7fe85fdc31e81839c8a9eca7d979d8edba19790d0a",
+      "reviewedLines": 129,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Supported WAL/private-cache/VFS/file-identity and current-format interoperability contracts remain pending in storage/corpus work. Optional VFS and legacy executable/journal contracts are not blanket filename exclusions; prior scope review gives no execution credit.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/upsertfault.test",
+      "sourceSha256": "97257f0332105c07afc24e7250800d71e36e385d665d1c1d1ce0a83883dbc5e5",
+      "reviewedLines": 38,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/utf16align.test",
+      "sourceSha256": "2d426b3d16452f2f5e4c9ef1df87414d3ef551995b12d7415ccb71f64a6ede95",
+      "reviewedLines": 96,
+      "status": "later",
+      "tasks": [
+        "M19.6"
+      ],
+      "reason": "Connection/statement/BLOB/URI/metadata/configuration/limit/subtype/lifetime contracts are explicitly API work. Original SQL fixtures must accompany those owners; native pointer/layout and optional module expectations require individual review.",
+      "inheritedOwnerCount": 1
+    },
+    {
+      "path": "test/varint.test",
+      "sourceSha256": "cd3f720aa3f71b476f52c60bde99a9a3d17e7a7ee26500fe43f71a146d4cfbc7",
+      "reviewedLines": 34,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.13"
+      ],
+      "reason": "Native primitive/allocation-pressure controls and full stress/runner workloads retain the existing explicit M19.10/M19.13 route. No reduced or unexecuted workload is credited.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/withM.test",
+      "sourceSha256": "7aa5ef2c4ad54afdb1707717715e09a11338f3ac774f129ee2aa563f532dd31c",
+      "reviewedLines": 74,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "These original schedules center on allocation/I/O fault injection and its non-failing control iterations. Preserve fixture assertions and all injected schedules together in M19.10; do not turn unsupported fault helpers into passing SQL cases.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/writecrash.test",
+      "sourceSha256": "75ea0d6a60a0b92ca56f5564295f4abc1cfd7c052b7208d9d91edfafd5dbcf09",
+      "reviewedLines": 68,
+      "status": "later",
+      "tasks": [
+        "M19.10"
+      ],
+      "reason": "Process-crash/recovery schedules need the M19.10 process/VFS lane and their complete iteration counts; SQL setup alone does not execute the crash assertion.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/zeroblob.test",
+      "sourceSha256": "0a1ac928fcfeb432e0350ca84d2967920369c588a7edc1221337ee0e2c7e3aea",
+      "reviewedLines": 343,
+      "status": "later",
+      "tasks": [
+        "M19.5",
+        "M19.6"
+      ],
+      "reason": "Original numeric/encoding/built-in value contracts and their full generated inputs remain M19.5; binding, callback and native conversion controls need M19.6 equivalents. Partial inherited ports remain individual cases only.",
+      "inheritedOwnerCount": 0
+    },
+    {
+      "path": "test/zerodamage.test",
+      "sourceSha256": "87b9796a7aaba64405026ba189452530580e3ed986bcf43215f2790418049f40",
+      "reviewedLines": 122,
+      "status": "later",
+      "tasks": [
+        "M19.10",
+        "M19.12"
+      ],
+      "reason": "Original invariants depend on page bytes, corruption injection, VFS calls/locks, file permissions/geometry or power-failure behavior. Preserve retained WAL/data/lifetime branches in storage/corpus lanes with explicit instrumentation equivalents.",
+      "inheritedOwnerCount": 0
+    }
+  ],
+  "summary": {
+    "candidateSources": 704,
+    "dispositions": {
+      "excluded-profile": 5,
+      "historical-complete": 5,
+      "later": 147,
+      "recorded-evidence": 547
+    },
+    "unaccountedSources": 0,
+    "passingAssertionsAdded": 0,
+    "skippedAssertionsAdded": 0
+  }
+}
