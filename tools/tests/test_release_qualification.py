@@ -1,3 +1,4 @@
+from argparse import ArgumentTypeError
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -5,10 +6,17 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from release_hosts import windows_directory
 from verify_release import read_trx, required_parity_cases
 
 
 class ReleaseQualificationTests(unittest.TestCase):
+    def test_windows_staging_directory_is_one_home_relative_name(self):
+        self.assertEqual("PumaDB-Release-Verification", windows_directory("PumaDB-Release-Verification"))
+        for name in ("../previous-run", "C:/Windows", "a/b", "run 1"):
+            with self.subTest(name=name), self.assertRaises(ArgumentTypeError):
+                windows_directory(name)
+
     def run_receipt(self, cases, expected=None, required=()):
         root = ET.Element("TestRun")
         results = ET.SubElement(root, "Results")

@@ -4,9 +4,16 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import zipfile
+
+
+def windows_directory(value):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", value):
+        raise argparse.ArgumentTypeError("Use one directory name under the Windows SSH account's home, with letters, digits, dots, underscores or hyphens")
+    return value
 
 
 def worker(options):
@@ -58,14 +65,20 @@ def worker(options):
 
 
 def coordinate(args):
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    source = args.source.resolve()
+    if not (source / "tools/release_packages.py").is_file():
+        raise ValueError(f"No candidate release tools in {source}")
+    sys.path.insert(0, str(source / "tools"))
     from release_packages import ROOT, digest, verify_feed
     from verify_release import merge
+    if ROOT != source:
+        raise ValueError(f"Expected release tooling from {source}, got {ROOT}")
     feed = args.feed.resolve()
     manifest = verify_feed(feed)
     commit = subprocess.check_output(["git","rev-parse","HEAD"], cwd=ROOT, text=True).strip()
-    if commit != manifest["commit"] or not manifest["cleanSource"]:
-        raise ValueError("Pack the candidate from this clean commit before starting the matrix")
+    dirty = subprocess.check_output(["git", "status", "--porcelain", "--untracked-files=normal"], cwd=ROOT, text=True).strip()
+    if commit != manifest["commit"] or not manifest["cleanSource"] or dirty:
+        raise ValueError(f"Supply a clean --source checkout at the feed commit {manifest['commit']}")
     hashes = {name:p["sha256"] for name,p in manifest["packages"].items()}
     key = commit[:12] + "-" + digest(feed / "packages.json")[:8]
     base = args.output.resolve() / key
@@ -78,7 +91,6 @@ def coordinate(args):
         for file in sorted(feed.iterdir()):
             if file.suffix == ".nupkg" or file.name == "packages.json":
                 archive.write(file,file.name)
-    remote_dir = "pm22/" + key
     ssh_options = ["-o","BatchMode=yes","-o","StrictHostKeyChecking=yes"]
     if args.ssh_config:
         ssh_options.extend(["-F", str(args.ssh_config.resolve())])
@@ -98,6 +110,8 @@ def coordinate(args):
                 return receipt
             py = "python" if label == "windows" else "python3"
             ssh = ["ssh", *ssh_options, alias]
+            remote_root = args.windows_root if label == "windows" else "pm22"
+            remote_dir = remote_root + "/" + key
             remote = dict(base=remote_dir, inputs=args.remote_inputs or (remote_dir + "/inputs"), tree=args.remote_evidence,
                           runtime=args.remote_runtime, tcl=args.windows_tcl if label == "windows" else None, commit=commit, hashes=hashes)
             opts = base / (label + "-options.json")
@@ -128,10 +142,14 @@ if __name__ == "__main__":
         worker(json.loads(Path(sys.argv[2]).read_text()))
     else:
         parser = argparse.ArgumentParser(description=__doc__)
+        parser.add_argument("--source", type=Path, default=Path(__file__).resolve().parents[1],
+                            help="Clean Git checkout of the sealed feed's commit (default: the controller checkout)")
         parser.add_argument("--feed",type=Path,required=True)
         parser.add_argument("--inputs",type=Path,required=True)
         parser.add_argument("--output",type=Path,required=True)
         parser.add_argument("--windows",required=True,help="SSH alias for the Windows test host")
+        parser.add_argument("--windows-root", type=windows_directory, default="PumaDB-Release-Verification",
+                            help="Directory under the Windows SSH user's home for per-candidate checkouts (default: %(default)s)")
         parser.add_argument("--ubuntu",required=True,help="SSH alias for the Ubuntu 24.04 x64 guest")
         parser.add_argument("--windows-tcl",required=True,help="Windows Tcl development prefix")
         parser.add_argument("--ssh-config",type=Path)
