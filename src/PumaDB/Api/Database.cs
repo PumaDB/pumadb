@@ -228,7 +228,11 @@ public sealed partial class Database : IDisposable
         if (result.Code != ResultCode.Ok) throw new EngineException(result.Code, LastError?.Message ?? "Prepare failed.");
         using Statement statement = result.Statement ?? throw new EngineException(ResultCode.Error, "Expected a statement.");
         if (parameters.Length != statement.ParameterCount) throw new ArgumentException("Provide every numbered binding.", nameof(parameters));
-        for (int i = 0; i < parameters.Length; i++) statement.BindValue(i + 1, parameters[i]);
+        for (int i = 0; i < parameters.Length; i++)
+        {
+            ResultCode bind = statement.BindValue(i + 1, parameters[i]);
+            if (bind != ResultCode.Ok) throw new EngineException(bind, EngineInfo.ErrorString(bind));
+        }
         List<SqlValue[]> rows = [];
         ResultCode code;
         while ((code = statement.Step()) == ResultCode.Row)

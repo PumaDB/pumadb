@@ -15,7 +15,7 @@ command.Parameters.AddWithValue("$value", 42L);
 Console.WriteLine(command.ExecuteScalar());
 ```
 
-This is the **M20 local preview**. Source migration changes the package and
+Source migration changes the package and
 namespace and requires recompilation. It is not an assembly or native ABI
 substitute for Microsoft.Data.Sqlite. The supported profile includes parameters,
 conversions, streaming readers, metadata, transactions, callbacks, incremental

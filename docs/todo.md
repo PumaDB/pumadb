@@ -16,13 +16,13 @@ With a 64-byte length limit, binding 65 bytes of text returned `TooBig` through
 `Statement.BindValue`. Passing the same value to an `INSERT … RETURNING` through
 `Database.Query` committed `NULL` in that column. [Query implementation](../src/PumaDB/Api/Database.cs) · [Binding implementation](../src/PumaDB/Api/Statement.cs)
 
-- [ ] Check each binding result in `Database.Query`. On the first failure, throw
+- [x] Check each binding result in `Database.Query`. On the first failure, throw
   an `EngineException` with the original result code before calling `Step`.
-- [ ] Add regression tests for oversized text and BLOB parameters in both
+- [x] Add regression tests for oversized text and BLOB parameters in both
   `SELECT` and `INSERT … RETURNING`. Include a failure after an earlier parameter
   binds successfully. Assert `TooBig` and verify after reopening that the failed
   insert wrote zero rows.
-- [ ] Exercise a valid value and an explicit SQL `NULL` on the same connection
+- [x] Exercise a valid value and an explicit SQL `NULL` on the same connection
   after the error. Verify the returned and stored values. [Existing limit tests](../tests/PumaDB.Tests/M19LimitBoundaryTests.cs)
 
 ### M22.2 — Match composite foreign keys to the parent key SQLite uses
@@ -32,13 +32,13 @@ a child `(1,1)` referencing `parent(a,a)`. Its `foreign_key_check` reported no
 violation. SQLite 3.54.0 reports a foreign key mismatch for that schema.
 [Parent-key validation](../src/PumaDB/Api/Database.Transactions.cs) · [SQLite reference](../vendor/sqlite/source/src/fkey.c)
 
-- [ ] Match the candidate parent index terms and their declared collations using
+- [x] Match the candidate parent index terms and their declared collations using
   SQLite's lookup rules. Apply the same validation to writes and
   `PRAGMA foreign_key_check`, including `WITHOUT ROWID` parent primary keys.
-- [ ] Compare PumaDB and pinned SQLite on the duplicate-column example. Assert
+- [x] Compare PumaDB and pinned SQLite on the duplicate-column example. Assert
   the native error code and mismatch diagnostic from both the insert and the
   pragma. Reopen the WAL database and verify the child table is empty.
-- [ ] Cover valid `REFERENCES parent(a,b)` and reordered `REFERENCES parent(b,a)`
+- [x] Cover valid `REFERENCES parent(a,b)` and reordered `REFERENCES parent(b,a)`
   with distinct values. Check that both engines accept the matching child row
   and reject one with no matching parent. [Existing foreign-key tests](../tests/PumaDB.Tests/AffectedForeignKeyTests.cs)
 
@@ -48,14 +48,14 @@ Ordinary packing gave the M20 provider a minimum M14 engine dependency. M20
 staging pinned the same provider version to the M20 engine and reported success
 with the Linux library missing. [Engine project](../src/PumaDB/PumaDB.csproj) · [M20 package builder](../tools/package-m20.py)
 
-- [ ] Use one release version and one set of package definitions for `PumaDB`,
+- [x] Use one release version and one set of package definitions for `PumaDB`,
   `PumaDB.Data.Sqlite` and `PumaDB.Async`. Make ordinary packing and release
   staging agree on payloads and engine dependency versions for each package ID.
-- [ ] Require both `runtimes/osx-arm64/native/libpumadb_vfs.dylib` and
+- [x] Require both `runtimes/osx-arm64/native/libpumadb_vfs.dylib` and
   `runtimes/linux-x64/native/libpumadb_vfs.so` in the engine package. Windows
   uses system imports. Test omission of each Unix library independently and
   require the pack to fail before it reports a complete release.
-- [ ] Inspect all three finished packages for the expected assemblies, dependency
+- [x] Inspect all three finished packages for the expected assemblies, dependency
   metadata, project license and applicable third-party notices. Record their
   SHA-256 hashes. Restore a consumer from an isolated feed and empty package
   cache, using only package references, then write and reopen a database through
@@ -71,7 +71,7 @@ pinned SQLite archive were supplied. [Local runner](../tools/verify-local.sh) ·
   SQLite reference, native Tcl and crash fixtures, and the public-corpus inputs.
   Retrieve or regenerate required evidence from pinned sources and verify its
   hashes. Report a missing or mismatched input by name before running the suites.
-- [ ] Restore the `collate8.test` and `corruptG.test` native event captures and
+- [x] Restore the `collate8.test` and `corruptG.test` native event captures and
   the `fts5corrupt3.test` inputs. Reconcile the `fts5aa.test` validation record
   with its source and rerun all four audits with their integrity checks enabled.
   [Source audits](../tests/PumaDB.SqliteParityTests/Infrastructure/M19SourceTests.cs) · [Corruption audit](../tests/PumaDB.SqliteParityTests/Infrastructure/M19CorruptionEvidence.cs)

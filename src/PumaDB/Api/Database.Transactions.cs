@@ -115,7 +115,6 @@ public sealed partial class Database
                 if (!schema.Catalog.Tables.TryGetValue(key.ParentTable, out var parentTable)) ForeignKeyFailure();
                 var parent = new ResolvedTable(schema, parentTable!);
                 ValidateForeignKeyTarget(schema, table, key, parent.Table);
-                List<SqlRow> parents = ReadRows(parent);
                 bool rowidKey = key.Columns.Count == 1 && parent.Table.RowidAlias >= 0 &&
                     (key.ParentColumns.Count == 0 || SchemaNames.Equal(key.ParentColumns[0], parent.Table.Columns[parent.Table.RowidAlias].Name));
                 if (rowidKey)
@@ -125,6 +124,7 @@ public sealed partial class Database
                     // keeping that validation scope. Native fkLookupParent uses
                     // OP_MustBeInt: numeric affinity must produce an INTEGER,
                     // including its deliberate exclusion of rounded REAL endpoints.
+                    List<SqlRow> parents = ReadRows(parent);
                     var rowids = new HashSet<long>(parents.Count);
                     foreach (SqlRow parentRow in parents) rowids.Add(parentRow.RowId);
                     int column = table.RequireColumn(key.Columns[0]);
@@ -140,10 +140,7 @@ public sealed partial class Database
                 {
                     SqlRow row = children[i];
                     if (RowConstraints.ForeignKeyIsNull(table, row.Values, key)) continue;
-                    bool found = false;
-                    foreach (SqlRow candidate in parents)
-                        if (RowConstraints.ForeignKeyMatches(table, row.Values, key, parent.Table, candidate.Values)) { found = true; break; }
-                    if (!found) ForeignKeyFailure();
+                    if (!ForeignKeyParentExists(table, row.Values, key, parent)) ForeignKeyFailure();
                 }
             }
         }
@@ -156,17 +153,13 @@ public sealed partial class Database
     }
     private static bool ForeignKeyTargetIsValid(DatabaseSchema schema, ForeignKeyDefinition key, TableDefinition parent)
     {
-        var names = key.ParentColumns.Count == 0 ? parent.PrimaryKey?.Columns.Select(c => c.ColumnName!).ToArray() ?? [] : key.ParentColumns.ToArray();
-        bool valid = names.Length == key.Columns.Count && names.All(n => parent.FindColumn(n) >= 0);
-        if (valid)
-        {
-            valid = names.Length == 1 && parent.RowidAlias >= 0 && SchemaNames.Equal(names[0], parent.Columns[parent.RowidAlias].Name)
-                || schema.Catalog.Indexes.Values.Any(index => index.Unique && index.WhereSql is null && SchemaNames.Equal(index.TableName, parent.Name)
-                    && index.Terms.Count == names.Length && names.All(n => index.Terms.Any(t => t.ColumnName is not null && SchemaNames.Equal(t.ColumnName, n)
-                        && SchemaNames.Equal(t.Collation, parent.Columns[parent.RequireColumn(n)].Collation))))
-                || parent.WithoutRowid && parent.PrimaryKey is { } primary && primary.Columns.Count == names.Length && names.All(n => primary.Columns.Any(t => SchemaNames.Equal(t.ColumnName!, n) && SchemaNames.Equal(t.Collation, parent.Columns[parent.RequireColumn(n)].Collation)));
-        }
-        return valid;
+        if (key.Columns.Count == 1 && parent.RowidAlias >= 0 &&
+            (key.ParentColumns.Count == 0 || SchemaNames.Equal(key.ParentColumns[0], parent.Columns[parent.RowidAlias].Name)))
+            return true;
+        if (parent.WithoutRowid && MatchesParentKey(parent.PrimaryKey!.Columns, parent, key, primaryKey: true))
+            return true;
+        return schema.Catalog.Indexes.Values.Any(index => index.Unique && index.WhereSql is null &&
+            SchemaNames.Equal(index.TableName, parent.Name) && MatchesParentKey(index.Terms, parent, key, index.PrimaryKey));
     }
     private void CommitTransaction()
     {

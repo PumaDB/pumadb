@@ -23,6 +23,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--feed", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--version", default=VERSION)
+    parser.add_argument("--runtime-source", help="NuGet source for Microsoft runtime and AOT packs")
     args = parser.parse_args(); feed = args.feed.resolve(); output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     consumer = output / "consumer"; consumer.mkdir()
@@ -32,16 +34,29 @@ def main():
     project = ET.Element("Project", Sdk="Microsoft.NET.Sdk"); props = ET.SubElement(project, "PropertyGroup")
     for key, value in dict(OutputType="Exe", TargetFramework="net10.0", ImplicitUsings="enable", Nullable="enable",
                            TreatWarningsAsErrors="true", NuGetAudit="false", UseSharedCompilation="false",
-                           RestorePackagesPath=str(output / "cache"), RestoreFallbackFolders=os.environ.get("NUGET_PACKAGES", str(Path.home() / ".nuget/packages"))).items():
+                           RestorePackagesPath=str(output / "cache")).items():
         ET.SubElement(props, key).text = value
-    ET.SubElement(ET.SubElement(project, "ItemGroup"), "PackageReference", Include="PumaDB.Data.Sqlite", Version="[" + VERSION + "]")
+    if not args.runtime_source:
+        ET.SubElement(props, "RestoreFallbackFolders").text = os.environ.get("NUGET_PACKAGES", str(Path.home() / ".nuget/packages"))
+    ET.SubElement(ET.SubElement(project, "ItemGroup"), "PackageReference", Include="PumaDB.Data.Sqlite", Version="[" + args.version + "]")
     project_path = consumer / "Consumer.csproj"; ET.ElementTree(project).write(project_path, encoding="utf-8", xml_declaration=True)
-    (consumer / "NuGet.Config").write_text(f'<configuration><packageSources><clear/><add key="local" value="{feed}"/></packageSources></configuration>\n')
+    config = ET.Element("configuration")
+    sources = ET.SubElement(config, "packageSources")
+    ET.SubElement(sources, "clear")
+    ET.SubElement(sources, "add", key="local", value=str(feed))
+    if args.runtime_source:
+        ET.SubElement(sources, "add", key="runtime", value=args.runtime_source)
+        mapping = ET.SubElement(config, "packageSourceMapping")
+        ET.SubElement(ET.SubElement(mapping, "packageSource", key="local"), "package", pattern="PumaDB*")
+        runtime = ET.SubElement(mapping, "packageSource", key="runtime")
+        for pattern in ("Microsoft.*", "runtime.*"):
+            ET.SubElement(runtime, "package", pattern=pattern)
+    ET.ElementTree(config).write(consumer / "NuGet.Config", encoding="utf-8")
     rid = ("win" if os.name == "nt" else "osx" if platform.system() == "Darwin" else "linux") + ("-arm64" if platform.machine().lower() in ("arm64", "aarch64") else "-x64")
     report = dict(complete=False, rid=rid, startedUtc=datetime.now(timezone.utc).isoformat(), sourceSha256=sha(consumer / "Program.cs"), packages={}, commands=[], deployments={})
     assembly_hashes = {}
     for name in ("PumaDB", "PumaDB.Data.Sqlite"):
-        package = feed / f"{name}.{VERSION}.nupkg"; report["packages"][name] = sha(package)
+        package = feed / f"{name}.{args.version}.nupkg"; report["packages"][name] = sha(package)
         with zipfile.ZipFile(package) as archive: assembly_hashes[name] = hashlib.sha256(archive.read(f"lib/net10.0/{name}.dll")).hexdigest()
 
     def save(): (output / "validation.json").write_text(json.dumps(report, indent=2) + "\n")
@@ -57,7 +72,7 @@ def main():
     save()
     run("jit-build", ["dotnet", "build", project_path, "-c", "Release", "--disable-build-servers", "-m:1"])
     assets = json.loads((consumer / "obj/project.assets.json").read_text())
-    assert set(assets["libraries"]) == {name + "/" + VERSION for name in assembly_hashes}, assets["libraries"]
+    assert set(assets["libraries"]) == {name + "/" + args.version for name in assembly_hashes}, assets["libraries"]
     for name, digest in assembly_hashes.items(): assert sha(consumer / f"bin/Release/net10.0/{name}.dll") == digest
     log = run("jit-run", ["dotnet", consumer / "bin/Release/net10.0/Consumer.dll"])
     assert "value=42; callbacks=6; bytes=65536" in log.read_text()

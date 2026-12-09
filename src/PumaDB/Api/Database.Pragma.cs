@@ -164,9 +164,9 @@ public sealed partial class Database
                     // pragma.c checks the parent key definition even when
                     // the child has no rows; FK schema errors are observable.
                     if(parent is not null)ValidateForeignKeyTarget(schema,table,key,parent.Table);
-                    var parents = parent is null?[]:ReadRows(parent);
                     foreach (SqlRow row in ReadRows(new(schema, table)))
-                        if (!RowConstraints.ForeignKeyIsNull(table, row.Values, key) && !parents.Any(p => RowConstraints.ForeignKeyMatches(table, row.Values, key, parent!.Table, p.Values)))
+                        if (!RowConstraints.ForeignKeyIsNull(table, row.Values, key) &&
+                            (parent is null || !ForeignKeyParentExists(table, row.Values, key, parent)))
                             result.Add([SqlValue.FromText(table.Name), table.WithoutRowid ? SqlValue.Null : SqlValue.FromInteger(row.RowId), SqlValue.FromText(key.ParentTable), SqlValue.FromInteger(table.ForeignKeys.Count-1-i)]);
                 }
                 break;

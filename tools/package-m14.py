@@ -20,6 +20,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", default="artifacts/release/m14")
     args = parser.parse_args()
+    if (ROOT / "src/Directory.Build.props").exists():
+        parser.error("Use tools/release_packages.py pack for this release. Reproduce M14 at its original source revision.")
     output = (ROOT / args.output).resolve()
     if output.exists():
         parser.error("Choose a fresh output directory to retain prior evidence")

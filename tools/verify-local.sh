@@ -50,6 +50,6 @@ case "$job" in
   fault) test --filter 'TestCategory=Fault|FullyQualifiedName~VfsFaultTests|FullyQualifiedName~StorageTests|FullyQualifiedName~StorageEdgeTests|FullyQualifiedName~WalRecoveryTests|FullyQualifiedName~WalLockFailureTests' ;;
   interop) test --filter 'TestCategory=Interop|TestCategory=Native|FullyQualifiedName~StorageProcessTests|FullyQualifiedName~VfsProcessTests|FullyQualifiedName~WalReadOnlyTests|FullyQualifiedName~PagerMmapTests|FullyQualifiedName~VfsMovedTests|FullyQualifiedName~StorageMovedTests|FullyQualifiedName~Native' ;;
   benchmark) build; benchmark ;;
-  all) build; test; benchmark ;;
+  all) python3 tools/verify_release.py --tests-only --output "artifacts/release/local-tests-$(date -u +%Y%m%dT%H%M%SZ)"; benchmark ;;
   *) echo "Usage: $0 {all|build|test|fault|interop|benchmark}" >&2; exit 2 ;;
 esac

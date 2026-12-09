@@ -485,5 +485,50 @@
     "tests": [
       "tests/PumaDB.Data.Sqlite.Tests/InventoryTests.cs"
     ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.ForeignKeys.cs",
+    "beforeSha256": "c17686f16157e6edf836758d57ef19f9772d0aa11ebf1d511dc48bdd016f010a",
+    "afterSha256": "cb15c06059129545a309655664b67dc57874e702a4416b543bee2b00751e1931",
+    "reason": "M22. Use the SQLite parent-index term mapping, including implicit primary-key collations.",
+    "tests": [
+      "tests/PumaDB.Tests/AffectedForeignKeyTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Pragma.cs",
+    "beforeSha256": "2bfde1916de5ba62544c3726a2e32041b62531b3773360f2d41de87f79057d28",
+    "afterSha256": "a84db2c0e34b06efb1b5cbea15fa8d8a35730b40abd3f6bf745723fbe88c4e20",
+    "reason": "M22. Check foreign keys through the same parent index and collation as writes.",
+    "tests": [
+      "tests/PumaDB.Tests/AffectedForeignKeyTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.Transactions.cs",
+    "beforeSha256": "c89c33f29fae87cadfca1e099d1a94bca35cd41ce9fd87d762fb9a7df60a65b4",
+    "afterSha256": "916c22df0786b28f20bf590a666a4d1d1f0a71c50e1b61540929dc07f8b530e7",
+    "reason": "M22. Use the same index eligibility and composite parent lookup for callbacks, writes and deferred checks.",
+    "tests": [
+      "tests/PumaDB.Tests/AffectedForeignKeyTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/Api/Database.cs",
+    "beforeSha256": "4e1bbb783ca2f3335b5b5f29e79e3104b882f5f92ba14bd9b564744397bb4dc8",
+    "afterSha256": "aca7d7cdf4df332e6bf6f4f662c65215d87896362bc48521ec246c8dac50b226",
+    "reason": "M22. Propagate the first bind error before executing Database.Query.",
+    "tests": [
+      "tests/PumaDB.Tests/M19LimitBoundaryTests.cs"
+    ]
+  },
+  {
+    "path": "src/PumaDB/PumaDB.csproj",
+    "beforeSha256": "ba6b79dd0f2f67a10edff146b6bca0f540071bfead143d455f39a1f8558547b2",
+    "afterSha256": "e9d0b0f49100022ac067fa2bbc2124e2ad2697610cd540a4fee4f8627d5e431c",
+    "reason": "M22. Require both supported Unix libraries in a v1 package and include the project and upstream notices.",
+    "tests": [
+      "tools/release_packages.py"
+    ]
   }
 ]

@@ -24,6 +24,8 @@ def main():
     parser.add_argument("--linux-shim", type=Path)
     parser.add_argument("--macos-shim", type=Path)
     args = parser.parse_args()
+    if (ROOT / "src/Directory.Build.props").exists():
+        parser.error("Use tools/release_packages.py pack for this release. Reproduce M20 at its original source revision.")
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     feed = output / "feed"; feed.mkdir()

@@ -1,18 +1,23 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <PackageVersion>0.1.0-preview.m14</PackageVersion>
-    <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Managed SQLite-compatible engine. M14 local preview.</Description>
+    <Description>Managed SQLite-compatible embedded database engine for .NET.</Description>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="../../docs/releases/m14-preview.md" Pack="true" PackagePath="README.md" />
+    <None Include="../../docs/releases/v1-packages.md" Pack="true" PackagePath="README.md" />
+    <None Include="../../vendor/sqlite/source/LICENSE.md" Pack="true" PackagePath="licenses/SQLite-LICENSE.md" />
     <InternalsVisibleTo Include="PumaDB.Tests" />
     <InternalsVisibleTo Include="PumaDB.SqliteParityTests" />
     <InternalsVisibleTo Include="PumaDB.SqliteParityWorker" />
     <InternalsVisibleTo Include="PumaDB.Async" />
-    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_vfs.so" Link="libpumadb_vfs.so" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="true" PackagePath="runtimes/$(NETCoreSdkRuntimeIdentifier)/native/" Condition="$([MSBuild]::IsOSPlatform('Linux'))" />
-    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib" Link="libpumadb_vfs.dylib" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="true" PackagePath="runtimes/$(NETCoreSdkRuntimeIdentifier)/native/" Condition="$([MSBuild]::IsOSPlatform('OSX'))" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_vfs.so" Link="libpumadb_vfs.so" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="false" Condition="$([MSBuild]::IsOSPlatform('Linux'))" />
+    <None Include="$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib" Link="libpumadb_vfs.dylib" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="false" Condition="$([MSBuild]::IsOSPlatform('OSX'))" />
+    <PumaReleaseShim Include="$(PumaNativeAssets)/osx-arm64/libpumadb_vfs.dylib;$(PumaNativeAssets)/linux-x64/libpumadb_vfs.so" />
+    <None Include="$(PumaNativeAssets)/osx-arm64/libpumadb_vfs.dylib" Pack="true" PackagePath="runtimes/osx-arm64/native/" />
+    <None Include="$(PumaNativeAssets)/linux-x64/libpumadb_vfs.so" Pack="true" PackagePath="runtimes/linux-x64/native/" />
   </ItemGroup>
+  <Target Name="RequireReleaseShims" BeforeTargets="GenerateNuspec">
+    <Error Condition="!Exists('%(PumaReleaseShim.Identity)')" Text="Missing release shim: %(PumaReleaseShim.Identity)" />
+  </Target>
   <Target Name="BuildMacOsVfsShim" BeforeTargets="PrepareForBuild" Condition="$([MSBuild]::IsOSPlatform('OSX'))" Inputs="$(MSBuildProjectDirectory)/Platform/Native/pumadb_vfs.c" Outputs="$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib">
     <MakeDir Directories="$(BaseIntermediateOutputPath)native" />
     <Exec Command="clang -dynamiclib -O2 -Wall -Wextra -Werror &quot;$(MSBuildProjectDirectory)/Platform/Native/pumadb_vfs.c&quot; -o &quot;$(BaseIntermediateOutputPath)native/libpumadb_vfs.dylib&quot;" />

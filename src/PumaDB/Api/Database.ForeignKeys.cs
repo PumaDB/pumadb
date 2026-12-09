@@ -172,10 +172,10 @@ public sealed partial class Database
         if (!rowid)
         {
             IReadOnlyList<IndexTerm>? terms = null;
-            if (parent.Table.WithoutRowid && MatchesParentKey(parent.Table.PrimaryKey!.Columns, parent.Table, key))
+            if (parent.Table.WithoutRowid && MatchesParentKey(parent.Table.PrimaryKey!.Columns, parent.Table, key, primaryKey: true))
             { terms = parent.Table.PrimaryKey.Columns; bound.Root = parent.Table.RootPage; bound.Fields = TableFields(parent.Table); }
             else foreach (var index in schema.Catalog.Indexes.Values)
-                if (index.Unique && index.WhereSql is null && SchemaNames.Equal(index.TableName, parent.Table.Name) && MatchesParentKey(index.Terms, parent.Table, key))
+                if (index.Unique && index.WhereSql is null && SchemaNames.Equal(index.TableName, parent.Table.Name) && MatchesParentKey(index.Terms, parent.Table, key, index.PrimaryKey))
                 { terms = index.Terms; bound.Root = index.RootPage; bound.Fields = IndexFields(index, parent.Table); break; }
             if (terms is not null)
             {
@@ -293,7 +293,7 @@ public sealed partial class Database
             SqlValue value = row[child.RequireColumn(key.Columns[0])].ApplyAffinity(Affinity.Integer);
             return value.Type == StorageClass.Integer && parent.Schema.Tree.ContainsTableRow(table.RootPage, value.Integer);
         }
-        if (table.WithoutRowid && MatchesParentKey(table.PrimaryKey!.Columns, table, key))
+        if (table.WithoutRowid && MatchesParentKey(table.PrimaryKey!.Columns, table, key, primaryKey: true))
         {
             SqlValue[] prefix = ParentPrefix(table.PrimaryKey.Columns, child, row, table, key);
             return parent.Schema.Tree.SeekIndex(table.RootPage, prefix, TableFields(table)) is not null;
@@ -301,7 +301,7 @@ public sealed partial class Database
         foreach (IndexDefinition index in parent.Schema.Catalog.Indexes.Values)
         {
             if (!index.Unique || index.WhereSql is not null || !SchemaNames.Equal(index.TableName, table.Name) ||
-                !MatchesParentKey(index.Terms, table, key)) continue;
+                !MatchesParentKey(index.Terms, table, key, index.PrimaryKey)) continue;
             SqlValue[] prefix = ParentPrefix(index.Terms, child, row, table, key);
             return parent.Schema.Tree.SeekIndex(index.RootPage, prefix, IndexFields(index, table)) is not null;
         }
@@ -312,9 +312,10 @@ public sealed partial class Database
         return false;
     }
 
-    private static bool MatchesParentKey(IReadOnlyList<IndexTerm> terms, TableDefinition parent, ForeignKeyDefinition key)
+    private static bool MatchesParentKey(IReadOnlyList<IndexTerm> terms, TableDefinition parent, ForeignKeyDefinition key, bool primaryKey)
     {
         if (terms.Count != key.Columns.Count) return false;
+        if (key.ParentColumns.Count == 0) return primaryKey;
         foreach (IndexTerm term in terms)
         {
             if (term.ColumnName is not string name || ParentKeyOrdinal(parent, key, name) < 0) return false;

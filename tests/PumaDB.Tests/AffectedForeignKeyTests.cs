@@ -8,6 +8,74 @@ namespace PumaDB.Tests;
 [TestFixture]
 public sealed class AffectedForeignKeyTests
 {
+    [TestCase("")]
+    [TestCase(" WITHOUT ROWID")]
+    public void ImplicitCompositeParentUsesItsPrimaryIndexCollation(string tableOption)
+    {
+        using var db = Database.Open(":memory:");
+        using var native = new NativeDatabase();
+        string setup = "PRAGMA foreign_keys=ON; CREATE TABLE p(a TEXT,b,PRIMARY KEY(a COLLATE NOCASE,b))" + tableOption +
+            "; CREATE TABLE c(x,y,FOREIGN KEY(x,y) REFERENCES p DEFERRABLE INITIALLY DEFERRED);" +
+            "INSERT INTO p VALUES('a',1); BEGIN; INSERT INTO c VALUES('A',1); COMMIT";
+        native.Execute(setup);
+        db.Execute(setup);
+        const string check = "PRAGMA foreign_key_check";
+        SqlEngineTests.AssertRows(native.Query(check).Rows, db.Query(check));
+        const string explicitKey = "CREATE TABLE d(x,y,FOREIGN KEY(x,y) REFERENCES p(a,b))";
+        native.Execute(explicitKey);
+        db.Execute(explicitKey);
+        const string insert = "INSERT INTO d VALUES('a',1)";
+        var expected = native.Query(insert);
+        Assert.That(expected.Error, Does.Contain("foreign key mismatch"));
+        Assert.That(Assert.Throws<EngineException>(() => db.Execute(insert))!.Message, Is.EqualTo(expected.Error));
+    }
+
+    [TestCase("UNIQUE(a,b)", "")]
+    [TestCase("PRIMARY KEY(a,b)", " WITHOUT ROWID")]
+    public void CompositeParentKeyMatchesNativeOnDisk(string parentKey, string tableOption)
+    {
+        var directory = Directory.CreateTempSubdirectory("puma-composite-fk-");
+        try
+        {
+            string path = Path.Combine(directory.FullName, "keys.db");
+            using var native = new NativeDatabase();
+            using (var db = Database.Open(path))
+            {
+                string setup = $"PRAGMA foreign_keys=ON; CREATE TABLE parent(a,b,{parentKey}){tableOption};" +
+                    "INSERT INTO parent VALUES(1,2);";
+                db.Execute(setup);
+                native.Execute(setup);
+                foreach (var (columns, values) in new[] { ("a,b", "1,2"), ("b,a", "2,1") })
+                {
+                    string child = $"CREATE TABLE child(x,y,FOREIGN KEY(x,y) REFERENCES parent({columns}))";
+                    db.Execute(child);
+                    native.Execute(child);
+                    string insert = $"INSERT INTO child VALUES({values}) RETURNING x,y";
+                    SqlEngineTests.AssertRows(native.Query(insert).Rows, db.Query(insert));
+                    const string noParent = "INSERT INTO child VALUES(7,8)";
+                    Assert.That((int)Assert.Throws<EngineException>(() => db.Execute(noParent))!.Code,
+                        Is.EqualTo(native.Query(noParent).ExtendedCode));
+                    db.Execute("DROP TABLE child");
+                    native.Execute("DROP TABLE child");
+                }
+                const string invalid = "CREATE TABLE child(x,y,FOREIGN KEY(x,y) REFERENCES parent(a,a))";
+                db.Execute(invalid);
+                native.Execute(invalid);
+                foreach (string sql in new[] { "INSERT INTO child VALUES(1,1)", "PRAGMA foreign_key_check" })
+                {
+                    var expected = native.Query(sql);
+                    var actual = Assert.Throws<EngineException>(() => db.Query(sql))!;
+                    Assert.That(expected.Error, Does.Contain("foreign key mismatch"));
+                    Assert.That(actual.Message, Is.EqualTo(expected.Error));
+                    Assert.That((int)actual.Code, Is.EqualTo(expected.ExtendedCode));
+                }
+            }
+            using var reopened = new NativeDatabase(path);
+            Assert.That(reopened.Query("SELECT count(*) FROM child").Rows[0][0].Integer, Is.Zero);
+        }
+        finally { directory.Delete(true); }
+    }
+
     [Test]
     public void PreparedParentBindingsFollowForeignKeySettingsAndRecreatedParentSchema()
     {

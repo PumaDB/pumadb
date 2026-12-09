@@ -9,6 +9,37 @@ namespace PumaDB.Tests;
 [TestFixture]
 public sealed class M19LimitBoundaryTests
 {
+    [TestCase(false)]
+    [TestCase(true)]
+    public void QueryRejectsOversizedBindingsBeforeExecuting(bool blob)
+    {
+        var directory = Directory.CreateTempSubdirectory("puma-bind-");
+        try
+        {
+            string path = Path.Combine(directory.FullName, "bindings.db");
+            using (var db = Database.Open(path))
+            {
+                db.Execute("CREATE TABLE bindings(id INTEGER PRIMARY KEY, value)");
+                db.Limits.Set(LimitCategory.Length, 64);
+                SqlValue oversized = blob ? SqlValue.FromBlob(new byte[65]) : SqlValue.FromText(new string('x', 65));
+                var id = SqlValue.FromInteger(1);
+                var select = Assert.Throws<EngineException>(() => db.Query("SELECT ?1, ?2", id, oversized));
+                Assert.That(select!.Code, Is.EqualTo(ResultCode.TooBig));
+                const string insert = "INSERT INTO bindings VALUES(?1, ?2) RETURNING value";
+                var write = Assert.Throws<EngineException>(() => db.Query(insert, id, oversized));
+                Assert.That(write!.Code, Is.EqualTo(ResultCode.TooBig));
+                Assert.That(db.Query(insert, SqlValue.FromInteger(2), SqlValue.FromText("ok"))[0][0].GetText(), Is.EqualTo("ok"));
+                Assert.That(db.Query(insert, SqlValue.FromInteger(3), SqlValue.Null)[0][0].Type, Is.EqualTo(StorageClass.Null));
+            }
+            using var reopened = Database.Open(path);
+            var rows = reopened.Query("SELECT id, value FROM bindings ORDER BY id");
+            Assert.That(rows.Select(row => row[0].Integer), Is.EqualTo(new long[] { 2, 3 }));
+            Assert.That(rows[0][1].GetText(), Is.EqualTo("ok"));
+            Assert.That(rows[1][1].Type, Is.EqualTo(StorageClass.Null));
+        }
+        finally { directory.Delete(true); }
+    }
+
     [TestCase("SELECT a FROM t GROUP BY {0}")]
     [TestCase("SELECT a FROM t ORDER BY {0}")]
     [TestCase("SELECT a FROM t UNION SELECT a FROM t ORDER BY {0}")]

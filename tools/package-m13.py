@@ -28,6 +28,8 @@ def main():
     parser.add_argument("--linux-shim", type=Path, required=True)
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts/release/m13/package")
     args = parser.parse_args()
+    if (ROOT / "src/Directory.Build.props").exists():
+        parser.error("Use tools/release_packages.py pack for this release. Reproduce M13 at its original source revision.")
     output = args.output.resolve()
     if output.exists():
         parser.error("Preserve previous package evidence; choose a fresh output directory")

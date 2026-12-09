@@ -2,11 +2,9 @@
   <PropertyGroup>
     <Description>Bounded worker-backed asynchronous API for the PumaDB engine.</Description>
     <PackageId>PumaDB.Async</PackageId>
-    <Version>0.1.0-preview.m14</Version>
-    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="../../docs/releases/m14-preview.md" Pack="true" PackagePath="README.md" />
+    <None Include="../../docs/releases/v1-packages.md" Pack="true" PackagePath="README.md" />
     <ProjectReference Include="../PumaDB/PumaDB.csproj" />
     <InternalsVisibleTo Include="PumaDB.AsyncTests" />
   </ItemGroup>

@@ -55,8 +55,12 @@ bash tools/verify-local.sh interop
 
 `build` verifies the archived/extracted upstream source, compiles bare-default and
 FTS4/FTS5/RTREE/math/percentile native references, generates the feature/API inventories, and builds Release
-projects. Native tests require these artifacts. `all` performs the build, every test and all
-benchmarks. The process-crash tests launch and kill managed workers, then independently
+projects. Native tests require these artifacts. On macOS, `all` runs the five
+test projects in Debug and Release, the selected public SQLite corpus and the
+benchmarks. Set `PUMADB_RELEASE_INPUTS` to the directory containing the two pinned
+audit archives. The [v1 qualification guide](docs/testing/v1-release.md) covers
+the prerequisites, clean-checkout command and three-host package checks.
+The process-crash tests launch and kill managed workers, then independently
 recover with managed and native SQLite; those tests do not establish power-loss durability.
 
 Building the parity test project expands its compressed fixtures automatically.
