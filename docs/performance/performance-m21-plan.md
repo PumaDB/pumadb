@@ -1,6 +1,6 @@
 # M21 research: larger performance gains within a simple engine
 
-Planning review, 2026-11-02. The [active M21 roadmap](../todo.md) defines the
+Planning review, 2026-11-02. The [archived M21 roadmap](../archive/todo-m21-2026-12-08.md) defines the
 implementation and acceptance tasks. This review uses current source and the
 retained M20 measurements; **it introduces no engine change and reports no new
 benchmark run**. The [448-case planning inventory](performance-m21-planning-inventory.md)

@@ -5,9 +5,13 @@ Milestone reports record the measurements made during development. Paths under
 run outputs. The [benchmark guide](../benchmarks/README.md) describes how to
 collect new measurements.
 
-The active [M21 roadmap](todo.md) explores larger performance improvements,
-including bounded memory-for-speed tradeoffs, with macOS development and final
-Windows/Ubuntu confirmation. The [source review and candidate directions](performance/performance-m21-plan.md)
+M22 tracks the four blockers for v1, from parameter binding and foreign-key
+enforcement to packaging and three-platform qualification. [Active release roadmap](todo.md)
+
+M21 investigated performance improvements and completed three-platform
+qualification. Its numerical goal remains open. [Archived M21 roadmap](archive/todo-m21-2026-12-08.md) · [Final M21 report](performance/performance-m21-final.md)
+
+The [source review and candidate directions](performance/performance-m21-plan.md)
 and [448-case planning inventory](performance/performance-m21-planning-inventory.md)
 prioritize work while protecting basic reads/writes, fast scenarios and code simplicity.
 The completed [M21.0–M21.1 foundation](performance/performance-m21-foundation.md)
@@ -20,15 +24,14 @@ The completed [M21.4–M21.5 execution/JSON work](performance/performance-m21-ex
 follows [M21.2 preparation changes](performance/performance-m21-preparation.md).
 Its matched macOS counts are **75 / 162 / 261 / 337 / 441**, with all
 448 scenarios measured. [Gains, losses and regression follow-ups](performance/performance-m21-execution-json-review.md)
-remain explicit; the broader numerical and final three-platform gates stay open.
+record the outcome at that checkpoint.
 
 The [M21.6–M21.8 FTS work](performance/performance-m21-fts.md) is followed by
 [M21.9–M21.10 RTREE/BLOB locality work](performance/performance-m21-locality.md).
-The latest matched macOS counts are **78 / 163 / 263 / 337 / 441** across all
+The matched macOS counts at M21.10 were **78 / 163 / 263 / 337 / 441** across all
 448 scenarios, versus **77 / 163 / 260 / 339 / 441** for its simultaneous baseline.
 The [regression and threshold review](performance/performance-m21-locality-review.md)
 retains losses, default-runtime history, memory experiments and confirmations.
-The overall numerical goals and final three-platform confirmation remain open.
 
 The [M20 completion record](testing/m20-provider-completion.md) covers the thin
 `PumaDB.Data.Sqlite` ADO.NET wrapper, complete provider source-case reconciliation,
@@ -114,7 +117,7 @@ Reports retain their original filenames and historical measurements.
 
 | Scope | Reports |
 | --- | --- |
-| M21 planning | [Current source, previous experiments and bolder candidate mechanisms](performance/performance-m21-plan.md), [all 448 identities, five counts and target distances](performance/performance-m21-planning-inventory.md), [active tasks](todo.md) |
+| M21 planning | [Source review, previous experiments and candidate mechanisms](performance/performance-m21-plan.md), [all 448 identities, five counts and target distances](performance/performance-m21-planning-inventory.md), [archived tasks and open target](archive/todo-m21-2026-12-08.md) |
 | M21.9–M21.10 implementation | [RTREE/BLOB changes, runtime history, memory and validation](performance/performance-m21-locality.md), [SQLite attribution and decisions](performance/performance-m21-locality-attribution.md), [all 448 results](performance/performance-m21-locality-full-scenarios.md), [regression review](performance/performance-m21-locality-review.md) |
 | M21.6–M21.8 implementation | [FTS reads, pending-store decisions and merge work](performance/performance-m21-fts.md), [regression review](performance/performance-m21-fts-review.md) |
 | M21.4–M21.5 implementation | [Execution/JSON changes, memory experiments and validation](performance/performance-m21-execution-json.md), [all 448 results](performance/performance-m21-ej-full-scenarios.md), [gains/losses and regression review](performance/performance-m21-execution-json-review.md) |

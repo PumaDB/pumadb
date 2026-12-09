@@ -1,6 +1,6 @@
 # M21 planning inventory
 
-Derived from the completed M20 sweeps on 2026-11-02. **No new performance run** is represented here. These historical engine hashes are not asserted to match an arbitrary later checkout. [M21.0](../todo.md#m210--freeze-the-starting-point-and-reproduce-the-macos-baseline) requires a fresh matched baseline before implementation claims.
+Derived from the completed M20 sweeps on 2026-11-02. **No new performance run** is represented here. These historical engine hashes are not asserted to match an arbitrary later checkout. [M21.0](../archive/todo-m21-2026-12-08.md#m210--freeze-the-starting-point-and-reproduce-the-macos-baseline) requires a fresh matched baseline before implementation claims.
 
 [Research and candidate mechanisms](performance-m21-plan.md). All input hashes, times, allocations, identities and target distances (`benchmarks/results/m21-planning-inventory.json`).
 

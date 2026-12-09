@@ -162,7 +162,7 @@ parity passes **13,611 imported parity/harness tests** per configuration on each
 host, with the unchanged 188 feature exclusions. All three hosts pass 3,072 fuzz
 inputs and JIT, NativeAOT and trimmed deployment checks. See the
 [M12 performance report](docs/performance/performance-m12.md) for that historical
-checkpoint and the [current performance overview](docs/performance/performance-m20-provider-completion.md)
+checkpoint and the [M21 performance overview](docs/performance/performance-m21-final.md)
 for the latest SQLite ratios and regression evidence.
 The [restored parity features](docs/testing/sqlite-parity-features.md) and their
 [performance checks](docs/performance/performance-parity-features.md) extend the prior M11 checkpoint.
@@ -188,27 +188,25 @@ Additional M12 hardware qualification and historical unresolved gates remain in 
 The [archived M18 plan](docs/archive/todo-m18-m19-2026-11-01.md) targets at least 361/448 synchronous scenarios
 below 1.6× SQLite and 241/448 below 1.2× while protecting currently fast paths.
 Development stayed on macOS; [final macOS, Windows and Ubuntu confirmation](docs/performance/performance-m18.md)
-is complete. The numerical gate remains open: the current M20 inventory has
-**163 below 1.2× and 261 below 1.6×** on macOS. See the
-[current five cumulative platform counts and regression follow-ups](docs/performance/performance-m20-provider-completion.md)
-and [M21 source review](docs/performance/performance-m21-plan.md) for remaining
-opportunities and complexity limits.
+is complete. M21 finished three-platform qualification with **166 of 448 below
+1.2× and 271 below 1.6×** on macOS. The numerical goal remains open.
+[Archived M21 roadmap](docs/archive/todo-m21-2026-12-08.md) · [Final performance report](docs/performance/performance-m21-final.md)
 
-The active [M21 roadmap](docs/todo.md) explores larger shared-path and bounded
-memory-for-speed improvements, with macOS development and final Windows/Ubuntu
-confirmation. It preserves basic read/write performance and rejects significant
-complexity growth. The completed [M20 roadmap](docs/archive/todo-m20-2026-11-02.md)
-retains its task states and evidence; [M21's planning inventory](docs/performance/performance-m21-planning-inventory.md)
-derives priorities from the existing 448-case results without claiming a new run.
+M21 used the M20 measurements to prioritize improvements and protect basic reads
+and writes. [M20 roadmap](docs/archive/todo-m20-2026-11-02.md) · [M21 source review](docs/performance/performance-m21-plan.md) · [448-case planning inventory](docs/performance/performance-m21-planning-inventory.md)
+
+M22 tracks four blockers for the initial v1 release. They cover parameter
+binding, composite foreign keys, NuGet packaging and three-platform release
+qualification. [Active release roadmap](docs/todo.md)
 
 The [M19.14 qualification](docs/testing/m19-three-platform-qualification.md)
 retains the full original Tcl/public-corpus evidence on all three hosts. The
 [M20 completion](docs/testing/m20-provider-completion.md) adds complete provider
-coverage, consumer/deployment checks and fresh engine measurements. Current
+coverage, consumer/deployment checks and fresh engine measurements. M20's
 cumulative counts below **1× / 1.2× / 1.6× / 2× / 5×**, out of the original 448,
 are **72 / 163 / 261 / 331 / 440** on macOS,
 **74 / 117 / 217 / 308 / 443** on Windows, and
 **53 / 109 / 191 / 233 / 429** on Ubuntu. Windows has one unavailable
-native capability. The [current performance report](docs/performance/performance-m20-provider-completion.md)
+native capability. The [M20 performance report](docs/performance/performance-m20-provider-completion.md)
 retains both observations, every lost threshold and matched regression follow-ups;
 42 provider scenarios and five async-shaped checks remain separate populations.
