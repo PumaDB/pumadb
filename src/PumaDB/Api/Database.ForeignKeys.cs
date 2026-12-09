@@ -183,7 +183,8 @@ public sealed partial class Database
                 for (int i = 0; i < terms.Count; i++)
                 {
                     string name = terms[i].ColumnName!;
-                    bound.Inputs[i] = (child.RequireColumn(key.Columns[ParentKeyOrdinal(parent.Table, key, name)]), parent.Table.Columns[parent.Table.RequireColumn(name)].Affinity);
+                    int childColumn = child.RequireColumn(key.Columns[ChildKeyOrdinal(key, name, i)]);
+                    bound.Inputs[i] = (childColumn, parent.Table.Columns[parent.Table.RequireColumn(name)].Affinity);
                 }
             }
         }
@@ -316,21 +317,21 @@ public sealed partial class Database
     {
         if (terms.Count != key.Columns.Count) return false;
         if (key.ParentColumns.Count == 0) return primaryKey;
-        foreach (IndexTerm term in terms)
+        for (int i = 0; i < terms.Count; i++)
         {
-            if (term.ColumnName is not string name || ParentKeyOrdinal(parent, key, name) < 0) return false;
+            IndexTerm term = terms[i];
+            if (term.ColumnName is not string name || ChildKeyOrdinal(key, name, i) < 0) return false;
             if (!SchemaNames.Equal(term.Collation, parent.Columns[parent.RequireColumn(name)].Collation)) return false;
         }
         return true;
     }
 
-    private static int ParentKeyOrdinal(TableDefinition parent, ForeignKeyDefinition key, string column)
+    private static int ChildKeyOrdinal(ForeignKeyDefinition key, string parentColumn, int indexOrdinal)
     {
-        for (int i = 0; i < key.Columns.Count; i++)
-        {
-            string name = key.ParentColumns.Count == 0 ? parent.PrimaryKey!.Columns[i].ColumnName! : key.ParentColumns[i];
-            if (SchemaNames.Equal(name, column)) return i;
-        }
+        // sqlite3FkLocateIndex maps an implicit primary key by position, even when a column occurs twice.
+        if (key.ParentColumns.Count == 0) return indexOrdinal;
+        for (int i = 0; i < key.ParentColumns.Count; i++)
+            if (SchemaNames.Equal(key.ParentColumns[i], parentColumn)) return i;
         return -1;
     }
 
@@ -341,7 +342,7 @@ public sealed partial class Database
         for (int i = 0; i < result.Length; i++)
         {
             string name = terms[i].ColumnName!;
-            int childOrdinal = child.RequireColumn(key.Columns[ParentKeyOrdinal(parent, key, name)]);
+            int childOrdinal = child.RequireColumn(key.Columns[ChildKeyOrdinal(key, name, i)]);
             result[i] = row[childOrdinal].ApplyAffinity(parent.Columns[parent.RequireColumn(name)].Affinity);
         }
         return result;

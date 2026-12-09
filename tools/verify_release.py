@@ -45,7 +45,23 @@ def test_groups():
     return groups
 
 
-def read_trx(path, expected):
+def required_parity_cases():
+    cases = {
+        "QueryAndSchemaSourceSelectionCannotLoseUnregisteredFiles",
+        "CorruptionContractsRejectOkDiagnosticsMissingChecksAndMutatedRows",
+        "FtsReviewsRejectMissingOwnersFalseClosuresAndChangedContracts",
+        "FtsSourceSelectionRetainsAllOriginalsHelpersAndGuards",
+        "ForeignKeyParentViewProducesMismatchAtPreparation",
+    }
+    for engine in ("native", "puma"):
+        for mode in ("Normal", "Full"):
+            cases.add(f'All1023AbandonedWritersLeaveWalHashSearchBounded("{engine}","{mode}")')
+            for encoding in ("UTF8", "UTF16LE", "UTF16BE"):
+                cases.add(f'OriginalRollbackToolWalCrashPreservesFullEncodedDatabase("{engine}","{mode}","{encoding}")')
+    return cases
+
+
+def read_trx(path, expected, required=()):
     root = ET.parse(path)
     rows = root.findall(".//{*}Results/{*}UnitTestResult")
     check(rows, f"No tests ran: {path}")
@@ -65,7 +81,9 @@ def read_trx(path, expected):
             skipped.append(item)
         else:
             failed.append(item)
-    return {"passed":len(rows) - len(skipped) - len(failed), "skipped":skipped, "failed":failed, "trxSha256":digest(path)}
+    passed_names = Counter(row.get("testName") for row in rows if row.get("outcome") == "Passed")
+    return {"passed":len(rows) - len(skipped) - len(failed), "skipped":skipped, "failed":failed,
+            "unmetRequiredCases":sorted(name for name in required if passed_names[name] != 1), "trxSha256":digest(path)}
 
 
 def identify():
@@ -110,17 +128,23 @@ def qualify(args):
     report["inputs"] = restore(args.inputs, args.input_url, args.evidence_tree)
     write_json(receipt, report)
 
-    def step(name, command, *, trx=None, expected=None):
+    def step(name, command, *, test=False, expected=None, required=()):
         history = report["steps"].setdefault(name, [])
         if history and history[-1]["passed"] and not args.tests_only:
             old = history[-1]
             check(digest(output / old["guard"]) == old["guardSha256"], "Changed guard for " + name)
-            if trx:
-                check(digest(trx) == report["suites"][name]["trxSha256"], "Changed TRX for " + name)
-            return True
+            if test:
+                check(digest(output / old["trx"]) == report["suites"][name]["trxSha256"], "Changed TRX for " + name)
+            return (output / old["guard"]).parent
         folder = output / (name + "-" + str(len(history) + 1))
         if folder.exists():
             folder = output / (folder.name + "-" + uuid.uuid4().hex[:8])
+        command = list(command)
+        trx = folder / (name + ".trx") if test else None
+        if trx:
+            command.extend(["--logger", "trx;LogFileName=" + trx.name, "--results-directory", folder])
+        if name == "deployment":
+            command.extend(["--output", folder / "consumer"])
         command = list(map(str, command))
         guarded = [sys.executable, ROOT / "tools/run-disk-guarded.py", "--output", folder, "--reserve-percent", "21", "--timeout", "21600"]
         if os.name == "nt":
@@ -133,10 +157,11 @@ def qualify(args):
             item["guardSha256"] = digest(proof)
         history.append(item)
         if trx and trx.exists():
+            item["trx"] = str(trx.relative_to(output))
             try:
-                suite = read_trx(trx, expected)
+                suite = read_trx(trx, expected, required)
                 report["suites"][name] = suite
-                item["passed"] = result.returncode == 0 and not suite["failed"]
+                item["passed"] = result.returncode == 0 and not suite["failed"] and not suite["unmetRequiredCases"]
             except (ValueError, ET.ParseError) as error:
                 item["error"] = str(error)
         else:
@@ -144,7 +169,7 @@ def qualify(args):
         write_json(receipt, report)
         if not item["passed"]:
             print(f"{name} failed. See {folder} and {receipt}", flush=True)
-        return item["passed"]
+        return folder if item["passed"] else None
 
     py = sys.executable
     native = {"win-x64":"build-windows", "linux-x64":"build-linux", "osx-arm64":"build"}[identity["rid"]]
@@ -152,38 +177,39 @@ def qualify(args):
              ("tcl", [py,"tools/m19/build_windows.py","--tcl",args.tcl] if os.name == "nt" else [py,"tools/m19/build.py"]),
              ("crash-fixture", [py,"tools/m19/build_crash_fixture.py"]),
              ("inventories", [py,"tools/generate-inventories.py","--artifacts-only"]),
+             ("provider-restore", ["dotnet", "restore", "tools/PumaDB.ProviderReference/PumaDB.ProviderReference.csproj", "--locked-mode",
+                                   "--packages", os.environ.get("NUGET_PACKAGES", Path.home() / ".nuget/packages")]),
              ("provider-audit", [py,"tools/provider_reference.py","verify","--static-only"])]
     for script in ("generate", "generate-functions", "generate-runtime", "generate-fts-unicode"):
         setup.append((script, [py, f"tools/parser/{script}.py", "--check", *(["--verify-lemon"] if script == "generate" else [])]))
     for name, cmd in setup:
         check(step(name, cmd), "Prerequisite failed: " + name)
-    tests_ok = True
+    passed = True
+    if not args.tests_only:
+        deployment = step("deployment", [py, "tools/release_consumer.py", "--feed", args.feed, "--runtime-source", args.runtime_source])
+        if deployment:
+            consumer = json.loads((deployment / "consumer/consumer.json").read_text())
+            check(consumer["packageHashes"] == identity["packageHashes"], "Consumer hashes differ")
+            validation = deployment / "consumer/deployment/validation.json"
+            check(digest(validation) == consumer["deployment"]["receiptSha256"], "Changed deployment receipt")
+            report["deployment"] = consumer
+            write_json(receipt, report)
+        else:
+            passed = False
     for config in ("Release", "Debug"):
         check(step("build-" + config, ["dotnet","build","PumaDB.slnx","-c",config,"--disable-build-servers","-m:1"]), "Build failed: " + config)
         for label, project, selection, expected in groups:
             name = config + "-" + label
-            trx = output / (name + ".trx")
             command = ["dotnet","test",f"tests/{project}/{project}.csproj","-c",config,"--no-build","--no-restore",
-                       "--disable-build-servers","-m:1","--logger","trx;LogFileName=" + trx.name,"--results-directory",output]
+                       "--disable-build-servers","-m:1"]
             if selection:
                 command += ["--filter",selection]
-            if not step(name, command, trx=trx, expected=expected):
-                tests_ok = False
-    if not args.tests_only:
-        label = "deployment"
-        # Each failed attempt keeps its logs. The consumer always starts with an empty cache.
-        attempt = len(report["steps"].get(label, [])) + 1
-        destination = output / f"consumer-{attempt}"
-        if destination.exists():
-            destination = output / (destination.name + "-" + uuid.uuid4().hex[:8])
-        check(step(label, [py,"tools/release_consumer.py","--feed",args.feed,"--output",destination,"--runtime-source",args.runtime_source]),
-              "Package consumer failed")
-        if (destination / "consumer.json").is_file():
-            report["deployment"] = json.loads((destination / "consumer.json").read_text())
-        check(report["deployment"]["packageHashes"] == identity["packageHashes"], "Consumer hashes differ")
-    report["complete"] = tests_ok
+            required = required_parity_cases() if label == "PumaDB.SqliteParityTests" else ()
+            if not step(name, command, test=True, expected=expected, required=required):
+                passed = False
+    report["complete"] = passed
     write_json(receipt, report)
-    check(tests_ok, f"Failed qualification suites in {receipt}")
+    check(passed, f"Failed qualification checks in {receipt}")
     print(receipt, flush=True)
 
 
@@ -200,12 +226,13 @@ def merge(paths, output):
         common = {k:identity[k] for k in ("commit","sdk","sqliteVersion","sqliteSourceId","packageHashes")}
         check(shared is None or shared == common, f"Source, SDK, SQLite or package divergence: {rid}")
         shared = common
-        check(set(report["suites"]) == expected and all(not s["failed"] for s in report["suites"].values()), f"Incomplete suites: {rid}")
+        check(set(report["suites"]) == expected and all(not s["failed"] and not s["unmetRequiredCases"] for s in report["suites"].values()), f"Incomplete suites: {rid}")
         deployment = report["deployment"]
-        check(deployment["packageHashes"] == common["packageHashes"] and deployment["jit"] and deployment["deployment"]["rid"] == rid,
+        check(deployment["packageHashes"] == common["packageHashes"] and deployment["jit"] and deployment["deployment"]["rid"] == rid
+              and set(deployment["deployment"]["modes"]) == {"jit", "trimmed", "single-file", "aot"},
               f"Unqualified packages: {rid}")
         hosts[rid] = {"os":identity["os"], "receiptSha256":digest(path), "inputs":report["inputs"], "deployment":deployment,
-                      "suites":{k:{"passed":s["passed"],"skipped":len(s["skipped"]),"trxSha256":s["trxSha256"]} for k,s in report["suites"].items()}}
+                      "suites":{k:{"passed":s["passed"],"skipped":len(s["skipped"]),"skipReasons":s["skipped"],"trxSha256":s["trxSha256"]} for k,s in report["suites"].items()}}
     check(set(hosts) == TARGETS, "Expected macOS arm64, Windows x64 and Ubuntu x64 receipts")
     output.parent.mkdir(parents=True, exist_ok=True)
     write_json(output, {"complete":True, **shared, "hosts":hosts})

@@ -156,7 +156,7 @@ public sealed partial class Database
         if (key.Columns.Count == 1 && parent.RowidAlias >= 0 &&
             (key.ParentColumns.Count == 0 || SchemaNames.Equal(key.ParentColumns[0], parent.Columns[parent.RowidAlias].Name)))
             return true;
-        if (parent.WithoutRowid && MatchesParentKey(parent.PrimaryKey!.Columns, parent, key, primaryKey: true))
+        if (parent.WithoutRowid && parent.PrimaryKey is { } primary && MatchesParentKey(primary.Columns, parent, key, primaryKey: true))
             return true;
         return schema.Catalog.Indexes.Values.Any(index => index.Unique && index.WhereSql is null &&
             SchemaNames.Equal(index.TableName, parent.Name) && MatchesParentKey(index.Terms, parent, key, index.PrimaryKey));

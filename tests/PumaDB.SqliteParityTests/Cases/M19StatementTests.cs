@@ -626,6 +626,9 @@ internal sealed class M19StatementTests
         Assert.That(prepared.Statement, Is.Null);
         Assert.That(db.LastError?.Message, Is.EqualTo(message));
         Assert.That(Assert.Throws<Native::Microsoft.Data.Sqlite.SqliteException>(() => Execute(native, "INSERT INTO c DEFAULT VALUES"))!.Message, Does.Contain(message));
+        const string check = "PRAGMA foreign_key_check(c)";
+        Assert.That(Assert.Throws<EngineException>(() => db.Query(check))!.Message, Is.EqualTo(message));
+        Assert.That(Assert.Throws<Native::Microsoft.Data.Sqlite.SqliteException>(() => Query(native, check))!.Message, Does.Contain(message));
         Assert.That(db.Query("SELECT * FROM c"), Is.Empty);
     }
 

@@ -489,8 +489,8 @@
   {
     "path": "src/PumaDB/Api/Database.ForeignKeys.cs",
     "beforeSha256": "c17686f16157e6edf836758d57ef19f9772d0aa11ebf1d511dc48bdd016f010a",
-    "afterSha256": "cb15c06059129545a309655664b67dc57874e702a4416b543bee2b00751e1931",
-    "reason": "M22. Use the SQLite parent-index term mapping, including implicit primary-key collations.",
+    "afterSha256": "e9d2e3e793b8aff3ec305f131d5d3e6c7d33187bb65b34d8b376e9fb66b0fe75",
+    "reason": "M22. Map explicit parent index terms by name and implicit primary keys by position, including repeated terms and index collations.",
     "tests": [
       "tests/PumaDB.Tests/AffectedForeignKeyTests.cs"
     ]
@@ -507,10 +507,11 @@
   {
     "path": "src/PumaDB/Api/Database.Transactions.cs",
     "beforeSha256": "c89c33f29fae87cadfca1e099d1a94bca35cd41ce9fd87d762fb9a7df60a65b4",
-    "afterSha256": "916c22df0786b28f20bf590a666a4d1d1f0a71c50e1b61540929dc07f8b530e7",
-    "reason": "M22. Use the same index eligibility and composite parent lookup for callbacks, writes and deferred checks.",
+    "afterSha256": "91e83e1adee0fd77d092ca48fef90272cc3b8664c5d3742ed8b02b9cc435a0b3",
+    "reason": "M22. Use the same index eligibility and composite parent lookup for callbacks, writes and deferred checks. Views have no parent key.",
     "tests": [
-      "tests/PumaDB.Tests/AffectedForeignKeyTests.cs"
+      "tests/PumaDB.Tests/AffectedForeignKeyTests.cs",
+      "tests/PumaDB.SqliteParityTests/Cases/M19StatementTests.cs"
     ]
   },
   {

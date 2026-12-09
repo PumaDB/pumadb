@@ -8,6 +8,26 @@ namespace PumaDB.Tests;
 [TestFixture]
 public sealed class AffectedForeignKeyTests
 {
+    [Test]
+    public void ImplicitParentWithRepeatedPrimaryKeyTermsUsesBothChildValues()
+    {
+        using var db = Database.Open(":memory:");
+        using var native = new NativeDatabase();
+        const string setup = "PRAGMA foreign_keys=ON; CREATE TABLE p(a,b,PRIMARY KEY(a,a));" +
+            "CREATE TABLE c(x,y,FOREIGN KEY(x,y) REFERENCES p); INSERT INTO p VALUES(1,2); INSERT INTO c VALUES(1,1)";
+        native.Execute(setup);
+        db.Execute(setup);
+        const string invalid = "INSERT INTO c VALUES(1,2)";
+        var expected = native.Query(invalid);
+        Assert.That(expected.Error, Does.Contain("FOREIGN KEY constraint failed"));
+        Assert.That((int)Assert.Throws<EngineException>(() => db.Execute(invalid))!.Code, Is.EqualTo(expected.ExtendedCode));
+        db.Execute("PRAGMA foreign_keys=OFF;" + invalid);
+        native.Execute("PRAGMA foreign_keys=OFF;" + invalid);
+        const string check = "PRAGMA foreign_key_check(c)";
+        SqlEngineTests.AssertRows(native.Query(check).Rows, db.Query(check));
+        Assert.That(db.Query(check), Has.Count.EqualTo(1));
+    }
+
     [TestCase("")]
     [TestCase(" WITHOUT ROWID")]
     public void ImplicitCompositeParentUsesItsPrimaryIndexCollation(string tableOption)

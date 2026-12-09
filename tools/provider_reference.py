@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 import tarfile
@@ -89,8 +90,9 @@ def verify(executable):
     cases = [case for entry in entries for case in entry["Cases"]]
     if len(set(cases)) != len(cases) or any(not e["Owner"] or not e["Disposition"] or not e["Cases"] for e in entries):
         raise RuntimeError("Duplicate, missing, or unclassified expanded case")
+    package_cache = Path(os.environ.get("NUGET_PACKAGES", Path.home() / ".nuget/packages"))
     for package in json.loads((REFERENCE / "packages.json").read_text()):
-        base = Path.home() / ".nuget/packages" / package["id"].lower() / package["version"]
+        base = package_cache / package["id"].lower() / package["version"]
         check(base / (package["id"].lower() + "." + package["version"] + ".nupkg"), package["sha256"])
         for file in package["files"]:
             check(base / file["path"], file["sha256"])

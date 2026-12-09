@@ -64,14 +64,16 @@ uses Microsoft's NuGet runtime packs. An offline runner can supply its populated
 NuGet source with `--runtime-source`. The package-only JIT consumer restores
 the three candidate packages from the isolated feed into an empty cache.
 
-The command verifies source and fixture hashes, builds both native test helpers,
-runs core, provider, async, samples and fast parity in Debug and Release, then
-runs the 49-source public selection, 430 supplemental equivalents and the RTREE
-fault source in both configurations. It checks the complete selected test names
-against TRX and records each skip reason. Per-host package consumers exercise
-JIT, trimming, single-file and NativeAOT. The exit code and `host.json` record
-the outcome. For an interrupted run, repeat the command with the same output
-directory, clean commit and feed to resume.
+The command verifies source and fixture hashes, builds both native test helpers
+and restores the locked reference-provider dependencies. Each host tests the
+packages with JIT, trimming, single-file and NativeAOT. It then runs core,
+provider, async, samples, fast parity, the 49-source public selection, 430
+supplemental equivalents and the RTREE fault source in Debug and Release.
+It checks every selected case name against TRX and records each skip reason.
+The four historical audits, 12 encoded WAL recovery cases and four 1,023-cut
+writer campaigns must execute successfully in each configuration. The exit code
+and `host.json` record the outcome. For an interrupted run, repeat the command
+with the same output directory, clean commit and feed to resume.
 
 To run the matrix from macOS, supply SSH aliases for the prepared Windows machine
 and Ubuntu guest. The controller transfers a fetchable Git bundle and the sealed

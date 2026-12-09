@@ -47,7 +47,7 @@ def run(feed, output, runtime_source, jit_only=False):
                         "--runtime-source", runtime_source, "--output", output / "deployment"], cwd=ROOT, check=True)
         report = json.loads((output / "deployment/validation.json").read_text())
         check(report["complete"] and set(report["deployments"]) == {"jit","trimmed","single-file","aot"}, "Deployment incomplete")
-        result["deployment"] = {"rid":report["rid"], "receiptSha256":digest(output / "deployment/validation.json")}
+        result["deployment"] = {"rid":report["rid"], "modes":list(report["deployments"]), "receiptSha256":digest(output / "deployment/validation.json")}
     verify_feed(feed)
     (output / "consumer.json").write_text(json.dumps(result, indent=2) + "\n")
     return result
