@@ -13,12 +13,13 @@ Persistent databases use **WAL/FULL** by default, with **WAL/NORMAL** available 
 Production calls native operating-system services for I/O and locking. Native SQLite
 is used only by tests and benchmarks. See the [M11 extension coverage and adaptations](docs/milestones/milestones-m11.md)
 and [extension performance evidence](docs/performance/performance-m11.md).
-This is a development engine; see the coverage and limitations in the
-[feature inventory](docs/reference/feature-matrix.md) and [task plan](docs/todo.md).
+PumaDB 1.0.0 targets local database files on macOS arm64, Windows x64 and
+Ubuntu 24.04 x64. [Supported features and limits](docs/reference/feature-matrix.md) ·
+[Release qualification](docs/testing/m22-v1-qualification.md)
 
 The optional [`PumaDB.Async`](docs/design/async-api.md) package adds bounded worker
-execution, async transactions, owned row streaming, BLOBs and backups. Its current
-correctness suites and JIT package consumer pass on macOS, Windows and Ubuntu.
+execution, async transactions, owned row streaming, BLOBs and backups. Its M18
+correctness suites and JIT package consumer passed on macOS, Windows and Ubuntu.
 See the [async sample](samples/AsyncUsage/) and [M18 validation](docs/testing/validation-m18.md);
 the [M14 report](docs/testing/m14-async.md) retains the original delivery evidence.
 
@@ -33,7 +34,7 @@ and [separate provider/engine measurements](docs/performance/performance-m20-pro
 
 ## Build and verify locally
 
-Install the .NET SDK pinned in [global.json](global.json), Xcode command-line tools and Python 3.10 or later.
+Install the .NET SDK pinned in [global.json](global.json), Xcode command-line tools and Python 3.11 or later.
 NuGet restore needs its packages available in the local cache or through configured sources.
 
 For Windows x64 development, full tests, NativeAOT and benchmarks, see
@@ -99,10 +100,13 @@ macOS, Windows and Ubuntu. [Porting decisions](samples/PORTING.md) account for a
 
 ## Managed SQL example
 
-Reference `src/PumaDB/PumaDB.csproj` (.NET 10 / C# 14), or use the locally built
-[M13 preview package](docs/releases/m13-package.md). Its
-[release audit](docs/releases/m13-release-audit.md) records package validation,
-supported configurations, source provenance and remaining limits.
+From a .NET 10 consumer project, add the engine from the local 1.0.0 feed.
+Source consumers can reference `src/PumaDB/PumaDB.csproj` directly.
+[Building the feed](docs/testing/v1-release.md)
+
+```sh
+dotnet add package PumaDB --version 1.0.0 --source /path/to/qualified/feed
+```
 
 ```csharp
 using PumaDB.Api;
@@ -199,9 +203,11 @@ is complete. M21 finished three-platform qualification with **166 of 448 below
 M21 used the M20 measurements to prioritize improvements and protect basic reads
 and writes. [M20 roadmap](docs/archive/todo-m20-2026-11-02.md) · [M21 source review](docs/performance/performance-m21-plan.md) · [448-case planning inventory](docs/performance/performance-m21-planning-inventory.md)
 
-M22 tracks four blockers for the initial v1 release. They cover parameter
-binding, composite foreign keys, NuGet packaging and three-platform release
-qualification. [Active release roadmap](docs/todo.md)
+M22 closed the four initial v1 blockers. The 1.0.0 engine propagates parameter
+binding errors and matches SQLite's composite foreign-key rules. The macOS arm64,
+Windows x64 and Ubuntu 24.04 x64 hosts installed the same three NuGet packages and
+passed the Debug and Release suites. [Qualification results](docs/testing/m22-v1-qualification.md) ·
+[Completed checklist](docs/todo.md)
 
 The [M19.14 qualification](docs/testing/m19-three-platform-qualification.md)
 retains the full original Tcl/public-corpus evidence on all three hosts. The

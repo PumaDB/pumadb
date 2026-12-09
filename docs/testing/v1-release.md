@@ -19,9 +19,10 @@ The current engine comparison uses the separately vendored SQLite 3.54.0.
 | `m21-audit-inputs-v1.tar.gz` | `9f088581fb49efa7da0fa6a17b85d55db3db01944b9038ba1e0208be65f28ffd` |
 | `audit-inputs-v2-overlay.tar.gz` | `f6ee9b7fb34941d5b15d3b9221624913cd0814a103e9099c68177c541a92e3f5` |
 
-The project qualification hosts retain both archives under
-`~/pumadb/artifacts/qualification/`. For example, with your qualification SSH
-alias configured, run the following from a clean checkout.
+The Ubuntu qualification host retains both archives under
+`~/pumadb/artifacts/qualification/`. The controller also keeps a copy under
+`artifacts/m22/recovered/`. For example, with the Ubuntu host configured as
+`qualification-host`, run the following from a clean checkout.
 
 ```sh
 mkdir -p artifacts/release/inputs
@@ -88,3 +89,29 @@ python3 tools/release_hosts.py --windows windows-runner --ubuntu ubuntu-runner \
 Use `--ssh-config` for a dedicated SSH profile, and `--remote-inputs` when both
 hosts already have the archives. The matrix accepts matching commit, SDK, SQLite
 source ID and package hashes from all three supported platforms.
+
+When running a newer controller against an existing sealed feed, pass `--source`
+with a clean checkout at the commit in `packages.json`. The controller bundles
+that checkout and uses its qualification checks on all three hosts. For this
+candidate, the producer checkout is `artifacts/m22/producer-097c407/`.
+
+Windows checkouts default to `~/PumaDB-Release-Verification/<candidate>/`.
+Use `--windows-root` to select another directory under the SSH account's home.
+For Windows release verification, use a location covered by the machine's
+normal endpoint policy. The 1.0.0 report identifies the checkouts, package
+hashes, original inputs and results. [M22 qualification report](m22-v1-qualification.md)
+
+To verify the recorded M22 matrix from its archived host reports, run this
+from the repository root. The final command exits successfully when the new
+matrix matches the recorded one byte for byte.
+
+```sh
+mkdir -p artifacts/release/m22-receipts
+unzip -oq docs/testing/m22-v1-receipts.zip -d artifacts/release/m22-receipts
+python3 tools/verify_release.py --merge \
+  artifacts/release/m22-receipts/hosts/macos.json \
+  artifacts/release/m22-receipts/hosts/windows.json \
+  artifacts/release/m22-receipts/hosts/ubuntu.json \
+  --output artifacts/release/m22-receipts/recomputed.json
+cmp artifacts/release/m22-receipts/matrix.json artifacts/release/m22-receipts/recomputed.json
+```

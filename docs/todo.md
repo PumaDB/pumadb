@@ -1,10 +1,11 @@
 # PumaDB development roadmap
 
-## M22 — Prepare the v1 release
+## M22 — Prepare the v1 release (complete)
 
-Qualify the .NET 10 engine, ADO.NET provider and optional async API for local files on
-macOS arm64, Windows x64 and Ubuntu 24.04 glibc x64. Close the four blockers below
-against one release commit and one set of NuGet packages.
+PumaDB 1.0.0 at `097c407b8bfe` passed Debug and Release qualification for
+local files on macOS arm64, Windows x64 and Ubuntu 24.04 glibc x64. All three
+hosts installed the same engine, ADO.NET provider and async packages. The
+four blockers below are closed. [Results and release evidence](testing/m22-v1-qualification.md)
 
 M21's performance goal remains open. The final macOS results were 166 of 448 cases
 below 1.2× SQLite time and 271 below 1.6×, against targets of 241 and 361.
@@ -63,11 +64,11 @@ with the Linux library missing. [Engine project](../src/PumaDB/PumaDB.csproj) ·
 
 ### M22.4 — Make release qualification reproducible from a clean checkout
 
-The README's `all` command runs tests from only one project. Four historical
-audit tests still failed on a clean checkout after the native fixtures and
-pinned SQLite archive were supplied. [Local runner](../tools/verify-local.sh) · [Historical qualification inputs](testing/m21-final-reproduction.md#frozen-inputs)
+The original `all` command ran one test project. Four historical audits also
+needed input files beyond the native fixtures and pinned SQLite archive.
+[Release verification](testing/v1-release.md) · [Qualification results](testing/m22-v1-qualification.md)
 
-- [ ] Provide one documented release verification command. Bootstrap the pinned
+- [x] Provide one documented release verification command. Bootstrap the pinned
   SQLite reference, native Tcl and crash fixtures, and the public-corpus inputs.
   Retrieve or regenerate required evidence from pinned sources and verify its
   hashes. Report a missing or mismatched input by name before running the suites.
@@ -75,14 +76,14 @@ pinned SQLite archive were supplied. [Local runner](../tools/verify-local.sh) ·
   the `fts5corrupt3.test` inputs. Reconcile the `fts5aa.test` validation record
   with its source and rerun all four audits with their integrity checks enabled.
   [Source audits](../tests/PumaDB.SqliteParityTests/Infrastructure/M19SourceTests.cs) · [Corruption audit](../tests/PumaDB.SqliteParityTests/Infrastructure/M19CorruptionEvidence.cs)
-- [ ] Run the core, provider, async, sample and SQLite parity projects in Debug
+- [x] Run the core, provider, async, sample and SQLite parity projects in Debug
   and Release, including the selected public corpus, fault, writer-process crash
   and native interoperability checks. Align `verify-local.sh all` and its README
   description with actual coverage. Fail the release check on any required
-  failure and report every skip with its reason. [Five-project runner](../tools/qualify-m21-host.py)
-- [ ] Automate qualification from the same fetchable commit on all three target hosts.
+  failure and report every skip with its reason. [Five-project runner](../tools/verify_release.py)
+- [x] Automate qualification from the same fetchable commit on all three target hosts.
   Install the exact M22.3 packages on each. Exercise a JIT consumer of all three
   APIs and the trimmed, single-file and NativeAOT engine/provider consumers.
   Record the commit, SDK and SQLite versions, package hashes, per-host test
   totals and deployment results. Close M22 when all required checks pass for
-  those package hashes.
+  those package hashes. [Matrix runner](../tools/release_hosts.py) · [Qualification results](testing/m22-v1-qualification.md)
