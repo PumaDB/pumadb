@@ -80,7 +80,7 @@ def identify():
     check(sdk == json.loads((ROOT / "global.json").read_text())["sdk"]["version"], "Unexpected SDK " + sdk)
     sqlite = json.loads((ROOT / "vendor/sqlite/upstream.json").read_text())
     return {"rid":rid, "os":platform.platform(), "commit":capture("git","rev-parse","HEAD"), "sdk":sdk,
-            "sqliteVersion":sqlite["version"], "sqliteSourceId":sqlite["sourceId"]}
+            "sqliteVersion":sqlite["version"], "sqliteSourceId":sqlite["source_id"]}
 
 
 def qualify(args):
